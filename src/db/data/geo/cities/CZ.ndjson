@@ -1,0 +1,1281 @@
+{"source_id":22121,"state_id":4627,"country_code":"CZ","name":"Benešov","latitude":49.78162,"longitude":14.68697}
+{"source_id":22185,"state_id":4627,"country_code":"CZ","name":"Bystřice","latitude":49.73213,"longitude":14.6674}
+{"source_id":23364,"state_id":4627,"country_code":"CZ","name":"Čechtice","latitude":49.62403,"longitude":15.04824}
+{"source_id":23382,"state_id":4627,"country_code":"CZ","name":"Čerčany","latitude":49.85293,"longitude":14.70299}
+{"source_id":22255,"state_id":4627,"country_code":"CZ","name":"Divišov","latitude":49.78849,"longitude":14.87579}
+{"source_id":22751,"state_id":4627,"country_code":"CZ","name":"Načeradec","latitude":49.61018,"longitude":14.90633}
+{"source_id":22763,"state_id":4627,"country_code":"CZ","name":"Netvořice","latitude":49.81569,"longitude":14.51827}
+{"source_id":22764,"state_id":4627,"country_code":"CZ","name":"Neveklov","latitude":49.75373,"longitude":14.53291}
+{"source_id":22967,"state_id":4627,"country_code":"CZ","name":"Poříčí nad Sázavou","latitude":49.83895,"longitude":14.67446}
+{"source_id":22958,"state_id":4627,"country_code":"CZ","name":"Postupice","latitude":49.72798,"longitude":14.77722}
+{"source_id":22991,"state_id":4627,"country_code":"CZ","name":"Pyšely","latitude":49.87678,"longitude":14.67713}
+{"source_id":23154,"state_id":4627,"country_code":"CZ","name":"Sázava","latitude":49.87164,"longitude":14.89674}
+{"source_id":23174,"state_id":4627,"country_code":"CZ","name":"Trhový Štěpánov","latitude":49.71147,"longitude":15.01356}
+{"source_id":23193,"state_id":4627,"country_code":"CZ","name":"Týnec nad Sázavou","latitude":49.83348,"longitude":14.58983}
+{"source_id":23281,"state_id":4627,"country_code":"CZ","name":"Vlašim","latitude":49.70632,"longitude":14.89881}
+{"source_id":23290,"state_id":4627,"country_code":"CZ","name":"Votice","latitude":49.64013,"longitude":14.63809}
+{"source_id":22126,"state_id":4620,"country_code":"CZ","name":"Beroun","latitude":49.96382,"longitude":14.072}
+{"source_id":22241,"state_id":4620,"country_code":"CZ","name":"Chyňava","latitude":50.02736,"longitude":14.07398}
+{"source_id":22408,"state_id":4620,"country_code":"CZ","name":"Hořovice","latitude":49.83597,"longitude":13.90268}
+{"source_id":22401,"state_id":4620,"country_code":"CZ","name":"Hostomice","latitude":49.82526,"longitude":14.0456}
+{"source_id":22432,"state_id":4620,"country_code":"CZ","name":"Hudlice","latitude":49.96096,"longitude":13.97063}
+{"source_id":22441,"state_id":4620,"country_code":"CZ","name":"Hýskov","latitude":49.99072,"longitude":14.05055}
+{"source_id":22531,"state_id":4620,"country_code":"CZ","name":"Komárov","latitude":49.8065,"longitude":13.85636}
+{"source_id":22566,"state_id":4620,"country_code":"CZ","name":"Králův Dvůr","latitude":49.94981,"longitude":14.03445}
+{"source_id":22628,"state_id":4620,"country_code":"CZ","name":"Lochovice","latitude":49.85318,"longitude":13.98126}
+{"source_id":22629,"state_id":4620,"country_code":"CZ","name":"Loděnice","latitude":49.99486,"longitude":14.15785}
+{"source_id":22768,"state_id":4620,"country_code":"CZ","name":"Nižbor","latitude":49.99995,"longitude":14.00237}
+{"source_id":23324,"state_id":4620,"country_code":"CZ","name":"Zaječov","latitude":49.77435,"longitude":13.84072}
+{"source_id":23335,"state_id":4620,"country_code":"CZ","name":"Zdice","latitude":49.91207,"longitude":13.97747}
+{"source_id":23441,"state_id":4620,"country_code":"CZ","name":"Žebrák","latitude":49.87574,"longitude":13.89735}
+{"source_id":22107,"state_id":4615,"country_code":"CZ","name":"Adamov","latitude":49.30162,"longitude":16.65253}
+{"source_id":22129,"state_id":4615,"country_code":"CZ","name":"Blansko","latitude":49.36304,"longitude":16.64446}
+{"source_id":22155,"state_id":4615,"country_code":"CZ","name":"Bořitov","latitude":49.42504,"longitude":16.59119}
+{"source_id":22152,"state_id":4615,"country_code":"CZ","name":"Boskovice","latitude":49.48751,"longitude":16.65997}
+{"source_id":23375,"state_id":4615,"country_code":"CZ","name":"Černá Hora","latitude":49.41361,"longitude":16.5814}
+{"source_id":22305,"state_id":4615,"country_code":"CZ","name":"Doubravice nad Svitavou","latitude":49.43664,"longitude":16.62937}
+{"source_id":22463,"state_id":4615,"country_code":"CZ","name":"Jedovnice","latitude":49.34453,"longitude":16.75595}
+{"source_id":22574,"state_id":4615,"country_code":"CZ","name":"Kunštát","latitude":49.50645,"longitude":16.51722}
+{"source_id":22599,"state_id":4615,"country_code":"CZ","name":"Letovice","latitude":49.54709,"longitude":16.57357}
+{"source_id":22619,"state_id":4615,"country_code":"CZ","name":"Lipovec","latitude":49.38394,"longitude":16.80583}
+{"source_id":22621,"state_id":4615,"country_code":"CZ","name":"Lipůvka","latitude":49.33933,"longitude":16.55313}
+{"source_id":22659,"state_id":4615,"country_code":"CZ","name":"Lysice","latitude":49.4516,"longitude":16.53716}
+{"source_id":22885,"state_id":4615,"country_code":"CZ","name":"Olešnice","latitude":49.55755,"longitude":16.42169}
+{"source_id":22908,"state_id":4615,"country_code":"CZ","name":"Ostrov u Macochy","latitude":49.38236,"longitude":16.76268}
+{"source_id":23055,"state_id":4615,"country_code":"CZ","name":"Rájec-Jestřebí","latitude":49.41094,"longitude":16.63902}
+{"source_id":23056,"state_id":4615,"country_code":"CZ","name":"Ráječko","latitude":49.39393,"longitude":16.64497}
+{"source_id":23150,"state_id":4615,"country_code":"CZ","name":"Svitávka","latitude":49.50178,"longitude":16.59793}
+{"source_id":23245,"state_id":4615,"country_code":"CZ","name":"Velké Opatovice","latitude":49.61237,"longitude":16.67947}
+{"source_id":22154,"state_id":4542,"country_code":"CZ","name":"Bořetice","latitude":48.91302,"longitude":16.85306}
+{"source_id":22204,"state_id":4542,"country_code":"CZ","name":"Břeclav","latitude":48.75897,"longitude":16.88203}
+{"source_id":22213,"state_id":4542,"country_code":"CZ","name":"Březí","latitude":48.81928,"longitude":16.56748}
+{"source_id":22281,"state_id":4542,"country_code":"CZ","name":"Dolní Dunajovice","latitude":48.85447,"longitude":16.59283}
+{"source_id":22308,"state_id":4542,"country_code":"CZ","name":"Drnholec","latitude":48.85746,"longitude":16.48586}
+{"source_id":22354,"state_id":4542,"country_code":"CZ","name":"Hlohovec","latitude":48.77399,"longitude":16.7623}
+{"source_id":22426,"state_id":4542,"country_code":"CZ","name":"Hrušky","latitude":48.79272,"longitude":16.97404}
+{"source_id":22437,"state_id":4542,"country_code":"CZ","name":"Hustopeče","latitude":48.94085,"longitude":16.73762}
+{"source_id":22516,"state_id":4542,"country_code":"CZ","name":"Klobouky u Brna","latitude":48.99609,"longitude":16.86298}
+{"source_id":22525,"state_id":4542,"country_code":"CZ","name":"Kobylí","latitude":48.93286,"longitude":16.89159}
+{"source_id":22542,"state_id":4542,"country_code":"CZ","name":"Kostice","latitude":48.74685,"longitude":16.97869}
+{"source_id":22585,"state_id":4542,"country_code":"CZ","name":"Křepice","latitude":48.99986,"longitude":16.71989}
+{"source_id":22562,"state_id":4542,"country_code":"CZ","name":"Krumvíř","latitude":48.98901,"longitude":16.91027}
+{"source_id":22591,"state_id":4542,"country_code":"CZ","name":"Lanžhot","latitude":48.72443,"longitude":16.96695}
+{"source_id":22594,"state_id":4542,"country_code":"CZ","name":"Lednice","latitude":48.79992,"longitude":16.80339}
+{"source_id":22685,"state_id":4542,"country_code":"CZ","name":"Mikulov","latitude":48.80556,"longitude":16.6378}
+{"source_id":22717,"state_id":4542,"country_code":"CZ","name":"Moravská Nová Ves","latitude":48.80304,"longitude":17.01371}
+{"source_id":22723,"state_id":4542,"country_code":"CZ","name":"Moravský Žižkov","latitude":48.83285,"longitude":16.9314}
+{"source_id":22771,"state_id":4542,"country_code":"CZ","name":"Novosedly","latitude":48.83704,"longitude":16.49273}
+{"source_id":22945,"state_id":4542,"country_code":"CZ","name":"Podivín","latitude":48.82554,"longitude":16.84822}
+{"source_id":23020,"state_id":4542,"country_code":"CZ","name":"Rakvice","latitude":48.85811,"longitude":16.8133}
+{"source_id":23408,"state_id":4542,"country_code":"CZ","name":"Šakvice","latitude":48.89746,"longitude":16.71424}
+{"source_id":23416,"state_id":4542,"country_code":"CZ","name":"Šitbořice","latitude":49.01433,"longitude":16.77975}
+{"source_id":23188,"state_id":4542,"country_code":"CZ","name":"Tvrdonice","latitude":48.76048,"longitude":16.99446}
+{"source_id":23191,"state_id":4542,"country_code":"CZ","name":"Týnec","latitude":48.77943,"longitude":17.01322}
+{"source_id":23221,"state_id":4542,"country_code":"CZ","name":"Valtice","latitude":48.74069,"longitude":16.75499}
+{"source_id":23236,"state_id":4542,"country_code":"CZ","name":"Velké Bílovice","latitude":48.84929,"longitude":16.89227}
+{"source_id":23244,"state_id":4542,"country_code":"CZ","name":"Velké Němčice","latitude":48.99168,"longitude":16.67208}
+{"source_id":23246,"state_id":4542,"country_code":"CZ","name":"Velké Pavlovice","latitude":48.90469,"longitude":16.81605}
+{"source_id":23295,"state_id":4542,"country_code":"CZ","name":"Vrbice","latitude":48.91508,"longitude":16.89779}
+{"source_id":23325,"state_id":4542,"country_code":"CZ","name":"Zaječí","latitude":48.87295,"longitude":16.76646}
+{"source_id":22166,"state_id":4568,"country_code":"CZ","name":"Brno","latitude":49.19522,"longitude":16.60796}
+{"source_id":22712,"state_id":4568,"country_code":"CZ","name":"Mokrá Hora","latitude":49.26176,"longitude":16.59107}
+{"source_id":22196,"state_id":4545,"country_code":"CZ","name":"Bílovice nad Svitavou","latitude":49.24708,"longitude":16.67247}
+{"source_id":22131,"state_id":4545,"country_code":"CZ","name":"Blažovice","latitude":49.16569,"longitude":16.78611}
+{"source_id":22134,"state_id":4545,"country_code":"CZ","name":"Blučina","latitude":49.05497,"longitude":16.6445}
+{"source_id":23363,"state_id":4545,"country_code":"CZ","name":"Čebín","latitude":49.31324,"longitude":16.47791}
+{"source_id":22283,"state_id":4545,"country_code":"CZ","name":"Dolní Kounice","latitude":49.07011,"longitude":16.46492}
+{"source_id":22285,"state_id":4545,"country_code":"CZ","name":"Dolní Loućky","latitude":49.36099,"longitude":16.35871}
+{"source_id":22310,"state_id":4545,"country_code":"CZ","name":"Drásov","latitude":49.33183,"longitude":16.47798}
+{"source_id":22428,"state_id":4545,"country_code":"CZ","name":"Hrušovany u Brna","latitude":49.03863,"longitude":16.59429}
+{"source_id":22444,"state_id":4545,"country_code":"CZ","name":"Ivančice","latitude":49.10144,"longitude":16.37752}
+{"source_id":22577,"state_id":4545,"country_code":"CZ","name":"Kuřim","latitude":49.29852,"longitude":16.53144}
+{"source_id":22595,"state_id":4545,"country_code":"CZ","name":"Lelekovice","latitude":49.29144,"longitude":16.57874}
+{"source_id":22632,"state_id":4545,"country_code":"CZ","name":"Lomnice","latitude":49.40462,"longitude":16.41359}
+{"source_id":22737,"state_id":4545,"country_code":"CZ","name":"Měnín","latitude":49.0824,"longitude":16.69424}
+{"source_id":22709,"state_id":4545,"country_code":"CZ","name":"Modřice","latitude":49.11928,"longitude":16.60446}
+{"source_id":22715,"state_id":4545,"country_code":"CZ","name":"Moravany","latitude":49.1478,"longitude":16.58026}
+{"source_id":22729,"state_id":4545,"country_code":"CZ","name":"Moutnice","latitude":49.04924,"longitude":16.73741}
+{"source_id":22755,"state_id":4545,"country_code":"CZ","name":"Nedvědice","latitude":49.45702,"longitude":16.33406}
+{"source_id":22769,"state_id":4545,"country_code":"CZ","name":"Nosislav","latitude":49.0138,"longitude":16.65431}
+{"source_id":22916,"state_id":4545,"country_code":"CZ","name":"Ořechov","latitude":49.11118,"longitude":16.52329}
+{"source_id":22901,"state_id":4545,"country_code":"CZ","name":"Oslavany","latitude":49.12335,"longitude":16.33653}
+{"source_id":22903,"state_id":4545,"country_code":"CZ","name":"Ostopovice","latitude":49.161,"longitude":16.54548}
+{"source_id":22946,"state_id":4545,"country_code":"CZ","name":"Podolí","latitude":49.19042,"longitude":16.72084}
+{"source_id":22948,"state_id":4545,"country_code":"CZ","name":"Pohořelice","latitude":48.98119,"longitude":16.52445}
+{"source_id":22964,"state_id":4545,"country_code":"CZ","name":"Pozořice","latitude":49.20976,"longitude":16.79074}
+{"source_id":22997,"state_id":4545,"country_code":"CZ","name":"Předklášteří","latitude":49.35253,"longitude":16.40241}
+{"source_id":23017,"state_id":4545,"country_code":"CZ","name":"Rajhrad","latitude":49.09021,"longitude":16.60388}
+{"source_id":23018,"state_id":4545,"country_code":"CZ","name":"Rajhradice","latitude":49.09203,"longitude":16.62933}
+{"source_id":23407,"state_id":4545,"country_code":"CZ","name":"Říčany","latitude":49.21497,"longitude":16.39362}
+{"source_id":23035,"state_id":4545,"country_code":"CZ","name":"Rosice","latitude":49.18232,"longitude":16.38787}
+{"source_id":23417,"state_id":4545,"country_code":"CZ","name":"Šlapanice","latitude":49.16863,"longitude":16.72731}
+{"source_id":23093,"state_id":4545,"country_code":"CZ","name":"Sokolnice","latitude":49.11392,"longitude":16.72156}
+{"source_id":23137,"state_id":4545,"country_code":"CZ","name":"Střelice","latitude":49.15221,"longitude":16.50399}
+{"source_id":23158,"state_id":4545,"country_code":"CZ","name":"Telnice","latitude":49.10187,"longitude":16.71774}
+{"source_id":23195,"state_id":4545,"country_code":"CZ","name":"Těšany","latitude":49.03956,"longitude":16.77003}
+{"source_id":23166,"state_id":4545,"country_code":"CZ","name":"Tišnov","latitude":49.34872,"longitude":16.42438}
+{"source_id":23180,"state_id":4545,"country_code":"CZ","name":"Troubsko","latitude":49.16951,"longitude":16.51078}
+{"source_id":23187,"state_id":4545,"country_code":"CZ","name":"Tvarožná","latitude":49.19177,"longitude":16.77146}
+{"source_id":23264,"state_id":4545,"country_code":"CZ","name":"Veverská Bítýška","latitude":49.27591,"longitude":16.43686}
+{"source_id":23273,"state_id":4545,"country_code":"CZ","name":"Viničné Šumice","latitude":49.21358,"longitude":16.82541}
+{"source_id":23287,"state_id":4545,"country_code":"CZ","name":"Vojkovice","latitude":49.05138,"longitude":16.6082}
+{"source_id":23292,"state_id":4545,"country_code":"CZ","name":"Vranovice","latitude":48.966,"longitude":16.6066}
+{"source_id":23435,"state_id":4545,"country_code":"CZ","name":"Žabčice","latitude":49.0116,"longitude":16.60257}
+{"source_id":23326,"state_id":4545,"country_code":"CZ","name":"Zastávka","latitude":49.188,"longitude":16.3631}
+{"source_id":23330,"state_id":4545,"country_code":"CZ","name":"Zbraslav","latitude":49.22155,"longitude":16.29415}
+{"source_id":23332,"state_id":4545,"country_code":"CZ","name":"Zbýšov","latitude":49.15524,"longitude":16.34951}
+{"source_id":23446,"state_id":4545,"country_code":"CZ","name":"Želešice","latitude":49.11689,"longitude":16.58137}
+{"source_id":23449,"state_id":4545,"country_code":"CZ","name":"Židlochovice","latitude":49.03952,"longitude":16.61881}
+{"source_id":22161,"state_id":4644,"country_code":"CZ","name":"Brantice","latitude":50.06351,"longitude":17.62911}
+{"source_id":22214,"state_id":4644,"country_code":"CZ","name":"Břidličná","latitude":49.91167,"longitude":17.37107}
+{"source_id":22172,"state_id":4644,"country_code":"CZ","name":"Bruntál","latitude":49.98844,"longitude":17.4647}
+{"source_id":22318,"state_id":4644,"country_code":"CZ","name":"Dvorce","latitude":49.83332,"longitude":17.54762}
+{"source_id":22374,"state_id":4644,"country_code":"CZ","name":"Horní Benešov","latitude":49.96682,"longitude":17.60262}
+{"source_id":22384,"state_id":4644,"country_code":"CZ","name":"Horní Město","latitude":49.90845,"longitude":17.21112}
+{"source_id":22475,"state_id":4644,"country_code":"CZ","name":"Jindřichov","latitude":50.25184,"longitude":17.51903}
+{"source_id":22497,"state_id":4644,"country_code":"CZ","name":"Karlovice","latitude":50.10564,"longitude":17.44563}
+{"source_id":22559,"state_id":4644,"country_code":"CZ","name":"Krnov","latitude":50.08967,"longitude":17.70385}
+{"source_id":22614,"state_id":4644,"country_code":"CZ","name":"Lichnov","latitude":50.00786,"longitude":17.6264}
+{"source_id":22741,"state_id":4644,"country_code":"CZ","name":"Město Albrechtice","latitude":50.16294,"longitude":17.57481}
+{"source_id":22902,"state_id":4644,"country_code":"CZ","name":"Osoblaha","latitude":50.27517,"longitude":17.71523}
+{"source_id":23057,"state_id":4644,"country_code":"CZ","name":"Rýmařov","latitude":49.93183,"longitude":17.27177}
+{"source_id":23297,"state_id":4644,"country_code":"CZ","name":"Vrbno pod Pradědem","latitude":50.12095,"longitude":17.38316}
+{"source_id":23352,"state_id":4644,"country_code":"CZ","name":"Zátor","latitude":50.03413,"longitude":17.59296}
+{"source_id":22165,"state_id":4633,"country_code":"CZ","name":"Brniště","latitude":50.72919,"longitude":14.70338}
+{"source_id":23384,"state_id":4633,"country_code":"CZ","name":"Česká Lípa","latitude":50.68551,"longitude":14.53764}
+{"source_id":22245,"state_id":4633,"country_code":"CZ","name":"Cvikov","latitude":50.77668,"longitude":14.63298}
+{"source_id":22269,"state_id":4633,"country_code":"CZ","name":"Doksy","latitude":50.56471,"longitude":14.65553}
+{"source_id":22314,"state_id":4633,"country_code":"CZ","name":"Dubá","latitude":50.54034,"longitude":14.54023}
+{"source_id":22491,"state_id":4633,"country_code":"CZ","name":"Kamenický Šenov","latitude":50.77359,"longitude":14.47287}
+{"source_id":22694,"state_id":4633,"country_code":"CZ","name":"Mimoň","latitude":50.65869,"longitude":14.72474}
+{"source_id":22785,"state_id":4633,"country_code":"CZ","name":"Nový Bor","latitude":50.75761,"longitude":14.55555}
+{"source_id":23128,"state_id":4633,"country_code":"CZ","name":"Stráž pod Ralskem","latitude":50.7028,"longitude":14.80102}
+{"source_id":23350,"state_id":4633,"country_code":"CZ","name":"Zákupy","latitude":50.68475,"longitude":14.64522}
+{"source_id":23438,"state_id":4633,"country_code":"CZ","name":"Žandov","latitude":50.71394,"longitude":14.39623}
+{"source_id":22147,"state_id":4556,"country_code":"CZ","name":"Borek","latitude":49.02339,"longitude":14.50088}
+{"source_id":22149,"state_id":4556,"country_code":"CZ","name":"Borovany","latitude":48.8986,"longitude":14.64227}
+{"source_id":23388,"state_id":4556,"country_code":"CZ","name":"České Budějovice","latitude":48.97447,"longitude":14.47434}
+{"source_id":22277,"state_id":4556,"country_code":"CZ","name":"Dolní Bukovsko","latitude":49.17086,"longitude":14.58127}
+{"source_id":22324,"state_id":4556,"country_code":"CZ","name":"Dřiteň","latitude":49.1428,"longitude":14.34596}
+{"source_id":22313,"state_id":4556,"country_code":"CZ","name":"Dubné","latitude":48.97619,"longitude":14.36038}
+{"source_id":22355,"state_id":4556,"country_code":"CZ","name":"Hluboká nad Vltavou","latitude":49.05225,"longitude":14.43427}
+{"source_id":22390,"state_id":4556,"country_code":"CZ","name":"Horní Stropnice","latitude":48.76124,"longitude":14.73502}
+{"source_id":22418,"state_id":4556,"country_code":"CZ","name":"Hrdějovice","latitude":49.01893,"longitude":14.47857}
+{"source_id":22494,"state_id":4556,"country_code":"CZ","name":"Kamenný Újezd","latitude":48.89753,"longitude":14.44638}
+{"source_id":22592,"state_id":4556,"country_code":"CZ","name":"Ledenice","latitude":48.93329,"longitude":14.61886}
+{"source_id":22627,"state_id":4556,"country_code":"CZ","name":"Lišov","latitude":49.01597,"longitude":14.60838}
+{"source_id":22626,"state_id":4556,"country_code":"CZ","name":"Litvínovice","latitude":48.96207,"longitude":14.45146}
+{"source_id":22777,"state_id":4556,"country_code":"CZ","name":"Nové Hrady","latitude":48.78963,"longitude":14.77839}
+{"source_id":23049,"state_id":4556,"country_code":"CZ","name":"Rudolfov","latitude":48.99339,"longitude":14.54179}
+{"source_id":23414,"state_id":4556,"country_code":"CZ","name":"Ševětín","latitude":49.10005,"longitude":14.5722}
+{"source_id":23098,"state_id":4556,"country_code":"CZ","name":"Srubec","latitude":48.94806,"longitude":14.54131}
+{"source_id":23173,"state_id":4556,"country_code":"CZ","name":"Trhové Sviny","latitude":48.84231,"longitude":14.63924}
+{"source_id":23190,"state_id":4556,"country_code":"CZ","name":"Týn nad Vltavou","latitude":49.2234,"longitude":14.42057}
+{"source_id":23313,"state_id":4556,"country_code":"CZ","name":"Včelná","latitude":48.92373,"longitude":14.45383}
+{"source_id":23341,"state_id":4556,"country_code":"CZ","name":"Zliv","latitude":49.06608,"longitude":14.36613}
+{"source_id":22123,"state_id":4543,"country_code":"CZ","name":"Benešov nad Černou","latitude":48.7294,"longitude":14.62737}
+{"source_id":22164,"state_id":4543,"country_code":"CZ","name":"Brloh","latitude":48.92987,"longitude":14.21857}
+{"source_id":23393,"state_id":4543,"country_code":"CZ","name":"Český Krumlov","latitude":48.81091,"longitude":14.31521}
+{"source_id":22240,"state_id":4543,"country_code":"CZ","name":"Chvalšiny","latitude":48.85401,"longitude":14.21114}
+{"source_id":22282,"state_id":4543,"country_code":"CZ","name":"Dolní Dvořiště","latitude":48.65642,"longitude":14.45221}
+{"source_id":22328,"state_id":4543,"country_code":"CZ","name":"Frymburk","latitude":48.66094,"longitude":14.16564}
+{"source_id":22385,"state_id":4543,"country_code":"CZ","name":"Horní Planá","latitude":48.76736,"longitude":14.03257}
+{"source_id":22582,"state_id":4543,"country_code":"CZ","name":"Kájov","latitude":48.81082,"longitude":14.25859}
+{"source_id":22495,"state_id":4543,"country_code":"CZ","name":"Kaplice","latitude":48.73881,"longitude":14.49449}
+{"source_id":22583,"state_id":4543,"country_code":"CZ","name":"Křemže","latitude":48.90497,"longitude":14.30568}
+{"source_id":22640,"state_id":4543,"country_code":"CZ","name":"Loučovice","latitude":48.62019,"longitude":14.25747}
+{"source_id":22670,"state_id":4543,"country_code":"CZ","name":"Malonty","latitude":48.68611,"longitude":14.57678}
+{"source_id":23063,"state_id":4543,"country_code":"CZ","name":"Sedlice","latitude":48.77401,"longitude":14.39115}
+{"source_id":23228,"state_id":4543,"country_code":"CZ","name":"Velešín","latitude":48.82949,"longitude":14.46252}
+{"source_id":23315,"state_id":4543,"country_code":"CZ","name":"Větřní","latitude":48.77425,"longitude":14.28616}
+{"source_id":23309,"state_id":4543,"country_code":"CZ","name":"Vyšší Brod","latitude":48.61598,"longitude":14.31183}
+{"source_id":22110,"state_id":4573,"country_code":"CZ","name":"Aš","latitude":50.22387,"longitude":12.19499}
+{"source_id":22217,"state_id":4573,"country_code":"CZ","name":"Cheb","latitude":50.07963,"longitude":12.37392}
+{"source_id":22299,"state_id":4573,"country_code":"CZ","name":"Dolní Žandov","latitude":50.01794,"longitude":12.55101}
+{"source_id":22326,"state_id":4573,"country_code":"CZ","name":"Františkovy Lázně","latitude":50.12033,"longitude":12.35174}
+{"source_id":22346,"state_id":4573,"country_code":"CZ","name":"Hazlov","latitude":50.15634,"longitude":12.27238}
+{"source_id":22416,"state_id":4573,"country_code":"CZ","name":"Hranice","latitude":50.30459,"longitude":12.17577}
+{"source_id":22664,"state_id":4573,"country_code":"CZ","name":"Lázně Kynžvart","latitude":50.01058,"longitude":12.62474}
+{"source_id":22644,"state_id":4573,"country_code":"CZ","name":"Luby","latitude":50.25248,"longitude":12.40595}
+{"source_id":22676,"state_id":4573,"country_code":"CZ","name":"Mariánské Lázně","latitude":49.96459,"longitude":12.70118}
+{"source_id":22940,"state_id":4573,"country_code":"CZ","name":"Plesná","latitude":50.2207,"longitude":12.34669}
+{"source_id":23073,"state_id":4573,"country_code":"CZ","name":"Skalná","latitude":50.1703,"longitude":12.36144}
+{"source_id":23233,"state_id":4573,"country_code":"CZ","name":"Velká Hleďsebe","latitude":49.96151,"longitude":12.66763}
+{"source_id":22207,"state_id":4553,"country_code":"CZ","name":"Březno","latitude":50.40185,"longitude":13.42118}
+{"source_id":22226,"state_id":4553,"country_code":"CZ","name":"Chomutov","latitude":50.46048,"longitude":13.41779}
+{"source_id":22477,"state_id":4553,"country_code":"CZ","name":"Jirkov","latitude":50.49979,"longitude":13.44769}
+{"source_id":22487,"state_id":4553,"country_code":"CZ","name":"Kadaň","latitude":50.38333,"longitude":13.26667}
+{"source_id":22519,"state_id":4553,"country_code":"CZ","name":"Klášterec nad Ohří","latitude":50.3886,"longitude":13.18342}
+{"source_id":22546,"state_id":4553,"country_code":"CZ","name":"Kovářská","latitude":50.43821,"longitude":13.05388}
+{"source_id":22568,"state_id":4553,"country_code":"CZ","name":"Krásná Lípa","latitude":50.48378,"longitude":13.3575}
+{"source_id":22927,"state_id":4553,"country_code":"CZ","name":"Perštejn","latitude":50.38166,"longitude":13.1102}
+{"source_id":23014,"state_id":4553,"country_code":"CZ","name":"Radonice","latitude":50.29803,"longitude":13.28464}
+{"source_id":23353,"state_id":4553,"country_code":"CZ","name":"Údlice","latitude":50.4406,"longitude":13.45738}
+{"source_id":23225,"state_id":4553,"country_code":"CZ","name":"Vejprty","latitude":50.49232,"longitude":13.03212}
+{"source_id":22231,"state_id":4634,"country_code":"CZ","name":"Chrast","latitude":49.90205,"longitude":15.93396}
+{"source_id":22234,"state_id":4634,"country_code":"CZ","name":"Chroustovice","latitude":49.95553,"longitude":15.99143}
+{"source_id":22235,"state_id":4634,"country_code":"CZ","name":"Chrudim","latitude":49.95109,"longitude":15.79558}
+{"source_id":22352,"state_id":4634,"country_code":"CZ","name":"Heřmanův Městec","latitude":49.94707,"longitude":15.66492}
+{"source_id":22353,"state_id":4634,"country_code":"CZ","name":"Hlinsko","latitude":49.76213,"longitude":15.90756}
+{"source_id":22420,"state_id":4634,"country_code":"CZ","name":"Hrochův Týnec","latitude":49.95946,"longitude":15.91054}
+{"source_id":22561,"state_id":4634,"country_code":"CZ","name":"Krouna","latitude":49.7724,"longitude":16.02674}
+{"source_id":22655,"state_id":4634,"country_code":"CZ","name":"Luže","latitude":49.89341,"longitude":16.0285}
+{"source_id":22700,"state_id":4634,"country_code":"CZ","name":"Miřetice","latitude":49.84126,"longitude":15.88472}
+{"source_id":22750,"state_id":4634,"country_code":"CZ","name":"Nasavrky","latitude":49.8445,"longitude":15.80461}
+{"source_id":22969,"state_id":4634,"country_code":"CZ","name":"Prachovice","latitude":49.89379,"longitude":15.62872}
+{"source_id":22978,"state_id":4634,"country_code":"CZ","name":"Proseč","latitude":49.8059,"longitude":16.11621}
+{"source_id":23032,"state_id":4634,"country_code":"CZ","name":"Ronov nad Doubravou","latitude":49.88825,"longitude":15.53144}
+{"source_id":23034,"state_id":4634,"country_code":"CZ","name":"Rosice","latitude":49.92226,"longitude":15.95127}
+{"source_id":23072,"state_id":4634,"country_code":"CZ","name":"Seč","latitude":49.84694,"longitude":15.65643}
+{"source_id":23076,"state_id":4634,"country_code":"CZ","name":"Skuteč","latitude":49.84347,"longitude":15.99655}
+{"source_id":23079,"state_id":4634,"country_code":"CZ","name":"Slatiňany","latitude":49.9211,"longitude":15.81377}
+{"source_id":23202,"state_id":4634,"country_code":"CZ","name":"Třemošnice","latitude":49.86912,"longitude":15.58002}
+{"source_id":22122,"state_id":4609,"country_code":"CZ","name":"Benešov nad Ploučnicí","latitude":50.74159,"longitude":14.31239}
+{"source_id":23383,"state_id":4609,"country_code":"CZ","name":"Česká Kamenice","latitude":50.7978,"longitude":14.41767}
+{"source_id":22244,"state_id":4609,"country_code":"CZ","name":"Chřibská","latitude":50.86079,"longitude":14.48444}
+{"source_id":22322,"state_id":4609,"country_code":"CZ","name":"Děčín","latitude":50.78215,"longitude":14.21478}
+{"source_id":22288,"state_id":4609,"country_code":"CZ","name":"Dolní Podluží","latitude":50.87988,"longitude":14.59503}
+{"source_id":22289,"state_id":4609,"country_code":"CZ","name":"Dolní Poustevna","latitude":50.98251,"longitude":14.28684}
+{"source_id":22485,"state_id":4609,"country_code":"CZ","name":"Jílové","latitude":50.76082,"longitude":14.10383}
+{"source_id":22482,"state_id":4609,"country_code":"CZ","name":"Jiříkov","latitude":50.99514,"longitude":14.5691}
+{"source_id":22687,"state_id":4609,"country_code":"CZ","name":"Mikulášovice","latitude":50.96507,"longitude":14.36368}
+{"source_id":23050,"state_id":4609,"country_code":"CZ","name":"Rumburk","latitude":50.95151,"longitude":14.55699}
+{"source_id":23418,"state_id":4609,"country_code":"CZ","name":"Šluknov","latitude":51.00369,"longitude":14.45258}
+{"source_id":23104,"state_id":4609,"country_code":"CZ","name":"Staré Křečany","latitude":50.95044,"longitude":14.49617}
+{"source_id":23223,"state_id":4609,"country_code":"CZ","name":"Varnsdorf","latitude":50.91154,"longitude":14.61824}
+{"source_id":23255,"state_id":4609,"country_code":"CZ","name":"Velký Šenov","latitude":50.99078,"longitude":14.37428}
+{"source_id":23260,"state_id":4609,"country_code":"CZ","name":"Verneřice","latitude":50.66114,"longitude":14.30114}
+{"source_id":23269,"state_id":4609,"country_code":"CZ","name":"Vilémov","latitude":50.99054,"longitude":14.33531}
+{"source_id":22201,"state_id":4641,"country_code":"CZ","name":"Bělá nad Radbuzou","latitude":49.59115,"longitude":12.71761}
+{"source_id":22135,"state_id":4641,"country_code":"CZ","name":"Blížejov","latitude":49.5,"longitude":12.98926}
+{"source_id":22303,"state_id":4641,"country_code":"CZ","name":"Domažlice","latitude":49.44049,"longitude":12.92976}
+{"source_id":22396,"state_id":4641,"country_code":"CZ","name":"Horšovský Týn","latitude":49.52965,"longitude":12.94405}
+{"source_id":22402,"state_id":4641,"country_code":"CZ","name":"Hostouň","latitude":49.55971,"longitude":12.77147}
+{"source_id":22508,"state_id":4641,"country_code":"CZ","name":"Kdyně","latitude":49.39077,"longitude":13.03968}
+{"source_id":22514,"state_id":4641,"country_code":"CZ","name":"Klenčí pod Čerchovem","latitude":49.43484,"longitude":12.81473}
+{"source_id":22543,"state_id":4641,"country_code":"CZ","name":"Kout na Šumavě","latitude":49.40255,"longitude":13.00208}
+{"source_id":22678,"state_id":4641,"country_code":"CZ","name":"Meclov","latitude":49.50556,"longitude":12.88082}
+{"source_id":22731,"state_id":4641,"country_code":"CZ","name":"Mrákov","latitude":49.40314,"longitude":12.9512}
+{"source_id":22943,"state_id":4641,"country_code":"CZ","name":"Poběžovice","latitude":49.51029,"longitude":12.80261}
+{"source_id":22959,"state_id":4641,"country_code":"CZ","name":"Postřekov","latitude":49.45827,"longitude":12.80678}
+{"source_id":23114,"state_id":4641,"country_code":"CZ","name":"Staňkov","latitude":49.55348,"longitude":13.06976}
+{"source_id":22116,"state_id":4559,"country_code":"CZ","name":"Baška","latitude":49.64584,"longitude":18.37233}
+{"source_id":22173,"state_id":4559,"country_code":"CZ","name":"Brušperk","latitude":49.7001,"longitude":18.2221}
+{"source_id":22179,"state_id":4559,"country_code":"CZ","name":"Bukovec","latitude":49.55114,"longitude":18.82683}
+{"source_id":22186,"state_id":4559,"country_code":"CZ","name":"Bystřice","latitude":49.63657,"longitude":18.72038}
+{"source_id":23367,"state_id":4559,"country_code":"CZ","name":"Čeladná","latitude":49.54873,"longitude":18.33759}
+{"source_id":22262,"state_id":4559,"country_code":"CZ","name":"Dobrá","latitude":49.67383,"longitude":18.41393}
+{"source_id":22257,"state_id":4559,"country_code":"CZ","name":"Dobratice","latitude":49.66039,"longitude":18.49226}
+{"source_id":22329,"state_id":4559,"country_code":"CZ","name":"Fryčovice","latitude":49.66677,"longitude":18.22321}
+{"source_id":22331,"state_id":4559,"country_code":"CZ","name":"Frýdek-Místek","latitude":49.68333,"longitude":18.35}
+{"source_id":22333,"state_id":4559,"country_code":"CZ","name":"Frýdlant nad Ostravicí","latitude":49.5928,"longitude":18.35967}
+{"source_id":22429,"state_id":4559,"country_code":"CZ","name":"Hrádek","latitude":49.61661,"longitude":18.7372}
+{"source_id":22433,"state_id":4559,"country_code":"CZ","name":"Hukvaldy","latitude":49.62381,"longitude":18.22189}
+{"source_id":22449,"state_id":4559,"country_code":"CZ","name":"Jablunkov","latitude":49.57672,"longitude":18.76458}
+{"source_id":22454,"state_id":4559,"country_code":"CZ","name":"Janovice","latitude":49.62141,"longitude":18.40602}
+{"source_id":22530,"state_id":4559,"country_code":"CZ","name":"Komorní Lhotka","latitude":49.65811,"longitude":18.52777}
+{"source_id":22547,"state_id":4559,"country_code":"CZ","name":"Kozlovice","latitude":49.5904,"longitude":18.25656}
+{"source_id":22558,"state_id":4559,"country_code":"CZ","name":"Krmelín","latitude":49.72914,"longitude":18.23541}
+{"source_id":22572,"state_id":4559,"country_code":"CZ","name":"Kunčice pod Ondřejníkem","latitude":49.5507,"longitude":18.26113}
+{"source_id":22653,"state_id":4559,"country_code":"CZ","name":"Lučina","latitude":49.72082,"longitude":18.44776}
+{"source_id":22682,"state_id":4559,"country_code":"CZ","name":"Metylovice","latitude":49.60666,"longitude":18.33911}
+{"source_id":22692,"state_id":4559,"country_code":"CZ","name":"Milíkov","latitude":49.58565,"longitude":18.71943}
+{"source_id":22724,"state_id":4559,"country_code":"CZ","name":"Morávka","latitude":49.59607,"longitude":18.52471}
+{"source_id":22728,"state_id":4559,"country_code":"CZ","name":"Mosty u Jablunkova","latitude":49.52737,"longitude":18.75417}
+{"source_id":22796,"state_id":4559,"country_code":"CZ","name":"Návsí","latitude":49.5872,"longitude":18.75907}
+{"source_id":22797,"state_id":4559,"country_code":"CZ","name":"Nýdek","latitude":49.65609,"longitude":18.75687}
+{"source_id":22905,"state_id":4559,"country_code":"CZ","name":"Ostravice","latitude":49.5351,"longitude":18.39164}
+{"source_id":22918,"state_id":4559,"country_code":"CZ","name":"Palkovice","latitude":49.63467,"longitude":18.31508}
+{"source_id":22921,"state_id":4559,"country_code":"CZ","name":"Paskov","latitude":49.73179,"longitude":18.29037}
+{"source_id":22992,"state_id":4559,"country_code":"CZ","name":"Písek","latitude":49.55924,"longitude":18.80231}
+{"source_id":22975,"state_id":4559,"country_code":"CZ","name":"Pražmo","latitude":49.60876,"longitude":18.48617}
+{"source_id":23026,"state_id":4559,"country_code":"CZ","name":"Raškovice","latitude":49.61975,"longitude":18.47286}
+{"source_id":23401,"state_id":4559,"country_code":"CZ","name":"Řepiště","latitude":49.73338,"longitude":18.31707}
+{"source_id":23033,"state_id":4559,"country_code":"CZ","name":"Ropice","latitude":49.70536,"longitude":18.61345}
+{"source_id":23064,"state_id":4559,"country_code":"CZ","name":"Sedliště","latitude":49.71836,"longitude":18.36869}
+{"source_id":23105,"state_id":4559,"country_code":"CZ","name":"Staré Město","latitude":49.66992,"longitude":18.36349}
+{"source_id":23116,"state_id":4559,"country_code":"CZ","name":"Staříč","latitude":49.68594,"longitude":18.27281}
+{"source_id":23148,"state_id":4559,"country_code":"CZ","name":"Sviadnov","latitude":49.68926,"longitude":18.32762}
+{"source_id":23205,"state_id":4559,"country_code":"CZ","name":"Třinec","latitude":49.67763,"longitude":18.67078}
+{"source_id":23259,"state_id":4559,"country_code":"CZ","name":"Vendryně","latitude":49.66662,"longitude":18.71307}
+{"source_id":22228,"state_id":4611,"country_code":"CZ","name":"Chotěboř","latitude":49.72072,"longitude":15.67018}
+{"source_id":22335,"state_id":4611,"country_code":"CZ","name":"Golčův Jeníkov","latitude":49.81626,"longitude":15.47686}
+{"source_id":22338,"state_id":4611,"country_code":"CZ","name":"Habry","latitude":49.75603,"longitude":15.48486}
+{"source_id":22344,"state_id":4611,"country_code":"CZ","name":"Havlíčkův Brod","latitude":49.6069,"longitude":15.57937}
+{"source_id":22589,"state_id":4611,"country_code":"CZ","name":"Krucemburk","latitude":49.68841,"longitude":15.85207}
+{"source_id":22593,"state_id":4611,"country_code":"CZ","name":"Ledeč nad Sázavou","latitude":49.69517,"longitude":15.27772}
+{"source_id":22667,"state_id":4611,"country_code":"CZ","name":"Lípa","latitude":49.55418,"longitude":15.54465}
+{"source_id":22881,"state_id":4611,"country_code":"CZ","name":"Okrouhlice","latitude":49.62991,"longitude":15.49083}
+{"source_id":23004,"state_id":4611,"country_code":"CZ","name":"Přibyslav","latitude":49.57684,"longitude":15.73855}
+{"source_id":23421,"state_id":4611,"country_code":"CZ","name":"Štoky","latitude":49.50249,"longitude":15.58863}
+{"source_id":23153,"state_id":4611,"country_code":"CZ","name":"Světlá nad Sázavou","latitude":49.66801,"longitude":15.40393}
+{"source_id":23270,"state_id":4611,"country_code":"CZ","name":"Vilémov","latitude":49.81566,"longitude":15.53584}
+{"source_id":22190,"state_id":4561,"country_code":"CZ","name":"Bzenec","latitude":48.97336,"longitude":17.26685}
+{"source_id":23366,"state_id":4561,"country_code":"CZ","name":"Čejč","latitude":48.94653,"longitude":16.96511}
+{"source_id":23365,"state_id":4561,"country_code":"CZ","name":"Čejkovice","latitude":48.90592,"longitude":16.9423}
+{"source_id":22249,"state_id":4561,"country_code":"CZ","name":"Dambořice","latitude":49.03828,"longitude":16.91757}
+{"source_id":22275,"state_id":4561,"country_code":"CZ","name":"Dolní Bojanovice","latitude":48.85861,"longitude":17.02859}
+{"source_id":22302,"state_id":4561,"country_code":"CZ","name":"Domanín","latitude":49.00167,"longitude":17.28476}
+{"source_id":22316,"state_id":4561,"country_code":"CZ","name":"Dubňany","latitude":48.91694,"longitude":17.09004}
+{"source_id":22365,"state_id":4561,"country_code":"CZ","name":"Hodonín","latitude":48.84893,"longitude":17.13244}
+{"source_id":22404,"state_id":4561,"country_code":"CZ","name":"Hovorany","latitude":48.95493,"longitude":16.99346}
+{"source_id":22424,"state_id":4561,"country_code":"CZ","name":"Hroznová Lhota","latitude":48.90784,"longitude":17.41697}
+{"source_id":22520,"state_id":4561,"country_code":"CZ","name":"Kněždub","latitude":48.88666,"longitude":17.39546}
+{"source_id":22580,"state_id":4561,"country_code":"CZ","name":"Kyjov","latitude":49.01018,"longitude":17.12253}
+{"source_id":22618,"state_id":4561,"country_code":"CZ","name":"Lipov","latitude":48.90495,"longitude":17.46171}
+{"source_id":22636,"state_id":4561,"country_code":"CZ","name":"Louka","latitude":48.91517,"longitude":17.48927}
+{"source_id":22657,"state_id":4561,"country_code":"CZ","name":"Lužice","latitude":48.84098,"longitude":17.07104}
+{"source_id":22688,"state_id":4561,"country_code":"CZ","name":"Mikulčice","latitude":48.81643,"longitude":17.05107}
+{"source_id":22690,"state_id":4561,"country_code":"CZ","name":"Milotice","latitude":48.95528,"longitude":17.14241}
+{"source_id":22722,"state_id":4561,"country_code":"CZ","name":"Moravský Písek","latitude":48.99016,"longitude":17.33269}
+{"source_id":22733,"state_id":4561,"country_code":"CZ","name":"Mutěnice","latitude":48.90413,"longitude":17.02917}
+{"source_id":22928,"state_id":4561,"country_code":"CZ","name":"Petrov","latitude":48.88196,"longitude":17.2781}
+{"source_id":22985,"state_id":4561,"country_code":"CZ","name":"Prušánky","latitude":48.8284,"longitude":16.98068}
+{"source_id":23025,"state_id":4561,"country_code":"CZ","name":"Ratíškovice","latitude":48.92002,"longitude":17.16561}
+{"source_id":23027,"state_id":4561,"country_code":"CZ","name":"Rohatec","latitude":48.8804,"longitude":17.1833}
+{"source_id":23410,"state_id":4561,"country_code":"CZ","name":"Šardice","latitude":48.96403,"longitude":17.02812}
+{"source_id":23129,"state_id":4561,"country_code":"CZ","name":"Strážnice","latitude":48.90102,"longitude":17.3168}
+{"source_id":23145,"state_id":4561,"country_code":"CZ","name":"Sudoměřice","latitude":48.86723,"longitude":17.25676}
+{"source_id":23213,"state_id":4561,"country_code":"CZ","name":"Vacenovice","latitude":48.9451,"longitude":17.17404}
+{"source_id":23235,"state_id":4561,"country_code":"CZ","name":"Velká nad Veličkou","latitude":48.88257,"longitude":17.5206}
+{"source_id":23262,"state_id":4561,"country_code":"CZ","name":"Veselí nad Moravou","latitude":48.95363,"longitude":17.37648}
+{"source_id":23282,"state_id":4561,"country_code":"CZ","name":"Vlkoš","latitude":48.9896,"longitude":17.16356}
+{"source_id":23285,"state_id":4561,"country_code":"CZ","name":"Vnorovy","latitude":48.93096,"longitude":17.3505}
+{"source_id":23291,"state_id":4561,"country_code":"CZ","name":"Vracov","latitude":48.97523,"longitude":17.211}
+{"source_id":23440,"state_id":4561,"country_code":"CZ","name":"Ždánice","latitude":49.06729,"longitude":17.02751}
+{"source_id":23448,"state_id":4561,"country_code":"CZ","name":"Žeravice","latitude":49.02288,"longitude":17.23726}
+{"source_id":23370,"state_id":4580,"country_code":"CZ","name":"Černilov","latitude":50.26265,"longitude":15.92254}
+{"source_id":23374,"state_id":4580,"country_code":"CZ","name":"Černožice","latitude":50.31863,"longitude":15.87403}
+{"source_id":22221,"state_id":4580,"country_code":"CZ","name":"Chlumec nad Cidlinou","latitude":50.1544,"longitude":15.46026}
+{"source_id":22298,"state_id":4580,"country_code":"CZ","name":"Dolní Černilov","latitude":50.2611,"longitude":15.96107}
+{"source_id":22412,"state_id":4580,"country_code":"CZ","name":"Hradec Králové","latitude":50.20923,"longitude":15.83277}
+{"source_id":22752,"state_id":4580,"country_code":"CZ","name":"Nechanice","latitude":50.23737,"longitude":15.63276}
+{"source_id":22786,"state_id":4580,"country_code":"CZ","name":"Nový Bydžov","latitude":50.2415,"longitude":15.49082}
+{"source_id":22998,"state_id":4580,"country_code":"CZ","name":"Předměřice nad Labem","latitude":50.25633,"longitude":15.81556}
+{"source_id":23086,"state_id":4580,"country_code":"CZ","name":"Smidary","latitude":50.29146,"longitude":15.47725}
+{"source_id":23087,"state_id":4580,"country_code":"CZ","name":"Smiřice","latitude":50.29978,"longitude":15.86508}
+{"source_id":23109,"state_id":4580,"country_code":"CZ","name":"Staré Nechanice","latitude":50.24298,"longitude":15.61787}
+{"source_id":23136,"state_id":4580,"country_code":"CZ","name":"Stěžery","latitude":50.21572,"longitude":15.74831}
+{"source_id":23197,"state_id":4580,"country_code":"CZ","name":"Třebechovice pod Orebem","latitude":50.20097,"longitude":15.99223}
+{"source_id":23320,"state_id":4580,"country_code":"CZ","name":"Všestary","latitude":50.2566,"longitude":15.75983}
+{"source_id":22254,"state_id":4612,"country_code":"CZ","name":"Desná","latitude":50.75987,"longitude":15.30284}
+{"source_id":22342,"state_id":4612,"country_code":"CZ","name":"Harrachov","latitude":50.77209,"longitude":15.43141}
+{"source_id":22446,"state_id":4612,"country_code":"CZ","name":"Jablonec nad Nisou","latitude":50.72431,"longitude":15.17108}
+{"source_id":22453,"state_id":4612,"country_code":"CZ","name":"Janov nad Nisou","latitude":50.77204,"longitude":15.16913}
+{"source_id":22483,"state_id":4612,"country_code":"CZ","name":"Josefův Důl","latitude":50.78191,"longitude":15.23146}
+{"source_id":22549,"state_id":4612,"country_code":"CZ","name":"Kořenov","latitude":50.75926,"longitude":15.36532}
+{"source_id":22652,"state_id":4612,"country_code":"CZ","name":"Lučany nad Nisou","latitude":50.74136,"longitude":15.22046}
+{"source_id":22671,"state_id":4612,"country_code":"CZ","name":"Malá Skála","latitude":50.64631,"longitude":15.19543}
+{"source_id":22996,"state_id":4612,"country_code":"CZ","name":"Pěnčín","latitude":50.68769,"longitude":15.23593}
+{"source_id":22938,"state_id":4612,"country_code":"CZ","name":"Plavy","latitude":50.70324,"longitude":15.31736}
+{"source_id":23089,"state_id":4612,"country_code":"CZ","name":"Smržovka","latitude":50.7382,"longitude":15.24639}
+{"source_id":23156,"state_id":4612,"country_code":"CZ","name":"Tanvald","latitude":50.73735,"longitude":15.30585}
+{"source_id":23238,"state_id":4612,"country_code":"CZ","name":"Velké Hamry","latitude":50.71373,"longitude":15.31539}
+{"source_id":23445,"state_id":4612,"country_code":"CZ","name":"Železný Brod","latitude":50.64274,"longitude":15.25408}
+{"source_id":23387,"state_id":4625,"country_code":"CZ","name":"Česká Ves","latitude":50.25736,"longitude":17.22805}
+{"source_id":22461,"state_id":4625,"country_code":"CZ","name":"Javorník","latitude":50.39077,"longitude":17.00272}
+{"source_id":22467,"state_id":4625,"country_code":"CZ","name":"Jeseník","latitude":50.22937,"longitude":17.20464}
+{"source_id":22686,"state_id":4625,"country_code":"CZ","name":"Mikulovice","latitude":50.29854,"longitude":17.32155}
+{"source_id":22994,"state_id":4625,"country_code":"CZ","name":"Písečná","latitude":50.27303,"longitude":17.25373}
+{"source_id":23311,"state_id":4625,"country_code":"CZ","name":"Vápenná","latitude":50.28338,"longitude":17.09762}
+{"source_id":23266,"state_id":4625,"country_code":"CZ","name":"Vidnava","latitude":50.37234,"longitude":17.18626}
+{"source_id":23339,"state_id":4625,"country_code":"CZ","name":"Zlaté Hory","latitude":50.2638,"longitude":17.39602}
+{"source_id":23457,"state_id":4625,"country_code":"CZ","name":"Žulová","latitude":50.30933,"longitude":17.09871}
+{"source_id":22407,"state_id":4640,"country_code":"CZ","name":"Hořice","latitude":50.36609,"longitude":15.63183}
+{"source_id":22481,"state_id":4640,"country_code":"CZ","name":"Jičín","latitude":50.43723,"longitude":15.35162}
+{"source_id":22533,"state_id":4640,"country_code":"CZ","name":"Kopidlno","latitude":50.33085,"longitude":15.27029}
+{"source_id":22663,"state_id":4640,"country_code":"CZ","name":"Lázně Bělohrad","latitude":50.42874,"longitude":15.58269}
+{"source_id":22611,"state_id":4640,"country_code":"CZ","name":"Libáň","latitude":50.37542,"longitude":15.21684}
+{"source_id":22774,"state_id":4640,"country_code":"CZ","name":"Nová Paka","latitude":50.49449,"longitude":15.51503}
+{"source_id":22906,"state_id":4640,"country_code":"CZ","name":"Ostroměř","latitude":50.37246,"longitude":15.54949}
+{"source_id":22924,"state_id":4640,"country_code":"CZ","name":"Pecka","latitude":50.48034,"longitude":15.60822}
+{"source_id":23090,"state_id":4640,"country_code":"CZ","name":"Sobotka","latitude":50.46741,"longitude":15.17619}
+{"source_id":23101,"state_id":4640,"country_code":"CZ","name":"Stará Paka","latitude":50.51032,"longitude":15.49444}
+{"source_id":23219,"state_id":4640,"country_code":"CZ","name":"Valdice","latitude":50.45501,"longitude":15.38488}
+{"source_id":23443,"state_id":4640,"country_code":"CZ","name":"Železnice","latitude":50.47274,"longitude":15.38459}
+{"source_id":22114,"state_id":4613,"country_code":"CZ","name":"Batelov","latitude":49.31425,"longitude":15.39465}
+{"source_id":22170,"state_id":4613,"country_code":"CZ","name":"Brtnice","latitude":49.30695,"longitude":15.67642}
+{"source_id":22259,"state_id":4613,"country_code":"CZ","name":"Dobronín","latitude":49.47833,"longitude":15.64992}
+{"source_id":22279,"state_id":4613,"country_code":"CZ","name":"Dolní Cerekev","latitude":49.34449,"longitude":15.45655}
+{"source_id":22488,"state_id":4613,"country_code":"CZ","name":"Kamenice","latitude":49.36659,"longitude":15.78023}
+{"source_id":22521,"state_id":4613,"country_code":"CZ","name":"Kněžice","latitude":49.27078,"longitude":15.67216}
+{"source_id":22647,"state_id":4613,"country_code":"CZ","name":"Luka nad Jihlavou","latitude":49.37403,"longitude":15.70194}
+{"source_id":22953,"state_id":4613,"country_code":"CZ","name":"Polná","latitude":49.487,"longitude":15.71881}
+{"source_id":23159,"state_id":4613,"country_code":"CZ","name":"Telč","latitude":49.18418,"longitude":15.45275}
+{"source_id":23204,"state_id":4613,"country_code":"CZ","name":"Třešť","latitude":49.29092,"longitude":15.48211}
+{"source_id":23251,"state_id":4613,"country_code":"CZ","name":"Velký Beranov","latitude":49.40504,"longitude":15.667}
+{"source_id":23390,"state_id":4624,"country_code":"CZ","name":"České Velenice","latitude":48.76851,"longitude":14.96368}
+{"source_id":23394,"state_id":4624,"country_code":"CZ","name":"Český Rudolec","latitude":49.06835,"longitude":15.32437}
+{"source_id":22219,"state_id":4624,"country_code":"CZ","name":"Chlum u Třeboně","latitude":48.96235,"longitude":14.92799}
+{"source_id":22252,"state_id":4624,"country_code":"CZ","name":"Dačice","latitude":49.08154,"longitude":15.43727}
+{"source_id":22460,"state_id":4624,"country_code":"CZ","name":"Jarošov nad Nežárkou","latitude":49.18989,"longitude":15.06734}
+{"source_id":22476,"state_id":4624,"country_code":"CZ","name":"Jindřichův Hradec","latitude":49.14404,"longitude":15.00301}
+{"source_id":22496,"state_id":4624,"country_code":"CZ","name":"Kardašova Řečice","latitude":49.18478,"longitude":14.85315}
+{"source_id":22575,"state_id":4624,"country_code":"CZ","name":"Kunžak","latitude":49.12119,"longitude":15.19028}
+{"source_id":22634,"state_id":4624,"country_code":"CZ","name":"Lomnice nad Lužnicí","latitude":49.08468,"longitude":14.71727}
+{"source_id":22772,"state_id":4624,"country_code":"CZ","name":"Nová Bystřice","latitude":49.01926,"longitude":15.10316}
+{"source_id":22776,"state_id":4624,"country_code":"CZ","name":"Nová Včelnice","latitude":49.23935,"longitude":15.0726}
+{"source_id":23083,"state_id":4624,"country_code":"CZ","name":"Slavonice","latitude":48.99753,"longitude":15.35154}
+{"source_id":23123,"state_id":4624,"country_code":"CZ","name":"Strmilov","latitude":49.15846,"longitude":15.19934}
+{"source_id":23133,"state_id":4624,"country_code":"CZ","name":"Studená","latitude":49.18516,"longitude":15.28688}
+{"source_id":23141,"state_id":4624,"country_code":"CZ","name":"Suchdol nad Lužnicí","latitude":48.89,"longitude":14.8772}
+{"source_id":23200,"state_id":4624,"country_code":"CZ","name":"Třeboň","latitude":49.00364,"longitude":14.77065}
+{"source_id":22518,"state_id":4581,"country_code":"CZ","name":"Klášter","latitude":49.96762,"longitude":12.87623}
+{"source_id":22740,"state_id":4581,"country_code":"CZ","name":"Město","latitude":49.97997,"longitude":12.86432}
+{"source_id":22106,"state_id":4604,"country_code":"CZ","name":"Abertamy","latitude":50.36874,"longitude":12.81826}
+{"source_id":22137,"state_id":4604,"country_code":"CZ","name":"Bochov","latitude":50.14872,"longitude":13.05227}
+{"source_id":22248,"state_id":4604,"country_code":"CZ","name":"Dalovice","latitude":50.24779,"longitude":12.89581}
+{"source_id":22425,"state_id":4604,"country_code":"CZ","name":"Hroznětín","latitude":50.3094,"longitude":12.8718}
+{"source_id":22484,"state_id":4604,"country_code":"CZ","name":"Jáchymov","latitude":50.35846,"longitude":12.93465}
+{"source_id":22498,"state_id":4604,"country_code":"CZ","name":"Karlovy Vary","latitude":50.23271,"longitude":12.87117}
+{"source_id":22681,"state_id":4604,"country_code":"CZ","name":"Merklín","latitude":50.32808,"longitude":12.8635}
+{"source_id":22757,"state_id":4604,"country_code":"CZ","name":"Nejdek","latitude":50.32242,"longitude":12.72936}
+{"source_id":22775,"state_id":4604,"country_code":"CZ","name":"Nová Role","latitude":50.27092,"longitude":12.78422}
+{"source_id":22907,"state_id":4604,"country_code":"CZ","name":"Ostrov","latitude":50.30592,"longitude":12.93907}
+{"source_id":23058,"state_id":4604,"country_code":"CZ","name":"Sadov","latitude":50.26711,"longitude":12.89708}
+{"source_id":23170,"state_id":4604,"country_code":"CZ","name":"Toužim","latitude":50.06049,"longitude":12.98506}
+{"source_id":23456,"state_id":4604,"country_code":"CZ","name":"Žlutice","latitude":50.09192,"longitude":13.16297}
+{"source_id":22108,"state_id":4586,"country_code":"CZ","name":"Albrechtice","latitude":49.78645,"longitude":18.52444}
+{"source_id":22139,"state_id":4586,"country_code":"CZ","name":"Bohumín","latitude":49.90411,"longitude":18.35755}
+{"source_id":23395,"state_id":4586,"country_code":"CZ","name":"Český Těšín","latitude":49.74613,"longitude":18.62613}
+{"source_id":22229,"state_id":4586,"country_code":"CZ","name":"Chotěbuz","latitude":49.76849,"longitude":18.56912}
+{"source_id":22321,"state_id":4586,"country_code":"CZ","name":"Dětmarovice","latitude":49.89412,"longitude":18.46079}
+{"source_id":22286,"state_id":4586,"country_code":"CZ","name":"Dolní Lutyně","latitude":49.89876,"longitude":18.42815}
+{"source_id":22304,"state_id":4586,"country_code":"CZ","name":"Doubrava","latitude":49.85873,"longitude":18.48018}
+{"source_id":22345,"state_id":4586,"country_code":"CZ","name":"Havířov","latitude":49.77984,"longitude":18.43688}
+{"source_id":22376,"state_id":4586,"country_code":"CZ","name":"Horní Bludovice","latitude":49.74965,"longitude":18.43677}
+{"source_id":22391,"state_id":4586,"country_code":"CZ","name":"Horní Suchá","latitude":49.7978,"longitude":18.48189}
+{"source_id":22392,"state_id":4586,"country_code":"CZ","name":"Horní Těrlicko","latitude":49.75177,"longitude":18.4829}
+{"source_id":22501,"state_id":4586,"country_code":"CZ","name":"Karviná","latitude":49.854,"longitude":18.54169}
+{"source_id":22895,"state_id":4586,"country_code":"CZ","name":"Orlová","latitude":49.84527,"longitude":18.43011}
+{"source_id":22930,"state_id":4586,"country_code":"CZ","name":"Petrovice u Karviné","latitude":49.89587,"longitude":18.54779}
+{"source_id":22931,"state_id":4586,"country_code":"CZ","name":"Petřvald","latitude":49.831,"longitude":18.3894}
+{"source_id":23054,"state_id":4586,"country_code":"CZ","name":"Rychvald","latitude":49.86625,"longitude":18.37626}
+{"source_id":23110,"state_id":4586,"country_code":"CZ","name":"Starý Bohumín","latitude":49.9169,"longitude":18.33619}
+{"source_id":23119,"state_id":4586,"country_code":"CZ","name":"Stonava","latitude":49.81691,"longitude":18.52518}
+{"source_id":23296,"state_id":4586,"country_code":"CZ","name":"Vrbice","latitude":49.88333,"longitude":18.31667}
+{"source_id":22160,"state_id":4631,"country_code":"CZ","name":"Brandýsek","latitude":50.18923,"longitude":14.16199}
+{"source_id":22181,"state_id":4631,"country_code":"CZ","name":"Buštěhrad","latitude":50.15594,"longitude":14.18897}
+{"source_id":22268,"state_id":4631,"country_code":"CZ","name":"Doksy","latitude":50.119,"longitude":14.04782}
+{"source_id":22442,"state_id":4631,"country_code":"CZ","name":"Hřebeč","latitude":50.13595,"longitude":14.16446}
+{"source_id":22505,"state_id":4631,"country_code":"CZ","name":"Kačice","latitude":50.16261,"longitude":13.98815}
+{"source_id":22492,"state_id":4631,"country_code":"CZ","name":"Kamenné Žehrovice","latitude":50.12697,"longitude":14.01809}
+{"source_id":22510,"state_id":4631,"country_code":"CZ","name":"Kladno","latitude":50.14734,"longitude":14.10285}
+{"source_id":22517,"state_id":4631,"country_code":"CZ","name":"Klobuky","latitude":50.29401,"longitude":13.98748}
+{"source_id":22661,"state_id":4631,"country_code":"CZ","name":"Lány","latitude":50.12471,"longitude":13.95041}
+{"source_id":22610,"state_id":4631,"country_code":"CZ","name":"Libušín","latitude":50.16819,"longitude":14.05458}
+{"source_id":22923,"state_id":4631,"country_code":"CZ","name":"Pchery","latitude":50.19378,"longitude":14.11782}
+{"source_id":23077,"state_id":4631,"country_code":"CZ","name":"Slaný","latitude":50.23046,"longitude":14.08693}
+{"source_id":23085,"state_id":4631,"country_code":"CZ","name":"Smečno","latitude":50.18844,"longitude":14.04037}
+{"source_id":23117,"state_id":4631,"country_code":"CZ","name":"Stochov","latitude":50.14631,"longitude":13.96345}
+{"source_id":23183,"state_id":4631,"country_code":"CZ","name":"Tuchlovice","latitude":50.13803,"longitude":13.99115}
+{"source_id":23210,"state_id":4631,"country_code":"CZ","name":"Unhošť","latitude":50.08535,"longitude":14.13007}
+{"source_id":23232,"state_id":4631,"country_code":"CZ","name":"Velká Dobrá","latitude":50.10964,"longitude":14.0698}
+{"source_id":23258,"state_id":4631,"country_code":"CZ","name":"Velvary","latitude":50.28152,"longitude":14.23616}
+{"source_id":23272,"state_id":4631,"country_code":"CZ","name":"Vinařice","latitude":50.17585,"longitude":14.09106}
+{"source_id":23342,"state_id":4631,"country_code":"CZ","name":"Zlonice","latitude":50.2875,"longitude":14.09214}
+{"source_id":22343,"state_id":4591,"country_code":"CZ","name":"Hartmanice","latitude":49.16948,"longitude":13.45455}
+{"source_id":22372,"state_id":4591,"country_code":"CZ","name":"Horažďovice","latitude":49.32069,"longitude":13.701}
+{"source_id":22455,"state_id":4591,"country_code":"CZ","name":"Janovice nad Úhlavou","latitude":49.34515,"longitude":13.21813}
+{"source_id":22506,"state_id":4591,"country_code":"CZ","name":"Kašperské Hory","latitude":49.14289,"longitude":13.55616}
+{"source_id":22512,"state_id":4591,"country_code":"CZ","name":"Klatovy","latitude":49.39552,"longitude":13.29505}
+{"source_id":22528,"state_id":4591,"country_code":"CZ","name":"Kolinec","latitude":49.29895,"longitude":13.439}
+{"source_id":22745,"state_id":4591,"country_code":"CZ","name":"Měčín","latitude":49.48009,"longitude":13.40289}
+{"source_id":22798,"state_id":4591,"country_code":"CZ","name":"Nýrsko","latitude":49.29387,"longitude":13.14353}
+{"source_id":22942,"state_id":4591,"country_code":"CZ","name":"Plánice","latitude":49.38993,"longitude":13.47106}
+{"source_id":23131,"state_id":4591,"country_code":"CZ","name":"Strážov","latitude":49.30326,"longitude":13.24623}
+{"source_id":23146,"state_id":4591,"country_code":"CZ","name":"Sušice","latitude":49.23106,"longitude":13.52018}
+{"source_id":23433,"state_id":4591,"country_code":"CZ","name":"Švihov","latitude":49.48136,"longitude":13.28417}
+{"source_id":23444,"state_id":4591,"country_code":"CZ","name":"Železná Ruda","latitude":49.13743,"longitude":13.2352}
+{"source_id":22215,"state_id":4618,"country_code":"CZ","name":"Cerhenice","latitude":50.07127,"longitude":15.07203}
+{"source_id":23380,"state_id":4618,"country_code":"CZ","name":"Červené Pečky","latitude":49.97822,"longitude":15.20856}
+{"source_id":23391,"state_id":4618,"country_code":"CZ","name":"Český Brod","latitude":50.0742,"longitude":14.86081}
+{"source_id":22529,"state_id":4618,"country_code":"CZ","name":"Kolín","latitude":50.02806,"longitude":15.1998}
+{"source_id":22544,"state_id":4618,"country_code":"CZ","name":"Kouřim","latitude":50.00306,"longitude":14.97703}
+{"source_id":22932,"state_id":4618,"country_code":"CZ","name":"Pečky","latitude":50.09043,"longitude":15.03017}
+{"source_id":22939,"state_id":4618,"country_code":"CZ","name":"Plaňany","latitude":50.0501,"longitude":15.02944}
+{"source_id":22966,"state_id":4618,"country_code":"CZ","name":"Poříčany","latitude":50.10806,"longitude":14.91818}
+{"source_id":23112,"state_id":4618,"country_code":"CZ","name":"Starý Kolín","latitude":50.00977,"longitude":15.29388}
+{"source_id":23192,"state_id":4618,"country_code":"CZ","name":"Týnec nad Labem","latitude":50.04202,"longitude":15.35836}
+{"source_id":23229,"state_id":4618,"country_code":"CZ","name":"Velim","latitude":50.05965,"longitude":15.10711}
+{"source_id":23252,"state_id":4618,"country_code":"CZ","name":"Velký Osek","latitude":50.09867,"longitude":15.18629}
+{"source_id":23256,"state_id":4618,"country_code":"CZ","name":"Veltruby","latitude":50.07059,"longitude":15.18454}
+{"source_id":23351,"state_id":4618,"country_code":"CZ","name":"Zásmuky","latitude":49.9547,"longitude":15.03058}
+{"source_id":23453,"state_id":4618,"country_code":"CZ","name":"Žiželice","latitude":50.13192,"longitude":15.3932}
+{"source_id":22471,"state_id":4575,"country_code":"CZ","name":"Jihlava","latitude":49.3961,"longitude":15.59124}
+{"source_id":22823,"state_id":4575,"country_code":"CZ","name":"Okres Jihlava","latitude":49.33333,"longitude":15.58333}
+{"source_id":22983,"state_id":4614,"country_code":"CZ","name":"Provodov-Šonov","latitude":50.38711,"longitude":16.10797}
+{"source_id":22188,"state_id":4593,"country_code":"CZ","name":"Bystřice pod Hostýnem","latitude":49.39924,"longitude":17.67401}
+{"source_id":22233,"state_id":4593,"country_code":"CZ","name":"Chropyně","latitude":49.35644,"longitude":17.36451}
+{"source_id":22239,"state_id":4593,"country_code":"CZ","name":"Chvalčov","latitude":49.38918,"longitude":17.71149}
+{"source_id":22368,"state_id":4593,"country_code":"CZ","name":"Holešov","latitude":49.33331,"longitude":17.57832}
+{"source_id":22434,"state_id":4593,"country_code":"CZ","name":"Hulín","latitude":49.31689,"longitude":17.46374}
+{"source_id":22535,"state_id":4593,"country_code":"CZ","name":"Koryčany","latitude":49.10639,"longitude":17.16433}
+{"source_id":22560,"state_id":4593,"country_code":"CZ","name":"Kroměříž","latitude":49.29785,"longitude":17.39312}
+{"source_id":22578,"state_id":4593,"country_code":"CZ","name":"Kvasice","latitude":49.24223,"longitude":17.46974}
+{"source_id":22984,"state_id":4593,"country_code":"CZ","name":"Prusinovice","latitude":49.37898,"longitude":17.5871}
+{"source_id":23023,"state_id":4593,"country_code":"CZ","name":"Rataje","latitude":49.2713,"longitude":17.33555}
+{"source_id":23329,"state_id":4593,"country_code":"CZ","name":"Zborovice","latitude":49.24889,"longitude":17.28464}
+{"source_id":23336,"state_id":4593,"country_code":"CZ","name":"Zdounky","latitude":49.22771,"longitude":17.31899}
+{"source_id":23398,"state_id":4923,"country_code":"CZ","name":"Čáslav","latitude":49.91099,"longitude":15.38972}
+{"source_id":22246,"state_id":4923,"country_code":"CZ","name":"Církvice","latitude":49.9456,"longitude":15.33505}
+{"source_id":22576,"state_id":4923,"country_code":"CZ","name":"Kutná Hora","latitude":49.94839,"longitude":15.26816}
+{"source_id":23062,"state_id":4923,"country_code":"CZ","name":"Sedlec","latitude":49.96391,"longitude":15.28846}
+{"source_id":23140,"state_id":4923,"country_code":"CZ","name":"Suchdol","latitude":49.95247,"longitude":15.16651}
+{"source_id":23209,"state_id":4923,"country_code":"CZ","name":"Uhlířské Janovice","latitude":49.88019,"longitude":15.06481}
+{"source_id":23301,"state_id":4923,"country_code":"CZ","name":"Vrdy","latitude":49.92153,"longitude":15.47243}
+{"source_id":23331,"state_id":4923,"country_code":"CZ","name":"Zbraslavice","latitude":49.81179,"longitude":15.18319}
+{"source_id":23454,"state_id":4923,"country_code":"CZ","name":"Žleby","latitude":49.88958,"longitude":15.48853}
+{"source_id":23345,"state_id":4923,"country_code":"CZ","name":"Zruč nad Sázavou","latitude":49.7401,"longitude":15.10606}
+{"source_id":23392,"state_id":4590,"country_code":"CZ","name":"Český Dub","latitude":50.66054,"longitude":14.99617}
+{"source_id":22232,"state_id":4590,"country_code":"CZ","name":"Chrastava","latitude":50.81693,"longitude":14.96884}
+{"source_id":22332,"state_id":4590,"country_code":"CZ","name":"Frýdlant","latitude":50.92139,"longitude":15.07974}
+{"source_id":22348,"state_id":4590,"country_code":"CZ","name":"Hejnice","latitude":50.8772,"longitude":15.18168}
+{"source_id":22362,"state_id":4590,"country_code":"CZ","name":"Hodkovice nad Mohelkou","latitude":50.66586,"longitude":15.08985}
+{"source_id":22431,"state_id":4590,"country_code":"CZ","name":"Hrádek nad Nisou","latitude":50.85279,"longitude":14.84455}
+{"source_id":22448,"state_id":4590,"country_code":"CZ","name":"Jablonné v Podještědí","latitude":50.76528,"longitude":14.76052}
+{"source_id":22604,"state_id":4590,"country_code":"CZ","name":"Liberec","latitude":50.76711,"longitude":15.05619}
+{"source_id":22706,"state_id":4590,"country_code":"CZ","name":"Mníšek","latitude":50.83163,"longitude":15.0563}
+{"source_id":22780,"state_id":4590,"country_code":"CZ","name":"Nové Město pod Smrkem","latitude":50.92491,"longitude":15.22943}
+{"source_id":22899,"state_id":4590,"country_code":"CZ","name":"Osečná","latitude":50.69489,"longitude":14.92138}
+{"source_id":23010,"state_id":4590,"country_code":"CZ","name":"Příšovice","latitude":50.57813,"longitude":15.0839}
+{"source_id":23022,"state_id":4590,"country_code":"CZ","name":"Raspenava","latitude":50.90415,"longitude":15.11465}
+{"source_id":23127,"state_id":4590,"country_code":"CZ","name":"Stráž nad Nisou","latitude":50.79099,"longitude":15.02683}
+{"source_id":23276,"state_id":4590,"country_code":"CZ","name":"Višňová","latitude":50.96663,"longitude":15.02495}
+{"source_id":22117,"state_id":4605,"country_code":"CZ","name":"Bechlín","latitude":50.41615,"longitude":14.34092}
+{"source_id":22143,"state_id":4605,"country_code":"CZ","name":"Bohušovice nad Ohří","latitude":50.49316,"longitude":14.15048}
+{"source_id":22177,"state_id":4605,"country_code":"CZ","name":"Budyně nad Ohří","latitude":50.40427,"longitude":14.12591}
+{"source_id":23399,"state_id":4605,"country_code":"CZ","name":"Čížkovice","latitude":50.48418,"longitude":14.02839}
+{"source_id":22409,"state_id":4605,"country_code":"CZ","name":"Hošťka","latitude":50.48859,"longitude":14.335}
+{"source_id":22586,"state_id":4605,"country_code":"CZ","name":"Křešice","latitude":50.52259,"longitude":14.2145}
+{"source_id":22613,"state_id":4605,"country_code":"CZ","name":"Liběšice","latitude":50.56886,"longitude":14.28906}
+{"source_id":22608,"state_id":4605,"country_code":"CZ","name":"Libochovice","latitude":50.40626,"longitude":14.04439}
+{"source_id":22623,"state_id":4605,"country_code":"CZ","name":"Litoměřice","latitude":50.53348,"longitude":14.1318}
+{"source_id":22641,"state_id":4605,"country_code":"CZ","name":"Lovosice","latitude":50.51504,"longitude":14.05103}
+{"source_id":22949,"state_id":4605,"country_code":"CZ","name":"Polepy","latitude":50.50563,"longitude":14.26447}
+{"source_id":23038,"state_id":4605,"country_code":"CZ","name":"Roudnice nad Labem","latitude":50.42528,"longitude":14.26175}
+{"source_id":23430,"state_id":4605,"country_code":"CZ","name":"Štětí","latitude":50.45298,"longitude":14.37421}
+{"source_id":23162,"state_id":4605,"country_code":"CZ","name":"Terezín","latitude":50.511,"longitude":14.15055}
+{"source_id":23198,"state_id":4605,"country_code":"CZ","name":"Třebenice","latitude":50.47632,"longitude":13.99005}
+{"source_id":23361,"state_id":4605,"country_code":"CZ","name":"Úštěk","latitude":50.58474,"longitude":14.34332}
+{"source_id":23227,"state_id":4605,"country_code":"CZ","name":"Velemín","latitude":50.53898,"longitude":13.97675}
+{"source_id":23452,"state_id":4605,"country_code":"CZ","name":"Žitenice","latitude":50.55528,"longitude":14.15665}
+{"source_id":23377,"state_id":4617,"country_code":"CZ","name":"Černčice","latitude":50.36138,"longitude":13.84521}
+{"source_id":22258,"state_id":4617,"country_code":"CZ","name":"Dobroměřice","latitude":50.37009,"longitude":13.79473}
+{"source_id":22564,"state_id":4617,"country_code":"CZ","name":"Kryry","latitude":50.17437,"longitude":13.4266}
+{"source_id":22596,"state_id":4617,"country_code":"CZ","name":"Lenešice","latitude":50.37516,"longitude":13.7659}
+{"source_id":22637,"state_id":4617,"country_code":"CZ","name":"Louny","latitude":50.35699,"longitude":13.79667}
+{"source_id":22643,"state_id":4617,"country_code":"CZ","name":"Lubenec","latitude":50.13207,"longitude":13.31319}
+{"source_id":22735,"state_id":4617,"country_code":"CZ","name":"Měcholupy","latitude":50.26666,"longitude":13.53737}
+{"source_id":22926,"state_id":4617,"country_code":"CZ","name":"Peruc","latitude":50.3425,"longitude":13.95986}
+{"source_id":22944,"state_id":4617,"country_code":"CZ","name":"Podbořany","latitude":50.22937,"longitude":13.41192}
+{"source_id":22957,"state_id":4617,"country_code":"CZ","name":"Postoloprty","latitude":50.35979,"longitude":13.70291}
+{"source_id":23302,"state_id":4617,"country_code":"CZ","name":"Vroutek","latitude":50.17999,"longitude":13.37986}
+{"source_id":23439,"state_id":4617,"country_code":"CZ","name":"Žatec","latitude":50.32717,"longitude":13.54577}
+{"source_id":22189,"state_id":4638,"country_code":"CZ","name":"Byšice","latitude":50.31044,"longitude":14.61136}
+{"source_id":22247,"state_id":4638,"country_code":"CZ","name":"Cítov","latitude":50.37225,"longitude":14.39813}
+{"source_id":22273,"state_id":4638,"country_code":"CZ","name":"Dolní Beřkovice","latitude":50.39313,"longitude":14.45024}
+{"source_id":22386,"state_id":4638,"country_code":"CZ","name":"Horní Počaply","latitude":50.4244,"longitude":14.38993}
+{"source_id":22539,"state_id":4638,"country_code":"CZ","name":"Kostelec nad Labem","latitude":50.22653,"longitude":14.58552}
+{"source_id":22555,"state_id":4638,"country_code":"CZ","name":"Kralupy nad Vltavou","latitude":50.24107,"longitude":14.31149}
+{"source_id":22607,"state_id":4638,"country_code":"CZ","name":"Libiš","latitude":50.27417,"longitude":14.5024}
+{"source_id":22656,"state_id":4638,"country_code":"CZ","name":"Lužec nad Vltavou","latitude":50.32138,"longitude":14.40022}
+{"source_id":22736,"state_id":4638,"country_code":"CZ","name":"Mělník","latitude":50.3505,"longitude":14.47411}
+{"source_id":22748,"state_id":4638,"country_code":"CZ","name":"Mšeno","latitude":50.43809,"longitude":14.6325}
+{"source_id":22758,"state_id":4638,"country_code":"CZ","name":"Nelahozeves","latitude":50.26148,"longitude":14.29881}
+{"source_id":22760,"state_id":4638,"country_code":"CZ","name":"Neratovice","latitude":50.25926,"longitude":14.51759}
+{"source_id":23165,"state_id":4638,"country_code":"CZ","name":"Tišice","latitude":50.2698,"longitude":14.55411}
+{"source_id":23257,"state_id":4638,"country_code":"CZ","name":"Veltrusy","latitude":50.27046,"longitude":14.32857}
+{"source_id":23321,"state_id":4638,"country_code":"CZ","name":"Všetaty","latitude":50.28187,"longitude":14.59297}
+{"source_id":22112,"state_id":4643,"country_code":"CZ","name":"Bakov nad Jizerou","latitude":50.4823,"longitude":14.94149}
+{"source_id":22202,"state_id":4643,"country_code":"CZ","name":"Bělá pod Bezdězem","latitude":50.50121,"longitude":14.80418}
+{"source_id":22124,"state_id":4643,"country_code":"CZ","name":"Benátky nad Jizerou","latitude":50.29085,"longitude":14.82343}
+{"source_id":22260,"state_id":4643,"country_code":"CZ","name":"Dobrovice","latitude":50.36933,"longitude":14.96233}
+{"source_id":22276,"state_id":4643,"country_code":"CZ","name":"Dolní Bousov","latitude":50.43825,"longitude":15.12812}
+{"source_id":22522,"state_id":4643,"country_code":"CZ","name":"Kněžmost","latitude":50.48917,"longitude":15.03829}
+{"source_id":22536,"state_id":4643,"country_code":"CZ","name":"Kosmonosy","latitude":50.4385,"longitude":14.93}
+{"source_id":22654,"state_id":4643,"country_code":"CZ","name":"Luštěnice","latitude":50.32296,"longitude":14.93667}
+{"source_id":22701,"state_id":4643,"country_code":"CZ","name":"Mladá Boleslav","latitude":50.41135,"longitude":14.90318}
+{"source_id":22705,"state_id":4643,"country_code":"CZ","name":"Mnichovo Hradiště","latitude":50.5272,"longitude":14.97134}
+{"source_id":23458,"state_id":4643,"country_code":"CZ","name":"Žďár","latitude":50.54366,"longitude":15.08034}
+{"source_id":22359,"state_id":4600,"country_code":"CZ","name":"Hnojník","latitude":49.6825,"longitude":18.54143}
+{"source_id":22128,"state_id":4629,"country_code":"CZ","name":"Bečov","latitude":50.44972,"longitude":13.71784}
+{"source_id":22163,"state_id":4629,"country_code":"CZ","name":"Braňany","latitude":50.54295,"longitude":13.70017}
+{"source_id":22381,"state_id":4629,"country_code":"CZ","name":"Horní Jiřetín","latitude":50.57309,"longitude":13.54717}
+{"source_id":22625,"state_id":4629,"country_code":"CZ","name":"Litvínov","latitude":50.6042,"longitude":13.61812}
+{"source_id":22631,"state_id":4629,"country_code":"CZ","name":"Lom","latitude":50.59328,"longitude":13.65729}
+{"source_id":22683,"state_id":4629,"country_code":"CZ","name":"Meziboři","latitude":50.62115,"longitude":13.5987}
+{"source_id":22725,"state_id":4629,"country_code":"CZ","name":"Most","latitude":50.50301,"longitude":13.63617}
+{"source_id":22802,"state_id":4629,"country_code":"CZ","name":"Obrnice","latitude":50.50498,"longitude":13.6954}
+{"source_id":22169,"state_id":4550,"country_code":"CZ","name":"Broumov","latitude":50.58566,"longitude":16.33181}
+{"source_id":23381,"state_id":4550,"country_code":"CZ","name":"Červený Kostelec","latitude":50.47626,"longitude":16.09289}
+{"source_id":23385,"state_id":4550,"country_code":"CZ","name":"Česká Skalice","latitude":50.39467,"longitude":16.04276}
+{"source_id":22422,"state_id":4550,"country_code":"CZ","name":"Hronov","latitude":50.47968,"longitude":16.1823}
+{"source_id":22456,"state_id":4550,"country_code":"CZ","name":"Jaroměř","latitude":50.3562,"longitude":15.92136}
+{"source_id":22668,"state_id":4550,"country_code":"CZ","name":"Machov","latitude":50.49927,"longitude":16.2769}
+{"source_id":22684,"state_id":4550,"country_code":"CZ","name":"Meziměstí","latitude":50.62461,"longitude":16.24207}
+{"source_id":22792,"state_id":4550,"country_code":"CZ","name":"Náchod","latitude":50.4167,"longitude":16.16289}
+{"source_id":22779,"state_id":4550,"country_code":"CZ","name":"Nové Město nad Metují","latitude":50.34456,"longitude":16.15147}
+{"source_id":22951,"state_id":4550,"country_code":"CZ","name":"Police nad Metují","latitude":50.53687,"longitude":16.2335}
+{"source_id":23161,"state_id":4550,"country_code":"CZ","name":"Teplice nad Metují","latitude":50.59332,"longitude":16.17026}
+{"source_id":23248,"state_id":4550,"country_code":"CZ","name":"Velké Poříčí","latitude":50.46177,"longitude":16.18931}
+{"source_id":22113,"state_id":4548,"country_code":"CZ","name":"Bartošovice","latitude":49.66884,"longitude":18.05461}
+{"source_id":22194,"state_id":4548,"country_code":"CZ","name":"Bílovec","latitude":49.75639,"longitude":18.01581}
+{"source_id":22327,"state_id":4548,"country_code":"CZ","name":"Frenštát pod Radhoštěm","latitude":49.54835,"longitude":18.21078}
+{"source_id":22334,"state_id":4548,"country_code":"CZ","name":"Fulnek","latitude":49.71238,"longitude":17.90319}
+{"source_id":22366,"state_id":4548,"country_code":"CZ","name":"Hodslavice","latitude":49.53856,"longitude":18.02367}
+{"source_id":22468,"state_id":4548,"country_code":"CZ","name":"Jeseník nad Odrou","latitude":49.61194,"longitude":17.90526}
+{"source_id":22480,"state_id":4548,"country_code":"CZ","name":"Jistebník","latitude":49.754,"longitude":18.13063}
+{"source_id":22534,"state_id":4548,"country_code":"CZ","name":"Kopřivnice","latitude":49.59947,"longitude":18.1448}
+{"source_id":22571,"state_id":4548,"country_code":"CZ","name":"Kunín","latitude":49.63377,"longitude":17.98965}
+{"source_id":22615,"state_id":4548,"country_code":"CZ","name":"Lichnov (o. Nový Jičín)","latitude":49.56423,"longitude":18.16898}
+{"source_id":22730,"state_id":4548,"country_code":"CZ","name":"Mořkov","latitude":49.53684,"longitude":18.05968}
+{"source_id":22788,"state_id":4548,"country_code":"CZ","name":"Nový Jičín","latitude":49.59438,"longitude":18.01028}
+{"source_id":22804,"state_id":4548,"country_code":"CZ","name":"Odry","latitude":49.66255,"longitude":17.83084}
+{"source_id":23007,"state_id":4548,"country_code":"CZ","name":"Příbor","latitude":49.64094,"longitude":18.14499}
+{"source_id":23052,"state_id":4548,"country_code":"CZ","name":"Rybí","latitude":49.60073,"longitude":18.07592}
+{"source_id":23065,"state_id":4548,"country_code":"CZ","name":"Sedlnice","latitude":49.6577,"longitude":18.0869}
+{"source_id":23111,"state_id":4548,"country_code":"CZ","name":"Starý Jičín","latitude":49.57686,"longitude":17.96169}
+{"source_id":23422,"state_id":4548,"country_code":"CZ","name":"Štramberk","latitude":49.59181,"longitude":18.11741}
+{"source_id":23134,"state_id":4548,"country_code":"CZ","name":"Studénka","latitude":49.72342,"longitude":18.07853}
+{"source_id":23164,"state_id":4548,"country_code":"CZ","name":"Tichá","latitude":49.56999,"longitude":18.22148}
+{"source_id":23177,"state_id":4548,"country_code":"CZ","name":"Trojanovice","latitude":49.52039,"longitude":18.238}
+{"source_id":23265,"state_id":4548,"country_code":"CZ","name":"Veřovice","latitude":49.53916,"longitude":18.11425}
+{"source_id":23283,"state_id":4548,"country_code":"CZ","name":"Vlčnov","latitude":49.57866,"longitude":17.95458}
+{"source_id":22587,"state_id":4582,"country_code":"CZ","name":"Křinec","latitude":50.26449,"longitude":15.13782}
+{"source_id":22606,"state_id":4582,"country_code":"CZ","name":"Libice nad Cidlinou","latitude":50.12677,"longitude":15.1782}
+{"source_id":22638,"state_id":4582,"country_code":"CZ","name":"Loučeň","latitude":50.28537,"longitude":15.02049}
+{"source_id":22660,"state_id":4582,"country_code":"CZ","name":"Lysá nad Labem","latitude":50.20143,"longitude":14.83281}
+{"source_id":22738,"state_id":4582,"country_code":"CZ","name":"Městec Králové","latitude":50.20718,"longitude":15.29758}
+{"source_id":22691,"state_id":4582,"country_code":"CZ","name":"Milovice","latitude":50.22596,"longitude":14.88863}
+{"source_id":22791,"state_id":4582,"country_code":"CZ","name":"Nymburk","latitude":50.18605,"longitude":15.04167}
+{"source_id":22947,"state_id":4582,"country_code":"CZ","name":"Poděbrady","latitude":50.14242,"longitude":15.11881}
+{"source_id":23002,"state_id":4582,"country_code":"CZ","name":"Přerov nad Labem","latitude":50.16027,"longitude":14.82502}
+{"source_id":23044,"state_id":4582,"country_code":"CZ","name":"Rožďalovice","latitude":50.30476,"longitude":15.16962}
+{"source_id":23059,"state_id":4582,"country_code":"CZ","name":"Sadská","latitude":50.13596,"longitude":14.98633}
+{"source_id":22197,"state_id":4574,"country_code":"CZ","name":"Bílá Lhota","latitude":49.70953,"longitude":16.97507}
+{"source_id":22142,"state_id":4574,"country_code":"CZ","name":"Bohuňovice","latitude":49.66301,"longitude":17.28693}
+{"source_id":22153,"state_id":4574,"country_code":"CZ","name":"Bouzov","latitude":49.70426,"longitude":16.89288}
+{"source_id":23378,"state_id":4574,"country_code":"CZ","name":"Červenka","latitude":49.72068,"longitude":17.07773}
+{"source_id":22270,"state_id":4574,"country_code":"CZ","name":"Dolany","latitude":49.64987,"longitude":17.3224}
+{"source_id":22301,"state_id":4574,"country_code":"CZ","name":"Doloplazy","latitude":49.56876,"longitude":17.41393}
+{"source_id":22307,"state_id":4574,"country_code":"CZ","name":"Drahanovice","latitude":49.57856,"longitude":17.07701}
+{"source_id":22311,"state_id":4574,"country_code":"CZ","name":"Dub nad Moravou","latitude":49.48249,"longitude":17.27723}
+{"source_id":22336,"state_id":4574,"country_code":"CZ","name":"Grygov","latitude":49.53841,"longitude":17.30887}
+{"source_id":22356,"state_id":4574,"country_code":"CZ","name":"Hlubočky","latitude":49.61783,"longitude":17.39436}
+{"source_id":22360,"state_id":4574,"country_code":"CZ","name":"Hněvotín","latitude":49.57205,"longitude":17.17954}
+{"source_id":22373,"state_id":4574,"country_code":"CZ","name":"Horka nad Moravou","latitude":49.64009,"longitude":17.2107}
+{"source_id":22624,"state_id":4574,"country_code":"CZ","name":"Litovel","latitude":49.70121,"longitude":17.07615}
+{"source_id":22651,"state_id":4574,"country_code":"CZ","name":"Lutín","latitude":49.55845,"longitude":17.13572}
+{"source_id":22669,"state_id":4574,"country_code":"CZ","name":"Majetín","latitude":49.49808,"longitude":17.33314}
+{"source_id":22679,"state_id":4574,"country_code":"CZ","name":"Medlov","latitude":49.78754,"longitude":17.06261}
+{"source_id":22743,"state_id":4574,"country_code":"CZ","name":"Město Libavá","latitude":49.72162,"longitude":17.52013}
+{"source_id":22720,"state_id":4574,"country_code":"CZ","name":"Moravský Beroun","latitude":49.79374,"longitude":17.44212}
+{"source_id":22793,"state_id":4574,"country_code":"CZ","name":"Náklo","latitude":49.65462,"longitude":17.12969}
+{"source_id":22794,"state_id":4574,"country_code":"CZ","name":"Náměšť na Hané","latitude":49.60213,"longitude":17.06539}
+{"source_id":22886,"state_id":4574,"country_code":"CZ","name":"Olomouc","latitude":49.59552,"longitude":17.25175}
+{"source_id":22920,"state_id":4574,"country_code":"CZ","name":"Paseka","latitude":49.79644,"longitude":17.22276}
+{"source_id":23006,"state_id":4574,"country_code":"CZ","name":"Přáslavice","latitude":49.58568,"longitude":17.38209}
+{"source_id":23009,"state_id":4574,"country_code":"CZ","name":"Příkazy","latitude":49.6436,"longitude":17.14337}
+{"source_id":23060,"state_id":4574,"country_code":"CZ","name":"Samotíšky","latitude":49.63042,"longitude":17.32807}
+{"source_id":23068,"state_id":4574,"country_code":"CZ","name":"Senice na Hané","latitude":49.62401,"longitude":17.08578}
+{"source_id":23074,"state_id":4574,"country_code":"CZ","name":"Skrbeň","latitude":49.64115,"longitude":17.1765}
+{"source_id":23078,"state_id":4574,"country_code":"CZ","name":"Slatinice","latitude":49.56155,"longitude":17.09992}
+{"source_id":23429,"state_id":4574,"country_code":"CZ","name":"Štěpánov","latitude":49.68404,"longitude":17.22041}
+{"source_id":23420,"state_id":4574,"country_code":"CZ","name":"Šternberk","latitude":49.73044,"longitude":17.29889}
+{"source_id":23196,"state_id":4574,"country_code":"CZ","name":"Těšetice","latitude":49.59317,"longitude":17.12607}
+{"source_id":23178,"state_id":4574,"country_code":"CZ","name":"Troubelice","latitude":49.81731,"longitude":17.081}
+{"source_id":23182,"state_id":4574,"country_code":"CZ","name":"Tršice","latitude":49.54237,"longitude":17.42483}
+{"source_id":23355,"state_id":4574,"country_code":"CZ","name":"Újezd","latitude":49.76397,"longitude":17.1804}
+{"source_id":23211,"state_id":4574,"country_code":"CZ","name":"Uničov","latitude":49.77092,"longitude":17.12144}
+{"source_id":23230,"state_id":4574,"country_code":"CZ","name":"Velká Bystřice","latitude":49.5948,"longitude":17.36544}
+{"source_id":23253,"state_id":4574,"country_code":"CZ","name":"Velký Týnec","latitude":49.54994,"longitude":17.33359}
+{"source_id":23254,"state_id":4574,"country_code":"CZ","name":"Velký Újezd","latitude":49.57858,"longitude":17.48347}
+{"source_id":23314,"state_id":4574,"country_code":"CZ","name":"Věrovany","latitude":49.46109,"longitude":17.28795}
+{"source_id":23130,"state_id":4589,"country_code":"CZ","name":"Strážná","latitude":49.83104,"longitude":17.13275}
+{"source_id":22140,"state_id":4623,"country_code":"CZ","name":"Bohuslavice","latitude":49.94232,"longitude":18.12866}
+{"source_id":22145,"state_id":4623,"country_code":"CZ","name":"Bolatice","latitude":49.95172,"longitude":18.08358}
+{"source_id":22210,"state_id":4623,"country_code":"CZ","name":"Březová","latitude":49.79158,"longitude":17.86556}
+{"source_id":22171,"state_id":4623,"country_code":"CZ","name":"Brumovice","latitude":50.0153,"longitude":17.74958}
+{"source_id":22176,"state_id":4623,"country_code":"CZ","name":"Budišov nad Budišovkou","latitude":49.79511,"longitude":17.62969}
+{"source_id":22218,"state_id":4623,"country_code":"CZ","name":"Chlebičov","latitude":49.95942,"longitude":17.96748}
+{"source_id":22237,"state_id":4623,"country_code":"CZ","name":"Chuchelná","latitude":49.98664,"longitude":18.11656}
+{"source_id":22250,"state_id":4623,"country_code":"CZ","name":"Darkovice","latitude":49.93592,"longitude":18.22213}
+{"source_id":22271,"state_id":4623,"country_code":"CZ","name":"Dolní Benešov","latitude":49.92101,"longitude":18.10835}
+{"source_id":22300,"state_id":4623,"country_code":"CZ","name":"Dolní Životice","latitude":49.89732,"longitude":17.77969}
+{"source_id":22440,"state_id":4623,"country_code":"CZ","name":"Háj ve Slezsku","latitude":49.89856,"longitude":18.0954}
+{"source_id":22347,"state_id":4623,"country_code":"CZ","name":"Hať","latitude":49.94644,"longitude":18.23931}
+{"source_id":22358,"state_id":4623,"country_code":"CZ","name":"Hlučín","latitude":49.89795,"longitude":18.19196}
+{"source_id":22361,"state_id":4623,"country_code":"CZ","name":"Hněvošice","latitude":50.00299,"longitude":18.00829}
+{"source_id":22367,"state_id":4623,"country_code":"CZ","name":"Holasovice","latitude":49.99843,"longitude":17.80847}
+{"source_id":22411,"state_id":4623,"country_code":"CZ","name":"Hrabyně","latitude":49.88249,"longitude":18.05483}
+{"source_id":22413,"state_id":4623,"country_code":"CZ","name":"Hradec nad Moravicí","latitude":49.87042,"longitude":17.87843}
+{"source_id":22451,"state_id":4623,"country_code":"CZ","name":"Jakartovice","latitude":49.9151,"longitude":17.684}
+{"source_id":22524,"state_id":4623,"country_code":"CZ","name":"Kobeřice","latitude":49.98548,"longitude":18.05212}
+{"source_id":22548,"state_id":4623,"country_code":"CZ","name":"Kozmice","latitude":49.9128,"longitude":18.15584}
+{"source_id":22557,"state_id":4623,"country_code":"CZ","name":"Kravaře","latitude":49.93203,"longitude":18.00472}
+{"source_id":22645,"state_id":4623,"country_code":"CZ","name":"Ludgeřovice","latitude":49.89042,"longitude":18.24008}
+{"source_id":22677,"state_id":4623,"country_code":"CZ","name":"Markvartovice","latitude":49.90595,"longitude":18.23602}
+{"source_id":22713,"state_id":4623,"country_code":"CZ","name":"Mokré Lazce","latitude":49.90462,"longitude":18.02954}
+{"source_id":22884,"state_id":4623,"country_code":"CZ","name":"Oldřišov","latitude":49.9913,"longitude":17.96074}
+{"source_id":22892,"state_id":4623,"country_code":"CZ","name":"Opava","latitude":49.93866,"longitude":17.90257}
+{"source_id":22913,"state_id":4623,"country_code":"CZ","name":"Otice","latitude":49.91684,"longitude":17.86982}
+{"source_id":22995,"state_id":4623,"country_code":"CZ","name":"Píšť","latitude":49.97857,"longitude":18.19349}
+{"source_id":22990,"state_id":4623,"country_code":"CZ","name":"Pustá Polom","latitude":49.84917,"longitude":17.9979}
+{"source_id":23415,"state_id":4623,"country_code":"CZ","name":"Šilheřovice","latitude":49.92602,"longitude":18.27017}
+{"source_id":23081,"state_id":4623,"country_code":"CZ","name":"Slavkov","latitude":49.9218,"longitude":17.83641}
+{"source_id":23135,"state_id":4623,"country_code":"CZ","name":"Stěbořice","latitude":49.93708,"longitude":17.80547}
+{"source_id":23428,"state_id":4623,"country_code":"CZ","name":"Štěpánkovice","latitude":49.95738,"longitude":18.03741}
+{"source_id":23423,"state_id":4623,"country_code":"CZ","name":"Štítina","latitude":49.91487,"longitude":18.01245}
+{"source_id":23239,"state_id":4623,"country_code":"CZ","name":"Velké Heraltice","latitude":49.97493,"longitude":17.72879}
+{"source_id":23240,"state_id":4623,"country_code":"CZ","name":"Velké Hoštice","latitude":49.93609,"longitude":17.9738}
+{"source_id":23312,"state_id":4623,"country_code":"CZ","name":"Vítkov","latitude":49.77445,"longitude":17.74941}
+{"source_id":22284,"state_id":4584,"country_code":"CZ","name":"Dolní Lhota","latitude":49.84236,"longitude":18.09241}
+{"source_id":22515,"state_id":4584,"country_code":"CZ","name":"Klimkovice","latitude":49.78809,"longitude":18.12585}
+{"source_id":22904,"state_id":4584,"country_code":"CZ","name":"Ostrava","latitude":49.83465,"longitude":18.28204}
+{"source_id":23412,"state_id":4584,"country_code":"CZ","name":"Šenov","latitude":49.79315,"longitude":18.37607}
+{"source_id":23102,"state_id":4584,"country_code":"CZ","name":"Stará Ves nad Ondřejnicí","latitude":49.72775,"longitude":18.1885}
+{"source_id":23310,"state_id":4584,"country_code":"CZ","name":"Václavovice","latitude":49.75531,"longitude":18.3722}
+{"source_id":23234,"state_id":4584,"country_code":"CZ","name":"Velká Polom","latitude":49.86359,"longitude":18.09331}
+{"source_id":23294,"state_id":4584,"country_code":"CZ","name":"Vratimov","latitude":49.76995,"longitude":18.31015}
+{"source_id":23316,"state_id":4584,"country_code":"CZ","name":"Vřesina","latitude":49.82418,"longitude":18.12569}
+{"source_id":22199,"state_id":4547,"country_code":"CZ","name":"Býšť","latitude":50.13243,"longitude":15.91116}
+{"source_id":22238,"state_id":4547,"country_code":"CZ","name":"Chvaletice","latitude":50.03443,"longitude":15.41846}
+{"source_id":22253,"state_id":4547,"country_code":"CZ","name":"Dašice","latitude":50.02844,"longitude":15.91244}
+{"source_id":22291,"state_id":4547,"country_code":"CZ","name":"Dolní Roveň","latitude":50.02927,"longitude":15.96774}
+{"source_id":22369,"state_id":4547,"country_code":"CZ","name":"Holice","latitude":50.06601,"longitude":15.9859}
+{"source_id":22380,"state_id":4547,"country_code":"CZ","name":"Horní Jelení","latitude":50.04901,"longitude":16.08396}
+{"source_id":22662,"state_id":4547,"country_code":"CZ","name":"Lázně Bohdaneč","latitude":50.0756,"longitude":15.67978}
+{"source_id":22714,"state_id":4547,"country_code":"CZ","name":"Moravany","latitude":50.00095,"longitude":15.94071}
+{"source_id":22891,"state_id":4547,"country_code":"CZ","name":"Opatovice nad Labem","latitude":50.14541,"longitude":15.79045}
+{"source_id":22919,"state_id":4547,"country_code":"CZ","name":"Pardubice","latitude":50.04075,"longitude":15.77659}
+{"source_id":22999,"state_id":4547,"country_code":"CZ","name":"Přelouč","latitude":50.03985,"longitude":15.56031}
+{"source_id":23404,"state_id":4547,"country_code":"CZ","name":"Řečany nad Labem","latitude":50.03589,"longitude":15.47735}
+{"source_id":23051,"state_id":4547,"country_code":"CZ","name":"Rybitví","latitude":50.06015,"longitude":15.70472}
+{"source_id":23070,"state_id":4547,"country_code":"CZ","name":"Sezemice","latitude":50.06651,"longitude":15.8527}
+{"source_id":23103,"state_id":4547,"country_code":"CZ","name":"Staré Hradiště","latitude":50.0654,"longitude":15.77885}
+{"source_id":23371,"state_id":4645,"country_code":"CZ","name":"Černovice","latitude":49.37265,"longitude":14.96089}
+{"source_id":22379,"state_id":4645,"country_code":"CZ","name":"Horní Cerekev","latitude":49.32026,"longitude":15.32769}
+{"source_id":22435,"state_id":4645,"country_code":"CZ","name":"Humpolec","latitude":49.54152,"longitude":15.35932}
+{"source_id":22490,"state_id":4645,"country_code":"CZ","name":"Kamenice nad Lipou","latitude":49.30303,"longitude":15.07519}
+{"source_id":22648,"state_id":4645,"country_code":"CZ","name":"Lukavec","latitude":49.56541,"longitude":14.99041}
+{"source_id":22773,"state_id":4645,"country_code":"CZ","name":"Nová Cerekev","latitude":49.41723,"longitude":15.11675}
+{"source_id":22917,"state_id":4645,"country_code":"CZ","name":"Pacov","latitude":49.47076,"longitude":15.00168}
+{"source_id":22925,"state_id":4645,"country_code":"CZ","name":"Pelhřimov","latitude":49.43134,"longitude":15.22336}
+{"source_id":22965,"state_id":4645,"country_code":"CZ","name":"Počátky","latitude":49.2602,"longitude":15.24022}
+{"source_id":23447,"state_id":4645,"country_code":"CZ","name":"Želiv","latitude":49.52984,"longitude":15.22181}
+{"source_id":23451,"state_id":4645,"country_code":"CZ","name":"Žirovnice","latitude":49.25318,"longitude":15.18824}
+{"source_id":22125,"state_id":4560,"country_code":"CZ","name":"Bernartice","latitude":49.36889,"longitude":14.38101}
+{"source_id":22242,"state_id":4560,"country_code":"CZ","name":"Chyšky","latitude":49.52346,"longitude":14.42757}
+{"source_id":23396,"state_id":4560,"country_code":"CZ","name":"Čimelice","latitude":49.46557,"longitude":14.06922}
+{"source_id":22545,"state_id":4560,"country_code":"CZ","name":"Kovářov","latitude":49.5176,"longitude":14.27809}
+{"source_id":22689,"state_id":4560,"country_code":"CZ","name":"Milevsko","latitude":49.45089,"longitude":14.36}
+{"source_id":22696,"state_id":4560,"country_code":"CZ","name":"Mirotice","latitude":49.42908,"longitude":14.03697}
+{"source_id":22697,"state_id":4560,"country_code":"CZ","name":"Mirovice","latitude":49.51555,"longitude":14.03582}
+{"source_id":22993,"state_id":4560,"country_code":"CZ","name":"Písek","latitude":49.3088,"longitude":14.1475}
+{"source_id":22982,"state_id":4560,"country_code":"CZ","name":"Protivín","latitude":49.19949,"longitude":14.21717}
+{"source_id":23069,"state_id":4560,"country_code":"CZ","name":"Sepekov","latitude":49.42865,"longitude":14.41815}
+{"source_id":22132,"state_id":4608,"country_code":"CZ","name":"Blovice","latitude":49.5822,"longitude":13.54009}
+{"source_id":22222,"state_id":4608,"country_code":"CZ","name":"Chlumčany","latitude":49.63256,"longitude":13.31323}
+{"source_id":22230,"state_id":4608,"country_code":"CZ","name":"Chotěšov","latitude":49.65408,"longitude":13.20271}
+{"source_id":22263,"state_id":4608,"country_code":"CZ","name":"Dobřany","latitude":49.65482,"longitude":13.29307}
+{"source_id":22371,"state_id":4608,"country_code":"CZ","name":"Holýšov","latitude":49.59361,"longitude":13.10129}
+{"source_id":22502,"state_id":4608,"country_code":"CZ","name":"Kasejovice","latitude":49.4627,"longitude":13.7406}
+{"source_id":22680,"state_id":4608,"country_code":"CZ","name":"Merklín","latitude":49.56043,"longitude":13.1979}
+{"source_id":22759,"state_id":4608,"country_code":"CZ","name":"Nepomuk","latitude":49.48616,"longitude":13.58225}
+{"source_id":23003,"state_id":4608,"country_code":"CZ","name":"Přeštice","latitude":49.57298,"longitude":13.3335}
+{"source_id":23097,"state_id":4608,"country_code":"CZ","name":"Spálené Poříčí","latitude":49.61371,"longitude":13.60556}
+{"source_id":23427,"state_id":4608,"country_code":"CZ","name":"Štěnovice","latitude":49.67051,"longitude":13.39963}
+{"source_id":23118,"state_id":4608,"country_code":"CZ","name":"Stod","latitude":49.63909,"longitude":13.16474}
+{"source_id":22236,"state_id":4544,"country_code":"CZ","name":"Chrást","latitude":49.7932,"longitude":13.49358}
+{"source_id":22320,"state_id":4544,"country_code":"CZ","name":"Dýšina","latitude":49.77735,"longitude":13.4915}
+{"source_id":22766,"state_id":4544,"country_code":"CZ","name":"Nezvěstice","latitude":49.64043,"longitude":13.51962}
+{"source_id":22934,"state_id":4544,"country_code":"CZ","name":"Pilsen","latitude":49.74747,"longitude":13.37759}
+{"source_id":23434,"state_id":4544,"country_code":"CZ","name":"Šťáhlavy","latitude":49.67555,"longitude":13.50394}
+{"source_id":23113,"state_id":4544,"country_code":"CZ","name":"Starý Plzenec","latitude":49.69768,"longitude":13.4735}
+{"source_id":22351,"state_id":4564,"country_code":"CZ","name":"Heřmanova Huť","latitude":49.70679,"longitude":13.10069}
+{"source_id":22378,"state_id":4564,"country_code":"CZ","name":"Horní Bříza","latitude":49.84012,"longitude":13.35558}
+{"source_id":22421,"state_id":4564,"country_code":"CZ","name":"Hromnice","latitude":49.84907,"longitude":13.44146}
+{"source_id":22504,"state_id":4564,"country_code":"CZ","name":"Kaznějov","latitude":49.89313,"longitude":13.38295}
+{"source_id":22552,"state_id":4564,"country_code":"CZ","name":"Kožlany","latitude":49.99389,"longitude":13.54107}
+{"source_id":22554,"state_id":4564,"country_code":"CZ","name":"Kralovice","latitude":49.98192,"longitude":13.48747}
+{"source_id":22666,"state_id":4564,"country_code":"CZ","name":"Líně","latitude":49.69472,"longitude":13.25693}
+{"source_id":22675,"state_id":4564,"country_code":"CZ","name":"Manětín","latitude":49.99177,"longitude":13.23319}
+{"source_id":22744,"state_id":4564,"country_code":"CZ","name":"Město Touškov","latitude":49.77587,"longitude":13.25108}
+{"source_id":22799,"state_id":4564,"country_code":"CZ","name":"Nýřany","latitude":49.71145,"longitude":13.21185}
+{"source_id":22937,"state_id":4564,"country_code":"CZ","name":"Plasy","latitude":49.93449,"longitude":13.39035}
+{"source_id":23168,"state_id":4564,"country_code":"CZ","name":"Tlučná","latitude":49.72425,"longitude":13.23534}
+{"source_id":23203,"state_id":4564,"country_code":"CZ","name":"Třemošná","latitude":49.81584,"longitude":13.39499}
+{"source_id":23224,"state_id":4564,"country_code":"CZ","name":"Vejprnice","latitude":49.72988,"longitude":13.27628}
+{"source_id":23319,"state_id":4564,"country_code":"CZ","name":"Všeruby","latitude":49.84167,"longitude":13.22943}
+{"source_id":23333,"state_id":4564,"country_code":"CZ","name":"Zbůch","latitude":49.6784,"longitude":13.22564}
+{"source_id":23450,"state_id":4564,"country_code":"CZ","name":"Žihle","latitude":50.04491,"longitude":13.37502}
+{"source_id":22150,"state_id":4578,"country_code":"CZ","name":"Borová Lada","latitude":48.98983,"longitude":13.65986}
+{"source_id":23397,"state_id":4578,"country_code":"CZ","name":"Čkyně","latitude":49.11503,"longitude":13.82906}
+{"source_id":22436,"state_id":4578,"country_code":"CZ","name":"Husinec","latitude":49.05496,"longitude":13.98697}
+{"source_id":22603,"state_id":4578,"country_code":"CZ","name":"Lhenice","latitude":48.99479,"longitude":14.1498}
+{"source_id":22762,"state_id":4578,"country_code":"CZ","name":"Netolice","latitude":49.0493,"longitude":14.197}
+{"source_id":22968,"state_id":4578,"country_code":"CZ","name":"Prachatice","latitude":49.01292,"longitude":13.99752}
+{"source_id":23099,"state_id":4578,"country_code":"CZ","name":"Stachy","latitude":49.10179,"longitude":13.66659}
+{"source_id":23124,"state_id":4578,"country_code":"CZ","name":"Strunkovice nad Blanicí","latitude":49.08402,"longitude":14.05522}
+{"source_id":23214,"state_id":4578,"country_code":"CZ","name":"Vacov","latitude":49.13686,"longitude":13.72911}
+{"source_id":23271,"state_id":4578,"country_code":"CZ","name":"Vimperk","latitude":49.05857,"longitude":13.78286}
+{"source_id":23279,"state_id":4578,"country_code":"CZ","name":"Vlachovo Březí","latitude":49.08135,"longitude":13.95842}
+{"source_id":23288,"state_id":4578,"country_code":"CZ","name":"Volary","latitude":48.90881,"longitude":13.88657}
+{"source_id":23337,"state_id":4578,"country_code":"CZ","name":"Zdíkov","latitude":49.08456,"longitude":13.69738}
+{"source_id":22158,"state_id":4606,"country_code":"CZ","name":"Brandýs nad Labem-Stará Boleslav","latitude":50.18709,"longitude":14.66326}
+{"source_id":23369,"state_id":4606,"country_code":"CZ","name":"Čelákovice","latitude":50.16038,"longitude":14.75005}
+{"source_id":22405,"state_id":4606,"country_code":"CZ","name":"Hovorčovice","latitude":50.17866,"longitude":14.51789}
+{"source_id":22478,"state_id":4606,"country_code":"CZ","name":"Jirny","latitude":50.11578,"longitude":14.69923}
+{"source_id":22489,"state_id":4606,"country_code":"CZ","name":"Kamenice","latitude":49.90151,"longitude":14.58242}
+{"source_id":22513,"state_id":4606,"country_code":"CZ","name":"Klecany","latitude":50.17599,"longitude":14.41148}
+{"source_id":22541,"state_id":4606,"country_code":"CZ","name":"Kostelec nad Černými lesy","latitude":49.99403,"longitude":14.85922}
+{"source_id":22665,"state_id":4606,"country_code":"CZ","name":"Líbeznice","latitude":50.19198,"longitude":14.49357}
+{"source_id":22747,"state_id":4606,"country_code":"CZ","name":"Měšice","latitude":50.19799,"longitude":14.51992}
+{"source_id":22704,"state_id":4606,"country_code":"CZ","name":"Mnichovice","latitude":49.93601,"longitude":14.70907}
+{"source_id":22732,"state_id":4606,"country_code":"CZ","name":"Mukařov","latitude":49.99115,"longitude":14.74155}
+{"source_id":22756,"state_id":4606,"country_code":"CZ","name":"Nehvizdy","latitude":50.13056,"longitude":14.72993}
+{"source_id":22803,"state_id":4606,"country_code":"CZ","name":"Odolena Voda","latitude":50.23341,"longitude":14.41078}
+{"source_id":22889,"state_id":4606,"country_code":"CZ","name":"Ondřejov","latitude":49.90461,"longitude":14.7842}
+{"source_id":23405,"state_id":4606,"country_code":"CZ","name":"Řež","latitude":50.17734,"longitude":14.35733}
+{"source_id":23406,"state_id":4606,"country_code":"CZ","name":"Říčany","latitude":49.99168,"longitude":14.65427}
+{"source_id":23413,"state_id":4606,"country_code":"CZ","name":"Šestajovice","latitude":50.10845,"longitude":14.68013}
+{"source_id":23121,"state_id":4606,"country_code":"CZ","name":"Strančice","latitude":49.94811,"longitude":14.67745}
+{"source_id":23360,"state_id":4606,"country_code":"CZ","name":"Úvaly","latitude":50.07394,"longitude":14.7308}
+{"source_id":23247,"state_id":4606,"country_code":"CZ","name":"Velké Popovice","latitude":49.92252,"longitude":14.63934}
+{"source_id":23334,"state_id":4606,"country_code":"CZ","name":"Zdiby","latitude":50.16799,"longitude":14.45118}
+{"source_id":23338,"state_id":4606,"country_code":"CZ","name":"Zeleneč","latitude":50.13362,"longitude":14.6607}
+{"source_id":23372,"state_id":4619,"country_code":"CZ","name":"Černošice","latitude":49.96008,"longitude":14.31979}
+{"source_id":22251,"state_id":4619,"country_code":"CZ","name":"Davle","latitude":49.89218,"longitude":14.40037}
+{"source_id":22264,"state_id":4619,"country_code":"CZ","name":"Dobřichovice","latitude":49.92749,"longitude":14.27469}
+{"source_id":22278,"state_id":4619,"country_code":"CZ","name":"Dolní Břežany","latitude":49.96321,"longitude":14.4585}
+{"source_id":22395,"state_id":4619,"country_code":"CZ","name":"Horoměřice","latitude":50.13173,"longitude":14.33879}
+{"source_id":22399,"state_id":4619,"country_code":"CZ","name":"Hostivice","latitude":50.08158,"longitude":14.25856}
+{"source_id":22465,"state_id":4619,"country_code":"CZ","name":"Jeneč","latitude":50.0873,"longitude":14.21482}
+{"source_id":22466,"state_id":4619,"country_code":"CZ","name":"Jesenice","latitude":49.96814,"longitude":14.5135}
+{"source_id":22486,"state_id":4619,"country_code":"CZ","name":"Jílové u Prahy","latitude":49.89545,"longitude":14.49333}
+{"source_id":22493,"state_id":4619,"country_code":"CZ","name":"Kamenný Přívoz","latitude":49.86299,"longitude":14.50339}
+{"source_id":22612,"state_id":4619,"country_code":"CZ","name":"Libčice nad Vltavou","latitude":50.19778,"longitude":14.36385}
+{"source_id":22707,"state_id":4619,"country_code":"CZ","name":"Mníšek pod Brdy","latitude":49.8665,"longitude":14.26176}
+{"source_id":22986,"state_id":4619,"country_code":"CZ","name":"Průhonice","latitude":49.99962,"longitude":14.55017}
+{"source_id":22987,"state_id":4619,"country_code":"CZ","name":"Psáry","latitude":49.93622,"longitude":14.51276}
+{"source_id":23402,"state_id":4619,"country_code":"CZ","name":"Řevnice","latitude":49.91395,"longitude":14.23589}
+{"source_id":23041,"state_id":4619,"country_code":"CZ","name":"Roztoky","latitude":50.15841,"longitude":14.3976}
+{"source_id":23047,"state_id":4619,"country_code":"CZ","name":"Rudná","latitude":50.03502,"longitude":14.23435}
+{"source_id":23426,"state_id":4619,"country_code":"CZ","name":"Štěchovice","latitude":49.85109,"longitude":14.40543}
+{"source_id":23199,"state_id":4619,"country_code":"CZ","name":"Třebotov","latitude":49.97244,"longitude":14.29127}
+{"source_id":23184,"state_id":4619,"country_code":"CZ","name":"Tuchoměřice","latitude":50.13543,"longitude":14.28218}
+{"source_id":23249,"state_id":4619,"country_code":"CZ","name":"Velké Přílepy","latitude":50.1605,"longitude":14.31447}
+{"source_id":23263,"state_id":4619,"country_code":"CZ","name":"Vestec","latitude":49.9805,"longitude":14.50487}
+{"source_id":23293,"state_id":4619,"country_code":"CZ","name":"Vrané nad Vltavou","latitude":49.93585,"longitude":14.37706}
+{"source_id":23318,"state_id":4619,"country_code":"CZ","name":"Všenory","latitude":49.92883,"longitude":14.30392}
+{"source_id":23347,"state_id":4619,"country_code":"CZ","name":"Zvole","latitude":49.93466,"longitude":14.41769}
+{"source_id":22162,"state_id":4598,"country_code":"CZ","name":"Braník","latitude":50.03498,"longitude":14.41518}
+{"source_id":23376,"state_id":4598,"country_code":"CZ","name":"Černý Most","latitude":50.10475,"longitude":14.57974}
+{"source_id":22290,"state_id":4598,"country_code":"CZ","name":"Dolní Počernice","latitude":50.0876,"longitude":14.57199}
+{"source_id":22363,"state_id":4598,"country_code":"CZ","name":"Hodkovičky","latitude":50.02346,"longitude":14.41415}
+{"source_id":22387,"state_id":4598,"country_code":"CZ","name":"Horní Počernice","latitude":50.1121,"longitude":14.61036}
+{"source_id":22397,"state_id":4598,"country_code":"CZ","name":"Hostavice","latitude":50.09283,"longitude":14.55822}
+{"source_id":22499,"state_id":4598,"country_code":"CZ","name":"Karlín","latitude":50.09272,"longitude":14.44711}
+{"source_id":22507,"state_id":4598,"country_code":"CZ","name":"Kbely","latitude":50.13333,"longitude":14.55}
+{"source_id":22600,"state_id":4598,"country_code":"CZ","name":"Letňany","latitude":50.13333,"longitude":14.51667}
+{"source_id":22605,"state_id":4598,"country_code":"CZ","name":"Libeň","latitude":50.10819,"longitude":14.47457}
+{"source_id":22672,"state_id":4598,"country_code":"CZ","name":"Malá Strana","latitude":50.08774,"longitude":14.40449}
+{"source_id":22708,"state_id":4598,"country_code":"CZ","name":"Modřany","latitude":50.01116,"longitude":14.4096}
+{"source_id":22970,"state_id":4598,"country_code":"CZ","name":"Prague","latitude":50.08804,"longitude":14.42076}
+{"source_id":22971,"state_id":4598,"country_code":"CZ","name":"Praha 1","latitude":50.08802,"longitude":14.42166}
+{"source_id":22972,"state_id":4598,"country_code":"CZ","name":"Praha 16","latitude":49.98357,"longitude":14.3611}
+{"source_id":22973,"state_id":4598,"country_code":"CZ","name":"Praha 20","latitude":50.11568,"longitude":14.61122}
+{"source_id":22974,"state_id":4598,"country_code":"CZ","name":"Praha 21","latitude":50.07521,"longitude":14.66898}
+{"source_id":22977,"state_id":4598,"country_code":"CZ","name":"Prosek","latitude":50.11525,"longitude":14.50685}
+{"source_id":23061,"state_id":4598,"country_code":"CZ","name":"Satalice","latitude":50.12484,"longitude":14.57191}
+{"source_id":23106,"state_id":4598,"country_code":"CZ","name":"Staré Město","latitude":50.087,"longitude":14.42024}
+{"source_id":23139,"state_id":4598,"country_code":"CZ","name":"Střížkov","latitude":50.12674,"longitude":14.49363}
+{"source_id":23304,"state_id":4598,"country_code":"CZ","name":"Vyšehrad","latitude":50.06509,"longitude":14.41711}
+{"source_id":23307,"state_id":4598,"country_code":"CZ","name":"Vysočany","latitude":50.10938,"longitude":14.51667}
+{"source_id":22200,"state_id":4626,"country_code":"CZ","name":"Bělotín","latitude":49.5912,"longitude":17.80654}
+{"source_id":22168,"state_id":4626,"country_code":"CZ","name":"Brodek u Přerova","latitude":49.48419,"longitude":17.33825}
+{"source_id":22295,"state_id":4626,"country_code":"CZ","name":"Dolní Újezd","latitude":49.54597,"longitude":17.53547}
+{"source_id":22323,"state_id":4626,"country_code":"CZ","name":"Dřevohostice","latitude":49.42594,"longitude":17.59204}
+{"source_id":22383,"state_id":4626,"country_code":"CZ","name":"Horní Moštěnice","latitude":49.41213,"longitude":17.45879}
+{"source_id":22417,"state_id":4626,"country_code":"CZ","name":"Hranice","latitude":49.54796,"longitude":17.73469}
+{"source_id":22438,"state_id":4626,"country_code":"CZ","name":"Hustopeče Nad Bečvou","latitude":49.53053,"longitude":17.86994}
+{"source_id":22526,"state_id":4626,"country_code":"CZ","name":"Kojetín","latitude":49.35179,"longitude":17.30207}
+{"source_id":22527,"state_id":4626,"country_code":"CZ","name":"Kokory","latitude":49.49482,"longitude":17.37544}
+{"source_id":22617,"state_id":4626,"country_code":"CZ","name":"Lipník nad Bečvou","latitude":49.52721,"longitude":17.58594}
+{"source_id":22898,"state_id":4626,"country_code":"CZ","name":"Osek nad Bečvou","latitude":49.51121,"longitude":17.52829}
+{"source_id":22961,"state_id":4626,"country_code":"CZ","name":"Potštát","latitude":49.63693,"longitude":17.65174}
+{"source_id":23001,"state_id":4626,"country_code":"CZ","name":"Přerov","latitude":49.45511,"longitude":17.4509}
+{"source_id":23015,"state_id":4626,"country_code":"CZ","name":"Radslavice","latitude":49.47817,"longitude":17.51656}
+{"source_id":23029,"state_id":4626,"country_code":"CZ","name":"Rokytnice","latitude":49.46592,"longitude":17.3912}
+{"source_id":23171,"state_id":4626,"country_code":"CZ","name":"Tovačov","latitude":49.43083,"longitude":17.28795}
+{"source_id":23179,"state_id":4626,"country_code":"CZ","name":"Troubky","latitude":49.43215,"longitude":17.34914}
+{"source_id":22141,"state_id":4546,"country_code":"CZ","name":"Bohutín","latitude":49.65551,"longitude":13.94389}
+{"source_id":22206,"state_id":4546,"country_code":"CZ","name":"Březnice","latitude":49.55763,"longitude":13.95063}
+{"source_id":22266,"state_id":4546,"country_code":"CZ","name":"Dobříš","latitude":49.78113,"longitude":14.16717}
+{"source_id":22474,"state_id":4546,"country_code":"CZ","name":"Jince","latitude":49.78624,"longitude":13.97867}
+{"source_id":22537,"state_id":4546,"country_code":"CZ","name":"Kosova Hora","latitude":49.65414,"longitude":14.47173}
+{"source_id":22567,"state_id":4546,"country_code":"CZ","name":"Krásná Hora nad Vltavou","latitude":49.60461,"longitude":14.27742}
+{"source_id":22693,"state_id":4546,"country_code":"CZ","name":"Milín","latitude":49.63192,"longitude":14.046}
+{"source_id":22789,"state_id":4546,"country_code":"CZ","name":"Nový Knín","latitude":49.788,"longitude":14.29355}
+{"source_id":22801,"state_id":4546,"country_code":"CZ","name":"Obecnice","latitude":49.71615,"longitude":13.94731}
+{"source_id":22929,"state_id":4546,"country_code":"CZ","name":"Petrovice","latitude":49.55426,"longitude":14.33737}
+{"source_id":23008,"state_id":4546,"country_code":"CZ","name":"Příbram","latitude":49.68988,"longitude":14.01043}
+{"source_id":23042,"state_id":4546,"country_code":"CZ","name":"Rožmitál pod Třemšínem","latitude":49.60196,"longitude":13.8643}
+{"source_id":23066,"state_id":4546,"country_code":"CZ","name":"Sedlčany","latitude":49.66057,"longitude":14.42664}
+{"source_id":23100,"state_id":4546,"country_code":"CZ","name":"Stará Huť","latitude":49.78225,"longitude":14.19735}
+{"source_id":22119,"state_id":4551,"country_code":"CZ","name":"Bedihošť","latitude":49.44826,"longitude":17.16643}
+{"source_id":23368,"state_id":4551,"country_code":"CZ","name":"Čelechovice na Hané","latitude":49.51626,"longitude":17.09379}
+{"source_id":22394,"state_id":4551,"country_code":"CZ","name":"Horní Štěpánov","latitude":49.54901,"longitude":16.79078}
+{"source_id":22532,"state_id":4551,"country_code":"CZ","name":"Konice","latitude":49.5903,"longitude":16.88911}
+{"source_id":22538,"state_id":4551,"country_code":"CZ","name":"Kostelec na Hané","latitude":49.51398,"longitude":17.05824}
+{"source_id":22553,"state_id":4551,"country_code":"CZ","name":"Kralice na Hané","latitude":49.46296,"longitude":17.18048}
+{"source_id":22727,"state_id":4551,"country_code":"CZ","name":"Mostkovice","latitude":49.47215,"longitude":17.05212}
+{"source_id":22800,"state_id":4551,"country_code":"CZ","name":"Němčice nad Hanou","latitude":49.34181,"longitude":17.20596}
+{"source_id":22765,"state_id":4551,"country_code":"CZ","name":"Nezamyslice","latitude":49.32543,"longitude":17.17326}
+{"source_id":22912,"state_id":4551,"country_code":"CZ","name":"Otaslavice","latitude":49.38833,"longitude":17.07108}
+{"source_id":22941,"state_id":4551,"country_code":"CZ","name":"Plumlov","latitude":49.46614,"longitude":17.01502}
+{"source_id":23000,"state_id":4551,"country_code":"CZ","name":"Přemyslovice","latitude":49.55637,"longitude":16.95581}
+{"source_id":22979,"state_id":4551,"country_code":"CZ","name":"Prostějov","latitude":49.47188,"longitude":17.11184}
+{"source_id":22981,"state_id":4551,"country_code":"CZ","name":"Protivanov","latitude":49.48351,"longitude":16.83594}
+{"source_id":22988,"state_id":4551,"country_code":"CZ","name":"Ptení","latitude":49.51163,"longitude":16.9611}
+{"source_id":23088,"state_id":4551,"country_code":"CZ","name":"Smržice","latitude":49.50569,"longitude":17.10698}
+{"source_id":23212,"state_id":4551,"country_code":"CZ","name":"Určice","latitude":49.43045,"longitude":17.07291}
+{"source_id":23299,"state_id":4551,"country_code":"CZ","name":"Vrbátky","latitude":49.50805,"longitude":17.19994}
+{"source_id":22658,"state_id":4558,"country_code":"CZ","name":"Lužná","latitude":50.12377,"longitude":13.77004}
+{"source_id":22782,"state_id":4558,"country_code":"CZ","name":"Nové Strašecí","latitude":50.15272,"longitude":13.90043}
+{"source_id":22922,"state_id":4558,"country_code":"CZ","name":"Pavlíkov","latitude":50.05599,"longitude":13.73636}
+{"source_id":23019,"state_id":4558,"country_code":"CZ","name":"Rakovník","latitude":50.1037,"longitude":13.7334}
+{"source_id":23403,"state_id":4558,"country_code":"CZ","name":"Řevničov","latitude":50.18489,"longitude":13.80823}
+{"source_id":22203,"state_id":4583,"country_code":"CZ","name":"Břasy","latitude":49.837,"longitude":13.57833}
+{"source_id":22265,"state_id":4583,"country_code":"CZ","name":"Dobřív","latitude":49.71566,"longitude":13.68681}
+{"source_id":22370,"state_id":4583,"country_code":"CZ","name":"Holoubkov","latitude":49.77598,"longitude":13.69246}
+{"source_id":22430,"state_id":4583,"country_code":"CZ","name":"Hrádek","latitude":49.71316,"longitude":13.65296}
+{"source_id":22698,"state_id":4583,"country_code":"CZ","name":"Mirošov","latitude":49.68782,"longitude":13.65807}
+{"source_id":22734,"state_id":4583,"country_code":"CZ","name":"Mýto","latitude":49.78904,"longitude":13.73461}
+{"source_id":22896,"state_id":4583,"country_code":"CZ","name":"Osek","latitude":49.77594,"longitude":13.5906}
+{"source_id":23012,"state_id":4583,"country_code":"CZ","name":"Radnice","latitude":49.85677,"longitude":13.6057}
+{"source_id":23028,"state_id":4583,"country_code":"CZ","name":"Rokycany","latitude":49.7427,"longitude":13.59459}
+{"source_id":23122,"state_id":4583,"country_code":"CZ","name":"Strašice","latitude":49.73552,"longitude":13.75755}
+{"source_id":23328,"state_id":4583,"country_code":"CZ","name":"Zbiroh","latitude":49.86024,"longitude":13.77262}
+{"source_id":22109,"state_id":4636,"country_code":"CZ","name":"Albrechtice nad Orlicí","latitude":50.13979,"longitude":16.06437}
+{"source_id":22148,"state_id":4636,"country_code":"CZ","name":"Borohrádek","latitude":50.09777,"longitude":16.09326}
+{"source_id":23362,"state_id":4636,"country_code":"CZ","name":"Častolovice","latitude":50.1291,"longitude":16.18128}
+{"source_id":23389,"state_id":4636,"country_code":"CZ","name":"České Meziříčí","latitude":50.2868,"longitude":16.04428}
+{"source_id":22261,"state_id":4636,"country_code":"CZ","name":"Dobruška","latitude":50.29201,"longitude":16.16001}
+{"source_id":22306,"state_id":4636,"country_code":"CZ","name":"Doudleby nad Orlicí","latitude":50.10742,"longitude":16.26131}
+{"source_id":22540,"state_id":4636,"country_code":"CZ","name":"Kostelec nad Orlicí","latitude":50.12267,"longitude":16.21319}
+{"source_id":22579,"state_id":4636,"country_code":"CZ","name":"Kvasiny","latitude":50.2125,"longitude":16.26323}
+{"source_id":22894,"state_id":4636,"country_code":"CZ","name":"Opočno","latitude":50.26742,"longitude":16.1148}
+{"source_id":23031,"state_id":4636,"country_code":"CZ","name":"Rokytnice v Orlických Horách","latitude":50.16473,"longitude":16.46567}
+{"source_id":23053,"state_id":4636,"country_code":"CZ","name":"Rychnov nad Kněžnou","latitude":50.16284,"longitude":16.27488}
+{"source_id":23075,"state_id":4636,"country_code":"CZ","name":"Skuhrov nad Bělou","latitude":50.22946,"longitude":16.2923}
+{"source_id":23095,"state_id":4636,"country_code":"CZ","name":"Solnice","latitude":50.20366,"longitude":16.23762}
+{"source_id":23194,"state_id":4636,"country_code":"CZ","name":"Týniště nad Orlicí","latitude":50.15136,"longitude":16.0777}
+{"source_id":23222,"state_id":4636,"country_code":"CZ","name":"Vamberk","latitude":50.11756,"longitude":16.29067}
+{"source_id":22120,"state_id":4596,"country_code":"CZ","name":"Benecko","latitude":50.66633,"longitude":15.54816}
+{"source_id":22377,"state_id":4596,"country_code":"CZ","name":"Horní Branná","latitude":50.60826,"longitude":15.57146}
+{"source_id":22445,"state_id":4596,"country_code":"CZ","name":"Jablonec nad Jizerou","latitude":50.70347,"longitude":15.42959}
+{"source_id":22472,"state_id":4596,"country_code":"CZ","name":"Jilemnice","latitude":50.6089,"longitude":15.50653}
+{"source_id":22551,"state_id":4596,"country_code":"CZ","name":"Košťálov","latitude":50.57165,"longitude":15.40403}
+{"source_id":22635,"state_id":4596,"country_code":"CZ","name":"Lomnice nad Popelkou","latitude":50.53062,"longitude":15.37341}
+{"source_id":22805,"state_id":4596,"country_code":"CZ","name":"Ohrazenice","latitude":50.59765,"longitude":15.12596}
+{"source_id":22955,"state_id":4596,"country_code":"CZ","name":"Poniklá","latitude":50.66152,"longitude":15.46329}
+{"source_id":23030,"state_id":4596,"country_code":"CZ","name":"Rokytnice nad Jizerou","latitude":50.72561,"longitude":15.43357}
+{"source_id":23040,"state_id":4596,"country_code":"CZ","name":"Rovensko pod Troskami","latitude":50.53532,"longitude":15.25941}
+{"source_id":23067,"state_id":4596,"country_code":"CZ","name":"Semily","latitude":50.60191,"longitude":15.33552}
+{"source_id":23132,"state_id":4596,"country_code":"CZ","name":"Studenec","latitude":50.55344,"longitude":15.54936}
+{"source_id":23186,"state_id":4596,"country_code":"CZ","name":"Turnov","latitude":50.58356,"longitude":15.15186}
+{"source_id":23220,"state_id":4596,"country_code":"CZ","name":"Valdice","latitude":50.5835,"longitude":15.41248}
+{"source_id":23306,"state_id":4596,"country_code":"CZ","name":"Vysoké nad Jizerou","latitude":50.68559,"longitude":15.40152}
+{"source_id":22209,"state_id":4595,"country_code":"CZ","name":"Březová","latitude":50.14557,"longitude":12.64996}
+{"source_id":22178,"state_id":4595,"country_code":"CZ","name":"Bukovany","latitude":50.16632,"longitude":12.57265}
+{"source_id":22224,"state_id":4595,"country_code":"CZ","name":"Chodov","latitude":50.24018,"longitude":12.74551}
+{"source_id":22292,"state_id":4595,"country_code":"CZ","name":"Dolní Rychnov","latitude":50.16462,"longitude":12.64507}
+{"source_id":22337,"state_id":4595,"country_code":"CZ","name":"Habartov","latitude":50.18297,"longitude":12.55054}
+{"source_id":22388,"state_id":4595,"country_code":"CZ","name":"Horní Slavkov","latitude":50.13863,"longitude":12.80758}
+{"source_id":22556,"state_id":4595,"country_code":"CZ","name":"Kraslice","latitude":50.32372,"longitude":12.51747}
+{"source_id":22581,"state_id":4595,"country_code":"CZ","name":"Kynšperk nad Ohří","latitude":50.11893,"longitude":12.53027}
+{"source_id":22630,"state_id":4595,"country_code":"CZ","name":"Loket","latitude":50.186,"longitude":12.75405}
+{"source_id":22633,"state_id":4595,"country_code":"CZ","name":"Lomnice","latitude":50.21174,"longitude":12.63267}
+{"source_id":22781,"state_id":4595,"country_code":"CZ","name":"Nové Sedlo","latitude":50.20647,"longitude":12.738}
+{"source_id":22887,"state_id":4595,"country_code":"CZ","name":"Oloví","latitude":50.25113,"longitude":12.55877}
+{"source_id":23036,"state_id":4595,"country_code":"CZ","name":"Rotava","latitude":50.29627,"longitude":12.57341}
+{"source_id":23094,"state_id":4595,"country_code":"CZ","name":"Sokolov","latitude":50.1813,"longitude":12.6401}
+{"source_id":23147,"state_id":4595,"country_code":"CZ","name":"Svatava","latitude":50.19223,"longitude":12.62524}
+{"source_id":23274,"state_id":4595,"country_code":"CZ","name":"Vintířov","latitude":50.23382,"longitude":12.71748}
+{"source_id":22115,"state_id":4628,"country_code":"CZ","name":"Bavorov","latitude":49.12184,"longitude":14.07893}
+{"source_id":22130,"state_id":4628,"country_code":"CZ","name":"Blatná","latitude":49.42489,"longitude":13.88176}
+{"source_id":22503,"state_id":4628,"country_code":"CZ","name":"Katovice","latitude":49.27348,"longitude":13.83035}
+{"source_id":23013,"state_id":4628,"country_code":"CZ","name":"Radomyšl","latitude":49.31634,"longitude":13.93024}
+{"source_id":23120,"state_id":4628,"country_code":"CZ","name":"Strakonice","latitude":49.26141,"longitude":13.90237}
+{"source_id":23286,"state_id":4628,"country_code":"CZ","name":"Vodňany","latitude":49.14789,"longitude":14.17513}
+{"source_id":23289,"state_id":4628,"country_code":"CZ","name":"Volyně","latitude":49.16578,"longitude":13.88624}
+{"source_id":22415,"state_id":4554,"country_code":"CZ","name":"Hradištko","latitude":49.86828,"longitude":14.40935}
+{"source_id":22133,"state_id":4642,"country_code":"CZ","name":"Bludov","latitude":49.9408,"longitude":16.92849}
+{"source_id":22274,"state_id":4642,"country_code":"CZ","name":"Bohdíkov","latitude":50.00996,"longitude":16.90433}
+{"source_id":22294,"state_id":4642,"country_code":"CZ","name":"Dolní Studénky","latitude":49.93506,"longitude":16.97107}
+{"source_id":22312,"state_id":4642,"country_code":"CZ","name":"Dubicko","latitude":49.82806,"longitude":16.96266}
+{"source_id":22341,"state_id":4642,"country_code":"CZ","name":"Hanušovice","latitude":50.08049,"longitude":16.93641}
+{"source_id":22602,"state_id":4642,"country_code":"CZ","name":"Leština","latitude":49.86879,"longitude":16.92748}
+{"source_id":22642,"state_id":4642,"country_code":"CZ","name":"Loštice","latitude":49.7447,"longitude":16.92892}
+{"source_id":22639,"state_id":4642,"country_code":"CZ","name":"Loučná nad Desnou","latitude":50.07433,"longitude":17.09052}
+{"source_id":22710,"state_id":4642,"country_code":"CZ","name":"Mohelnice","latitude":49.77698,"longitude":16.91946}
+{"source_id":22716,"state_id":4642,"country_code":"CZ","name":"Moravičany","latitude":49.75694,"longitude":16.96042}
+{"source_id":22790,"state_id":4642,"country_code":"CZ","name":"Nový Malín","latitude":49.94262,"longitude":17.03191}
+{"source_id":22888,"state_id":4642,"country_code":"CZ","name":"Olšany","latitude":49.96509,"longitude":16.85894}
+{"source_id":22900,"state_id":4642,"country_code":"CZ","name":"Oskava","latitude":49.89523,"longitude":17.13214}
+{"source_id":22960,"state_id":4642,"country_code":"CZ","name":"Postřelmov","latitude":49.90756,"longitude":16.91226}
+{"source_id":23021,"state_id":4642,"country_code":"CZ","name":"Rapotín","latitude":50.01094,"longitude":17.03121}
+{"source_id":23046,"state_id":4642,"country_code":"CZ","name":"Ruda nad Moravou","latitude":49.981,"longitude":16.87782}
+{"source_id":23091,"state_id":4642,"country_code":"CZ","name":"Sobotín","latitude":50.01039,"longitude":17.09129}
+{"source_id":23108,"state_id":4642,"country_code":"CZ","name":"Staré Město","latitude":50.16174,"longitude":16.94734}
+{"source_id":23425,"state_id":4642,"country_code":"CZ","name":"Štíty","latitude":49.96122,"longitude":16.76576}
+{"source_id":23144,"state_id":4642,"country_code":"CZ","name":"Sudkov","latitude":49.91903,"longitude":16.94516}
+{"source_id":23432,"state_id":4642,"country_code":"CZ","name":"Šumperk","latitude":49.96528,"longitude":16.97061}
+{"source_id":23358,"state_id":4642,"country_code":"CZ","name":"Úsov","latitude":49.79831,"longitude":17.01055}
+{"source_id":23242,"state_id":4642,"country_code":"CZ","name":"Velké Losiny","latitude":50.03197,"longitude":17.04058}
+{"source_id":23268,"state_id":4642,"country_code":"CZ","name":"Vikýřovice","latitude":49.97792,"longitude":17.01234}
+{"source_id":23348,"state_id":4642,"country_code":"CZ","name":"Zábřeh","latitude":49.8826,"longitude":16.87223}
+{"source_id":22212,"state_id":4571,"country_code":"CZ","name":"Březová nad Svitavou","latitude":49.64418,"longitude":16.51799}
+{"source_id":22167,"state_id":4571,"country_code":"CZ","name":"Brněnec","latitude":49.62735,"longitude":16.52202}
+{"source_id":22182,"state_id":4571,"country_code":"CZ","name":"Bystré","latitude":49.62846,"longitude":16.34679}
+{"source_id":22293,"state_id":4571,"country_code":"CZ","name":"Dolní Sloupnice","latitude":49.92721,"longitude":16.29401}
+{"source_id":22296,"state_id":4571,"country_code":"CZ","name":"Dolní Újezd","latitude":49.82562,"longitude":16.25461}
+{"source_id":22389,"state_id":4571,"country_code":"CZ","name":"Horní Sloupnice","latitude":49.92138,"longitude":16.33948}
+{"source_id":22414,"state_id":4571,"country_code":"CZ","name":"Hradec nad Svitavou","latitude":49.71143,"longitude":16.48058}
+{"source_id":22457,"state_id":4571,"country_code":"CZ","name":"Jaroměřice","latitude":49.62556,"longitude":16.75185}
+{"source_id":22462,"state_id":4571,"country_code":"CZ","name":"Jedlová","latitude":49.661,"longitude":16.30608}
+{"source_id":22470,"state_id":4571,"country_code":"CZ","name":"Jevíčko","latitude":49.6322,"longitude":16.71125}
+{"source_id":22573,"state_id":4571,"country_code":"CZ","name":"Kunčina","latitude":49.79455,"longitude":16.62763}
+{"source_id":22622,"state_id":4571,"country_code":"CZ","name":"Litomyšl","latitude":49.86809,"longitude":16.31298}
+{"source_id":22739,"state_id":4571,"country_code":"CZ","name":"Městečko Trnávka","latitude":49.70926,"longitude":16.72744}
+{"source_id":22718,"state_id":4571,"country_code":"CZ","name":"Moravská Třebová","latitude":49.75793,"longitude":16.66426}
+{"source_id":22890,"state_id":4571,"country_code":"CZ","name":"Opatov","latitude":49.825,"longitude":16.50458}
+{"source_id":22911,"state_id":4571,"country_code":"CZ","name":"Osík","latitude":49.84355,"longitude":16.28467}
+{"source_id":22952,"state_id":4571,"country_code":"CZ","name":"Polička","latitude":49.71465,"longitude":16.26543}
+{"source_id":22954,"state_id":4571,"country_code":"CZ","name":"Pomezí","latitude":49.71026,"longitude":16.31729}
+{"source_id":23011,"state_id":4571,"country_code":"CZ","name":"Radiměř","latitude":49.6985,"longitude":16.4407}
+{"source_id":23149,"state_id":4571,"country_code":"CZ","name":"Svitavy","latitude":49.75594,"longitude":16.46829}
+{"source_id":22118,"state_id":4565,"country_code":"CZ","name":"Bechyně","latitude":49.29523,"longitude":14.4681}
+{"source_id":22227,"state_id":4565,"country_code":"CZ","name":"Chotoviny","latitude":49.47803,"longitude":14.67695}
+{"source_id":22243,"state_id":4565,"country_code":"CZ","name":"Chýnov","latitude":49.40677,"longitude":14.81122}
+{"source_id":22479,"state_id":4565,"country_code":"CZ","name":"Jistebnice","latitude":49.48553,"longitude":14.5276}
+{"source_id":22674,"state_id":4565,"country_code":"CZ","name":"Malšice","latitude":49.36391,"longitude":14.57868}
+{"source_id":22702,"state_id":4565,"country_code":"CZ","name":"Mladá Vožice","latitude":49.53313,"longitude":14.80857}
+{"source_id":22893,"state_id":4565,"country_code":"CZ","name":"Opařany","latitude":49.39678,"longitude":14.48137}
+{"source_id":22936,"state_id":4565,"country_code":"CZ","name":"Planá nad Lužnicí","latitude":49.35444,"longitude":14.70147}
+{"source_id":23071,"state_id":4565,"country_code":"CZ","name":"Sezimovo Ústí","latitude":49.38519,"longitude":14.6848}
+{"source_id":23092,"state_id":4565,"country_code":"CZ","name":"Soběslav","latitude":49.25993,"longitude":14.71861}
+{"source_id":23189,"state_id":4565,"country_code":"CZ","name":"Tábor","latitude":49.41441,"longitude":14.6578}
+{"source_id":23261,"state_id":4565,"country_code":"CZ","name":"Veselí nad Lužnicí","latitude":49.1843,"longitude":14.69734}
+{"source_id":22127,"state_id":4646,"country_code":"CZ","name":"Bezdružice","latitude":49.90724,"longitude":12.9711}
+{"source_id":22146,"state_id":4646,"country_code":"CZ","name":"Bor","latitude":49.71159,"longitude":12.77516}
+{"source_id":23373,"state_id":4646,"country_code":"CZ","name":"Černošín","latitude":49.81613,"longitude":12.88381}
+{"source_id":22225,"state_id":4646,"country_code":"CZ","name":"Chodová Planá","latitude":49.89321,"longitude":12.73014}
+{"source_id":22511,"state_id":4646,"country_code":"CZ","name":"Kladruby","latitude":49.71498,"longitude":12.98232}
+{"source_id":22935,"state_id":4646,"country_code":"CZ","name":"Planá","latitude":49.86816,"longitude":12.74378}
+{"source_id":23005,"state_id":4646,"country_code":"CZ","name":"Přimda","latitude":49.67488,"longitude":12.67366}
+{"source_id":23126,"state_id":4646,"country_code":"CZ","name":"Stráž","latitude":49.66878,"longitude":12.77546}
+{"source_id":23138,"state_id":4646,"country_code":"CZ","name":"Stříbro","latitude":49.75565,"longitude":12.997}
+{"source_id":23155,"state_id":4646,"country_code":"CZ","name":"Tachov","latitude":49.79528,"longitude":12.63365}
+{"source_id":22192,"state_id":4621,"country_code":"CZ","name":"Bílina","latitude":50.54854,"longitude":13.77535}
+{"source_id":22183,"state_id":4621,"country_code":"CZ","name":"Bystřany","latitude":50.62867,"longitude":13.86419}
+{"source_id":22315,"state_id":4621,"country_code":"CZ","name":"Dubí","latitude":50.68558,"longitude":13.78561}
+{"source_id":22317,"state_id":4621,"country_code":"CZ","name":"Duchcov","latitude":50.60376,"longitude":13.74621}
+{"source_id":22400,"state_id":4621,"country_code":"CZ","name":"Hostomice","latitude":50.5877,"longitude":13.80803}
+{"source_id":22419,"state_id":4621,"country_code":"CZ","name":"Hrob","latitude":50.65919,"longitude":13.72676}
+{"source_id":22550,"state_id":4621,"country_code":"CZ","name":"Košťany","latitude":50.65507,"longitude":13.75554}
+{"source_id":22563,"state_id":4621,"country_code":"CZ","name":"Krupka","latitude":50.68449,"longitude":13.85815}
+{"source_id":22770,"state_id":4621,"country_code":"CZ","name":"Novosedlice","latitude":50.65633,"longitude":13.82304}
+{"source_id":22897,"state_id":4621,"country_code":"CZ","name":"Osek","latitude":50.62115,"longitude":13.69274}
+{"source_id":22976,"state_id":4621,"country_code":"CZ","name":"Proboštov","latitude":50.66773,"longitude":13.83601}
+{"source_id":23160,"state_id":4621,"country_code":"CZ","name":"Teplice","latitude":50.6404,"longitude":13.82451}
+{"source_id":23322,"state_id":4621,"country_code":"CZ","name":"Zabrušany","latitude":50.60495,"longitude":13.78748}
+{"source_id":22175,"state_id":4597,"country_code":"CZ","name":"Budišov","latitude":49.27138,"longitude":16.00383}
+{"source_id":22423,"state_id":4597,"country_code":"CZ","name":"Hrotovice","latitude":49.1077,"longitude":16.06067}
+{"source_id":22458,"state_id":4597,"country_code":"CZ","name":"Jaroměřice nad Rokytnou","latitude":49.09408,"longitude":15.89331}
+{"source_id":22464,"state_id":4597,"country_code":"CZ","name":"Jemnice","latitude":49.01898,"longitude":15.56994}
+{"source_id":22711,"state_id":4597,"country_code":"CZ","name":"Mohelno","latitude":49.11412,"longitude":16.19022}
+{"source_id":22719,"state_id":4597,"country_code":"CZ","name":"Moravské Budějovice","latitude":49.05209,"longitude":15.80864}
+{"source_id":22795,"state_id":4597,"country_code":"CZ","name":"Náměšť nad Oslavou","latitude":49.20726,"longitude":16.15849}
+{"source_id":22783,"state_id":4597,"country_code":"CZ","name":"Nové Syrovice","latitude":49.01763,"longitude":15.77345}
+{"source_id":22882,"state_id":4597,"country_code":"CZ","name":"Okříšky","latitude":49.24539,"longitude":15.76959}
+{"source_id":23037,"state_id":4597,"country_code":"CZ","name":"Rouchovany","latitude":49.07036,"longitude":16.1076}
+{"source_id":23115,"state_id":4597,"country_code":"CZ","name":"Stařeč","latitude":49.19783,"longitude":15.82791}
+{"source_id":23201,"state_id":4597,"country_code":"CZ","name":"Třebíč","latitude":49.21492,"longitude":15.88166}
+{"source_id":23280,"state_id":4597,"country_code":"CZ","name":"Vladislav","latitude":49.21017,"longitude":15.9883}
+{"source_id":23442,"state_id":4597,"country_code":"CZ","name":"Želetava","latitude":49.14187,"longitude":15.673}
+{"source_id":22198,"state_id":4579,"country_code":"CZ","name":"Bílá Třemešná","latitude":50.44465,"longitude":15.74101}
+{"source_id":22319,"state_id":4579,"country_code":"CZ","name":"Dvůr Králové nad Labem","latitude":50.43172,"longitude":15.81402}
+{"source_id":22398,"state_id":4579,"country_code":"CZ","name":"Hostinné","latitude":50.54066,"longitude":15.72334}
+{"source_id":22673,"state_id":4579,"country_code":"CZ","name":"Malé Svatoňovice","latitude":50.53395,"longitude":16.04978}
+{"source_id":22703,"state_id":4579,"country_code":"CZ","name":"Mladé Buky","latitude":50.60643,"longitude":15.83348}
+{"source_id":22726,"state_id":4579,"country_code":"CZ","name":"Mostek","latitude":50.48623,"longitude":15.69622}
+{"source_id":22933,"state_id":4579,"country_code":"CZ","name":"Pilníkov","latitude":50.53247,"longitude":15.8202}
+{"source_id":23016,"state_id":4579,"country_code":"CZ","name":"Radvanice","latitude":50.56745,"longitude":16.06172}
+{"source_id":23045,"state_id":4579,"country_code":"CZ","name":"Rtyně v Podkrkonoší","latitude":50.50523,"longitude":16.07187}
+{"source_id":23048,"state_id":4579,"country_code":"CZ","name":"Rudník","latitude":50.59517,"longitude":15.73362}
+{"source_id":23419,"state_id":4579,"country_code":"CZ","name":"Špindlerův Mlýn","latitude":50.72615,"longitude":15.60944}
+{"source_id":23151,"state_id":4579,"country_code":"CZ","name":"Svoboda nad Úpou","latitude":50.62596,"longitude":15.81648}
+{"source_id":23181,"state_id":4579,"country_code":"CZ","name":"Trutnov","latitude":50.56101,"longitude":15.9127}
+{"source_id":23357,"state_id":4579,"country_code":"CZ","name":"Úpice","latitude":50.51237,"longitude":16.01607}
+{"source_id":23250,"state_id":4579,"country_code":"CZ","name":"Velké Svatoňovice","latitude":50.53164,"longitude":16.02853}
+{"source_id":23300,"state_id":4579,"country_code":"CZ","name":"Vrchlabí","latitude":50.62697,"longitude":15.60937}
+{"source_id":23436,"state_id":4579,"country_code":"CZ","name":"Žacléř","latitude":50.66329,"longitude":15.91063}
+{"source_id":23323,"state_id":4579,"country_code":"CZ","name":"Zadní Mostek","latitude":50.4967,"longitude":15.69804}
+{"source_id":22111,"state_id":4592,"country_code":"CZ","name":"Babice","latitude":49.12167,"longitude":17.48075}
+{"source_id":22191,"state_id":4592,"country_code":"CZ","name":"Bánov","latitude":48.98801,"longitude":17.71752}
+{"source_id":22195,"state_id":4592,"country_code":"CZ","name":"Bílovice","latitude":49.09965,"longitude":17.54961}
+{"source_id":22144,"state_id":4592,"country_code":"CZ","name":"Bojkovice","latitude":49.03864,"longitude":17.81487}
+{"source_id":22151,"state_id":4592,"country_code":"CZ","name":"Boršice","latitude":49.06254,"longitude":17.35084}
+{"source_id":22208,"state_id":4592,"country_code":"CZ","name":"Březolupy","latitude":49.12138,"longitude":17.58034}
+{"source_id":22211,"state_id":4592,"country_code":"CZ","name":"Březová","latitude":48.92543,"longitude":17.73986}
+{"source_id":22174,"state_id":4592,"country_code":"CZ","name":"Buchlovice","latitude":49.08627,"longitude":17.33852}
+{"source_id":22287,"state_id":4592,"country_code":"CZ","name":"Dolní Němčí","latitude":48.96837,"longitude":17.58585}
+{"source_id":22357,"state_id":4592,"country_code":"CZ","name":"Hluk","latitude":48.98805,"longitude":17.52744}
+{"source_id":22452,"state_id":4592,"country_code":"CZ","name":"Jalubí","latitude":49.11626,"longitude":17.42788}
+{"source_id":22523,"state_id":4592,"country_code":"CZ","name":"Kněžpole","latitude":49.09855,"longitude":17.51671}
+{"source_id":22569,"state_id":4592,"country_code":"CZ","name":"Kunovice","latitude":49.04499,"longitude":17.47011}
+{"source_id":22699,"state_id":4592,"country_code":"CZ","name":"Mistřice","latitude":49.08668,"longitude":17.53597}
+{"source_id":22753,"state_id":4592,"country_code":"CZ","name":"Nedakonice","latitude":49.03159,"longitude":17.38141}
+{"source_id":22767,"state_id":4592,"country_code":"CZ","name":"Nivnice","latitude":48.97465,"longitude":17.64757}
+{"source_id":22909,"state_id":4592,"country_code":"CZ","name":"Ostrožská Lhota","latitude":48.97559,"longitude":17.46751}
+{"source_id":22910,"state_id":4592,"country_code":"CZ","name":"Ostrožská Nová Ves","latitude":49.00434,"longitude":17.43632}
+{"source_id":22950,"state_id":4592,"country_code":"CZ","name":"Polešovice","latitude":49.0339,"longitude":17.34064}
+{"source_id":22956,"state_id":4592,"country_code":"CZ","name":"Popovice","latitude":49.05255,"longitude":17.52712}
+{"source_id":23107,"state_id":4592,"country_code":"CZ","name":"Staré Město","latitude":49.07515,"longitude":17.43338}
+{"source_id":23125,"state_id":4592,"country_code":"CZ","name":"Strání","latitude":48.90216,"longitude":17.70671}
+{"source_id":23143,"state_id":4592,"country_code":"CZ","name":"Suchá Loz","latitude":48.97001,"longitude":17.71379}
+{"source_id":23431,"state_id":4592,"country_code":"CZ","name":"Šumice","latitude":49.02858,"longitude":17.72205}
+{"source_id":23169,"state_id":4592,"country_code":"CZ","name":"Topolná","latitude":49.12187,"longitude":17.54434}
+{"source_id":23172,"state_id":4592,"country_code":"CZ","name":"Traplice","latitude":49.13088,"longitude":17.43622}
+{"source_id":23185,"state_id":4592,"country_code":"CZ","name":"Tupesy","latitude":49.08427,"longitude":17.36983}
+{"source_id":23206,"state_id":4592,"country_code":"CZ","name":"Uherské Hradiště","latitude":49.06975,"longitude":17.45969}
+{"source_id":23207,"state_id":4592,"country_code":"CZ","name":"Uherský Brod","latitude":49.02513,"longitude":17.64715}
+{"source_id":23208,"state_id":4592,"country_code":"CZ","name":"Uherský Ostroh","latitude":48.98556,"longitude":17.38984}
+{"source_id":23226,"state_id":4592,"country_code":"CZ","name":"Velehrad","latitude":49.10543,"longitude":17.39426}
+{"source_id":23284,"state_id":4592,"country_code":"CZ","name":"Vlčnov","latitude":49.0099,"longitude":17.58183}
+{"source_id":23349,"state_id":4592,"country_code":"CZ","name":"Záhorovice","latitude":49.02266,"longitude":17.77922}
+{"source_id":23340,"state_id":4592,"country_code":"CZ","name":"Zlechov","latitude":49.07396,"longitude":17.37938}
+{"source_id":22193,"state_id":4576,"country_code":"CZ","name":"Bílina Kyselka","latitude":50.55,"longitude":13.76667}
+{"source_id":22874,"state_id":4576,"country_code":"CZ","name":"Okres Ústí nad Labem","latitude":50.66667,"longitude":14.05}
+{"source_id":22216,"state_id":4599,"country_code":"CZ","name":"Chabařovice","latitude":50.67318,"longitude":13.94184}
+{"source_id":22220,"state_id":4599,"country_code":"CZ","name":"Chlumec","latitude":50.69972,"longitude":13.93964}
+{"source_id":22609,"state_id":4599,"country_code":"CZ","name":"Libouchec","latitude":50.75854,"longitude":14.04071}
+{"source_id":22962,"state_id":4599,"country_code":"CZ","name":"Povrly","latitude":50.67276,"longitude":14.16033}
+{"source_id":23400,"state_id":4599,"country_code":"CZ","name":"Řehlovice","latitude":50.60712,"longitude":13.95412}
+{"source_id":23175,"state_id":4599,"country_code":"CZ","name":"Trmice","latitude":50.64286,"longitude":13.99449}
+{"source_id":23237,"state_id":4599,"country_code":"CZ","name":"Velké Březno","latitude":50.6627,"longitude":14.14174}
+{"source_id":22159,"state_id":4647,"country_code":"CZ","name":"Brandýs nad Orlicí","latitude":50.00194,"longitude":16.28528}
+{"source_id":22184,"state_id":4647,"country_code":"CZ","name":"Bystřec","latitude":50.01168,"longitude":16.619}
+{"source_id":23379,"state_id":4647,"country_code":"CZ","name":"Červená Voda","latitude":50.04029,"longitude":16.74268}
+{"source_id":23386,"state_id":4647,"country_code":"CZ","name":"Česká Třebová","latitude":49.90436,"longitude":16.44413}
+{"source_id":22223,"state_id":4647,"country_code":"CZ","name":"Choceň","latitude":50.00161,"longitude":16.22303}
+{"source_id":22256,"state_id":4647,"country_code":"CZ","name":"Dlouhá Třebová","latitude":49.9404,"longitude":16.42329}
+{"source_id":22297,"state_id":4647,"country_code":"CZ","name":"Dolní Čermná","latitude":49.97954,"longitude":16.56475}
+{"source_id":22280,"state_id":4647,"country_code":"CZ","name":"Dolní Dobrouč","latitude":49.99273,"longitude":16.49766}
+{"source_id":22393,"state_id":4647,"country_code":"CZ","name":"Horní Čermná","latitude":49.97053,"longitude":16.60772}
+{"source_id":22447,"state_id":4647,"country_code":"CZ","name":"Jablonné nad Orlicí","latitude":50.02964,"longitude":16.60059}
+{"source_id":22565,"state_id":4647,"country_code":"CZ","name":"Králíky","latitude":50.08384,"longitude":16.76054}
+{"source_id":22570,"state_id":4647,"country_code":"CZ","name":"Kunvald","latitude":50.12927,"longitude":16.49996}
+{"source_id":22590,"state_id":4647,"country_code":"CZ","name":"Lanškroun","latitude":49.91217,"longitude":16.6119}
+{"source_id":22597,"state_id":4647,"country_code":"CZ","name":"Letohrad","latitude":50.0358,"longitude":16.49879}
+{"source_id":22649,"state_id":4647,"country_code":"CZ","name":"Lukavice","latitude":50.06029,"longitude":16.48207}
+{"source_id":23359,"state_id":4647,"country_code":"CZ","name":"Ústí nad Orlicí","latitude":49.97387,"longitude":16.39361}
+{"source_id":23305,"state_id":4647,"country_code":"CZ","name":"Vysoké Mýto","latitude":49.9532,"longitude":16.16169}
+{"source_id":23437,"state_id":4647,"country_code":"CZ","name":"Žamberk","latitude":50.08601,"longitude":16.46738}
+{"source_id":22272,"state_id":4572,"country_code":"CZ","name":"Dolní Bečva","latitude":49.45498,"longitude":18.19419}
+{"source_id":22325,"state_id":4572,"country_code":"CZ","name":"Francova Lhota","latitude":49.20174,"longitude":18.11175}
+{"source_id":22339,"state_id":4572,"country_code":"CZ","name":"Halenkov","latitude":49.3174,"longitude":18.14749}
+{"source_id":22375,"state_id":4572,"country_code":"CZ","name":"Horní Bečva","latitude":49.43216,"longitude":18.28859}
+{"source_id":22382,"state_id":4572,"country_code":"CZ","name":"Horní Lideč","latitude":49.18121,"longitude":18.06099}
+{"source_id":22410,"state_id":4572,"country_code":"CZ","name":"Hošťálková","latitude":49.35467,"longitude":17.86944}
+{"source_id":22406,"state_id":4572,"country_code":"CZ","name":"Hovězí","latitude":49.30365,"longitude":18.06062}
+{"source_id":22450,"state_id":4572,"country_code":"CZ","name":"Jablůnka","latitude":49.38355,"longitude":17.95021}
+{"source_id":22500,"state_id":4572,"country_code":"CZ","name":"Karolinka","latitude":49.35128,"longitude":18.24006}
+{"source_id":22509,"state_id":4572,"country_code":"CZ","name":"Kelč","latitude":49.47844,"longitude":17.81533}
+{"source_id":22601,"state_id":4572,"country_code":"CZ","name":"Lešná","latitude":49.52055,"longitude":17.93004}
+{"source_id":22616,"state_id":4572,"country_code":"CZ","name":"Lidečko","latitude":49.20303,"longitude":18.0513}
+{"source_id":22620,"state_id":4572,"country_code":"CZ","name":"Liptál","latitude":49.29051,"longitude":17.92177}
+{"source_id":22787,"state_id":4572,"country_code":"CZ","name":"Nový Hrozenkov","latitude":49.33697,"longitude":18.19793}
+{"source_id":22980,"state_id":4572,"country_code":"CZ","name":"Prostřední Bečva","latitude":49.43609,"longitude":18.252}
+{"source_id":23024,"state_id":4572,"country_code":"CZ","name":"Ratiboř","latitude":49.36769,"longitude":17.91499}
+{"source_id":23043,"state_id":4572,"country_code":"CZ","name":"Rožnov pod Radhoštěm","latitude":49.45853,"longitude":18.14302}
+{"source_id":23215,"state_id":4572,"country_code":"CZ","name":"Valašská Bystřice","latitude":49.41507,"longitude":18.10977}
+{"source_id":23216,"state_id":4572,"country_code":"CZ","name":"Valašská Polanka","latitude":49.26215,"longitude":17.99667}
+{"source_id":23218,"state_id":4572,"country_code":"CZ","name":"Valašské Meziříčí","latitude":49.47181,"longitude":17.97113}
+{"source_id":23241,"state_id":4572,"country_code":"CZ","name":"Velké Karlovice","latitude":49.36064,"longitude":18.28355}
+{"source_id":23267,"state_id":4572,"country_code":"CZ","name":"Vidče","latitude":49.44151,"longitude":18.09473}
+{"source_id":23303,"state_id":4572,"country_code":"CZ","name":"Vsetín","latitude":49.33871,"longitude":17.99619}
+{"source_id":23327,"state_id":4572,"country_code":"CZ","name":"Zašová","latitude":49.4741,"longitude":18.04436}
+{"source_id":23346,"state_id":4572,"country_code":"CZ","name":"Zubří","latitude":49.46603,"longitude":18.09249}
+{"source_id":22156,"state_id":4622,"country_code":"CZ","name":"Bošovice","latitude":49.05351,"longitude":16.83676}
+{"source_id":22180,"state_id":4622,"country_code":"CZ","name":"Bučovice","latitude":49.14896,"longitude":17.00191}
+{"source_id":22309,"state_id":4622,"country_code":"CZ","name":"Drnovice","latitude":49.2763,"longitude":16.95146}
+{"source_id":22443,"state_id":4622,"country_code":"CZ","name":"Ivanovice na Hané","latitude":49.30542,"longitude":17.09343}
+{"source_id":22584,"state_id":4622,"country_code":"CZ","name":"Křenovice","latitude":49.14216,"longitude":16.82932}
+{"source_id":22598,"state_id":4622,"country_code":"CZ","name":"Letonice","latitude":49.17726,"longitude":16.95913}
+{"source_id":22761,"state_id":4622,"country_code":"CZ","name":"Nesovice","latitude":49.15111,"longitude":17.08095}
+{"source_id":22914,"state_id":4622,"country_code":"CZ","name":"Otnice","latitude":49.08642,"longitude":16.81443}
+{"source_id":22989,"state_id":4622,"country_code":"CZ","name":"Pustiměř","latitude":49.32251,"longitude":17.02792}
+{"source_id":23039,"state_id":4622,"country_code":"CZ","name":"Rousínov","latitude":49.20128,"longitude":16.88215}
+{"source_id":23082,"state_id":4622,"country_code":"CZ","name":"Slavkov u Brna","latitude":49.15325,"longitude":16.87649}
+{"source_id":23308,"state_id":4622,"country_code":"CZ","name":"Vyškov","latitude":49.27747,"longitude":16.99897}
+{"source_id":22138,"state_id":4648,"country_code":"CZ","name":"Bohdalov","latitude":49.47921,"longitude":15.87582}
+{"source_id":22187,"state_id":4648,"country_code":"CZ","name":"Bystřice nad Pernštejnem","latitude":49.52295,"longitude":16.26147}
+{"source_id":22349,"state_id":4648,"country_code":"CZ","name":"Herálec","latitude":49.68891,"longitude":15.99431}
+{"source_id":22473,"state_id":4648,"country_code":"CZ","name":"Jimramov","latitude":49.63719,"longitude":16.22632}
+{"source_id":22588,"state_id":4648,"country_code":"CZ","name":"Křižanov","latitude":49.38858,"longitude":16.1096}
+{"source_id":22746,"state_id":4648,"country_code":"CZ","name":"Měřín","latitude":49.39321,"longitude":15.88381}
+{"source_id":22778,"state_id":4648,"country_code":"CZ","name":"Nové Město na Moravě","latitude":49.56144,"longitude":16.07418}
+{"source_id":22784,"state_id":4648,"country_code":"CZ","name":"Nové Veselí","latitude":49.51976,"longitude":15.90853}
+{"source_id":23152,"state_id":4648,"country_code":"CZ","name":"Svratka","latitude":49.71066,"longitude":16.03214}
+{"source_id":23231,"state_id":4648,"country_code":"CZ","name":"Velká Bíteš","latitude":49.28838,"longitude":16.22742}
+{"source_id":23243,"state_id":4648,"country_code":"CZ","name":"Velké Meziříčí","latitude":49.35522,"longitude":16.01224}
+{"source_id":23459,"state_id":4648,"country_code":"CZ","name":"Žďár nad Sázavou","latitude":49.56263,"longitude":15.93924}
+{"source_id":23460,"state_id":4648,"country_code":"CZ","name":"Žďár nad Sázavou Druhy","latitude":49.58726,"longitude":15.93215}
+{"source_id":22205,"state_id":4563,"country_code":"CZ","name":"Březnice","latitude":49.18643,"longitude":17.66277}
+{"source_id":22330,"state_id":4563,"country_code":"CZ","name":"Fryšták","latitude":49.2852,"longitude":17.68346}
+{"source_id":22340,"state_id":4563,"country_code":"CZ","name":"Halenkovice","latitude":49.17102,"longitude":17.47156}
+{"source_id":22439,"state_id":4563,"country_code":"CZ","name":"Hvozdná","latitude":49.24848,"longitude":17.75163}
+{"source_id":22646,"state_id":4563,"country_code":"CZ","name":"Luhačovice","latitude":49.09982,"longitude":17.75747}
+{"source_id":22650,"state_id":4563,"country_code":"CZ","name":"Lukov","latitude":49.29027,"longitude":17.72959}
+{"source_id":22749,"state_id":4563,"country_code":"CZ","name":"Napajedla","latitude":49.17156,"longitude":17.51194}
+{"source_id":22754,"state_id":4563,"country_code":"CZ","name":"Nedašov","latitude":49.10778,"longitude":18.07036}
+{"source_id":22915,"state_id":4563,"country_code":"CZ","name":"Otrokovice","latitude":49.20934,"longitude":17.53944}
+{"source_id":22963,"state_id":4563,"country_code":"CZ","name":"Pozlovice","latitude":49.12921,"longitude":17.76925}
+{"source_id":23080,"state_id":4563,"country_code":"CZ","name":"Slavičín","latitude":49.08799,"longitude":17.87349}
+{"source_id":23084,"state_id":4563,"country_code":"CZ","name":"Slušovice","latitude":49.24782,"longitude":17.8015}
+{"source_id":23096,"state_id":4563,"country_code":"CZ","name":"Spytihněv","latitude":49.14115,"longitude":17.49808}
+{"source_id":23424,"state_id":4563,"country_code":"CZ","name":"Štítná nad Vláří","latitude":49.06881,"longitude":17.98274}
+{"source_id":23163,"state_id":4563,"country_code":"CZ","name":"Tečovice","latitude":49.22107,"longitude":17.58733}
+{"source_id":23167,"state_id":4563,"country_code":"CZ","name":"Tlumačov","latitude":49.25351,"longitude":17.49559}
+{"source_id":23176,"state_id":4563,"country_code":"CZ","name":"Trnava","latitude":49.29603,"longitude":17.84191}
+{"source_id":23354,"state_id":4563,"country_code":"CZ","name":"Újezd","latitude":49.16809,"longitude":17.9061}
+{"source_id":23217,"state_id":4563,"country_code":"CZ","name":"Valašské Klobouky","latitude":49.14064,"longitude":18.0076}
+{"source_id":23275,"state_id":4563,"country_code":"CZ","name":"Vizovice","latitude":49.22287,"longitude":17.85455}
+{"source_id":23278,"state_id":4563,"country_code":"CZ","name":"Vlachovice","latitude":49.12377,"longitude":17.94001}
+{"source_id":23317,"state_id":4563,"country_code":"CZ","name":"Všemina","latitude":49.281,"longitude":17.87682}
+{"source_id":23343,"state_id":4563,"country_code":"CZ","name":"Zlín","latitude":49.22645,"longitude":17.67065}
+{"source_id":23455,"state_id":4563,"country_code":"CZ","name":"Žlutava","latitude":49.19976,"longitude":17.49037}
+{"source_id":22136,"state_id":4630,"country_code":"CZ","name":"Blížkovice","latitude":48.99976,"longitude":15.83482}
+{"source_id":22157,"state_id":4630,"country_code":"CZ","name":"Božice","latitude":48.83687,"longitude":16.28875}
+{"source_id":22267,"state_id":4630,"country_code":"CZ","name":"Dobšice","latitude":48.84834,"longitude":16.08218}
+{"source_id":22350,"state_id":4630,"country_code":"CZ","name":"Hevlín","latitude":48.75209,"longitude":16.38131}
+{"source_id":22364,"state_id":4630,"country_code":"CZ","name":"Hodonice","latitude":48.8368,"longitude":16.16337}
+{"source_id":22403,"state_id":4630,"country_code":"CZ","name":"Hostěradice","latitude":48.95006,"longitude":16.25931}
+{"source_id":22427,"state_id":4630,"country_code":"CZ","name":"Hrušovany nad Jevišovkou","latitude":48.82991,"longitude":16.40271}
+{"source_id":22459,"state_id":4630,"country_code":"CZ","name":"Jaroslavice","latitude":48.75657,"longitude":16.23351}
+{"source_id":22469,"state_id":4630,"country_code":"CZ","name":"Jevišovice","latitude":48.98736,"longitude":15.98992}
+{"source_id":22695,"state_id":4630,"country_code":"CZ","name":"Miroslav","latitude":48.94767,"longitude":16.31252}
+{"source_id":22721,"state_id":4630,"country_code":"CZ","name":"Moravský Krumlov","latitude":49.04893,"longitude":16.31169}
+{"source_id":22883,"state_id":4630,"country_code":"CZ","name":"Olbramovice","latitude":48.9848,"longitude":16.40239}
+{"source_id":23409,"state_id":4630,"country_code":"CZ","name":"Šanov","latitude":48.80089,"longitude":16.37858}
+{"source_id":23411,"state_id":4630,"country_code":"CZ","name":"Šatov","latitude":48.79317,"longitude":16.00992}
+{"source_id":23142,"state_id":4630,"country_code":"CZ","name":"Suchohrdly","latitude":48.86822,"longitude":16.09471}
+{"source_id":23157,"state_id":4630,"country_code":"CZ","name":"Tasovice","latitude":48.8361,"longitude":16.15558}
+{"source_id":23356,"state_id":4630,"country_code":"CZ","name":"Únanov","latitude":48.90082,"longitude":16.06351}
+{"source_id":23277,"state_id":4630,"country_code":"CZ","name":"Višňové","latitude":48.98241,"longitude":16.15025}
+{"source_id":23298,"state_id":4630,"country_code":"CZ","name":"Vrbovec","latitude":48.79978,"longitude":16.10061}
+{"source_id":23344,"state_id":4630,"country_code":"CZ","name":"Znojmo","latitude":48.8555,"longitude":16.0488}

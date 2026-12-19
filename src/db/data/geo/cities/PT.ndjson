@@ -1,0 +1,1276 @@
+{"source_id":89692,"state_id":2233,"country_code":"PT","name":"Água de Pau","latitude":37.72142,"longitude":-25.5117}
+{"source_id":88968,"state_id":2233,"country_code":"PT","name":"Angra do Heroísmo","latitude":38.65483,"longitude":-27.21734}
+{"source_id":88969,"state_id":2233,"country_code":"PT","name":"Angústias","latitude":38.52547,"longitude":-28.63132}
+{"source_id":88994,"state_id":2233,"country_code":"PT","name":"Arrifes","latitude":37.76667,"longitude":-25.7}
+{"source_id":89037,"state_id":2233,"country_code":"PT","name":"Biscoitos","latitude":38.78333,"longitude":-27.25}
+{"source_id":89057,"state_id":2233,"country_code":"PT","name":"Cabouco","latitude":37.76667,"longitude":-25.56667}
+{"source_id":89062,"state_id":2233,"country_code":"PT","name":"Cais do Pico","latitude":38.52531,"longitude":-28.32074}
+{"source_id":89069,"state_id":2233,"country_code":"PT","name":"Calheta","latitude":38.60186,"longitude":-28.01792}
+{"source_id":89070,"state_id":2233,"country_code":"PT","name":"Calheta de São Jorge","latitude":38.59767,"longitude":-27.91459}
+{"source_id":89105,"state_id":2233,"country_code":"PT","name":"Castelo Branco","latitude":38.52198,"longitude":-28.71365}
+{"source_id":89131,"state_id":2233,"country_code":"PT","name":"Corvo","latitude":39.69771,"longitude":-31.1055}
+{"source_id":89163,"state_id":2233,"country_code":"PT","name":"Fajã de Baixo","latitude":37.760434,"longitude":-25.6446772}
+{"source_id":89172,"state_id":2233,"country_code":"PT","name":"Fenais da Ajuda","latitude":37.85128,"longitude":-25.32406}
+{"source_id":89173,"state_id":2233,"country_code":"PT","name":"Fenais da Luz","latitude":37.8249,"longitude":-25.64229}
+{"source_id":89181,"state_id":2233,"country_code":"PT","name":"Feteira","latitude":38.65429,"longitude":-27.14995}
+{"source_id":89187,"state_id":2233,"country_code":"PT","name":"Fonte Bastardo","latitude":38.69201,"longitude":-27.07942}
+{"source_id":89199,"state_id":2233,"country_code":"PT","name":"Furnas","latitude":37.77567,"longitude":-25.31035}
+{"source_id":89223,"state_id":2233,"country_code":"PT","name":"Horta","latitude":38.53737,"longitude":-28.62615}
+{"source_id":89228,"state_id":2233,"country_code":"PT","name":"Lagoa","latitude":37.74486,"longitude":-25.57184}
+{"source_id":89231,"state_id":2233,"country_code":"PT","name":"Lajes","latitude":38.76352,"longitude":-27.10336}
+{"source_id":89232,"state_id":2233,"country_code":"PT","name":"Lajes das Flores","latitude":39.41619,"longitude":-31.21725}
+{"source_id":89233,"state_id":2233,"country_code":"PT","name":"Lajes do Pico","latitude":38.42797,"longitude":-28.17402}
+{"source_id":89267,"state_id":2233,"country_code":"PT","name":"Madalena","latitude":38.53642,"longitude":-28.5266}
+{"source_id":89269,"state_id":2233,"country_code":"PT","name":"Maia","latitude":37.83247,"longitude":-25.38976}
+{"source_id":89333,"state_id":2233,"country_code":"PT","name":"Mosteiros","latitude":37.89017,"longitude":-25.81999}
+{"source_id":89350,"state_id":2233,"country_code":"PT","name":"Nordeste","latitude":37.82721,"longitude":-25.22863}
+{"source_id":89412,"state_id":2233,"country_code":"PT","name":"Ponta Delgada","latitude":37.7423,"longitude":-25.67093}
+{"source_id":89413,"state_id":2233,"country_code":"PT","name":"Ponta Garça","latitude":37.71667,"longitude":-25.36667}
+{"source_id":89427,"state_id":2233,"country_code":"PT","name":"Porto Judeu","latitude":38.64814,"longitude":-27.11944}
+{"source_id":89428,"state_id":2233,"country_code":"PT","name":"Porto Martins","latitude":38.68146,"longitude":-27.05835}
+{"source_id":89434,"state_id":2233,"country_code":"PT","name":"Povoação","latitude":37.76471,"longitude":-25.24487}
+{"source_id":89437,"state_id":2233,"country_code":"PT","name":"Praia da Vitória","latitude":38.73333,"longitude":-27.06667}
+{"source_id":89451,"state_id":2233,"country_code":"PT","name":"Rabo de Peixe","latitude":37.81022,"longitude":-25.58263}
+{"source_id":89460,"state_id":2233,"country_code":"PT","name":"Relva","latitude":37.75271,"longitude":-25.71848}
+{"source_id":166301,"state_id":2233,"country_code":"PT","name":"Ribeira Grande","latitude":37.8166667,"longitude":-25.5166667}
+{"source_id":89466,"state_id":2233,"country_code":"PT","name":"Ribeira Grande","latitude":38.51667,"longitude":-28.7}
+{"source_id":89467,"state_id":2233,"country_code":"PT","name":"Ribeira Seca","latitude":37.81667,"longitude":-25.53333}
+{"source_id":89469,"state_id":2233,"country_code":"PT","name":"Ribeirinha","latitude":38.66203,"longitude":-27.18093}
+{"source_id":89479,"state_id":2233,"country_code":"PT","name":"Rosto de Cão","latitude":37.7660756,"longitude":-25.6228724}
+{"source_id":89494,"state_id":2233,"country_code":"PT","name":"Santa Bárbara","latitude":38.69608,"longitude":-27.33907}
+{"source_id":89502,"state_id":2233,"country_code":"PT","name":"Santa Cruz da Graciosa","latitude":39.04946,"longitude":-28.00432}
+{"source_id":89501,"state_id":2233,"country_code":"PT","name":"Santa Cruz das Flores","latitude":39.46984,"longitude":-31.18514}
+{"source_id":89558,"state_id":2233,"country_code":"PT","name":"São Bartolomeu","latitude":38.67491,"longitude":-27.29349}
+{"source_id":89577,"state_id":2233,"country_code":"PT","name":"São Mateus","latitude":38.6563,"longitude":-27.26935}
+{"source_id":89586,"state_id":2233,"country_code":"PT","name":"São Roque","latitude":37.75418,"longitude":-25.64127}
+{"source_id":89588,"state_id":2233,"country_code":"PT","name":"São Roque do Pico","latitude":38.51631,"longitude":-28.30752}
+{"source_id":89589,"state_id":2233,"country_code":"PT","name":"São Sebastião","latitude":38.66584,"longitude":-27.08976}
+{"source_id":89592,"state_id":2233,"country_code":"PT","name":"São Vicente","latitude":37.81829,"longitude":-25.66583}
+{"source_id":89529,"state_id":2233,"country_code":"PT","name":"Senhora do Rosário","latitude":37.83333,"longitude":-25.15}
+{"source_id":89633,"state_id":2233,"country_code":"PT","name":"Velas","latitude":38.67995,"longitude":-28.15155}
+{"source_id":89673,"state_id":2233,"country_code":"PT","name":"Vila do Porto","latitude":36.97454,"longitude":-25.09967}
+{"source_id":89650,"state_id":2233,"country_code":"PT","name":"Vila Franca do Campo","latitude":37.71667,"longitude":-25.43333}
+{"source_id":88910,"state_id":2235,"country_code":"PT","name":"Aguada de Cima","latitude":40.52291,"longitude":-8.427}
+{"source_id":89695,"state_id":2235,"country_code":"PT","name":"Águeda","latitude":40.5772,"longitude":-8.44442}
+{"source_id":88913,"state_id":2235,"country_code":"PT","name":"Albergaria-a-Velha","latitude":40.68706,"longitude":-8.50399}
+{"source_id":88967,"state_id":2235,"country_code":"PT","name":"Anadia","latitude":40.43841,"longitude":-8.43352}
+{"source_id":88976,"state_id":2235,"country_code":"PT","name":"Aradas","latitude":40.62084,"longitude":-8.64195}
+{"source_id":88980,"state_id":2235,"country_code":"PT","name":"Arcos","latitude":40.44779,"longitude":-8.44171}
+{"source_id":88986,"state_id":2235,"country_code":"PT","name":"Argoncilhe","latitude":41.02541,"longitude":-8.53885}
+{"source_id":88989,"state_id":2235,"country_code":"PT","name":"Arouca","latitude":40.92658,"longitude":-8.27251}
+{"source_id":88993,"state_id":2235,"country_code":"PT","name":"Arrifana","latitude":40.91565,"longitude":-8.49657}
+{"source_id":89001,"state_id":2235,"country_code":"PT","name":"Avanca","latitude":40.80771,"longitude":-8.5722}
+{"source_id":89003,"state_id":2235,"country_code":"PT","name":"Aveiro","latitude":40.64427,"longitude":-8.64554}
+{"source_id":89025,"state_id":2235,"country_code":"PT","name":"Beduido","latitude":40.76427,"longitude":-8.5611}
+{"source_id":89048,"state_id":2235,"country_code":"PT","name":"Branca","latitude":40.76653,"longitude":-8.48262}
+{"source_id":89106,"state_id":2235,"country_code":"PT","name":"Castelo de Paiva","latitude":41.03353,"longitude":-8.29822}
+{"source_id":89129,"state_id":2235,"country_code":"PT","name":"Cortegaça","latitude":40.94883,"longitude":-8.6213}
+{"source_id":89137,"state_id":2235,"country_code":"PT","name":"Cucujães","latitude":40.87413,"longitude":-8.50687}
+{"source_id":89141,"state_id":2235,"country_code":"PT","name":"Eixo","latitude":40.62758,"longitude":-8.56922}
+{"source_id":89147,"state_id":2235,"country_code":"PT","name":"Esgueira","latitude":40.64899,"longitude":-8.62943}
+{"source_id":89148,"state_id":2235,"country_code":"PT","name":"Esmoriz","latitude":40.95773,"longitude":-8.62753}
+{"source_id":89149,"state_id":2235,"country_code":"PT","name":"Espargo","latitude":40.92462,"longitude":-8.57495}
+{"source_id":89150,"state_id":2235,"country_code":"PT","name":"Espinho","latitude":41.00763,"longitude":-8.64125}
+{"source_id":89153,"state_id":2235,"country_code":"PT","name":"Estarreja","latitude":40.75463,"longitude":-8.57917}
+{"source_id":89170,"state_id":2235,"country_code":"PT","name":"Feira","latitude":40.92535,"longitude":-8.54277}
+{"source_id":89185,"state_id":2235,"country_code":"PT","name":"Fiães","latitude":40.99446,"longitude":-8.52537}
+{"source_id":89203,"state_id":2235,"country_code":"PT","name":"Gafanha da Encarnação","latitude":40.61806,"longitude":-8.73303}
+{"source_id":89204,"state_id":2235,"country_code":"PT","name":"Gafanha da Nazaré","latitude":40.63621,"longitude":-8.71338}
+{"source_id":89698,"state_id":2235,"country_code":"PT","name":"Ílhavo","latitude":40.60188,"longitude":-8.67021}
+{"source_id":89234,"state_id":2235,"country_code":"PT","name":"Lamas","latitude":40.98597,"longitude":-8.56923}
+{"source_id":89246,"state_id":2235,"country_code":"PT","name":"Lobão","latitude":40.98664,"longitude":-8.48566}
+{"source_id":89254,"state_id":2235,"country_code":"PT","name":"Lourosa","latitude":40.9842,"longitude":-8.55142}
+{"source_id":89257,"state_id":2235,"country_code":"PT","name":"Luso","latitude":40.38429,"longitude":-8.37845}
+{"source_id":89263,"state_id":2235,"country_code":"PT","name":"Macieira de Cambra","latitude":40.85939,"longitude":-8.37338}
+{"source_id":89287,"state_id":2235,"country_code":"PT","name":"Mealhada","latitude":40.36273,"longitude":-8.44781}
+{"source_id":89298,"state_id":2235,"country_code":"PT","name":"Milheirós de Poiares","latitude":40.92163,"longitude":-8.46788}
+{"source_id":89334,"state_id":2235,"country_code":"PT","name":"Mosteirô","latitude":40.89843,"longitude":-8.53196}
+{"source_id":89338,"state_id":2235,"country_code":"PT","name":"Murtosa","latitude":40.74301,"longitude":-8.64023}
+{"source_id":89349,"state_id":2235,"country_code":"PT","name":"Nogueira da Regedoura","latitude":41.0053,"longitude":-8.59195}
+{"source_id":89355,"state_id":2235,"country_code":"PT","name":"Oiã","latitude":40.54264,"longitude":-8.53856}
+{"source_id":89363,"state_id":2235,"country_code":"PT","name":"Oliveira de Azemeis","latitude":40.84101,"longitude":-8.47555}
+{"source_id":89366,"state_id":2235,"country_code":"PT","name":"Oliveira do Bairro","latitude":40.50977,"longitude":-8.56374}
+{"source_id":89370,"state_id":2235,"country_code":"PT","name":"Oliveirinha","latitude":40.60715,"longitude":-8.59198}
+{"source_id":89374,"state_id":2235,"country_code":"PT","name":"Ovar","latitude":40.85862,"longitude":-8.62513}
+{"source_id":89387,"state_id":2235,"country_code":"PT","name":"Paços de Brandão","latitude":40.97541,"longitude":-8.5835}
+{"source_id":89379,"state_id":2235,"country_code":"PT","name":"Pampilhosa do Botão","latitude":40.3358,"longitude":-8.42738}
+{"source_id":89381,"state_id":2235,"country_code":"PT","name":"Pardilhó","latitude":40.79925,"longitude":-8.62598}
+{"source_id":89473,"state_id":2235,"country_code":"PT","name":"Rio Meão","latitude":40.95775,"longitude":-8.57818}
+{"source_id":89484,"state_id":2235,"country_code":"PT","name":"Salreu","latitude":40.73971,"longitude":-8.5572}
+{"source_id":89492,"state_id":2235,"country_code":"PT","name":"Sanfins","latitude":40.92979,"longitude":-8.52563}
+{"source_id":89493,"state_id":2235,"country_code":"PT","name":"Sangalhos","latitude":40.48678,"longitude":-8.46968}
+{"source_id":89507,"state_id":2235,"country_code":"PT","name":"Santa Maria da Feira","latitude":40.96043,"longitude":-8.51545}
+{"source_id":89564,"state_id":2235,"country_code":"PT","name":"São João","latitude":40.86802,"longitude":-8.60672}
+{"source_id":89565,"state_id":2235,"country_code":"PT","name":"São João da Madeira","latitude":40.9007,"longitude":-8.4902}
+{"source_id":89570,"state_id":2235,"country_code":"PT","name":"São João de Ver","latitude":40.95527,"longitude":-8.55117}
+{"source_id":89587,"state_id":2235,"country_code":"PT","name":"São Roque","latitude":40.87216,"longitude":-8.47149}
+{"source_id":89541,"state_id":2235,"country_code":"PT","name":"Sever do Vouga","latitude":40.73156,"longitude":-8.35493}
+{"source_id":89542,"state_id":2235,"country_code":"PT","name":"Silvalde","latitude":40.99205,"longitude":-8.62567}
+{"source_id":89554,"state_id":2235,"country_code":"PT","name":"Souto","latitude":40.98496,"longitude":-8.62185}
+{"source_id":89619,"state_id":2235,"country_code":"PT","name":"Vagos","latitude":40.49943,"longitude":-8.6783}
+{"source_id":89625,"state_id":2235,"country_code":"PT","name":"Vale de Cambra","latitude":40.845,"longitude":-8.36022}
+{"source_id":89688,"state_id":2235,"country_code":"PT","name":"Válega","latitude":40.83629,"longitude":-8.58061}
+{"source_id":89630,"state_id":2235,"country_code":"PT","name":"Valongo","latitude":40.61667,"longitude":-8.45}
+{"source_id":89645,"state_id":2235,"country_code":"PT","name":"Vila Chã","latitude":40.86667,"longitude":-8.46667}
+{"source_id":88925,"state_id":2230,"country_code":"PT","name":"Aldeia Nova de São Bento","latitude":37.92603,"longitude":-7.40804}
+{"source_id":88944,"state_id":2230,"country_code":"PT","name":"Aljustrel","latitude":37.87759,"longitude":-8.16516}
+{"source_id":88949,"state_id":2230,"country_code":"PT","name":"Almodôvar","latitude":37.4959,"longitude":-8.09372}
+{"source_id":88950,"state_id":2230,"country_code":"PT","name":"Almograve","latitude":37.65665,"longitude":-8.79214}
+{"source_id":88957,"state_id":2230,"country_code":"PT","name":"Alvito","latitude":38.24653,"longitude":-8.05038}
+{"source_id":89020,"state_id":2230,"country_code":"PT","name":"Barrancos","latitude":38.13446,"longitude":-6.97604}
+{"source_id":89027,"state_id":2230,"country_code":"PT","name":"Beja","latitude":38.01506,"longitude":-7.86323}
+{"source_id":89036,"state_id":2230,"country_code":"PT","name":"Beringel","latitude":38.05656,"longitude":-7.98427}
+{"source_id":89039,"state_id":2230,"country_code":"PT","name":"Boavista dos Pinheiros","latitude":37.58058,"longitude":-8.66441}
+{"source_id":89056,"state_id":2230,"country_code":"PT","name":"Cabeça Gorda","latitude":37.92401,"longitude":-7.7929}
+{"source_id":89111,"state_id":2230,"country_code":"PT","name":"Castro Verde","latitude":37.69828,"longitude":-8.08581}
+{"source_id":89136,"state_id":2230,"country_code":"PT","name":"Cuba","latitude":38.21972,"longitude":-7.92114}
+{"source_id":166297,"state_id":2230,"country_code":"PT","name":"Ferreira do Alentejo","latitude":38.0588889,"longitude":-8.1155556}
+{"source_id":89176,"state_id":2230,"country_code":"PT","name":"Ferreira do Alentejo","latitude":38.05,"longitude":-8.03333}
+{"source_id":89340,"state_id":2230,"country_code":"PT","name":"Mértola","latitude":37.65918,"longitude":-7.66434}
+{"source_id":89299,"state_id":2230,"country_code":"PT","name":"Minas de São Domingos","latitude":37.67322,"longitude":-7.49765}
+{"source_id":89335,"state_id":2230,"country_code":"PT","name":"Moura","latitude":38.1401,"longitude":-7.44856}
+{"source_id":89346,"state_id":2230,"country_code":"PT","name":"Neves","latitude":38.0227,"longitude":-7.81344}
+{"source_id":89352,"state_id":2230,"country_code":"PT","name":"Odemira","latitude":37.59798,"longitude":-8.63972}
+{"source_id":89372,"state_id":2230,"country_code":"PT","name":"Ourique","latitude":37.69156,"longitude":-8.31031}
+{"source_id":89397,"state_id":2230,"country_code":"PT","name":"Penedo Gordo","latitude":37.98477,"longitude":-7.91651}
+{"source_id":89485,"state_id":2230,"country_code":"PT","name":"Salvada","latitude":37.93771,"longitude":-7.77448}
+{"source_id":89572,"state_id":2230,"country_code":"PT","name":"São Luis","latitude":37.71556,"longitude":-8.66472}
+{"source_id":89590,"state_id":2230,"country_code":"PT","name":"São Teotónio","latitude":37.51282,"longitude":-8.70708}
+{"source_id":89533,"state_id":2230,"country_code":"PT","name":"Serpa","latitude":37.95201,"longitude":-7.47534}
+{"source_id":89642,"state_id":2230,"country_code":"PT","name":"Vidigueira","latitude":38.18448,"longitude":-7.74469}
+{"source_id":89658,"state_id":2230,"country_code":"PT","name":"Vila Nova de Milfontes","latitude":37.72377,"longitude":-8.78278}
+{"source_id":89690,"state_id":2230,"country_code":"PT","name":"Zambujeira do Mar","latitude":37.52799,"longitude":-8.78483}
+{"source_id":88909,"state_id":2244,"country_code":"PT","name":"Adaúfe","latitude":41.58732,"longitude":-8.39817}
+{"source_id":88962,"state_id":2244,"country_code":"PT","name":"Amares","latitude":41.64718,"longitude":-8.35558}
+{"source_id":88974,"state_id":2244,"country_code":"PT","name":"Apúlia","latitude":41.48512,"longitude":-8.76413}
+{"source_id":88975,"state_id":2244,"country_code":"PT","name":"Apúlia e Fão","latitude":41.51194,"longitude":-8.77288}
+{"source_id":88979,"state_id":2244,"country_code":"PT","name":"Arcos","latitude":41.52185,"longitude":-8.42151}
+{"source_id":88997,"state_id":2244,"country_code":"PT","name":"Arões","latitude":41.45553,"longitude":-8.21419}
+{"source_id":89004,"state_id":2244,"country_code":"PT","name":"Aveleda","latitude":41.52113,"longitude":-8.46682}
+{"source_id":89018,"state_id":2244,"country_code":"PT","name":"Barcelos","latitude":41.53174,"longitude":-8.61843}
+{"source_id":89019,"state_id":2244,"country_code":"PT","name":"Barqueiros","latitude":41.49111,"longitude":-8.73192}
+{"source_id":89046,"state_id":2244,"country_code":"PT","name":"Braga","latitude":41.55032,"longitude":-8.42005}
+{"source_id":89049,"state_id":2244,"country_code":"PT","name":"Brito","latitude":41.45821,"longitude":-8.36103}
+{"source_id":89055,"state_id":2244,"country_code":"PT","name":"Cabeceiras de Basto","latitude":41.52079,"longitude":-7.97198}
+{"source_id":89064,"state_id":2244,"country_code":"PT","name":"Caldas das Taipas","latitude":41.48465,"longitude":-8.3485}
+{"source_id":89065,"state_id":2244,"country_code":"PT","name":"Caldas de Vizela","latitude":41.38212,"longitude":-8.3089}
+{"source_id":89066,"state_id":2244,"country_code":"PT","name":"Caldelas","latitude":41.67101,"longitude":-8.38148}
+{"source_id":89067,"state_id":2244,"country_code":"PT","name":"Calendário","latitude":41.40361,"longitude":-8.52967}
+{"source_id":89081,"state_id":2244,"country_code":"PT","name":"Candoso","latitude":41.42768,"longitude":-8.32166}
+{"source_id":89114,"state_id":2244,"country_code":"PT","name":"Celorico de Basto","latitude":41.40278,"longitude":-8.03346}
+{"source_id":89120,"state_id":2244,"country_code":"PT","name":"Chavão","latitude":41.45235,"longitude":-8.60194}
+{"source_id":89135,"state_id":2244,"country_code":"PT","name":"Cristelo","latitude":41.47964,"longitude":-8.69785}
+{"source_id":89151,"state_id":2244,"country_code":"PT","name":"Esporões","latitude":41.51006,"longitude":-8.41729}
+{"source_id":89152,"state_id":2244,"country_code":"PT","name":"Esposende","latitude":41.5361,"longitude":-8.78201}
+{"source_id":89160,"state_id":2244,"country_code":"PT","name":"Fafe","latitude":41.46837,"longitude":-8.15863}
+{"source_id":89166,"state_id":2244,"country_code":"PT","name":"Faria","latitude":41.48298,"longitude":-8.67152}
+{"source_id":89179,"state_id":2244,"country_code":"PT","name":"Ferreiros","latitude":41.35,"longitude":-8.55}
+{"source_id":89191,"state_id":2244,"country_code":"PT","name":"Fradelos","latitude":41.36846,"longitude":-8.59887}
+{"source_id":89196,"state_id":2244,"country_code":"PT","name":"Frossos","latitude":41.5659,"longitude":-8.45134}
+{"source_id":89205,"state_id":2244,"country_code":"PT","name":"Galegos","latitude":41.56268,"longitude":-8.57204}
+{"source_id":89207,"state_id":2244,"country_code":"PT","name":"Gandra","latitude":41.52185,"longitude":-8.76185}
+{"source_id":89212,"state_id":2244,"country_code":"PT","name":"Gondizalves","latitude":41.54158,"longitude":-8.4557}
+{"source_id":89216,"state_id":2244,"country_code":"PT","name":"Gueral","latitude":41.45859,"longitude":-8.62946}
+{"source_id":89219,"state_id":2244,"country_code":"PT","name":"Guimarães","latitude":41.44384,"longitude":-8.28918}
+{"source_id":89220,"state_id":2244,"country_code":"PT","name":"Guisande","latitude":41.48264,"longitude":-8.44564}
+{"source_id":89225,"state_id":2244,"country_code":"PT","name":"Joane","latitude":41.43906,"longitude":-8.40846}
+{"source_id":89227,"state_id":2244,"country_code":"PT","name":"Lago","latitude":41.62148,"longitude":-8.41258}
+{"source_id":89248,"state_id":2244,"country_code":"PT","name":"Lordelo","latitude":41.37411,"longitude":-8.38016}
+{"source_id":89264,"state_id":2244,"country_code":"PT","name":"Macieira de Rates","latitude":41.44092,"longitude":-8.63426}
+{"source_id":89279,"state_id":2244,"country_code":"PT","name":"Marinhas","latitude":41.55906,"longitude":-8.78297}
+{"source_id":89280,"state_id":2244,"country_code":"PT","name":"Mariz","latitude":41.52823,"longitude":-8.67081}
+{"source_id":89293,"state_id":2244,"country_code":"PT","name":"Merelim","latitude":41.58568,"longitude":-8.46555}
+{"source_id":89330,"state_id":2244,"country_code":"PT","name":"Moreira de Conegos","latitude":41.3868,"longitude":-8.3394}
+{"source_id":89343,"state_id":2244,"country_code":"PT","name":"Negreiros","latitude":41.43552,"longitude":-8.61398}
+{"source_id":89362,"state_id":2244,"country_code":"PT","name":"Oliveira","latitude":41.47819,"longitude":-8.46965}
+{"source_id":89402,"state_id":2244,"country_code":"PT","name":"Perelhal","latitude":41.53075,"longitude":-8.68982}
+{"source_id":89415,"state_id":2244,"country_code":"PT","name":"Ponte","latitude":41.47057,"longitude":-8.3299}
+{"source_id":89442,"state_id":2244,"country_code":"PT","name":"Póvoa de Lanhoso","latitude":41.57599,"longitude":-8.27008}
+{"source_id":89435,"state_id":2244,"country_code":"PT","name":"Prado","latitude":41.60246,"longitude":-8.46297}
+{"source_id":89453,"state_id":2244,"country_code":"PT","name":"Real","latitude":41.55841,"longitude":-8.4433}
+{"source_id":89458,"state_id":2244,"country_code":"PT","name":"Refojos de Basto","latitude":41.51318,"longitude":-7.99517}
+{"source_id":89461,"state_id":2244,"country_code":"PT","name":"Rendufe","latitude":41.62898,"longitude":-8.40858}
+{"source_id":89464,"state_id":2244,"country_code":"PT","name":"Riba de Ave","latitude":41.39648,"longitude":-8.38685}
+{"source_id":89470,"state_id":2244,"country_code":"PT","name":"Ribeirão","latitude":41.36081,"longitude":-8.56774}
+{"source_id":89477,"state_id":2244,"country_code":"PT","name":"Ronfe","latitude":41.44146,"longitude":-8.38412}
+{"source_id":89490,"state_id":2244,"country_code":"PT","name":"Sande","latitude":41.7019,"longitude":-8.39246}
+{"source_id":89524,"state_id":2244,"country_code":"PT","name":"Selho","latitude":41.41938,"longitude":-8.34599}
+{"source_id":89525,"state_id":2244,"country_code":"PT","name":"Semelhe","latitude":41.55437,"longitude":-8.46281}
+{"source_id":89536,"state_id":2244,"country_code":"PT","name":"Serzedelo","latitude":41.40128,"longitude":-8.36888}
+{"source_id":89537,"state_id":2244,"country_code":"PT","name":"Serzedo","latitude":41.40502,"longitude":-8.22926}
+{"source_id":89598,"state_id":2244,"country_code":"PT","name":"Tebosa","latitude":41.48253,"longitude":-8.48399}
+{"source_id":89601,"state_id":2244,"country_code":"PT","name":"Terras de Bouro","latitude":41.73914,"longitude":-8.19109}
+{"source_id":89618,"state_id":2244,"country_code":"PT","name":"Urgeses","latitude":41.4272,"longitude":-8.29796}
+{"source_id":89689,"state_id":2244,"country_code":"PT","name":"Várzea","latitude":41.51512,"longitude":-8.584}
+{"source_id":89644,"state_id":2244,"country_code":"PT","name":"Vieira do Minho","latitude":41.63557,"longitude":-8.13244}
+{"source_id":89647,"state_id":2244,"country_code":"PT","name":"Vila Cova","latitude":41.55107,"longitude":-8.71645}
+{"source_id":89651,"state_id":2244,"country_code":"PT","name":"Vila Frescainha","latitude":41.53846,"longitude":-8.63971}
+{"source_id":89656,"state_id":2244,"country_code":"PT","name":"Vila Nova de Famalicão","latitude":41.40797,"longitude":-8.51978}
+{"source_id":89665,"state_id":2244,"country_code":"PT","name":"Vila Seca","latitude":41.50031,"longitude":-8.68525}
+{"source_id":89668,"state_id":2244,"country_code":"PT","name":"Vila Verde","latitude":41.64869,"longitude":-8.43628}
+{"source_id":89679,"state_id":2244,"country_code":"PT","name":"Vilaça","latitude":41.51787,"longitude":-8.48357}
+{"source_id":89676,"state_id":2244,"country_code":"PT","name":"Vilar de Figos","latitude":41.47555,"longitude":-8.65382}
+{"source_id":89686,"state_id":2244,"country_code":"PT","name":"Vizela","latitude":41.37529,"longitude":-8.2931}
+{"source_id":88934,"state_id":2229,"country_code":"PT","name":"Alfândega da Fé","latitude":41.34315,"longitude":-6.96112}
+{"source_id":89030,"state_id":2229,"country_code":"PT","name":"Belver","latitude":41.24696,"longitude":-7.27594}
+{"source_id":89047,"state_id":2229,"country_code":"PT","name":"Bragança","latitude":41.75608,"longitude":-6.75535}
+{"source_id":89094,"state_id":2229,"country_code":"PT","name":"Carrazeda de Anciães","latitude":41.24247,"longitude":-7.30721}
+{"source_id":89095,"state_id":2229,"country_code":"PT","name":"Carrazeda de Ansiães","latitude":41.23424,"longitude":-7.31129}
+{"source_id":89194,"state_id":2229,"country_code":"PT","name":"Freixo de Espada à Cinta","latitude":41.09033,"longitude":-6.80648}
+{"source_id":89260,"state_id":2229,"country_code":"PT","name":"Macedo de Cavaleiros","latitude":41.55132,"longitude":-6.93355}
+{"source_id":89305,"state_id":2229,"country_code":"PT","name":"Miranda do Douro","latitude":41.49692,"longitude":-6.27308}
+{"source_id":89306,"state_id":2229,"country_code":"PT","name":"Mirandela","latitude":41.50098,"longitude":-7.19185}
+{"source_id":89307,"state_id":2229,"country_code":"PT","name":"Mogadouro","latitude":41.34034,"longitude":-6.71187}
+{"source_id":89487,"state_id":2229,"country_code":"PT","name":"Samil","latitude":41.77632,"longitude":-6.75698}
+{"source_id":89526,"state_id":2229,"country_code":"PT","name":"Sendim","latitude":41.38739,"longitude":-6.42625}
+{"source_id":89606,"state_id":2229,"country_code":"PT","name":"Torre de Moncorvo","latitude":41.17454,"longitude":-7.05364}
+{"source_id":89648,"state_id":2229,"country_code":"PT","name":"Vila Flor","latitude":41.31429,"longitude":-7.15071}
+{"source_id":89682,"state_id":2229,"country_code":"PT","name":"Vimioso","latitude":41.57287,"longitude":-6.52087}
+{"source_id":89683,"state_id":2229,"country_code":"PT","name":"Vinhais","latitude":41.83509,"longitude":-7.00501}
+{"source_id":143244,"state_id":2241,"country_code":"PT","name":"Alcains","latitude":39.9154028,"longitude":-7.4610778}
+{"source_id":88926,"state_id":2241,"country_code":"PT","name":"Aldeia de Joanes","latitude":40.13905,"longitude":-7.51694}
+{"source_id":89029,"state_id":2241,"country_code":"PT","name":"Belmonte","latitude":40.36181,"longitude":-7.35157}
+{"source_id":89104,"state_id":2241,"country_code":"PT","name":"Castelo Branco","latitude":39.82219,"longitude":-7.49087}
+{"source_id":89133,"state_id":2241,"country_code":"PT","name":"Covilhã","latitude":40.28106,"longitude":-7.50504}
+{"source_id":89198,"state_id":2241,"country_code":"PT","name":"Fundão","latitude":40.12412,"longitude":-7.49542}
+{"source_id":89224,"state_id":2241,"country_code":"PT","name":"Idanha-A-Nova","latitude":39.92957,"longitude":-7.2369}
+{"source_id":89356,"state_id":2241,"country_code":"PT","name":"Oleiros","latitude":39.94948,"longitude":-7.88592}
+{"source_id":89396,"state_id":2241,"country_code":"PT","name":"Penamacor","latitude":40.15495,"longitude":-7.17149}
+{"source_id":89440,"state_id":2241,"country_code":"PT","name":"Proença-a-Nova","latitude":39.757,"longitude":-7.92595}
+{"source_id":89535,"state_id":2241,"country_code":"PT","name":"Sertã","latitude":39.80205,"longitude":-8.09589}
+{"source_id":89599,"state_id":2241,"country_code":"PT","name":"Teixoso","latitude":40.31448,"longitude":-7.45759}
+{"source_id":89670,"state_id":2241,"country_code":"PT","name":"Vila de Rei","latitude":39.70685,"longitude":-8.12836}
+{"source_id":89666,"state_id":2241,"country_code":"PT","name":"Vila Velha de Ródão","latitude":39.68709,"longitude":-7.65987}
+{"source_id":88929,"state_id":2246,"country_code":"PT","name":"Alfarelos","latitude":40.15057,"longitude":-8.65326}
+{"source_id":88938,"state_id":2246,"country_code":"PT","name":"Alhadas","latitude":40.18607,"longitude":-8.79057}
+{"source_id":88972,"state_id":2246,"country_code":"PT","name":"Ançã","latitude":40.27161,"longitude":-8.5209}
+{"source_id":88977,"state_id":2246,"country_code":"PT","name":"Arazede","latitude":40.28627,"longitude":-8.64999}
+{"source_id":88984,"state_id":2246,"country_code":"PT","name":"Arganil","latitude":40.21826,"longitude":-8.05403}
+{"source_id":88998,"state_id":2246,"country_code":"PT","name":"Assafarge","latitude":40.15895,"longitude":-8.43167}
+{"source_id":89050,"state_id":2246,"country_code":"PT","name":"Buarcos","latitude":40.16604,"longitude":-8.8768}
+{"source_id":89088,"state_id":2246,"country_code":"PT","name":"Cantanhede","latitude":40.36354,"longitude":-8.60549}
+{"source_id":89091,"state_id":2246,"country_code":"PT","name":"Carapinheira","latitude":40.2062,"longitude":-8.6481}
+{"source_id":89122,"state_id":2246,"country_code":"PT","name":"Coimbra","latitude":40.20564,"longitude":-8.41955}
+{"source_id":89126,"state_id":2246,"country_code":"PT","name":"Condeixa-a-Nova","latitude":40.10639,"longitude":-8.49632}
+{"source_id":89182,"state_id":2246,"country_code":"PT","name":"Figueira da Foz","latitude":40.15085,"longitude":-8.86179}
+{"source_id":89222,"state_id":2246,"country_code":"PT","name":"Góis","latitude":40.12535,"longitude":-8.0834}
+{"source_id":89238,"state_id":2246,"country_code":"PT","name":"Lavos","latitude":40.09363,"longitude":-8.82826}
+{"source_id":89249,"state_id":2246,"country_code":"PT","name":"Lorvão","latitude":40.25938,"longitude":-8.31683}
+{"source_id":89256,"state_id":2246,"country_code":"PT","name":"Lousã","latitude":40.11673,"longitude":-8.24921}
+{"source_id":89303,"state_id":2246,"country_code":"PT","name":"Mira","latitude":40.44559,"longitude":-8.73849}
+{"source_id":89304,"state_id":2246,"country_code":"PT","name":"Miranda do Corvo","latitude":40.09318,"longitude":-8.33261}
+{"source_id":89325,"state_id":2246,"country_code":"PT","name":"Montemor-o-Velho","latitude":40.19385,"longitude":-8.66696}
+{"source_id":89368,"state_id":2246,"country_code":"PT","name":"Oliveira do Hospital","latitude":40.35522,"longitude":-7.86481}
+{"source_id":89369,"state_id":2246,"country_code":"PT","name":"Oliveira do Mondego","latitude":40.32305,"longitude":-8.22367}
+{"source_id":89378,"state_id":2246,"country_code":"PT","name":"Pampilhosa da Serra","latitude":40.0462,"longitude":-7.95182}
+{"source_id":89393,"state_id":2246,"country_code":"PT","name":"Penacova","latitude":40.26884,"longitude":-8.28237}
+{"source_id":89399,"state_id":2246,"country_code":"PT","name":"Penela","latitude":40.03333,"longitude":-8.38333}
+{"source_id":89410,"state_id":2246,"country_code":"PT","name":"Poiares","latitude":40.21026,"longitude":-8.25746}
+{"source_id":89497,"state_id":2246,"country_code":"PT","name":"Santa Clara","latitude":40.19985,"longitude":-8.44018}
+{"source_id":89516,"state_id":2246,"country_code":"PT","name":"Santo António dos Olivais","latitude":40.21805,"longitude":-8.40523}
+{"source_id":89582,"state_id":2246,"country_code":"PT","name":"São Pedro de Alva","latitude":40.30044,"longitude":-8.16623}
+{"source_id":89552,"state_id":2246,"country_code":"PT","name":"Soure","latitude":40.05989,"longitude":-8.62605}
+{"source_id":89616,"state_id":2246,"country_code":"PT","name":"Tábua","latitude":40.36207,"longitude":-8.02936}
+{"source_id":89596,"state_id":2246,"country_code":"PT","name":"Tavarede","latitude":40.16692,"longitude":-8.84568}
+{"source_id":89603,"state_id":2246,"country_code":"PT","name":"Tocha","latitude":40.31308,"longitude":-8.75339}
+{"source_id":89611,"state_id":2246,"country_code":"PT","name":"Travanca","latitude":40.32357,"longitude":-8.18687}
+{"source_id":89660,"state_id":2246,"country_code":"PT","name":"Vila Nova de Poiares","latitude":40.22129,"longitude":-8.24105}
+{"source_id":88912,"state_id":2236,"country_code":"PT","name":"Alandroal","latitude":38.62924,"longitude":-7.36599}
+{"source_id":88990,"state_id":2236,"country_code":"PT","name":"Arraiolos","latitude":38.76774,"longitude":-7.95831}
+{"source_id":89043,"state_id":2236,"country_code":"PT","name":"Borba","latitude":38.80553,"longitude":-7.45465}
+{"source_id":89157,"state_id":2236,"country_code":"PT","name":"Estremoz","latitude":38.84996,"longitude":-7.60117}
+{"source_id":89697,"state_id":2236,"country_code":"PT","name":"Évora","latitude":38.56667,"longitude":-7.9}
+{"source_id":89324,"state_id":2236,"country_code":"PT","name":"Montemor-o-Novo","latitude":38.67103,"longitude":-8.29956}
+{"source_id":89328,"state_id":2236,"country_code":"PT","name":"Mora","latitude":38.92174,"longitude":-8.09972}
+{"source_id":89336,"state_id":2236,"country_code":"PT","name":"Mourão","latitude":38.29778,"longitude":-7.2223}
+{"source_id":89423,"state_id":2236,"country_code":"PT","name":"Portel","latitude":38.29385,"longitude":-7.72762}
+{"source_id":89457,"state_id":2236,"country_code":"PT","name":"Redondo","latitude":38.5801,"longitude":-7.59659}
+{"source_id":89459,"state_id":2236,"country_code":"PT","name":"Reguengos de Monsaraz","latitude":38.42529,"longitude":-7.53494}
+{"source_id":89635,"state_id":2236,"country_code":"PT","name":"Vendas Novas","latitude":38.63975,"longitude":-8.54702}
+{"source_id":89639,"state_id":2236,"country_code":"PT","name":"Viana do Alentejo","latitude":38.33645,"longitude":-8.00011}
+{"source_id":89669,"state_id":2236,"country_code":"PT","name":"Vila Viçosa","latitude":38.7879,"longitude":-7.41852}
+{"source_id":88914,"state_id":2239,"country_code":"PT","name":"Albufeira","latitude":37.08819,"longitude":-8.2503}
+{"source_id":88919,"state_id":2239,"country_code":"PT","name":"Alcantarilha","latitude":37.13044,"longitude":-8.34623}
+{"source_id":88923,"state_id":2239,"country_code":"PT","name":"Alcoutim","latitude":37.424,"longitude":-7.65456}
+{"source_id":88935,"state_id":2239,"country_code":"PT","name":"Algoz","latitude":37.16301,"longitude":-8.30359}
+{"source_id":88942,"state_id":2239,"country_code":"PT","name":"Aljezur","latitude":37.31745,"longitude":-8.80147}
+{"source_id":88946,"state_id":2239,"country_code":"PT","name":"Almancil","latitude":37.08686,"longitude":-8.03074}
+{"source_id":88954,"state_id":2239,"country_code":"PT","name":"Altura","latitude":37.1756,"longitude":-7.50064}
+{"source_id":88958,"state_id":2239,"country_code":"PT","name":"Alvor","latitude":37.12994,"longitude":-8.59174}
+{"source_id":88988,"state_id":2239,"country_code":"PT","name":"Armação de Pêra","latitude":37.10256,"longitude":-8.35695}
+{"source_id":89035,"state_id":2239,"country_code":"PT","name":"Bensafrim","latitude":37.15583,"longitude":-8.7352}
+{"source_id":89041,"state_id":2239,"country_code":"PT","name":"Boliqueime","latitude":37.13718,"longitude":-8.1582}
+{"source_id":89052,"state_id":2239,"country_code":"PT","name":"Cabanas de Tavira","latitude":37.13521,"longitude":-7.60048}
+{"source_id":89100,"state_id":2239,"country_code":"PT","name":"Carvoeiro","latitude":37.09736,"longitude":-8.46846}
+{"source_id":89110,"state_id":2239,"country_code":"PT","name":"Castro Marim","latitude":37.25865,"longitude":-7.50732}
+{"source_id":89125,"state_id":2239,"country_code":"PT","name":"Conceição","latitude":37.14789,"longitude":-7.60426}
+{"source_id":89158,"state_id":2239,"country_code":"PT","name":"Estói","latitude":37.09503,"longitude":-7.89445}
+{"source_id":89159,"state_id":2239,"country_code":"PT","name":"Estômbar","latitude":37.14629,"longitude":-8.48505}
+{"source_id":89167,"state_id":2239,"country_code":"PT","name":"Faro","latitude":37.01869,"longitude":-7.92716}
+{"source_id":89174,"state_id":2239,"country_code":"PT","name":"Ferragudo","latitude":37.12474,"longitude":-8.51915}
+{"source_id":89178,"state_id":2239,"country_code":"PT","name":"Ferreiras","latitude":37.12926,"longitude":-8.23759}
+{"source_id":89200,"state_id":2239,"country_code":"PT","name":"Fuzeta","latitude":37.05429,"longitude":-7.74699}
+{"source_id":89217,"state_id":2239,"country_code":"PT","name":"Guia","latitude":37.12959,"longitude":-8.29963}
+{"source_id":89229,"state_id":2239,"country_code":"PT","name":"Lagoa","latitude":37.10505,"longitude":-8.45974}
+{"source_id":89230,"state_id":2239,"country_code":"PT","name":"Lagos","latitude":37.10202,"longitude":-8.67422}
+{"source_id":89237,"state_id":2239,"country_code":"PT","name":"Laranjeiro","latitude":37.06799,"longitude":-7.8078}
+{"source_id":89250,"state_id":2239,"country_code":"PT","name":"Loulé","latitude":37.14399,"longitude":-8.02345}
+{"source_id":89259,"state_id":2239,"country_code":"PT","name":"Luz","latitude":37.09216,"longitude":-7.70433}
+{"source_id":89273,"state_id":2239,"country_code":"PT","name":"Manta Rota","latitude":37.16849,"longitude":-7.51804}
+{"source_id":89281,"state_id":2239,"country_code":"PT","name":"Marmelete","latitude":37.31014,"longitude":-8.66813}
+{"source_id":89295,"state_id":2239,"country_code":"PT","name":"Mexilhoeira Grande","latitude":37.15858,"longitude":-8.61487}
+{"source_id":89311,"state_id":2239,"country_code":"PT","name":"Moncarapacho","latitude":37.0836,"longitude":-7.78763}
+{"source_id":89312,"state_id":2239,"country_code":"PT","name":"Monchique","latitude":37.31664,"longitude":-8.5834}
+{"source_id":89321,"state_id":2239,"country_code":"PT","name":"Monte Gordo","latitude":37.18192,"longitude":-7.45225}
+{"source_id":89358,"state_id":2239,"country_code":"PT","name":"Olhão","latitude":37.04509,"longitude":-7.81032}
+{"source_id":89357,"state_id":2239,"country_code":"PT","name":"Olhos de Água","latitude":37.09024,"longitude":-8.19168}
+{"source_id":89375,"state_id":2239,"country_code":"PT","name":"Paderne","latitude":37.17935,"longitude":-8.2015}
+{"source_id":89380,"state_id":2239,"country_code":"PT","name":"Parchal","latitude":37.13827,"longitude":-8.51703}
+{"source_id":89441,"state_id":2239,"country_code":"PT","name":"Pêra","latitude":37.12296,"longitude":-8.34115}
+{"source_id":89421,"state_id":2239,"country_code":"PT","name":"Porches","latitude":37.12665,"longitude":-8.40162}
+{"source_id":89424,"state_id":2239,"country_code":"PT","name":"Portimão","latitude":37.17544,"longitude":-8.5842}
+{"source_id":89446,"state_id":2239,"country_code":"PT","name":"Quarteira","latitude":37.06946,"longitude":-8.10064}
+{"source_id":89482,"state_id":2239,"country_code":"PT","name":"Sagres","latitude":37.00864,"longitude":-8.94311}
+{"source_id":89495,"state_id":2239,"country_code":"PT","name":"Santa Bárbara de Nexe","latitude":37.10619,"longitude":-7.96648}
+{"source_id":89505,"state_id":2239,"country_code":"PT","name":"Santa Luzia","latitude":37.10224,"longitude":-7.66202}
+{"source_id":89559,"state_id":2239,"country_code":"PT","name":"São Bartolomeu de Messines","latitude":37.25648,"longitude":-8.28672}
+{"source_id":89560,"state_id":2239,"country_code":"PT","name":"São Brás de Alportel","latitude":37.19564,"longitude":-7.87546}
+{"source_id":89574,"state_id":2239,"country_code":"PT","name":"São Marcos da Serra","latitude":37.361,"longitude":-8.37764}
+{"source_id":89528,"state_id":2239,"country_code":"PT","name":"Senhora da Luz","latitude":37.08771,"longitude":-8.72649}
+{"source_id":89544,"state_id":2239,"country_code":"PT","name":"Silves","latitude":37.20343,"longitude":-8.33472}
+{"source_id":89597,"state_id":2239,"country_code":"PT","name":"Tavira","latitude":37.12734,"longitude":-7.64861}
+{"source_id":89614,"state_id":2239,"country_code":"PT","name":"Tunes","latitude":37.16592,"longitude":-8.25919}
+{"source_id":89671,"state_id":2239,"country_code":"PT","name":"Vila do Bispo","latitude":37.08317,"longitude":-8.91144}
+{"source_id":89653,"state_id":2239,"country_code":"PT","name":"Vila Nova De Cacela","latitude":37.17391,"longitude":-7.53169}
+{"source_id":89664,"state_id":2239,"country_code":"PT","name":"Vila Real de Santo António","latitude":37.19232,"longitude":-7.42538}
+{"source_id":89674,"state_id":2239,"country_code":"PT","name":"Vilamoura","latitude":37.08728,"longitude":-8.11701}
+{"source_id":143297,"state_id":4859,"country_code":"PT","name":"Açores","latitude":40.645,"longitude":-7.3052778}
+{"source_id":143238,"state_id":4859,"country_code":"PT","name":"Adão","latitude":40.4591667,"longitude":-7.165}
+{"source_id":143760,"state_id":4859,"country_code":"PT","name":"Águas Belas","latitude":40.3747222,"longitude":-7.1669444}
+{"source_id":143240,"state_id":4859,"country_code":"PT","name":"Aguiar da Beira","latitude":40.81726,"longitude":-7.54431}
+{"source_id":143242,"state_id":4859,"country_code":"PT","name":"Albardo","latitude":40.51145,"longitude":-7.13028}
+{"source_id":143252,"state_id":4859,"country_code":"PT","name":"Aldeia da Ponte","latitude":40.4134889,"longitude":-6.8690833}
+{"source_id":143253,"state_id":4859,"country_code":"PT","name":"Aldeia da Ribeira","latitude":40.4566667,"longitude":-6.8977778}
+{"source_id":143254,"state_id":4859,"country_code":"PT","name":"Aldeia de Santo António","latitude":40.3430556,"longitude":-7.1363889}
+{"source_id":143255,"state_id":4859,"country_code":"PT","name":"Aldeia do Bispo","latitude":40.3233333,"longitude":-6.8480556}
+{"source_id":143249,"state_id":4859,"country_code":"PT","name":"Aldeia Nova Miranda do Douro","latitude":40.72584,"longitude":-7.42384}
+{"source_id":143250,"state_id":4859,"country_code":"PT","name":"Aldeia Velha","latitude":40.3433333,"longitude":-6.8675}
+{"source_id":143251,"state_id":4859,"country_code":"PT","name":"Aldeia Viçosa","latitude":40.5788889,"longitude":-7.3177778}
+{"source_id":143256,"state_id":4859,"country_code":"PT","name":"Aldeias","latitude":40.4686111,"longitude":-7.5980556}
+{"source_id":143258,"state_id":4859,"country_code":"PT","name":"Alfaiates","latitude":40.3911111,"longitude":-6.9133333}
+{"source_id":143261,"state_id":4859,"country_code":"PT","name":"Algodres","latitude":40.9525,"longitude":-7.0547222}
+{"source_id":143269,"state_id":4859,"country_code":"PT","name":"Almeida","latitude":40.7307,"longitude":-6.90594}
+{"source_id":143270,"state_id":4859,"country_code":"PT","name":"Almendra","latitude":40.9928444,"longitude":-7.0575694}
+{"source_id":143271,"state_id":4859,"country_code":"PT","name":"Almofala","latitude":40.8602778,"longitude":-6.8486111}
+{"source_id":143274,"state_id":4859,"country_code":"PT","name":"Alvendre","latitude":40.585,"longitude":-7.2583333}
+{"source_id":143275,"state_id":4859,"country_code":"PT","name":"Alverca da Beira","latitude":40.7005556,"longitude":-7.2175}
+{"source_id":143277,"state_id":4859,"country_code":"PT","name":"Alvoco da Serra","latitude":40.2955556,"longitude":-7.6702778}
+{"source_id":143280,"state_id":4859,"country_code":"PT","name":"Amoreira","latitude":40.5880556,"longitude":-7.0155556}
+{"source_id":143283,"state_id":4859,"country_code":"PT","name":"Arcozelo","latitude":40.5405556,"longitude":-7.6272222}
+{"source_id":143285,"state_id":4859,"country_code":"PT","name":"Arrifana","latitude":40.5697222,"longitude":-7.2102778}
+{"source_id":143287,"state_id":4859,"country_code":"PT","name":"Atalaia","latitude":40.66,"longitude":-7.0330556}
+{"source_id":143291,"state_id":4859,"country_code":"PT","name":"Avelãs da Ribeira","latitude":40.67773,"longitude":-7.21492}
+{"source_id":143290,"state_id":4859,"country_code":"PT","name":"Aveloso","latitude":40.9311111,"longitude":-7.3166667}
+{"source_id":143295,"state_id":4859,"country_code":"PT","name":"Azevo","latitude":40.8516667,"longitude":-7.1313889}
+{"source_id":143298,"state_id":4859,"country_code":"PT","name":"Baraçal","latitude":40.39357,"longitude":-7.08522}
+{"source_id":143300,"state_id":4859,"country_code":"PT","name":"Barreira","latitude":40.9111111,"longitude":-7.1863889}
+{"source_id":143303,"state_id":4859,"country_code":"PT","name":"Bendada","latitude":40.3708333,"longitude":-7.2547222}
+{"source_id":143304,"state_id":4859,"country_code":"PT","name":"Benespera","latitude":40.4402778,"longitude":-7.2763889}
+{"source_id":143306,"state_id":4859,"country_code":"PT","name":"Bismula","latitude":40.4469444,"longitude":-6.9644444}
+{"source_id":143308,"state_id":4859,"country_code":"PT","name":"Bouça Cova","latitude":40.70464,"longitude":-7.2383}
+{"source_id":143313,"state_id":4859,"country_code":"PT","name":"Cabeça","latitude":40.3191667,"longitude":-7.7352778}
+{"source_id":143317,"state_id":4859,"country_code":"PT","name":"Cadafaz","latitude":40.5847222,"longitude":-7.3619444}
+{"source_id":143325,"state_id":4859,"country_code":"PT","name":"Carapito","latitude":40.76759,"longitude":-7.45447}
+{"source_id":143330,"state_id":4859,"country_code":"PT","name":"Carnicães","latitude":40.7333333,"longitude":-7.3183333}
+{"source_id":143333,"state_id":4859,"country_code":"PT","name":"Carragozela","latitude":40.40572,"longitude":-7.76077}
+{"source_id":143334,"state_id":4859,"country_code":"PT","name":"Carrapichana","latitude":40.5619444,"longitude":-7.4869444}
+{"source_id":143336,"state_id":4859,"country_code":"PT","name":"Carvalhal","latitude":40.8836111,"longitude":-7.2836111}
+{"source_id":143340,"state_id":4859,"country_code":"PT","name":"Casal de Cinza","latitude":40.5441667,"longitude":-7.1641667}
+{"source_id":143338,"state_id":4859,"country_code":"PT","name":"Casal Vasco","latitude":40.63792,"longitude":-7.55538}
+{"source_id":143341,"state_id":4859,"country_code":"PT","name":"Casas do Soeiro","latitude":40.6188889,"longitude":-7.4063889}
+{"source_id":143343,"state_id":4859,"country_code":"PT","name":"Castanheira","latitude":40.5747222,"longitude":-7.0794444}
+{"source_id":143345,"state_id":4859,"country_code":"PT","name":"Casteição","latitude":40.8808333,"longitude":-7.3258333}
+{"source_id":143346,"state_id":4859,"country_code":"PT","name":"Casteleiro","latitude":40.3022222,"longitude":-7.2316667}
+{"source_id":143348,"state_id":4859,"country_code":"PT","name":"Castelo Bom","latitude":40.6202778,"longitude":-6.9005556}
+{"source_id":143349,"state_id":4859,"country_code":"PT","name":"Castelo Melhor","latitude":41.0275,"longitude":-7.065}
+{"source_id":143350,"state_id":4859,"country_code":"PT","name":"Castelo Rodrigo","latitude":40.8755556,"longitude":-6.9638889}
+{"source_id":143351,"state_id":4859,"country_code":"PT","name":"Cativelos","latitude":40.5308333,"longitude":-7.6819444}
+{"source_id":143352,"state_id":4859,"country_code":"PT","name":"Cavadoude","latitude":40.5847222,"longitude":-7.2866667}
+{"source_id":143354,"state_id":4859,"country_code":"PT","name":"Cedovim","latitude":41.0333333,"longitude":-7.3166667}
+{"source_id":143355,"state_id":4859,"country_code":"PT","name":"Celorico da Beira","latitude":40.6333333,"longitude":-7.4}
+{"source_id":143357,"state_id":4859,"country_code":"PT","name":"Cerdeira","latitude":40.5141667,"longitude":-7.0466667}
+{"source_id":143358,"state_id":4859,"country_code":"PT","name":"Cerejo","latitude":40.7294444,"longitude":-7.2236111}
+{"source_id":143361,"state_id":4859,"country_code":"PT","name":"Chãs","latitude":40.9897222,"longitude":-7.1702778}
+{"source_id":143362,"state_id":4859,"country_code":"PT","name":"Codesseiro","latitude":40.6511111,"longitude":-7.205}
+{"source_id":143363,"state_id":4859,"country_code":"PT","name":"Cogula","latitude":40.8127778,"longitude":-7.2613889}
+{"source_id":143366,"state_id":4859,"country_code":"PT","name":"Coriscada","latitude":40.86197,"longitude":-7.20372}
+{"source_id":143367,"state_id":4859,"country_code":"PT","name":"Cortiçada","latitude":40.765,"longitude":-7.5422222}
+{"source_id":143368,"state_id":4859,"country_code":"PT","name":"Cortiçô","latitude":40.6630556,"longitude":-7.4947222}
+{"source_id":143369,"state_id":4859,"country_code":"PT","name":"Cortiçô da Serra","latitude":40.60124,"longitude":-7.43426}
+{"source_id":143370,"state_id":4859,"country_code":"PT","name":"Coruche","latitude":40.7936111,"longitude":-7.5408333}
+{"source_id":143371,"state_id":4859,"country_code":"PT","name":"Corujeira","latitude":40.50609,"longitude":-7.32803}
+{"source_id":143374,"state_id":4859,"country_code":"PT","name":"Cótimos","latitude":40.8275,"longitude":-7.2397222}
+{"source_id":143373,"state_id":4859,"country_code":"PT","name":"Custoias","latitude":41.1052778,"longitude":-7.3208333}
+{"source_id":143377,"state_id":4859,"country_code":"PT","name":"Dornelas","latitude":40.73105,"longitude":-7.55894}
+{"source_id":143378,"state_id":4859,"country_code":"PT","name":"Eirado","latitude":40.7733333,"longitude":-7.49}
+{"source_id":143382,"state_id":4859,"country_code":"PT","name":"Ervas Tenras","latitude":40.7405556,"longitude":-7.1861111}
+{"source_id":143383,"state_id":4859,"country_code":"PT","name":"Ervedosa","latitude":40.8469444,"longitude":-7.1761111}
+{"source_id":143384,"state_id":4859,"country_code":"PT","name":"Escalhão","latitude":40.9494444,"longitude":-6.9261111}
+{"source_id":143386,"state_id":4859,"country_code":"PT","name":"Faia","latitude":40.5605556,"longitude":-7.3102778}
+{"source_id":143388,"state_id":4859,"country_code":"PT","name":"Famalicão","latitude":40.4436111,"longitude":-7.3772222}
+{"source_id":143391,"state_id":4859,"country_code":"PT","name":"Fernão Joanes","latitude":40.4869444,"longitude":-7.3552778}
+{"source_id":143397,"state_id":4859,"country_code":"PT","name":"Fiães","latitude":40.7330556,"longitude":-7.3730556}
+{"source_id":143392,"state_id":4859,"country_code":"PT","name":"Figueira de Castelo Rodrigo","latitude":40.9,"longitude":-6.9666667}
+{"source_id":143395,"state_id":4859,"country_code":"PT","name":"Figueiró da Granja","latitude":40.6280556,"longitude":-7.4991667}
+{"source_id":143396,"state_id":4859,"country_code":"PT","name":"Figueiró da Serra","latitude":40.5405556,"longitude":-7.4888889}
+{"source_id":143414,"state_id":4859,"country_code":"PT","name":"Fóios","latitude":40.2866667,"longitude":-6.8925}
+{"source_id":143398,"state_id":4859,"country_code":"PT","name":"Folgosinho","latitude":40.5094444,"longitude":-7.5138889}
+{"source_id":143399,"state_id":4859,"country_code":"PT","name":"Folhadosa","latitude":40.3794444,"longitude":-7.7847222}
+{"source_id":143401,"state_id":4859,"country_code":"PT","name":"Fonte Longa","latitude":41.0130556,"longitude":-7.2336111}
+{"source_id":143402,"state_id":4859,"country_code":"PT","name":"Forninhos","latitude":40.7047222,"longitude":-7.5541667}
+{"source_id":143403,"state_id":4859,"country_code":"PT","name":"Forno Telheiro","latitude":40.6733333,"longitude":-7.3977778}
+{"source_id":143404,"state_id":4859,"country_code":"PT","name":"Fornos de Algodres","latitude":40.6166667,"longitude":-7.5333333}
+{"source_id":143406,"state_id":4859,"country_code":"PT","name":"Freches","latitude":40.7316667,"longitude":-7.3463889}
+{"source_id":143407,"state_id":4859,"country_code":"PT","name":"Freineda","latitude":40.5830556,"longitude":-6.8911111}
+{"source_id":143409,"state_id":4859,"country_code":"PT","name":"Freixeda do Torrão","latitude":40.8902778,"longitude":-7.0322222}
+{"source_id":143410,"state_id":4859,"country_code":"PT","name":"Freixedas","latitude":40.6919444,"longitude":-7.1630556}
+{"source_id":143411,"state_id":4859,"country_code":"PT","name":"Freixo","latitude":40.6186111,"longitude":-7.0102778}
+{"source_id":143412,"state_id":4859,"country_code":"PT","name":"Freixo de Numão","latitude":41.0666667,"longitude":-7.2166667}
+{"source_id":143415,"state_id":4859,"country_code":"PT","name":"Gagos","latitude":40.5838889,"longitude":-7.1147222}
+{"source_id":143416,"state_id":4859,"country_code":"PT","name":"Girabolhos","latitude":40.5094444,"longitude":-7.7366667}
+{"source_id":143417,"state_id":4859,"country_code":"PT","name":"Gonçalo","latitude":40.4166667,"longitude":-7.35}
+{"source_id":143418,"state_id":4859,"country_code":"PT","name":"Gonçalo Bocas","latitude":40.5766667,"longitude":-7.1775}
+{"source_id":143419,"state_id":4859,"country_code":"PT","name":"Gouveia","latitude":40.5,"longitude":-7.6}
+{"source_id":143421,"state_id":4859,"country_code":"PT","name":"Gradiz","latitude":40.8594444,"longitude":-7.5286111}
+{"source_id":143422,"state_id":4859,"country_code":"PT","name":"Granja","latitude":40.75201,"longitude":-7.20428}
+{"source_id":143424,"state_id":4859,"country_code":"PT","name":"Guarda","latitude":40.5363889,"longitude":-7.2683333}
+{"source_id":143425,"state_id":4859,"country_code":"PT","name":"Guilheiro","latitude":40.8980556,"longitude":-7.4097222}
+{"source_id":143426,"state_id":4859,"country_code":"PT","name":"Horta","latitude":41.0677778,"longitude":-7.3105556}
+{"source_id":143428,"state_id":4859,"country_code":"PT","name":"Infias","latitude":40.63,"longitude":-7.5394444}
+{"source_id":143429,"state_id":4859,"country_code":"PT","name":"Jarmelo São Miguel","latitude":40.6004,"longitude":-7.14915}
+{"source_id":143430,"state_id":4859,"country_code":"PT","name":"Jarmelo São Pedro","latitude":40.59447,"longitude":-7.13016}
+{"source_id":143431,"state_id":4859,"country_code":"PT","name":"João Antão","latitude":40.46443,"longitude":-7.2394}
+{"source_id":143433,"state_id":4859,"country_code":"PT","name":"Junça","latitude":40.6813889,"longitude":-6.8855556}
+{"source_id":143432,"state_id":4859,"country_code":"PT","name":"Juncais","latitude":40.6094444,"longitude":-7.5075}
+{"source_id":143434,"state_id":4859,"country_code":"PT","name":"Lagarinhos","latitude":40.4858333,"longitude":-7.6694444}
+{"source_id":143435,"state_id":4859,"country_code":"PT","name":"Lajeosa","latitude":40.34353,"longitude":-6.81621}
+{"source_id":143436,"state_id":4859,"country_code":"PT","name":"Lajeosa do Mondego","latitude":40.6275,"longitude":-7.3375}
+{"source_id":143437,"state_id":4859,"country_code":"PT","name":"Lajes","latitude":40.4836111,"longitude":-7.7163889}
+{"source_id":143439,"state_id":4859,"country_code":"PT","name":"Lamegal","latitude":40.665,"longitude":-7.0797222}
+{"source_id":143440,"state_id":4859,"country_code":"PT","name":"Lameiras","latitude":40.7113889,"longitude":-7.1044444}
+{"source_id":143442,"state_id":4859,"country_code":"PT","name":"Lapa Dos Dinheiros","latitude":40.3788889,"longitude":-7.7094444}
+{"source_id":143443,"state_id":4859,"country_code":"PT","name":"Leomil","latitude":40.6352778,"longitude":-6.9641667}
+{"source_id":143445,"state_id":4859,"country_code":"PT","name":"Linhares (Celorico da Beira)","latitude":40.5408333,"longitude":-7.4611111}
+{"source_id":143447,"state_id":4859,"country_code":"PT","name":"Longroiva","latitude":40.98103,"longitude":-7.20334}
+{"source_id":143448,"state_id":4859,"country_code":"PT","name":"Loriga","latitude":40.3166667,"longitude":-7.6833333}
+{"source_id":143474,"state_id":4859,"country_code":"PT","name":"Maçainhas","latitude":40.5366667,"longitude":-7.3025}
+{"source_id":143475,"state_id":4859,"country_code":"PT","name":"Maçal do Chão","latitude":40.69171,"longitude":-7.29178}
+{"source_id":143453,"state_id":4859,"country_code":"PT","name":"Maceira","latitude":40.6855556,"longitude":-7.4716667}
+{"source_id":143456,"state_id":4859,"country_code":"PT","name":"Malcata","latitude":40.2999,"longitude":-7.06147}
+{"source_id":143457,"state_id":4859,"country_code":"PT","name":"Malhada Sorda","latitude":40.5363889,"longitude":-6.9144444}
+{"source_id":143458,"state_id":4859,"country_code":"PT","name":"Malpartida","latitude":40.76,"longitude":-6.8666667}
+{"source_id":143460,"state_id":4859,"country_code":"PT","name":"Mangualde da Serra","latitude":40.4663889,"longitude":-7.6216667}
+{"source_id":143461,"state_id":4859,"country_code":"PT","name":"Manigoto","latitude":40.7083333,"longitude":-7.0758333}
+{"source_id":143463,"state_id":4859,"country_code":"PT","name":"Manteigas","latitude":40.4,"longitude":-7.5333333}
+{"source_id":143464,"state_id":4859,"country_code":"PT","name":"Manteigas (São Pedro)","latitude":40.3661111,"longitude":-7.5461111}
+{"source_id":143465,"state_id":4859,"country_code":"PT","name":"Marialva","latitude":40.91,"longitude":-7.2316667}
+{"source_id":143466,"state_id":4859,"country_code":"PT","name":"Marmeleiro","latitude":40.4686111,"longitude":-7.1141667}
+{"source_id":143470,"state_id":4859,"country_code":"PT","name":"Mata de Lobos","latitude":40.91691,"longitude":-6.88804}
+{"source_id":143472,"state_id":4859,"country_code":"PT","name":"Matança","latitude":40.6788889,"longitude":-7.5288889}
+{"source_id":143504,"state_id":4859,"country_code":"PT","name":"Mêda","latitude":40.9666667,"longitude":-7.2666667}
+{"source_id":143478,"state_id":4859,"country_code":"PT","name":"Meios","latitude":40.4936111,"longitude":-7.3591667}
+{"source_id":143479,"state_id":4859,"country_code":"PT","name":"Melo","latitude":40.5194444,"longitude":-7.5336111}
+{"source_id":143482,"state_id":4859,"country_code":"PT","name":"Mesquitela","latitude":40.5880556,"longitude":-7.4894444}
+{"source_id":143485,"state_id":4859,"country_code":"PT","name":"Minhocal","latitude":40.6894444,"longitude":-7.3466667}
+{"source_id":143488,"state_id":4859,"country_code":"PT","name":"Miuzela","latitude":40.5105556,"longitude":-7.005}
+{"source_id":143489,"state_id":4859,"country_code":"PT","name":"Mizarela","latitude":40.55746,"longitude":-7.34107}
+{"source_id":143490,"state_id":4859,"country_code":"PT","name":"Moimenta da Serra","latitude":40.47359,"longitude":-7.63839}
+{"source_id":143491,"state_id":4859,"country_code":"PT","name":"Moimentinha","latitude":40.7455556,"longitude":-7.2277778}
+{"source_id":143492,"state_id":4859,"country_code":"PT","name":"Moita","latitude":40.3,"longitude":-7.1975}
+{"source_id":143499,"state_id":4859,"country_code":"PT","name":"Moreira de Rei","latitude":40.83915,"longitude":-7.32316}
+{"source_id":143505,"state_id":4859,"country_code":"PT","name":"Mós","latitude":41.11306,"longitude":-7.19717}
+{"source_id":143501,"state_id":4859,"country_code":"PT","name":"Murça","latitude":41.1005556,"longitude":-7.2313889}
+{"source_id":143502,"state_id":4859,"country_code":"PT","name":"Muxagata","latitude":41.0361111,"longitude":-7.15}
+{"source_id":143506,"state_id":4859,"country_code":"PT","name":"Nabais","latitude":40.52,"longitude":-7.5555556}
+{"source_id":143507,"state_id":4859,"country_code":"PT","name":"Nave","latitude":40.39821,"longitude":-6.9603}
+{"source_id":143508,"state_id":4859,"country_code":"PT","name":"Nave de Haver","latitude":40.5216667,"longitude":-6.8341667}
+{"source_id":143509,"state_id":4859,"country_code":"PT","name":"Nespereira","latitude":40.5172222,"longitude":-7.6097222}
+{"source_id":143511,"state_id":4859,"country_code":"PT","name":"Numão","latitude":41.0975,"longitude":-7.2911111}
+{"source_id":143521,"state_id":4859,"country_code":"PT","name":"Outeiro de Gatos","latitude":40.9522222,"longitude":-7.3022222}
+{"source_id":143530,"state_id":4859,"country_code":"PT","name":"Paços da Serra","latitude":40.4597222,"longitude":-7.6505556}
+{"source_id":143523,"state_id":4859,"country_code":"PT","name":"Pala","latitude":40.7630556,"longitude":-7.1511111}
+{"source_id":143524,"state_id":4859,"country_code":"PT","name":"Palhais","latitude":40.8166667,"longitude":-7.43}
+{"source_id":143525,"state_id":4859,"country_code":"PT","name":"Panoias de Cima","latitude":40.4977778,"longitude":-7.2327778}
+{"source_id":143526,"state_id":4859,"country_code":"PT","name":"Parada","latitude":40.5397222,"longitude":-7.0377778}
+{"source_id":143527,"state_id":4859,"country_code":"PT","name":"Paranhos","latitude":40.48635,"longitude":-7.79454}
+{"source_id":143531,"state_id":4859,"country_code":"PT","name":"Pega","latitude":40.4286111,"longitude":-7.1444444}
+{"source_id":143533,"state_id":4859,"country_code":"PT","name":"Pena Lobo","latitude":40.3927778,"longitude":-7.2038889}
+{"source_id":143534,"state_id":4859,"country_code":"PT","name":"Pena Verde","latitude":40.7283333,"longitude":-7.5052778}
+{"source_id":143536,"state_id":4859,"country_code":"PT","name":"Penha de Águia","latitude":40.86636,"longitude":-7.06814}
+{"source_id":143558,"state_id":4859,"country_code":"PT","name":"Pêra do Moço","latitude":40.6130556,"longitude":-7.2097222}
+{"source_id":143538,"state_id":4859,"country_code":"PT","name":"Pereiro","latitude":40.735,"longitude":-7.0130556}
+{"source_id":143541,"state_id":4859,"country_code":"PT","name":"Peva","latitude":40.6647222,"longitude":-6.9908333}
+{"source_id":143542,"state_id":4859,"country_code":"PT","name":"Pinhanços","latitude":40.4663889,"longitude":-7.6830556}
+{"source_id":143543,"state_id":4859,"country_code":"PT","name":"Pinheiro","latitude":40.8008333,"longitude":-7.5983333}
+{"source_id":143544,"state_id":4859,"country_code":"PT","name":"Pinhel","latitude":40.7833333,"longitude":-7.0666667}
+{"source_id":143560,"state_id":4859,"country_code":"PT","name":"Pínzio","latitude":40.6025,"longitude":-7.0652778}
+{"source_id":143553,"state_id":4859,"country_code":"PT","name":"Poço do Canto","latitude":40.9994444,"longitude":-7.2683333}
+{"source_id":143545,"state_id":4859,"country_code":"PT","name":"Pomares","latitude":40.6430556,"longitude":-7.1380556}
+{"source_id":143550,"state_id":4859,"country_code":"PT","name":"Porto da Carne","latitude":40.6052778,"longitude":-7.2922222}
+{"source_id":143551,"state_id":4859,"country_code":"PT","name":"Pousada","latitude":40.5472222,"longitude":-7.1261111}
+{"source_id":143552,"state_id":4859,"country_code":"PT","name":"Pousafoles do Bispo","latitude":40.4122222,"longitude":-7.1791667}
+{"source_id":143563,"state_id":4859,"country_code":"PT","name":"Póvoa do Concelho","latitude":40.7597222,"longitude":-7.2663889}
+{"source_id":143554,"state_id":4859,"country_code":"PT","name":"Prados","latitude":40.5613889,"longitude":-7.3766667}
+{"source_id":143557,"state_id":4859,"country_code":"PT","name":"Prova","latitude":40.9125,"longitude":-7.3419444}
+{"source_id":143564,"state_id":4859,"country_code":"PT","name":"Quadrazais","latitude":40.3247222,"longitude":-6.9983333}
+{"source_id":143566,"state_id":4859,"country_code":"PT","name":"Queiriz","latitude":40.73596,"longitude":-7.44999}
+{"source_id":143569,"state_id":4859,"country_code":"PT","name":"Quintã de Pêro Martins","latitude":40.8819444,"longitude":-7.0830556}
+{"source_id":143568,"state_id":4859,"country_code":"PT","name":"Quintas de São Bartolomeu","latitude":40.3713889,"longitude":-7.0986111}
+{"source_id":143570,"state_id":4859,"country_code":"PT","name":"Rabaçal","latitude":40.8625,"longitude":-7.24941}
+{"source_id":143573,"state_id":4859,"country_code":"PT","name":"Ramela","latitude":40.4777778,"longitude":-7.2588889}
+{"source_id":143574,"state_id":4859,"country_code":"PT","name":"Ranhados","latitude":40.9952778,"longitude":-7.3294444}
+{"source_id":143575,"state_id":4859,"country_code":"PT","name":"Rapa","latitude":40.5841667,"longitude":-7.3455556}
+{"source_id":143576,"state_id":4859,"country_code":"PT","name":"Rapoula do Côa","latitude":40.4211111,"longitude":-7.0475}
+{"source_id":143577,"state_id":4859,"country_code":"PT","name":"Ratoeira","latitude":40.6402778,"longitude":-7.3536111}
+{"source_id":143579,"state_id":4859,"country_code":"PT","name":"Reboleiro","latitude":40.8325,"longitude":-7.4188889}
+{"source_id":143580,"state_id":4859,"country_code":"PT","name":"Rebolosa","latitude":40.4236111,"longitude":-6.9111111}
+{"source_id":143582,"state_id":4859,"country_code":"PT","name":"Reigada","latitude":40.8044444,"longitude":-6.9480556}
+{"source_id":143583,"state_id":4859,"country_code":"PT","name":"Rendo","latitude":40.3797222,"longitude":-7.0444444}
+{"source_id":143586,"state_id":4859,"country_code":"PT","name":"Ribamondego","latitude":40.5680556,"longitude":-7.5813889}
+{"source_id":143587,"state_id":4859,"country_code":"PT","name":"Ribeira Dos Carinhos","latitude":40.6213889,"longitude":-7.1422222}
+{"source_id":143589,"state_id":4859,"country_code":"PT","name":"Rio de Mel","latitude":40.8077778,"longitude":-7.3936111}
+{"source_id":143588,"state_id":4859,"country_code":"PT","name":"Rio Torto","latitude":40.5091667,"longitude":-7.6569444}
+{"source_id":143591,"state_id":4859,"country_code":"PT","name":"Rochoso","latitude":40.5163889,"longitude":-7.0933333}
+{"source_id":143593,"state_id":4859,"country_code":"PT","name":"Ruvina","latitude":40.415,"longitude":-7.0105556}
+{"source_id":143594,"state_id":4859,"country_code":"PT","name":"Sabugal","latitude":40.35,"longitude":-7.0833333}
+{"source_id":143595,"state_id":4859,"country_code":"PT","name":"Sabugueiro","latitude":40.4019444,"longitude":-7.6397222}
+{"source_id":143598,"state_id":4859,"country_code":"PT","name":"Safurdão","latitude":40.6369444,"longitude":-7.0688889}
+{"source_id":143599,"state_id":4859,"country_code":"PT","name":"Salgueirais","latitude":40.57445,"longitude":-7.42247}
+{"source_id":143600,"state_id":4859,"country_code":"PT","name":"Sameice","latitude":40.4344444,"longitude":-7.7761111}
+{"source_id":143601,"state_id":4859,"country_code":"PT","name":"Sameiro","latitude":40.4091667,"longitude":-7.49}
+{"source_id":143602,"state_id":4859,"country_code":"PT","name":"Sandomil","latitude":40.3580556,"longitude":-7.7827778}
+{"source_id":143605,"state_id":4859,"country_code":"PT","name":"Santa Comba","latitude":40.4505556,"longitude":-7.7147222}
+{"source_id":143607,"state_id":4859,"country_code":"PT","name":"Santa Eufémia","latitude":40.7983333,"longitude":-7.1808333}
+{"source_id":143608,"state_id":4859,"country_code":"PT","name":"Santa Eulália","latitude":40.41439,"longitude":-7.78717}
+{"source_id":143613,"state_id":4859,"country_code":"PT","name":"Santa Maria","latitude":40.4238889,"longitude":-7.5213889}
+{"source_id":143618,"state_id":4859,"country_code":"PT","name":"Santa Marinha","latitude":40.4502778,"longitude":-7.6633333}
+{"source_id":143619,"state_id":4859,"country_code":"PT","name":"Santana da Azinha","latitude":40.4736111,"longitude":-7.2091667}
+{"source_id":143620,"state_id":4859,"country_code":"PT","name":"Santiago","latitude":40.4238889,"longitude":-7.7291667}
+{"source_id":143653,"state_id":4859,"country_code":"PT","name":"São Bartolomeu","latitude":40.3718846,"longitude":-7.0992084}
+{"source_id":143668,"state_id":4859,"country_code":"PT","name":"São Julião","latitude":40.48757,"longitude":-7.59498}
+{"source_id":143672,"state_id":4859,"country_code":"PT","name":"São Martinho","latitude":40.4430556,"longitude":-7.6719444}
+{"source_id":143674,"state_id":4859,"country_code":"PT","name":"São Miguel da Guarda","latitude":40.5555556,"longitude":-7.2461111}
+{"source_id":143677,"state_id":4859,"country_code":"PT","name":"São Paio","latitude":40.5152778,"longitude":-7.5822222}
+{"source_id":143679,"state_id":4859,"country_code":"PT","name":"São Pedro","latitude":40.6322222,"longitude":-7.3813889}
+{"source_id":143682,"state_id":4859,"country_code":"PT","name":"São Pedro de Rio Seco","latitude":40.6619444,"longitude":-6.8391667}
+{"source_id":143683,"state_id":4859,"country_code":"PT","name":"São Romão","latitude":40.4019444,"longitude":-7.7169444}
+{"source_id":143685,"state_id":4859,"country_code":"PT","name":"São Vicente","latitude":40.53979,"longitude":-7.23536}
+{"source_id":143631,"state_id":4859,"country_code":"PT","name":"Sazes da Beira","latitude":40.3488889,"longitude":-7.7352778}
+{"source_id":143687,"state_id":4859,"country_code":"PT","name":"Sé","latitude":40.5386111,"longitude":-7.2691667}
+{"source_id":143632,"state_id":4859,"country_code":"PT","name":"Sebadelhe","latitude":41.0522222,"longitude":-7.2697222}
+{"source_id":143633,"state_id":4859,"country_code":"PT","name":"Sebadelhe da Serra","latitude":40.8711111,"longitude":-7.3983333}
+{"source_id":143634,"state_id":4859,"country_code":"PT","name":"Seia","latitude":40.4202778,"longitude":-7.7033333}
+{"source_id":166298,"state_id":4859,"country_code":"PT","name":"Seia","latitude":40.42203,"longitude":-7.70245}
+{"source_id":143635,"state_id":4859,"country_code":"PT","name":"Seixas","latitude":41.11196,"longitude":-7.25251}
+{"source_id":143636,"state_id":4859,"country_code":"PT","name":"Seixo do Côa","latitude":40.4630556,"longitude":-7.0266667}
+{"source_id":143637,"state_id":4859,"country_code":"PT","name":"Sequeira","latitude":40.5536111,"longitude":-7.2258333}
+{"source_id":143638,"state_id":4859,"country_code":"PT","name":"Sequeiros","latitude":40.83714,"longitude":-7.49803}
+{"source_id":143644,"state_id":4859,"country_code":"PT","name":"Sobral da Serra","latitude":40.6191667,"longitude":-7.2797222}
+{"source_id":143642,"state_id":4859,"country_code":"PT","name":"Sobral Pichorro","latitude":40.69073,"longitude":-7.45598}
+{"source_id":143648,"state_id":4859,"country_code":"PT","name":"Sortelha","latitude":40.3313889,"longitude":-7.2113889}
+{"source_id":143649,"state_id":4859,"country_code":"PT","name":"Souro Pires","latitude":40.745,"longitude":-7.1247222}
+{"source_id":143650,"state_id":4859,"country_code":"PT","name":"Souto","latitude":40.3566667,"longitude":-6.9583333}
+{"source_id":143652,"state_id":4859,"country_code":"PT","name":"Souto de Aguiar da Beira","latitude":40.81075,"longitude":-7.49244}
+{"source_id":143651,"state_id":4859,"country_code":"PT","name":"Souto Maior","latitude":40.79686,"longitude":-7.3141}
+{"source_id":143688,"state_id":4859,"country_code":"PT","name":"Tamanhos","latitude":40.7616667,"longitude":-7.3155556}
+{"source_id":143689,"state_id":4859,"country_code":"PT","name":"Teixeira","latitude":40.2533333,"longitude":-7.7416667}
+{"source_id":143690,"state_id":4859,"country_code":"PT","name":"Terrenho","latitude":40.8661111,"longitude":-7.3541667}
+{"source_id":143692,"state_id":4859,"country_code":"PT","name":"Torre do Terrenho","latitude":40.8888889,"longitude":-7.3594444}
+{"source_id":143693,"state_id":4859,"country_code":"PT","name":"Torres","latitude":40.7483333,"longitude":-7.3191667}
+{"source_id":143695,"state_id":4859,"country_code":"PT","name":"Torrozelo","latitude":40.3861111,"longitude":-7.7602778}
+{"source_id":143697,"state_id":4859,"country_code":"PT","name":"Touça","latitude":41.0472222,"longitude":-7.2338889}
+{"source_id":143696,"state_id":4859,"country_code":"PT","name":"Tourais","latitude":40.4713889,"longitude":-7.7508333}
+{"source_id":143698,"state_id":4859,"country_code":"PT","name":"Trancoso","latitude":40.7833,"longitude":-7.35}
+{"source_id":143699,"state_id":4859,"country_code":"PT","name":"Travancinha","latitude":40.42234,"longitude":-7.82175}
+{"source_id":143701,"state_id":4859,"country_code":"PT","name":"Trinta","latitude":40.5044444,"longitude":-7.3552778}
+{"source_id":143704,"state_id":4859,"country_code":"PT","name":"Valbom","latitude":40.7805556,"longitude":-7.1288889}
+{"source_id":143705,"state_id":4859,"country_code":"PT","name":"Valdujo","latitude":40.845,"longitude":-7.2669444}
+{"source_id":143707,"state_id":4859,"country_code":"PT","name":"Vale da Mula","latitude":40.7036111,"longitude":-6.8236111}
+{"source_id":143708,"state_id":4859,"country_code":"PT","name":"Vale de Amoreira","latitude":40.4141667,"longitude":-7.4413889}
+{"source_id":143709,"state_id":4859,"country_code":"PT","name":"Vale de Azares","latitude":40.60492,"longitude":-7.36421}
+{"source_id":143710,"state_id":4859,"country_code":"PT","name":"Vale de Espinho","latitude":40.2969444,"longitude":-6.9505556}
+{"source_id":143711,"state_id":4859,"country_code":"PT","name":"Vale de Estrela","latitude":40.4994444,"longitude":-7.3077778}
+{"source_id":143713,"state_id":4859,"country_code":"PT","name":"Vale do Seixo","latitude":40.79291,"longitude":-7.27266}
+{"source_id":143706,"state_id":4859,"country_code":"PT","name":"Vale Flor","latitude":40.9127778,"longitude":-7.2822222}
+{"source_id":143714,"state_id":4859,"country_code":"PT","name":"Valezim","latitude":40.35889,"longitude":-7.70831}
+{"source_id":143715,"state_id":4859,"country_code":"PT","name":"Valhelhas","latitude":40.4072222,"longitude":-7.4030556}
+{"source_id":143716,"state_id":4859,"country_code":"PT","name":"Valverde","latitude":40.7841667,"longitude":-7.5219444}
+{"source_id":143759,"state_id":4859,"country_code":"PT","name":"Várzea de Meruge","latitude":40.3952778,"longitude":-7.7836111}
+{"source_id":143717,"state_id":4859,"country_code":"PT","name":"Vascoveiro","latitude":40.7341667,"longitude":-7.0697222}
+{"source_id":143718,"state_id":4859,"country_code":"PT","name":"Vela","latitude":40.43585,"longitude":-7.30369}
+{"source_id":143719,"state_id":4859,"country_code":"PT","name":"Velosa","latitude":40.6525,"longitude":-7.29}
+{"source_id":143725,"state_id":4859,"country_code":"PT","name":"Vermiosa","latitude":40.8272222,"longitude":-6.8775}
+{"source_id":143727,"state_id":4859,"country_code":"PT","name":"Vide","latitude":40.2944444,"longitude":-7.7841667}
+{"source_id":143728,"state_id":4859,"country_code":"PT","name":"Vide Entre Vinhas","latitude":40.5972222,"longitude":-7.4041667}
+{"source_id":143729,"state_id":4859,"country_code":"PT","name":"Videmonte","latitude":40.5138889,"longitude":-7.39}
+{"source_id":143730,"state_id":4859,"country_code":"PT","name":"Vila Boa","latitude":40.3830556,"longitude":-7.0038889}
+{"source_id":143731,"state_id":4859,"country_code":"PT","name":"Vila Boa do Mondego","latitude":40.6269444,"longitude":-7.4377778}
+{"source_id":143732,"state_id":4859,"country_code":"PT","name":"Vila Cortês da Serra","latitude":40.5508333,"longitude":-7.5294444}
+{"source_id":143733,"state_id":4859,"country_code":"PT","name":"Vila Cortês do Mondego","latitude":40.60593,"longitude":-7.31236}
+{"source_id":143734,"state_id":4859,"country_code":"PT","name":"Vila Cova à Coelheira","latitude":40.3833333,"longitude":-7.7341667}
+{"source_id":143750,"state_id":4859,"country_code":"PT","name":"Vila do Touro","latitude":40.4163889,"longitude":-7.1055556}
+{"source_id":143735,"state_id":4859,"country_code":"PT","name":"Vila Fernando","latitude":40.4947222,"longitude":-7.1544444}
+{"source_id":143736,"state_id":4859,"country_code":"PT","name":"Vila Franca da Serra","latitude":40.5872222,"longitude":-7.5394444}
+{"source_id":143737,"state_id":4859,"country_code":"PT","name":"Vila Franca das Naves","latitude":40.72392,"longitude":-7.26206}
+{"source_id":143739,"state_id":4859,"country_code":"PT","name":"Vila Franca do Deão","latitude":40.6527778,"longitude":-7.2422222}
+{"source_id":143741,"state_id":4859,"country_code":"PT","name":"Vila Garcia","latitude":40.79414,"longitude":-7.23318}
+{"source_id":143743,"state_id":4859,"country_code":"PT","name":"Vila Nova de Foz Côa","latitude":41.0833333,"longitude":-7.1333333}
+{"source_id":143745,"state_id":4859,"country_code":"PT","name":"Vila Nova de Tazem","latitude":40.5025,"longitude":-7.7030556}
+{"source_id":143746,"state_id":4859,"country_code":"PT","name":"Vila Ruiva","latitude":40.5694444,"longitude":-7.5141667}
+{"source_id":143747,"state_id":4859,"country_code":"PT","name":"Vila Soeiro do Chão","latitude":40.61036,"longitude":-7.48202}
+{"source_id":143748,"state_id":4859,"country_code":"PT","name":"Vila Verde","latitude":40.4574545,"longitude":-7.7882888}
+{"source_id":143755,"state_id":4859,"country_code":"PT","name":"Vilar de Amargo","latitude":40.94636,"longitude":-7.00157}
+{"source_id":143752,"state_id":4859,"country_code":"PT","name":"Vilar Formoso","latitude":40.61382,"longitude":-6.83493}
+{"source_id":143753,"state_id":4859,"country_code":"PT","name":"Vilar Maior","latitude":40.48473,"longitude":-6.91999}
+{"source_id":143754,"state_id":4859,"country_code":"PT","name":"Vilar Torpim","latitude":40.8255556,"longitude":-6.9519444}
+{"source_id":143756,"state_id":4859,"country_code":"PT","name":"Vilares","latitude":40.72062,"longitude":-7.28348}
+{"source_id":143758,"state_id":4859,"country_code":"PT","name":"Vinhó","latitude":40.4958333,"longitude":-7.6269444}
+{"source_id":88905,"state_id":2240,"country_code":"PT","name":"A dos Francos","latitude":39.32272,"longitude":-9.04743}
+{"source_id":88920,"state_id":2240,"country_code":"PT","name":"Alcobaça","latitude":39.55223,"longitude":-8.97749}
+{"source_id":88930,"state_id":2240,"country_code":"PT","name":"Alfeizerão","latitude":39.49971,"longitude":-9.10341}
+{"source_id":88943,"state_id":2240,"country_code":"PT","name":"Aljubarrota","latitude":39.56715,"longitude":-8.92925}
+{"source_id":88955,"state_id":2240,"country_code":"PT","name":"Alvaiázere","latitude":39.81951,"longitude":-8.38858}
+{"source_id":88959,"state_id":2240,"country_code":"PT","name":"Alvorninha","latitude":39.38224,"longitude":-9.03674}
+{"source_id":88964,"state_id":2240,"country_code":"PT","name":"Amor","latitude":39.80404,"longitude":-8.85984}
+{"source_id":88970,"state_id":2240,"country_code":"PT","name":"Ansião","latitude":39.93424,"longitude":-8.42045}
+{"source_id":89000,"state_id":2240,"country_code":"PT","name":"Atouguia da Baleia","latitude":39.33814,"longitude":-9.3263}
+{"source_id":89023,"state_id":2240,"country_code":"PT","name":"Batalha","latitude":39.66025,"longitude":-8.82475}
+{"source_id":89033,"state_id":2240,"country_code":"PT","name":"Benedita","latitude":39.4247,"longitude":-8.96996}
+{"source_id":89042,"state_id":2240,"country_code":"PT","name":"Bombarral","latitude":39.26723,"longitude":-9.15795}
+{"source_id":89063,"state_id":2240,"country_code":"PT","name":"Caldas da Rainha","latitude":39.40326,"longitude":-9.13839}
+{"source_id":89090,"state_id":2240,"country_code":"PT","name":"Caranguejeira","latitude":39.74619,"longitude":-8.7074}
+{"source_id":89102,"state_id":2240,"country_code":"PT","name":"Castanheira de Pêra","latitude":40.00717,"longitude":-8.21048}
+{"source_id":89113,"state_id":2240,"country_code":"PT","name":"Cela","latitude":39.54075,"longitude":-9.03449}
+{"source_id":89164,"state_id":2240,"country_code":"PT","name":"Famalicão","latitude":39.53642,"longitude":-9.08308}
+{"source_id":89180,"state_id":2240,"country_code":"PT","name":"Ferrel","latitude":39.36398,"longitude":-9.31541}
+{"source_id":89184,"state_id":2240,"country_code":"PT","name":"Figueiró Dos Vinhos","latitude":39.90617,"longitude":-8.27753}
+{"source_id":89188,"state_id":2240,"country_code":"PT","name":"Foz do Arelho","latitude":39.43672,"longitude":-9.21374}
+{"source_id":89241,"state_id":2240,"country_code":"PT","name":"Leiria","latitude":39.74362,"longitude":-8.80705}
+{"source_id":89253,"state_id":2240,"country_code":"PT","name":"Louriçal","latitude":40.0039,"longitude":-8.73736}
+{"source_id":89261,"state_id":2240,"country_code":"PT","name":"Maceira","latitude":39.68853,"longitude":-8.89423}
+{"source_id":89277,"state_id":2240,"country_code":"PT","name":"Marinha Grande","latitude":39.77681,"longitude":-8.95005}
+{"source_id":89302,"state_id":2240,"country_code":"PT","name":"Mira","latitude":39.54315,"longitude":-8.71505}
+{"source_id":89322,"state_id":2240,"country_code":"PT","name":"Monte Real","latitude":39.8521,"longitude":-8.86349}
+{"source_id":89323,"state_id":2240,"country_code":"PT","name":"Monte Redondo","latitude":39.8993,"longitude":-8.83171}
+{"source_id":89341,"state_id":2240,"country_code":"PT","name":"Nadadouro","latitude":39.41927,"longitude":-9.19091}
+{"source_id":89342,"state_id":2240,"country_code":"PT","name":"Nazaré","latitude":39.59965,"longitude":-9.07162}
+{"source_id":89699,"state_id":2240,"country_code":"PT","name":"Óbidos","latitude":39.35854,"longitude":-9.17603}
+{"source_id":89385,"state_id":2240,"country_code":"PT","name":"Pataias","latitude":39.66978,"longitude":-8.9958}
+{"source_id":89391,"state_id":2240,"country_code":"PT","name":"Pedrógão Grande","latitude":39.92682,"longitude":-8.20093}
+{"source_id":89400,"state_id":2240,"country_code":"PT","name":"Peniche","latitude":39.3558,"longitude":-9.38112}
+{"source_id":89411,"state_id":2240,"country_code":"PT","name":"Pombal","latitude":39.90735,"longitude":-8.66949}
+{"source_id":89433,"state_id":2240,"country_code":"PT","name":"Porto de Mós","latitude":39.60191,"longitude":-8.81839}
+{"source_id":89483,"state_id":2240,"country_code":"PT","name":"Salir de Matos","latitude":39.43186,"longitude":-9.09479}
+{"source_id":89496,"state_id":2240,"country_code":"PT","name":"Santa Catarina da Serra","latitude":39.6796,"longitude":-8.68679}
+{"source_id":89576,"state_id":2240,"country_code":"PT","name":"São Martinho do Porto","latitude":39.51444,"longitude":-9.13111}
+{"source_id":89534,"state_id":2240,"country_code":"PT","name":"Serra de El-Rei","latitude":39.33291,"longitude":-9.26843}
+{"source_id":89555,"state_id":2240,"country_code":"PT","name":"Souto da Carpalhosa","latitude":39.84867,"longitude":-8.83506}
+{"source_id":89615,"state_id":2240,"country_code":"PT","name":"Turquel","latitude":39.46411,"longitude":-8.97743}
+{"source_id":89622,"state_id":2240,"country_code":"PT","name":"Valado de Frades","latitude":39.58432,"longitude":-9.0229}
+{"source_id":89637,"state_id":2240,"country_code":"PT","name":"Vestiaria","latitude":39.55271,"longitude":-8.9979}
+{"source_id":89641,"state_id":2240,"country_code":"PT","name":"Vidais","latitude":39.36886,"longitude":-9.04916}
+{"source_id":89643,"state_id":2240,"country_code":"PT","name":"Vieira de Leiria","latitude":39.86945,"longitude":-8.93238}
+{"source_id":88904,"state_id":2228,"country_code":"PT","name":"A dos Cunhados","latitude":39.15237,"longitude":-9.2972}
+{"source_id":88908,"state_id":2228,"country_code":"PT","name":"Abrigada","latitude":39.14416,"longitude":-9.01853}
+{"source_id":143239,"state_id":2228,"country_code":"PT","name":"Agualva","latitude":38.7700444,"longitude":-9.2988111}
+{"source_id":143241,"state_id":2228,"country_code":"PT","name":"Ajuda","latitude":38.7075,"longitude":-9.1983333}
+{"source_id":88915,"state_id":2228,"country_code":"PT","name":"Alcabideche","latitude":38.73366,"longitude":-9.40928}
+{"source_id":143246,"state_id":2228,"country_code":"PT","name":"Alcântara","latitude":38.7063889,"longitude":-9.1741667}
+{"source_id":88922,"state_id":2228,"country_code":"PT","name":"Alcoentre","latitude":39.20857,"longitude":-8.95953}
+{"source_id":143247,"state_id":2228,"country_code":"PT","name":"Aldeia Galega da Merceana","latitude":39.0822222,"longitude":-9.1119444}
+{"source_id":143248,"state_id":2228,"country_code":"PT","name":"Aldeia Gavinha","latitude":39.0844444,"longitude":-9.0963889}
+{"source_id":88928,"state_id":2228,"country_code":"PT","name":"Alenquer","latitude":39.05315,"longitude":-9.00928}
+{"source_id":143257,"state_id":2228,"country_code":"PT","name":"Alenquer","latitude":39.05,"longitude":-9.0166667}
+{"source_id":143259,"state_id":2228,"country_code":"PT","name":"Alfornelos","latitude":38.7633333,"longitude":-9.2063889}
+{"source_id":88933,"state_id":2228,"country_code":"PT","name":"Alfragide","latitude":38.7318267,"longitude":-9.2156966}
+{"source_id":88937,"state_id":2228,"country_code":"PT","name":"Algés","latitude":38.70245,"longitude":-9.22936}
+{"source_id":143265,"state_id":2228,"country_code":"PT","name":"Algés","latitude":38.6994972,"longitude":-9.2292722}
+{"source_id":143262,"state_id":2228,"country_code":"PT","name":"Alguber","latitude":39.2758333,"longitude":-9.0188889}
+{"source_id":88936,"state_id":2228,"country_code":"PT","name":"Algueirão","latitude":38.8023512,"longitude":-9.3418438}
+{"source_id":143264,"state_id":2228,"country_code":"PT","name":"Algueirão–Mem Martins","latitude":38.7941139,"longitude":-9.3451083}
+{"source_id":88939,"state_id":2228,"country_code":"PT","name":"Alhandra","latitude":38.9239304,"longitude":-9.0113901}
+{"source_id":88947,"state_id":2228,"country_code":"PT","name":"Almargem","latitude":38.84485,"longitude":-9.27315}
+{"source_id":143268,"state_id":2228,"country_code":"PT","name":"Almargem do Bispo","latitude":38.8475,"longitude":-9.2713889}
+{"source_id":143272,"state_id":2228,"country_code":"PT","name":"Alto do Pina","latitude":38.7402778,"longitude":-9.1280556}
+{"source_id":88956,"state_id":2228,"country_code":"PT","name":"Alvalade","latitude":38.75328,"longitude":-9.14397}
+{"source_id":143273,"state_id":2228,"country_code":"PT","name":"Alvalade","latitude":38.7469444,"longitude":-9.1361111}
+{"source_id":143276,"state_id":2228,"country_code":"PT","name":"Alverca do Ribatejo","latitude":38.8986611,"longitude":-9.0394778}
+{"source_id":88960,"state_id":2228,"country_code":"PT","name":"Amadora","latitude":38.75382,"longitude":-9.23083}
+{"source_id":143278,"state_id":2228,"country_code":"PT","name":"Amadora","latitude":38.75,"longitude":-9.2333333}
+{"source_id":143279,"state_id":2228,"country_code":"PT","name":"Ameixoeira","latitude":38.7877778,"longitude":-9.1525}
+{"source_id":143281,"state_id":2228,"country_code":"PT","name":"Anjos","latitude":38.7238889,"longitude":-9.1363889}
+{"source_id":88973,"state_id":2228,"country_code":"PT","name":"Apelação","latitude":38.81387,"longitude":-9.13225}
+{"source_id":143282,"state_id":2228,"country_code":"PT","name":"Apelação","latitude":38.815,"longitude":-9.13249}
+{"source_id":88991,"state_id":2228,"country_code":"PT","name":"Arranhó","latitude":38.95378,"longitude":-9.13465}
+{"source_id":88996,"state_id":2228,"country_code":"PT","name":"Arruda dos Vinhos","latitude":38.98303,"longitude":-9.07763}
+{"source_id":143288,"state_id":2228,"country_code":"PT","name":"Aveiras de Baixo","latitude":39.1113889,"longitude":-8.8691667}
+{"source_id":89002,"state_id":2228,"country_code":"PT","name":"Aveiras de Cima","latitude":39.13796,"longitude":-8.89932}
+{"source_id":89009,"state_id":2228,"country_code":"PT","name":"Azambuja","latitude":39.07029,"longitude":-8.86822}
+{"source_id":143292,"state_id":2228,"country_code":"PT","name":"Azambuja","latitude":39.0666667,"longitude":-8.8666667}
+{"source_id":143294,"state_id":2228,"country_code":"PT","name":"Azenhas do Mar","latitude":38.8405556,"longitude":-9.46}
+{"source_id":143296,"state_id":2228,"country_code":"PT","name":"Azueira","latitude":39.00653,"longitude":-9.27475}
+{"source_id":89017,"state_id":2228,"country_code":"PT","name":"Barcarena","latitude":38.73245,"longitude":-9.28}
+{"source_id":143301,"state_id":2228,"country_code":"PT","name":"Beato","latitude":38.7347222,"longitude":-9.1058333}
+{"source_id":89024,"state_id":2228,"country_code":"PT","name":"Beato António","latitude":38.73327,"longitude":-9.10335}
+{"source_id":89028,"state_id":2228,"country_code":"PT","name":"Belas","latitude":38.7767,"longitude":-9.26353}
+{"source_id":143302,"state_id":2228,"country_code":"PT","name":"Belas","latitude":38.7666667,"longitude":-9.2666667}
+{"source_id":89034,"state_id":2228,"country_code":"PT","name":"Benfica","latitude":38.75087,"longitude":-9.20282}
+{"source_id":143305,"state_id":2228,"country_code":"PT","name":"Benfica","latitude":38.7511111,"longitude":-9.2022222}
+{"source_id":89040,"state_id":2228,"country_code":"PT","name":"Bobadela","latitude":38.80774,"longitude":-9.09925}
+{"source_id":143307,"state_id":2228,"country_code":"PT","name":"Bobadela","latitude":38.80663,"longitude":-9.09731}
+{"source_id":143309,"state_id":2228,"country_code":"PT","name":"Brandoa","latitude":38.7661111,"longitude":-9.2144444}
+{"source_id":89051,"state_id":2228,"country_code":"PT","name":"Bucelas","latitude":38.90193,"longitude":-9.11885}
+{"source_id":143310,"state_id":2228,"country_code":"PT","name":"Bucelas","latitude":38.9,"longitude":-9.1166667}
+{"source_id":143311,"state_id":2228,"country_code":"PT","name":"Buraca","latitude":38.7422222,"longitude":-9.2094444}
+{"source_id":89053,"state_id":2228,"country_code":"PT","name":"Cabanas de Torres","latitude":39.15581,"longitude":-9.06588}
+{"source_id":143312,"state_id":2228,"country_code":"PT","name":"Cabanas de Torres","latitude":39.15631,"longitude":-9.06328}
+{"source_id":89059,"state_id":2228,"country_code":"PT","name":"Cacém","latitude":38.76698,"longitude":-9.29793}
+{"source_id":143314,"state_id":2228,"country_code":"PT","name":"Cacem","latitude":38.77042,"longitude":-9.30809}
+{"source_id":143315,"state_id":2228,"country_code":"PT","name":"Cachoeiras","latitude":38.9858333,"longitude":-9.0163889}
+{"source_id":89060,"state_id":2228,"country_code":"PT","name":"Cadafais","latitude":39.00461,"longitude":-9.00419}
+{"source_id":143316,"state_id":2228,"country_code":"PT","name":"Cadafais","latitude":39.0044444,"longitude":-9.0041667}
+{"source_id":89061,"state_id":2228,"country_code":"PT","name":"Cadaval","latitude":39.242859,"longitude":-9.1026628}
+{"source_id":143318,"state_id":2228,"country_code":"PT","name":"Cadaval","latitude":39.24621,"longitude":-9.06738}
+{"source_id":143319,"state_id":2228,"country_code":"PT","name":"Calhandriz","latitude":38.925,"longitude":-9.0677778}
+{"source_id":89072,"state_id":2228,"country_code":"PT","name":"Camarate","latitude":38.7979738,"longitude":-9.1377976}
+{"source_id":89075,"state_id":2228,"country_code":"PT","name":"Campelos","latitude":39.19678,"longitude":-9.23519}
+{"source_id":143321,"state_id":2228,"country_code":"PT","name":"Campelos","latitude":39.2,"longitude":-9.2333333}
+{"source_id":143322,"state_id":2228,"country_code":"PT","name":"Campo Grande","latitude":38.7569444,"longitude":-9.1536111}
+{"source_id":143323,"state_id":2228,"country_code":"PT","name":"Campolide","latitude":38.7263889,"longitude":-9.1633333}
+{"source_id":89083,"state_id":2228,"country_code":"PT","name":"Caneças","latitude":38.81321,"longitude":-9.22679}
+{"source_id":143324,"state_id":2228,"country_code":"PT","name":"Caneças","latitude":38.8166667,"longitude":-9.2333333}
+{"source_id":89092,"state_id":2228,"country_code":"PT","name":"Carcavelos","latitude":38.69105,"longitude":-9.32215}
+{"source_id":143326,"state_id":2228,"country_code":"PT","name":"Carcavelos","latitude":38.6922,"longitude":-9.33327}
+{"source_id":143327,"state_id":2228,"country_code":"PT","name":"Cardosas","latitude":38.9772222,"longitude":-9.0408333}
+{"source_id":143328,"state_id":2228,"country_code":"PT","name":"Carmões","latitude":39.0577778,"longitude":-9.1341667}
+{"source_id":89093,"state_id":2228,"country_code":"PT","name":"Carnaxide","latitude":38.72706,"longitude":-9.24671}
+{"source_id":143329,"state_id":2228,"country_code":"PT","name":"Carnaxide","latitude":38.7266667,"longitude":-9.2416667}
+{"source_id":143331,"state_id":2228,"country_code":"PT","name":"Carnide","latitude":38.7608333,"longitude":-9.1836111}
+{"source_id":143332,"state_id":2228,"country_code":"PT","name":"Carnota","latitude":39.0336111,"longitude":-9.0716667}
+{"source_id":89096,"state_id":2228,"country_code":"PT","name":"Carregado","latitude":39.02362,"longitude":-8.97692}
+{"source_id":143335,"state_id":2228,"country_code":"PT","name":"Carregado","latitude":39.02334,"longitude":-8.9645}
+{"source_id":143337,"state_id":2228,"country_code":"PT","name":"Carvoeira","latitude":39.0805556,"longitude":-9.1622222}
+{"source_id":143339,"state_id":2228,"country_code":"PT","name":"Casal de Cambra","latitude":38.80236,"longitude":-9.23188}
+{"source_id":89101,"state_id":2228,"country_code":"PT","name":"Cascais","latitude":38.6968919,"longitude":-9.4204495}
+{"source_id":89103,"state_id":2228,"country_code":"PT","name":"Castanheira do Ribatejo","latitude":38.99298,"longitude":-8.97346}
+{"source_id":143344,"state_id":2228,"country_code":"PT","name":"Castanheira do Ribatejo","latitude":38.9833333,"longitude":-8.9666667}
+{"source_id":143347,"state_id":2228,"country_code":"PT","name":"Castelo (Lisbon)","latitude":38.7136111,"longitude":-9.1333333}
+{"source_id":89112,"state_id":2228,"country_code":"PT","name":"Caxias","latitude":38.70314,"longitude":-9.27666}
+{"source_id":143353,"state_id":2228,"country_code":"PT","name":"Caxias","latitude":38.7,"longitude":-9.2833333}
+{"source_id":143356,"state_id":2228,"country_code":"PT","name":"Cercal","latitude":39.2338889,"longitude":-8.9983333}
+{"source_id":89117,"state_id":2228,"country_code":"PT","name":"Charneca","latitude":38.78351,"longitude":-9.14348}
+{"source_id":143359,"state_id":2228,"country_code":"PT","name":"Charneca","latitude":38.7852778,"longitude":-9.145}
+{"source_id":143360,"state_id":2228,"country_code":"PT","name":"Cheleiros","latitude":38.8897222,"longitude":-9.3288889}
+{"source_id":89123,"state_id":2228,"country_code":"PT","name":"Colares","latitude":38.79921,"longitude":-9.44691}
+{"source_id":143364,"state_id":2228,"country_code":"PT","name":"Colares","latitude":38.80206,"longitude":-9.46305}
+{"source_id":143365,"state_id":2228,"country_code":"PT","name":"Coração de Jesus","latitude":38.7241667,"longitude":-9.145}
+{"source_id":143372,"state_id":2228,"country_code":"PT","name":"Cruz Quebrada - Dafundo","latitude":38.7061111,"longitude":-9.2505556}
+{"source_id":143375,"state_id":2228,"country_code":"PT","name":"Damaia","latitude":38.7452778,"longitude":-9.2183333}
+{"source_id":143376,"state_id":2228,"country_code":"PT","name":"Dois Portos","latitude":39.0384,"longitude":-9.18556}
+{"source_id":143379,"state_id":2228,"country_code":"PT","name":"Encarnação","latitude":39.0333333,"longitude":-9.3680556}
+{"source_id":143380,"state_id":2228,"country_code":"PT","name":"Enxara do Bispo","latitude":38.9919444,"longitude":-9.2408333}
+{"source_id":89144,"state_id":2228,"country_code":"PT","name":"Ericeira","latitude":38.96275,"longitude":-9.41563}
+{"source_id":89155,"state_id":2228,"country_code":"PT","name":"Estoril","latitude":38.7095707,"longitude":-9.3901368}
+{"source_id":143387,"state_id":2228,"country_code":"PT","name":"Falagueira","latitude":38.75903,"longitude":-9.21988}
+{"source_id":89165,"state_id":2228,"country_code":"PT","name":"Famões","latitude":38.78804,"longitude":-9.21033}
+{"source_id":143389,"state_id":2228,"country_code":"PT","name":"Famões","latitude":38.7833333,"longitude":-9.2166667}
+{"source_id":143390,"state_id":2228,"country_code":"PT","name":"Fanhões","latitude":38.8811111,"longitude":-9.1525}
+{"source_id":143393,"state_id":2228,"country_code":"PT","name":"Figueira do Guincho","latitude":38.75,"longitude":-9.4666667}
+{"source_id":143394,"state_id":2228,"country_code":"PT","name":"Figueiros","latitude":39.27946,"longitude":-9.05083}
+{"source_id":89186,"state_id":2228,"country_code":"PT","name":"Fontanelas","latitude":38.84806,"longitude":-9.43942}
+{"source_id":143405,"state_id":2228,"country_code":"PT","name":"Forte da Casa","latitude":38.87391,"longitude":-9.05216}
+{"source_id":143408,"state_id":2228,"country_code":"PT","name":"Freiria","latitude":39.02739,"longitude":-9.31995}
+{"source_id":143413,"state_id":2228,"country_code":"PT","name":"Frielas","latitude":38.8258333,"longitude":-9.1444444}
+{"source_id":143423,"state_id":2228,"country_code":"PT","name":"Graça","latitude":38.7172222,"longitude":-9.1308333}
+{"source_id":143420,"state_id":2228,"country_code":"PT","name":"Gradil","latitude":38.9822222,"longitude":-9.2808333}
+{"source_id":143427,"state_id":2228,"country_code":"PT","name":"Igreja Nova","latitude":38.9169444,"longitude":-9.3194444}
+{"source_id":143438,"state_id":2228,"country_code":"PT","name":"Lamas","latitude":39.21114,"longitude":-9.06151}
+{"source_id":143441,"state_id":2228,"country_code":"PT","name":"Lapa","latitude":38.71189,"longitude":-9.16007}
+{"source_id":89244,"state_id":2228,"country_code":"PT","name":"Linda-a-Velha","latitude":38.7114041,"longitude":-9.2408213}
+{"source_id":89245,"state_id":2228,"country_code":"PT","name":"Lisbon","latitude":38.72635,"longitude":-9.14843}
+{"source_id":89251,"state_id":2228,"country_code":"PT","name":"Loures","latitude":38.83091,"longitude":-9.16845}
+{"source_id":143449,"state_id":2228,"country_code":"PT","name":"Loures","latitude":38.8333333,"longitude":-9.1666667}
+{"source_id":89252,"state_id":2228,"country_code":"PT","name":"Lourinhã","latitude":39.24745,"longitude":-9.31194}
+{"source_id":143451,"state_id":2228,"country_code":"PT","name":"Lousa","latitude":38.89171,"longitude":-9.20972}
+{"source_id":143452,"state_id":2228,"country_code":"PT","name":"Lumiar","latitude":38.7652778,"longitude":-9.1586111}
+{"source_id":143476,"state_id":2228,"country_code":"PT","name":"Maçussa","latitude":39.1947222,"longitude":-8.8672222}
+{"source_id":143454,"state_id":2228,"country_code":"PT","name":"Madalena","latitude":38.71,"longitude":-9.1347222}
+{"source_id":89268,"state_id":2228,"country_code":"PT","name":"Mafra","latitude":38.94107,"longitude":-9.32636}
+{"source_id":89271,"state_id":2228,"country_code":"PT","name":"Malveira","latitude":38.93213,"longitude":-9.25779}
+{"source_id":143459,"state_id":2228,"country_code":"PT","name":"Malveira","latitude":38.93059,"longitude":-9.26165}
+{"source_id":143462,"state_id":2228,"country_code":"PT","name":"Manique do Intendente","latitude":39.2211111,"longitude":-8.8936111}
+{"source_id":143467,"state_id":2228,"country_code":"PT","name":"Marteleira","latitude":39.2130556,"longitude":-9.2833333}
+{"source_id":143503,"state_id":2228,"country_code":"PT","name":"Mártires","latitude":38.7086111,"longitude":-9.1416667}
+{"source_id":143468,"state_id":2228,"country_code":"PT","name":"Marvila","latitude":38.7452778,"longitude":-9.1041667}
+{"source_id":143469,"state_id":2228,"country_code":"PT","name":"Massamá","latitude":38.75564,"longitude":-9.28427}
+{"source_id":89283,"state_id":2228,"country_code":"PT","name":"Massamá","latitude":38.75279,"longitude":-9.2811}
+{"source_id":143471,"state_id":2228,"country_code":"PT","name":"Matacães","latitude":39.0927778,"longitude":-9.2122222}
+{"source_id":143473,"state_id":2228,"country_code":"PT","name":"Maxial","latitude":39.14301,"longitude":-9.16898}
+{"source_id":143477,"state_id":2228,"country_code":"PT","name":"Meca","latitude":39.0897222,"longitude":-9.0255556}
+{"source_id":89288,"state_id":2228,"country_code":"PT","name":"Meca","latitude":39.08178,"longitude":-9.03459}
+{"source_id":89292,"state_id":2228,"country_code":"PT","name":"Mem Martins","latitude":38.793577,"longitude":-9.34399}
+{"source_id":143481,"state_id":2228,"country_code":"PT","name":"Mercês","latitude":38.7161111,"longitude":-9.1488889}
+{"source_id":89296,"state_id":2228,"country_code":"PT","name":"Milharado","latitude":38.94732,"longitude":-9.19914}
+{"source_id":143484,"state_id":2228,"country_code":"PT","name":"Mina","latitude":38.7616667,"longitude":-9.2361111}
+{"source_id":143486,"state_id":2228,"country_code":"PT","name":"Mira-Sintra","latitude":38.78417,"longitude":-9.30148}
+{"source_id":143487,"state_id":2228,"country_code":"PT","name":"Miragaia","latitude":39.2358333,"longitude":-9.265}
+{"source_id":89310,"state_id":2228,"country_code":"PT","name":"Moita dos Ferreiros","latitude":39.2482312,"longitude":-9.2235577}
+{"source_id":143494,"state_id":2228,"country_code":"PT","name":"Moledo","latitude":39.2838889,"longitude":-9.2572222}
+{"source_id":143495,"state_id":2228,"country_code":"PT","name":"Monte Abraão","latitude":38.7584,"longitude":-9.26527}
+{"source_id":89320,"state_id":2228,"country_code":"PT","name":"Monte Estoril","latitude":38.7036008,"longitude":-9.406441}
+{"source_id":143497,"state_id":2228,"country_code":"PT","name":"Monte Redondo","latitude":39.115,"longitude":-9.2044444}
+{"source_id":143498,"state_id":2228,"country_code":"PT","name":"Montelavar","latitude":38.86968,"longitude":-9.31581}
+{"source_id":89332,"state_id":2228,"country_code":"PT","name":"Moscavide e Portela","latitude":38.78273,"longitude":-9.1109563}
+{"source_id":143510,"state_id":2228,"country_code":"PT","name":"Nossa Senhora de Fátima","latitude":38.7391667,"longitude":-9.1508333}
+{"source_id":89353,"state_id":2228,"country_code":"PT","name":"Odivelas","latitude":38.79269,"longitude":-9.1838}
+{"source_id":143513,"state_id":2228,"country_code":"PT","name":"Odivelas Municipality","latitude":38.79705,"longitude":-9.19108}
+{"source_id":89354,"state_id":2228,"country_code":"PT","name":"Oeiras","latitude":38.71371,"longitude":-9.26832}
+{"source_id":143515,"state_id":2228,"country_code":"PT","name":"Oeiras e São Julião da Barra","latitude":38.6972222,"longitude":-9.3083333}
+{"source_id":143516,"state_id":2228,"country_code":"PT","name":"Olhalvo","latitude":39.0986111,"longitude":-9.0638889}
+{"source_id":89359,"state_id":2228,"country_code":"PT","name":"Olivais","latitude":38.76994,"longitude":-9.10674}
+{"source_id":89361,"state_id":2228,"country_code":"PT","name":"Olival Basto","latitude":38.79079,"longitude":-9.16621}
+{"source_id":143517,"state_id":2228,"country_code":"PT","name":"Olival de Basto","latitude":38.7908333,"longitude":-9.1672222}
+{"source_id":143519,"state_id":2228,"country_code":"PT","name":"Ota","latitude":39.11,"longitude":-8.9897222}
+{"source_id":89371,"state_id":2228,"country_code":"PT","name":"Ota","latitude":39.11199,"longitude":-8.99105}
+{"source_id":143520,"state_id":2228,"country_code":"PT","name":"Outeiro da Cabeça","latitude":39.1922222,"longitude":-9.1822222}
+{"source_id":143529,"state_id":2228,"country_code":"PT","name":"Paço de Arcos","latitude":38.695,"longitude":-9.2936111}
+{"source_id":89386,"state_id":2228,"country_code":"PT","name":"Paço de Arcos","latitude":38.69569,"longitude":-9.29143}
+{"source_id":143522,"state_id":2228,"country_code":"PT","name":"Painho","latitude":39.3022222,"longitude":-9.0494444}
+{"source_id":143528,"state_id":2228,"country_code":"PT","name":"Parede","latitude":38.69328,"longitude":-9.35695}
+{"source_id":89382,"state_id":2228,"country_code":"PT","name":"Parede","latitude":38.69282,"longitude":-9.35412}
+{"source_id":143532,"state_id":2228,"country_code":"PT","name":"Pena","latitude":38.7213889,"longitude":-9.14}
+{"source_id":143535,"state_id":2228,"country_code":"PT","name":"Penha de França","latitude":38.73,"longitude":-9.1316667}
+{"source_id":143537,"state_id":2228,"country_code":"PT","name":"Peral","latitude":39.2616667,"longitude":-9.0744444}
+{"source_id":143539,"state_id":2228,"country_code":"PT","name":"Pereiro de Palhacana","latitude":39.0427778,"longitude":-9.1088889}
+{"source_id":143559,"state_id":2228,"country_code":"PT","name":"Pêro Moniz","latitude":39.2213889,"longitude":-9.1236111}
+{"source_id":143540,"state_id":2228,"country_code":"PT","name":"Pero Pinheiro","latitude":38.8399,"longitude":-9.32066}
+{"source_id":89403,"state_id":2228,"country_code":"PT","name":"Pero Pinheiro","latitude":38.85783,"longitude":-9.32352}
+{"source_id":143546,"state_id":2228,"country_code":"PT","name":"Ponte do Rol","latitude":39.0927778,"longitude":-9.3191667}
+{"source_id":143547,"state_id":2228,"country_code":"PT","name":"Pontinha","latitude":38.777,"longitude":-9.20377}
+{"source_id":89419,"state_id":2228,"country_code":"PT","name":"Pontinha","latitude":38.76771,"longitude":-9.19935}
+{"source_id":143548,"state_id":2228,"country_code":"PT","name":"Portela","latitude":38.7827778,"longitude":-9.1111111}
+{"source_id":89430,"state_id":2228,"country_code":"PT","name":"Porto Salvo","latitude":38.72293,"longitude":-9.30473}
+{"source_id":89443,"state_id":2228,"country_code":"PT","name":"Póvoa de Santa Iria","latitude":38.86101,"longitude":-9.06453}
+{"source_id":89444,"state_id":2228,"country_code":"PT","name":"Póvoa de Santo Adrião","latitude":38.8,"longitude":-9.16667}
+{"source_id":143562,"state_id":2228,"country_code":"PT","name":"Póvoa de Santo Adrião","latitude":38.80016,"longitude":-9.16395}
+{"source_id":143555,"state_id":2228,"country_code":"PT","name":"Prazeres","latitude":38.7088889,"longitude":-9.1688889}
+{"source_id":143556,"state_id":2228,"country_code":"PT","name":"Prior Velho","latitude":38.7919444,"longitude":-9.1208333}
+{"source_id":89439,"state_id":2228,"country_code":"PT","name":"Prior Velho","latitude":38.79174,"longitude":-9.12119}
+{"source_id":89447,"state_id":2228,"country_code":"PT","name":"Queijas","latitude":38.71925,"longitude":-9.26255}
+{"source_id":89448,"state_id":2228,"country_code":"PT","name":"Queluz","latitude":38.7565837,"longitude":-9.2545225}
+{"source_id":89452,"state_id":2228,"country_code":"PT","name":"Ramada","latitude":38.80368,"longitude":-9.1877}
+{"source_id":143571,"state_id":2228,"country_code":"PT","name":"Ramada","latitude":38.8036111,"longitude":-9.1911111}
+{"source_id":143572,"state_id":2228,"country_code":"PT","name":"Ramalhal","latitude":39.1447222,"longitude":-9.2322222}
+{"source_id":143578,"state_id":2228,"country_code":"PT","name":"Reboleira","latitude":38.7508333,"longitude":-9.2302778}
+{"source_id":143581,"state_id":2228,"country_code":"PT","name":"Reguengo Grande","latitude":39.2872222,"longitude":-9.2147222}
+{"source_id":143584,"state_id":2228,"country_code":"PT","name":"Ribafria","latitude":39.0619444,"longitude":-9.0947222}
+{"source_id":143585,"state_id":2228,"country_code":"PT","name":"Ribamar","latitude":39.2025,"longitude":-9.3325}
+{"source_id":143590,"state_id":2228,"country_code":"PT","name":"Rio de Mouro","latitude":38.76889,"longitude":-9.33273}
+{"source_id":89476,"state_id":2228,"country_code":"PT","name":"Rio de Mouro","latitude":38.76613,"longitude":-9.32804}
+{"source_id":143592,"state_id":2228,"country_code":"PT","name":"Runa","latitude":39.0652778,"longitude":-9.2088889}
+{"source_id":143596,"state_id":2228,"country_code":"PT","name":"Sacavém","latitude":38.79442,"longitude":-9.10533}
+{"source_id":89481,"state_id":2228,"country_code":"PT","name":"Sacavém","latitude":38.79202,"longitude":-9.10801}
+{"source_id":143597,"state_id":2228,"country_code":"PT","name":"Sacramento","latitude":38.7122222,"longitude":-9.14}
+{"source_id":143603,"state_id":2228,"country_code":"PT","name":"Santa Bárbara","latitude":39.21,"longitude":-9.3138889}
+{"source_id":143604,"state_id":2228,"country_code":"PT","name":"Santa Catarina","latitude":38.7113889,"longitude":-9.1480556}
+{"source_id":143606,"state_id":2228,"country_code":"PT","name":"Santa Engrácia","latitude":38.7191667,"longitude":-9.1197222}
+{"source_id":89504,"state_id":2228,"country_code":"PT","name":"Santa Iria da Azóia","latitude":38.8411,"longitude":-9.09908}
+{"source_id":143610,"state_id":2228,"country_code":"PT","name":"Santa Iria de Azoia","latitude":38.8463889,"longitude":-9.0880556}
+{"source_id":143611,"state_id":2228,"country_code":"PT","name":"Santa Isabel","latitude":38.7186111,"longitude":-9.1583333}
+{"source_id":143612,"state_id":2228,"country_code":"PT","name":"Santa Justa","latitude":38.7155556,"longitude":-9.1363889}
+{"source_id":143614,"state_id":2228,"country_code":"PT","name":"Santa Maria de Belém","latitude":38.69911,"longitude":-9.20867}
+{"source_id":143615,"state_id":2228,"country_code":"PT","name":"Santa Maria do Castelo e São Miguel","latitude":39.10864,"longitude":-9.23907}
+{"source_id":143616,"state_id":2228,"country_code":"PT","name":"Santa Maria dos Olivais","latitude":38.76989,"longitude":-9.12073}
+{"source_id":143617,"state_id":2228,"country_code":"PT","name":"Santa Maria e São Miguel","latitude":38.8008333,"longitude":-9.3794444}
+{"source_id":143621,"state_id":2228,"country_code":"PT","name":"Santiago dos Velhos","latitude":38.9416667,"longitude":-9.1036111}
+{"source_id":143622,"state_id":2228,"country_code":"PT","name":"Santo Antão do Tojal","latitude":38.8536111,"longitude":-9.1430556}
+{"source_id":89514,"state_id":2228,"country_code":"PT","name":"Santo Antão do Tojal","latitude":38.85151,"longitude":-9.13975}
+{"source_id":143623,"state_id":2228,"country_code":"PT","name":"Santo António dos Cavaleiros","latitude":38.8116667,"longitude":-9.1611111}
+{"source_id":143624,"state_id":2228,"country_code":"PT","name":"Santo Condestável","latitude":38.7152778,"longitude":-9.1669444}
+{"source_id":143625,"state_id":2228,"country_code":"PT","name":"Santo Estêvão","latitude":39.0422222,"longitude":-9.0158333}
+{"source_id":143626,"state_id":2228,"country_code":"PT","name":"Santo Estêvão das Galés","latitude":38.89008,"longitude":-9.25066}
+{"source_id":143627,"state_id":2228,"country_code":"PT","name":"Santo Isidoro","latitude":38.9936111,"longitude":-9.3986111}
+{"source_id":89517,"state_id":2228,"country_code":"PT","name":"Santo Isidoro","latitude":38.99593,"longitude":-9.3994}
+{"source_id":143628,"state_id":2228,"country_code":"PT","name":"Santo Quintino","latitude":39.0061111,"longitude":-9.1497222}
+{"source_id":143629,"state_id":2228,"country_code":"PT","name":"Santos-o-Velho","latitude":38.7069444,"longitude":-9.1563889}
+{"source_id":89520,"state_id":2228,"country_code":"PT","name":"Santos-o-Velho","latitude":38.7069,"longitude":-9.15611}
+{"source_id":89557,"state_id":2228,"country_code":"PT","name":"São Bartolomeu","latitude":39.2909037,"longitude":-9.2795868}
+{"source_id":143654,"state_id":2228,"country_code":"PT","name":"São Bartolomeu dos Galegos","latitude":39.2758333,"longitude":-9.2794444}
+{"source_id":143655,"state_id":2228,"country_code":"PT","name":"São Brás","latitude":38.7675,"longitude":-9.2330556}
+{"source_id":143656,"state_id":2228,"country_code":"PT","name":"São Cristóvão e São Lourenço","latitude":38.7127778,"longitude":-9.1355556}
+{"source_id":143657,"state_id":2228,"country_code":"PT","name":"São Domingos de Benfica","latitude":38.7436111,"longitude":-9.17}
+{"source_id":89561,"state_id":2228,"country_code":"PT","name":"São Domingos de Rana","latitude":38.70194,"longitude":-9.34083}
+{"source_id":143659,"state_id":2228,"country_code":"PT","name":"São Francisco Xavier","latitude":38.7072222,"longitude":-9.2172222}
+{"source_id":143662,"state_id":2228,"country_code":"PT","name":"São João","latitude":38.7288889,"longitude":-9.1227778}
+{"source_id":143664,"state_id":2228,"country_code":"PT","name":"São João da Talha","latitude":38.8258333,"longitude":-9.0922222}
+{"source_id":89567,"state_id":2228,"country_code":"PT","name":"São João da Talha","latitude":38.82378,"longitude":-9.09719}
+{"source_id":89568,"state_id":2228,"country_code":"PT","name":"São João das Lampas","latitude":38.87376,"longitude":-9.39842}
+{"source_id":143665,"state_id":2228,"country_code":"PT","name":"São João das Lampas","latitude":38.87,"longitude":-9.4211111}
+{"source_id":143666,"state_id":2228,"country_code":"PT","name":"São João de Brito","latitude":38.755,"longitude":-9.1377778}
+{"source_id":143667,"state_id":2228,"country_code":"PT","name":"São João de Deus","latitude":38.7402778,"longitude":-9.1377778}
+{"source_id":143663,"state_id":2228,"country_code":"PT","name":"São João Dos Montes","latitude":38.95166,"longitude":-9.05449}
+{"source_id":89571,"state_id":2228,"country_code":"PT","name":"São João dos Montes","latitude":38.93944,"longitude":-9.01892}
+{"source_id":143660,"state_id":2228,"country_code":"PT","name":"São Jorge de Arroios","latitude":38.7288889,"longitude":-9.1388889}
+{"source_id":143661,"state_id":2228,"country_code":"PT","name":"São José","latitude":38.7180556,"longitude":-9.1425}
+{"source_id":143669,"state_id":2228,"country_code":"PT","name":"São Julião do Tojal","latitude":38.8580556,"longitude":-9.1355556}
+{"source_id":143670,"state_id":2228,"country_code":"PT","name":"São Mamede","latitude":38.72023,"longitude":-9.15298}
+{"source_id":143671,"state_id":2228,"country_code":"PT","name":"São Marcos","latitude":38.75624,"longitude":-9.29731}
+{"source_id":143673,"state_id":2228,"country_code":"PT","name":"São Miguel","latitude":38.7111111,"longitude":-9.1294444}
+{"source_id":143675,"state_id":2228,"country_code":"PT","name":"São Miguel de Alcainça","latitude":38.9211111,"longitude":-9.2958333}
+{"source_id":143676,"state_id":2228,"country_code":"PT","name":"São Nicolau","latitude":38.7075,"longitude":-9.1366667}
+{"source_id":143678,"state_id":2228,"country_code":"PT","name":"São Paulo","latitude":38.7076,"longitude":-9.14707}
+{"source_id":89580,"state_id":2228,"country_code":"PT","name":"São Pedro da Cadeira","latitude":39.06983,"longitude":-9.37174}
+{"source_id":143681,"state_id":2228,"country_code":"PT","name":"São Pedro de Penaferrim","latitude":38.76947,"longitude":-9.38963}
+{"source_id":143684,"state_id":2228,"country_code":"PT","name":"São Sebastião da Pedreira","latitude":38.7308333,"longitude":-9.1491667}
+{"source_id":143686,"state_id":2228,"country_code":"PT","name":"São Vicente de Fora","latitude":38.7158333,"longitude":-9.1241667}
+{"source_id":143630,"state_id":2228,"country_code":"PT","name":"Sapataria","latitude":38.97188,"longitude":-9.20195}
+{"source_id":89543,"state_id":2228,"country_code":"PT","name":"Silveira","latitude":39.1112,"longitude":-9.3643}
+{"source_id":89546,"state_id":2228,"country_code":"PT","name":"Sintra","latitude":38.8355446,"longitude":-9.3522371}
+{"source_id":143643,"state_id":2228,"country_code":"PT","name":"Sobral da Abelheira","latitude":38.9983333,"longitude":-9.3291667}
+{"source_id":143645,"state_id":2228,"country_code":"PT","name":"Sobral de Monte Agraço","latitude":39.0166667,"longitude":-9.15}
+{"source_id":89548,"state_id":2228,"country_code":"PT","name":"Sobral de Monte Agraço","latitude":39.01958,"longitude":-9.15081}
+{"source_id":89549,"state_id":2228,"country_code":"PT","name":"Sobralinho","latitude":38.91703,"longitude":-9.02656}
+{"source_id":143646,"state_id":2228,"country_code":"PT","name":"Sobralinho","latitude":38.9175,"longitude":-9.0261111}
+{"source_id":143647,"state_id":2228,"country_code":"PT","name":"Socorro","latitude":38.7166667,"longitude":-9.1344444}
+{"source_id":143691,"state_id":2228,"country_code":"PT","name":"Terrugem","latitude":38.8511111,"longitude":-9.3747222}
+{"source_id":89602,"state_id":2228,"country_code":"PT","name":"Terrugem","latitude":38.70647,"longitude":-9.28693}
+{"source_id":89608,"state_id":2228,"country_code":"PT","name":"Torres Vedras","latitude":39.09109,"longitude":-9.2586}
+{"source_id":143694,"state_id":2228,"country_code":"PT","name":"Torres Vedras","latitude":39.0833333,"longitude":-9.2666667}
+{"source_id":143700,"state_id":2228,"country_code":"PT","name":"Triana","latitude":39.06988,"longitude":-8.9866}
+{"source_id":143702,"state_id":2228,"country_code":"PT","name":"Turcifal","latitude":39.03578,"longitude":-9.26017}
+{"source_id":143703,"state_id":2228,"country_code":"PT","name":"Unhos","latitude":38.8258333,"longitude":-9.1213889}
+{"source_id":89617,"state_id":2228,"country_code":"PT","name":"Unhos","latitude":38.81958,"longitude":-9.12007}
+{"source_id":143712,"state_id":2228,"country_code":"PT","name":"Vale do Paraíso","latitude":39.1155556,"longitude":-8.8858333}
+{"source_id":143721,"state_id":2228,"country_code":"PT","name":"Venda do Pinheiro","latitude":38.9252778,"longitude":-9.2322222}
+{"source_id":89634,"state_id":2228,"country_code":"PT","name":"Venda do Pinheiro","latitude":38.92365,"longitude":-9.23178}
+{"source_id":143720,"state_id":2228,"country_code":"PT","name":"Venda Nova","latitude":38.75422,"longitude":-9.21452}
+{"source_id":143722,"state_id":2228,"country_code":"PT","name":"Venteira","latitude":38.7594444,"longitude":-9.2411111}
+{"source_id":89636,"state_id":2228,"country_code":"PT","name":"Ventosa","latitude":39.12696,"longitude":-9.08423}
+{"source_id":143724,"state_id":2228,"country_code":"PT","name":"Vermelha","latitude":39.2727778,"longitude":-9.1055556}
+{"source_id":89638,"state_id":2228,"country_code":"PT","name":"Vialonga","latitude":38.87206,"longitude":-9.07805}
+{"source_id":89649,"state_id":2228,"country_code":"PT","name":"Vila Franca de Xira","latitude":38.92137,"longitude":-9.0322}
+{"source_id":143740,"state_id":2228,"country_code":"PT","name":"Vila Franca do Rosário","latitude":38.9747222,"longitude":-9.2561111}
+{"source_id":143742,"state_id":2228,"country_code":"PT","name":"Vila Nova da Rainha","latitude":39.0372222,"longitude":-8.9336111}
+{"source_id":143744,"state_id":2228,"country_code":"PT","name":"Vila Nova de São Pedro","latitude":39.2198,"longitude":-8.84037}
+{"source_id":89667,"state_id":2228,"country_code":"PT","name":"Vila Verde","latitude":38.835186,"longitude":-9.369058}
+{"source_id":143749,"state_id":2228,"country_code":"PT","name":"Vila Verde dos Francos","latitude":39.1544444,"longitude":-9.1133333}
+{"source_id":143751,"state_id":2228,"country_code":"PT","name":"Vilar","latitude":39.18671,"longitude":-9.10687}
+{"source_id":143757,"state_id":2228,"country_code":"PT","name":"Vimeiro","latitude":39.1777778,"longitude":-9.3177778}
+{"source_id":89681,"state_id":2228,"country_code":"PT","name":"Vimeiro","latitude":39.17768,"longitude":-9.31702}
+{"source_id":89693,"state_id":2231,"country_code":"PT","name":"Água de Pena","latitude":32.70143,"longitude":-16.77874}
+{"source_id":88978,"state_id":2231,"country_code":"PT","name":"Arco da Calheta","latitude":32.71502,"longitude":-17.14974}
+{"source_id":89038,"state_id":2231,"country_code":"PT","name":"Boaventura","latitude":32.81846,"longitude":-16.97268}
+{"source_id":89068,"state_id":2231,"country_code":"PT","name":"Calheta","latitude":32.71667,"longitude":-17.18333}
+{"source_id":89071,"state_id":2231,"country_code":"PT","name":"Camacha","latitude":32.67919,"longitude":-16.84462}
+{"source_id":89139,"state_id":2231,"country_code":"PT","name":"Câmara de Lobos","latitude":32.65043,"longitude":-16.97718}
+{"source_id":89074,"state_id":2231,"country_code":"PT","name":"Campanário","latitude":32.66578,"longitude":-17.03576}
+{"source_id":89084,"state_id":2231,"country_code":"PT","name":"Canhas","latitude":32.69465,"longitude":-17.09867}
+{"source_id":89086,"state_id":2231,"country_code":"PT","name":"Caniçal","latitude":32.73834,"longitude":-16.73836}
+{"source_id":89087,"state_id":2231,"country_code":"PT","name":"Caniço","latitude":32.65078,"longitude":-16.83749}
+{"source_id":89138,"state_id":2231,"country_code":"PT","name":"Curral das Freiras","latitude":32.72029,"longitude":-16.96993}
+{"source_id":89156,"state_id":2231,"country_code":"PT","name":"Estreito da Calheta","latitude":32.73704,"longitude":-17.18674}
+{"source_id":89161,"state_id":2231,"country_code":"PT","name":"Faial","latitude":32.78333,"longitude":-16.85}
+{"source_id":89162,"state_id":2231,"country_code":"PT","name":"Fajã da Ovelha","latitude":32.77457,"longitude":-17.23412}
+{"source_id":89197,"state_id":2231,"country_code":"PT","name":"Funchal","latitude":32.66568,"longitude":-16.92547}
+{"source_id":89262,"state_id":2231,"country_code":"PT","name":"Machico","latitude":32.7162,"longitude":-16.76758}
+{"source_id":89351,"state_id":2231,"country_code":"PT","name":"Nossa Senhora do Monte","latitude":32.66667,"longitude":-16.9}
+{"source_id":89414,"state_id":2231,"country_code":"PT","name":"Ponta do Sol","latitude":32.6798,"longitude":-17.1}
+{"source_id":89432,"state_id":2231,"country_code":"PT","name":"Porto da Cruz","latitude":32.76667,"longitude":-16.83333}
+{"source_id":89429,"state_id":2231,"country_code":"PT","name":"Porto Moniz","latitude":32.86681,"longitude":-17.16667}
+{"source_id":89431,"state_id":2231,"country_code":"PT","name":"Porto Santo","latitude":33.07145,"longitude":-16.34304}
+{"source_id":89465,"state_id":2231,"country_code":"PT","name":"Ribeira Brava","latitude":32.67483,"longitude":-17.06288}
+{"source_id":89499,"state_id":2231,"country_code":"PT","name":"Santa Cruz","latitude":32.68806,"longitude":-16.79388}
+{"source_id":89509,"state_id":2231,"country_code":"PT","name":"Santana","latitude":32.8,"longitude":-16.88333}
+{"source_id":89563,"state_id":2231,"country_code":"PT","name":"São Jorge","latitude":32.81667,"longitude":-16.9}
+{"source_id":89575,"state_id":2231,"country_code":"PT","name":"São Martinho","latitude":32.6448,"longitude":-16.93843}
+{"source_id":89585,"state_id":2231,"country_code":"PT","name":"São Roque","latitude":32.66667,"longitude":-16.91667}
+{"source_id":89591,"state_id":2231,"country_code":"PT","name":"São Vicente","latitude":32.79673,"longitude":-17.04323}
+{"source_id":88953,"state_id":2232,"country_code":"PT","name":"Alter do Chão","latitude":39.23098,"longitude":-7.7443}
+{"source_id":88995,"state_id":2232,"country_code":"PT","name":"Arronches","latitude":39.12242,"longitude":-7.28619}
+{"source_id":88999,"state_id":2232,"country_code":"PT","name":"Atalaia","latitude":39.45551,"longitude":-7.87295}
+{"source_id":89008,"state_id":2232,"country_code":"PT","name":"Avis","latitude":39.06448,"longitude":-7.8956}
+{"source_id":89078,"state_id":2232,"country_code":"PT","name":"Campo Maior","latitude":39.02935,"longitude":-7.06479}
+{"source_id":89107,"state_id":2232,"country_code":"PT","name":"Castelo de Vide","latitude":39.41624,"longitude":-7.4568}
+{"source_id":89134,"state_id":2232,"country_code":"PT","name":"Crato","latitude":39.28657,"longitude":-7.64408}
+{"source_id":89142,"state_id":2232,"country_code":"PT","name":"Elvas","latitude":38.8815,"longitude":-7.16282}
+{"source_id":89195,"state_id":2232,"country_code":"PT","name":"Fronteira","latitude":39.07179,"longitude":-7.61052}
+{"source_id":89208,"state_id":2232,"country_code":"PT","name":"Gavião","latitude":39.44462,"longitude":-7.89532}
+{"source_id":89282,"state_id":2232,"country_code":"PT","name":"Marvão","latitude":39.39377,"longitude":-7.37663}
+{"source_id":89314,"state_id":2232,"country_code":"PT","name":"Monforte","latitude":39.0496,"longitude":-7.44428}
+{"source_id":89319,"state_id":2232,"country_code":"PT","name":"Montargil","latitude":39.07771,"longitude":-8.17044}
+{"source_id":89347,"state_id":2232,"country_code":"PT","name":"Nisa","latitude":39.51828,"longitude":-7.67496}
+{"source_id":89418,"state_id":2232,"country_code":"PT","name":"Ponte de Sor","latitude":39.21441,"longitude":-8.0542}
+{"source_id":89422,"state_id":2232,"country_code":"PT","name":"Portalegre","latitude":39.2974,"longitude":-7.41538}
+{"source_id":89513,"state_id":2232,"country_code":"PT","name":"Santo André","latitude":39.05532,"longitude":-8.24414}
+{"source_id":89553,"state_id":2232,"country_code":"PT","name":"Sousel","latitude":38.96685,"longitude":-7.71788}
+{"source_id":89624,"state_id":2232,"country_code":"PT","name":"Vale da Amoreira","latitude":39.06969,"longitude":-7.69849}
+{"source_id":89691,"state_id":2243,"country_code":"PT","name":"Água Longa","latitude":41.24972,"longitude":-8.49285}
+{"source_id":89694,"state_id":2243,"country_code":"PT","name":"Águas Santas","latitude":41.21017,"longitude":-8.57599}
+{"source_id":88911,"state_id":2243,"country_code":"PT","name":"Aguçadoura","latitude":41.43116,"longitude":-8.77844}
+{"source_id":88931,"state_id":2243,"country_code":"PT","name":"Alfena","latitude":41.23671,"longitude":-8.52454}
+{"source_id":88951,"state_id":2243,"country_code":"PT","name":"Alpendurada","latitude":41.08944,"longitude":-8.24643}
+{"source_id":88961,"state_id":2243,"country_code":"PT","name":"Amarante","latitude":41.27271,"longitude":-8.08245}
+{"source_id":88966,"state_id":2243,"country_code":"PT","name":"Amorim","latitude":41.40503,"longitude":-8.75046}
+{"source_id":88971,"state_id":2243,"country_code":"PT","name":"Anta","latitude":41.26634,"longitude":-8.62844}
+{"source_id":88982,"state_id":2243,"country_code":"PT","name":"Arcozelo","latitude":41.06187,"longitude":-8.63192}
+{"source_id":88985,"state_id":2243,"country_code":"PT","name":"Argivai","latitude":41.37744,"longitude":-8.72987}
+{"source_id":89696,"state_id":2243,"country_code":"PT","name":"Árvore","latitude":41.33922,"longitude":-8.71806}
+{"source_id":89005,"state_id":2243,"country_code":"PT","name":"Aver-o-Mar","latitude":41.40607,"longitude":-8.77958}
+{"source_id":89006,"state_id":2243,"country_code":"PT","name":"Aves","latitude":41.37034,"longitude":-8.4101}
+{"source_id":89007,"state_id":2243,"country_code":"PT","name":"Avintes","latitude":41.10711,"longitude":-8.55131}
+{"source_id":89011,"state_id":2243,"country_code":"PT","name":"Azenha","latitude":41.07651,"longitude":-8.62468}
+{"source_id":89013,"state_id":2243,"country_code":"PT","name":"Baguim do Monte","latitude":41.19203,"longitude":-8.54118}
+{"source_id":89014,"state_id":2243,"country_code":"PT","name":"Baião","latitude":41.16384,"longitude":-8.03581}
+{"source_id":89015,"state_id":2243,"country_code":"PT","name":"Balazar","latitude":41.40435,"longitude":-8.62386}
+{"source_id":89016,"state_id":2243,"country_code":"PT","name":"Baltar","latitude":41.19272,"longitude":-8.38768}
+{"source_id":89022,"state_id":2243,"country_code":"PT","name":"Barrosas","latitude":41.35534,"longitude":-8.29943}
+{"source_id":89026,"state_id":2243,"country_code":"PT","name":"Beiriz de Baixo","latitude":41.39727,"longitude":-8.72385}
+{"source_id":89045,"state_id":2243,"country_code":"PT","name":"Bougado","latitude":41.33979,"longitude":-8.5518}
+{"source_id":89077,"state_id":2243,"country_code":"PT","name":"Campo","latitude":41.18516,"longitude":-8.46493}
+{"source_id":89082,"state_id":2243,"country_code":"PT","name":"Canelas","latitude":41.08333,"longitude":-8.6}
+{"source_id":89085,"state_id":2243,"country_code":"PT","name":"Canidelo","latitude":41.12314,"longitude":-8.64654}
+{"source_id":89099,"state_id":2243,"country_code":"PT","name":"Carvalhosa","latitude":41.30057,"longitude":-8.3608}
+{"source_id":89108,"state_id":2243,"country_code":"PT","name":"Castelões de Cepeda","latitude":41.20265,"longitude":-8.33516}
+{"source_id":89145,"state_id":2243,"country_code":"PT","name":"Ermesinde","latitude":41.21653,"longitude":-8.55318}
+{"source_id":89154,"state_id":2243,"country_code":"PT","name":"Estela","latitude":41.44944,"longitude":-8.75166}
+{"source_id":89202,"state_id":2243,"country_code":"PT","name":"Fânzeres","latitude":41.16754,"longitude":-8.52981}
+{"source_id":89171,"state_id":2243,"country_code":"PT","name":"Felgueiras","latitude":41.34774,"longitude":-8.20808}
+{"source_id":89175,"state_id":2243,"country_code":"PT","name":"Ferreira","latitude":41.26718,"longitude":-8.34434}
+{"source_id":89183,"state_id":2243,"country_code":"PT","name":"Figueiró","latitude":41.29922,"longitude":-8.16779}
+{"source_id":89189,"state_id":2243,"country_code":"PT","name":"Foz do Douro","latitude":41.15119,"longitude":-8.67125}
+{"source_id":89190,"state_id":2243,"country_code":"PT","name":"Foz do Sousa","latitude":41.09668,"longitude":-8.50184}
+{"source_id":89192,"state_id":2243,"country_code":"PT","name":"Frazão","latitude":41.25866,"longitude":-8.40014}
+{"source_id":89193,"state_id":2243,"country_code":"PT","name":"Freamunde","latitude":41.28835,"longitude":-8.33533}
+{"source_id":89206,"state_id":2243,"country_code":"PT","name":"Gandra","latitude":41.20116,"longitude":-8.43376}
+{"source_id":89209,"state_id":2243,"country_code":"PT","name":"Gemunde","latitude":41.26766,"longitude":-8.64515}
+{"source_id":89213,"state_id":2243,"country_code":"PT","name":"Gondomar","latitude":41.12015,"longitude":-8.49595}
+{"source_id":89214,"state_id":2243,"country_code":"PT","name":"Grijó","latitude":41.02836,"longitude":-8.58017}
+{"source_id":89218,"state_id":2243,"country_code":"PT","name":"Guifões","latitude":41.19748,"longitude":-8.66899}
+{"source_id":89221,"state_id":2243,"country_code":"PT","name":"Gulpilhares","latitude":41.08292,"longitude":-8.62679}
+{"source_id":89226,"state_id":2243,"country_code":"PT","name":"Jovim","latitude":41.11102,"longitude":-8.51903}
+{"source_id":89239,"state_id":2243,"country_code":"PT","name":"Lavra","latitude":41.25935,"longitude":-8.71849}
+{"source_id":89242,"state_id":2243,"country_code":"PT","name":"Leça da Palmeira","latitude":41.191,"longitude":-8.70027}
+{"source_id":89243,"state_id":2243,"country_code":"PT","name":"Leça do Bailio","latitude":41.21201,"longitude":-8.63422}
+{"source_id":89247,"state_id":2243,"country_code":"PT","name":"Lordelo","latitude":41.23451,"longitude":-8.40297}
+{"source_id":89255,"state_id":2243,"country_code":"PT","name":"Lousada","latitude":41.28355,"longitude":-8.27437}
+{"source_id":89258,"state_id":2243,"country_code":"PT","name":"Lustosa","latitude":41.34081,"longitude":-8.31715}
+{"source_id":89266,"state_id":2243,"country_code":"PT","name":"Madalena","latitude":41.21616,"longitude":-8.33451}
+{"source_id":89270,"state_id":2243,"country_code":"PT","name":"Maia","latitude":41.24254,"longitude":-8.60257}
+{"source_id":89274,"state_id":2243,"country_code":"PT","name":"Marco de Canaveses","latitude":41.15545,"longitude":-8.16954}
+{"source_id":89275,"state_id":2243,"country_code":"PT","name":"Marco de Canavezes","latitude":41.18389,"longitude":-8.14864}
+{"source_id":89276,"state_id":2243,"country_code":"PT","name":"Margaride","latitude":41.36478,"longitude":-8.19999}
+{"source_id":89284,"state_id":2243,"country_code":"PT","name":"Matosinhos","latitude":41.18207,"longitude":-8.68908}
+{"source_id":89289,"state_id":2243,"country_code":"PT","name":"Meinedo","latitude":41.24827,"longitude":-8.25807}
+{"source_id":89291,"state_id":2243,"country_code":"PT","name":"Melres","latitude":41.06989,"longitude":-8.40091}
+{"source_id":89297,"state_id":2243,"country_code":"PT","name":"Milheirós","latitude":41.21478,"longitude":-8.58837}
+{"source_id":89301,"state_id":2243,"country_code":"PT","name":"Mindelo","latitude":41.31527,"longitude":-8.72124}
+{"source_id":89329,"state_id":2243,"country_code":"PT","name":"Moreira","latitude":41.056,"longitude":-8.38939}
+{"source_id":89344,"state_id":2243,"country_code":"PT","name":"Negrelos","latitude":41.34946,"longitude":-8.40145}
+{"source_id":89348,"state_id":2243,"country_code":"PT","name":"Nogueira","latitude":41.24246,"longitude":-8.58685}
+{"source_id":89360,"state_id":2243,"country_code":"PT","name":"Olival","latitude":41.05024,"longitude":-8.54416}
+{"source_id":89367,"state_id":2243,"country_code":"PT","name":"Oliveira do Douro","latitude":41.12466,"longitude":-8.58463}
+{"source_id":89388,"state_id":2243,"country_code":"PT","name":"Paços de Ferreira","latitude":41.28964,"longitude":-8.37584}
+{"source_id":89383,"state_id":2243,"country_code":"PT","name":"Paredes","latitude":41.20501,"longitude":-8.37506}
+{"source_id":89389,"state_id":2243,"country_code":"PT","name":"Pedroso","latitude":41.41103,"longitude":-8.74897}
+{"source_id":89390,"state_id":2243,"country_code":"PT","name":"Pedrouços","latitude":41.1888,"longitude":-8.58624}
+{"source_id":89394,"state_id":2243,"country_code":"PT","name":"Penafiel","latitude":41.20931,"longitude":-8.26996}
+{"source_id":89401,"state_id":2243,"country_code":"PT","name":"Perafita","latitude":41.18252,"longitude":-8.2545}
+{"source_id":89404,"state_id":2243,"country_code":"PT","name":"Perozinho","latitude":41.06513,"longitude":-8.58531}
+{"source_id":89425,"state_id":2243,"country_code":"PT","name":"Porto","latitude":41.14961,"longitude":-8.61099}
+{"source_id":89445,"state_id":2243,"country_code":"PT","name":"Póvoa de Varzim","latitude":41.38344,"longitude":-8.76364}
+{"source_id":89455,"state_id":2243,"country_code":"PT","name":"Rebordões","latitude":41.35509,"longitude":-8.42355}
+{"source_id":89454,"state_id":2243,"country_code":"PT","name":"Rebordosa","latitude":41.22405,"longitude":-8.40669}
+{"source_id":89456,"state_id":2243,"country_code":"PT","name":"Recarei","latitude":41.15356,"longitude":-8.41178}
+{"source_id":89472,"state_id":2243,"country_code":"PT","name":"Rio Mau","latitude":41.40422,"longitude":-8.67994}
+{"source_id":89474,"state_id":2243,"country_code":"PT","name":"Rio Tinto","latitude":41.17872,"longitude":-8.55953}
+{"source_id":89491,"state_id":2243,"country_code":"PT","name":"Sandim","latitude":41.03508,"longitude":-8.507}
+{"source_id":89503,"state_id":2243,"country_code":"PT","name":"Santa Cruz do Bispo","latitude":41.21462,"longitude":-8.67406}
+{"source_id":89518,"state_id":2243,"country_code":"PT","name":"Santo Izidoro","latitude":41.21083,"longitude":-8.14224}
+{"source_id":89519,"state_id":2243,"country_code":"PT","name":"Santo Tirso","latitude":41.33014,"longitude":-8.43827}
+{"source_id":89562,"state_id":2243,"country_code":"PT","name":"São Félix da Marinha","latitude":41.03555,"longitude":-8.62259}
+{"source_id":89573,"state_id":2243,"country_code":"PT","name":"São Mamede de Infesta","latitude":41.19183,"longitude":-8.61105}
+{"source_id":89579,"state_id":2243,"country_code":"PT","name":"São Miguel do Couto","latitude":41.33167,"longitude":-8.46185}
+{"source_id":89581,"state_id":2243,"country_code":"PT","name":"São Pedro da Cova","latitude":41.14331,"longitude":-8.50033}
+{"source_id":89584,"state_id":2243,"country_code":"PT","name":"São Romão do Coronado","latitude":41.28544,"longitude":-8.5632}
+{"source_id":89527,"state_id":2243,"country_code":"PT","name":"Senhora da Hora","latitude":41.18641,"longitude":-8.65172}
+{"source_id":89530,"state_id":2243,"country_code":"PT","name":"Sermonde","latitude":41.04712,"longitude":-8.58449}
+{"source_id":89532,"state_id":2243,"country_code":"PT","name":"Seroa","latitude":41.26511,"longitude":-8.42892}
+{"source_id":89538,"state_id":2243,"country_code":"PT","name":"Serzedo","latitude":41.05105,"longitude":-8.61605}
+{"source_id":89547,"state_id":2243,"country_code":"PT","name":"Sobrado","latitude":41.21041,"longitude":-8.45488}
+{"source_id":89600,"state_id":2243,"country_code":"PT","name":"Telões","latitude":41.31054,"longitude":-8.11101}
+{"source_id":89613,"state_id":2243,"country_code":"PT","name":"Trofa","latitude":41.30646,"longitude":-8.5764}
+{"source_id":89620,"state_id":2243,"country_code":"PT","name":"Vairão","latitude":41.3329,"longitude":-8.66657}
+{"source_id":89621,"state_id":2243,"country_code":"PT","name":"Valadares","latitude":41.14737,"longitude":-7.9812}
+{"source_id":89623,"state_id":2243,"country_code":"PT","name":"Valbom","latitude":41.12921,"longitude":-8.56199}
+{"source_id":89631,"state_id":2243,"country_code":"PT","name":"Valongo","latitude":41.20797,"longitude":-8.50086}
+{"source_id":89672,"state_id":2243,"country_code":"PT","name":"Vila do Conde","latitude":41.35326,"longitude":-8.74516}
+{"source_id":89652,"state_id":2243,"country_code":"PT","name":"Vila Meã","latitude":41.25116,"longitude":-8.18397}
+{"source_id":89655,"state_id":2243,"country_code":"PT","name":"Vila Nova da Telha","latitude":41.0717,"longitude":-8.64146}
+{"source_id":89657,"state_id":2243,"country_code":"PT","name":"Vila Nova de Gaia","latitude":41.12401,"longitude":-8.61241}
+{"source_id":89675,"state_id":2243,"country_code":"PT","name":"Vilar de Andorinho","latitude":41.10574,"longitude":-8.58622}
+{"source_id":89677,"state_id":2243,"country_code":"PT","name":"Vilar do Paraíso","latitude":41.08974,"longitude":-8.6211}
+{"source_id":89678,"state_id":2243,"country_code":"PT","name":"Vilarinho","latitude":41.35955,"longitude":-8.33123}
+{"source_id":89685,"state_id":2243,"country_code":"PT","name":"Vizela","latitude":41.38242,"longitude":-8.24887}
+{"source_id":88906,"state_id":2238,"country_code":"PT","name":"Abrantes","latitude":39.46667,"longitude":-8.2}
+{"source_id":88916,"state_id":2238,"country_code":"PT","name":"Alcanede","latitude":39.41501,"longitude":-8.82189}
+{"source_id":88917,"state_id":2238,"country_code":"PT","name":"Alcanena","latitude":39.459,"longitude":-8.66892}
+{"source_id":88918,"state_id":2238,"country_code":"PT","name":"Alcanhões","latitude":39.29603,"longitude":-8.65847}
+{"source_id":88932,"state_id":2238,"country_code":"PT","name":"Alferrarede","latitude":39.48333,"longitude":-8.16667}
+{"source_id":88948,"state_id":2238,"country_code":"PT","name":"Almeirim","latitude":39.20837,"longitude":-8.62635}
+{"source_id":88952,"state_id":2238,"country_code":"PT","name":"Alpiarça","latitude":39.25712,"longitude":-8.58187}
+{"source_id":88963,"state_id":2238,"country_code":"PT","name":"Amiães de Baixo","latitude":39.44296,"longitude":-8.73358}
+{"source_id":89012,"state_id":2238,"country_code":"PT","name":"Azinhaga","latitude":39.34877,"longitude":-8.53005}
+{"source_id":89031,"state_id":2238,"country_code":"PT","name":"Bemfica","latitude":39.14325,"longitude":-8.68717}
+{"source_id":89032,"state_id":2238,"country_code":"PT","name":"Benavente","latitude":38.908,"longitude":-8.76898}
+{"source_id":89098,"state_id":2238,"country_code":"PT","name":"Cartaxo","latitude":39.15377,"longitude":-8.81373}
+{"source_id":89116,"state_id":2238,"country_code":"PT","name":"Chamusca","latitude":39.299,"longitude":-8.39933}
+{"source_id":89127,"state_id":2238,"country_code":"PT","name":"Constância","latitude":39.45718,"longitude":-8.30368}
+{"source_id":89130,"state_id":2238,"country_code":"PT","name":"Coruche","latitude":38.9595,"longitude":-8.52745}
+{"source_id":89143,"state_id":2238,"country_code":"PT","name":"Entroncamento","latitude":39.46667,"longitude":-8.46667}
+{"source_id":89201,"state_id":2238,"country_code":"PT","name":"Fátima","latitude":39.62071,"longitude":-8.65237}
+{"source_id":89169,"state_id":2238,"country_code":"PT","name":"Fazendas de Almeirim","latitude":39.17553,"longitude":-8.56927}
+{"source_id":89177,"state_id":2238,"country_code":"PT","name":"Ferreira do Zêzere","latitude":39.72303,"longitude":-8.31661}
+{"source_id":89211,"state_id":2238,"country_code":"PT","name":"Golegã","latitude":39.38683,"longitude":-8.50591}
+{"source_id":89285,"state_id":2238,"country_code":"PT","name":"Mação","latitude":39.59331,"longitude":-7.99772}
+{"source_id":89265,"state_id":2238,"country_code":"PT","name":"Madalena","latitude":39.57133,"longitude":-8.44635}
+{"source_id":89278,"state_id":2238,"country_code":"PT","name":"Marinhais","latitude":39.0473,"longitude":-8.70236}
+{"source_id":89300,"state_id":2238,"country_code":"PT","name":"Minde","latitude":39.51631,"longitude":-8.68799}
+{"source_id":89315,"state_id":2238,"country_code":"PT","name":"Monsanto","latitude":39.46203,"longitude":-8.7118}
+{"source_id":89317,"state_id":2238,"country_code":"PT","name":"Montalvinho","latitude":39.4842754,"longitude":-8.3058376}
+{"source_id":89318,"state_id":2238,"country_code":"PT","name":"Montalvo","latitude":39.4848636,"longitude":-8.3000463}
+{"source_id":89373,"state_id":2238,"country_code":"PT","name":"Ourém","latitude":39.66179,"longitude":-8.57895}
+{"source_id":89376,"state_id":2238,"country_code":"PT","name":"Paialvo","latitude":39.56399,"longitude":-8.46835}
+{"source_id":89392,"state_id":2238,"country_code":"PT","name":"Pego","latitude":39.46146,"longitude":-8.14955}
+{"source_id":89408,"state_id":2238,"country_code":"PT","name":"Pinheiro Grande","latitude":39.39212,"longitude":-8.4341}
+{"source_id":89409,"state_id":2238,"country_code":"PT","name":"Poceirão","latitude":38.83095,"longitude":-8.79365}
+{"source_id":89420,"state_id":2238,"country_code":"PT","name":"Pontével","latitude":39.14945,"longitude":-8.8388}
+{"source_id":89438,"state_id":2238,"country_code":"PT","name":"Praia do Ribatejo","latitude":39.46667,"longitude":-8.35}
+{"source_id":89463,"state_id":2238,"country_code":"PT","name":"Riachos","latitude":39.44472,"longitude":-8.5142}
+{"source_id":89471,"state_id":2238,"country_code":"PT","name":"Rio Maior","latitude":39.34288,"longitude":-8.93806}
+{"source_id":89486,"state_id":2238,"country_code":"PT","name":"Salvaterra de Magos","latitude":39.04482,"longitude":-8.68903}
+{"source_id":89488,"state_id":2238,"country_code":"PT","name":"Samora Correia","latitude":38.93709,"longitude":-8.87178}
+{"source_id":89506,"state_id":2238,"country_code":"PT","name":"Santa Margarida da Coutada","latitude":39.45,"longitude":-8.31667}
+{"source_id":89510,"state_id":2238,"country_code":"PT","name":"Santarém","latitude":39.23333,"longitude":-8.68333}
+{"source_id":89578,"state_id":2238,"country_code":"PT","name":"São Miguel de Rio Torto","latitude":39.43333,"longitude":-8.21667}
+{"source_id":89593,"state_id":2238,"country_code":"PT","name":"São Vicente do Paul","latitude":39.34946,"longitude":-8.62221}
+{"source_id":89521,"state_id":2238,"country_code":"PT","name":"Sardoal","latitude":39.55643,"longitude":-8.14323}
+{"source_id":89604,"state_id":2238,"country_code":"PT","name":"Tomar","latitude":39.60199,"longitude":-8.40924}
+{"source_id":89607,"state_id":2238,"country_code":"PT","name":"Torres Novas","latitude":39.4916,"longitude":-8.54796}
+{"source_id":89610,"state_id":2238,"country_code":"PT","name":"Tramagal","latitude":39.45,"longitude":-8.25}
+{"source_id":89626,"state_id":2238,"country_code":"PT","name":"Vale de Figueira","latitude":39.30569,"longitude":-8.62876}
+{"source_id":89627,"state_id":2238,"country_code":"PT","name":"Vale de Santarém","latitude":39.19052,"longitude":-8.72735}
+{"source_id":89646,"state_id":2238,"country_code":"PT","name":"Vila Chã de Ourique","latitude":39.17219,"longitude":-8.76658}
+{"source_id":89654,"state_id":2238,"country_code":"PT","name":"Vila Nova da Barquinha","latitude":39.46081,"longitude":-8.43588}
+{"source_id":88924,"state_id":2242,"country_code":"PT","name":"Alcácer do Sal","latitude":38.37326,"longitude":-8.51444}
+{"source_id":88921,"state_id":2242,"country_code":"PT","name":"Alcochete","latitude":38.73827,"longitude":-8.97936}
+{"source_id":88927,"state_id":2242,"country_code":"PT","name":"Aldeia de Paio Pires","latitude":38.61667,"longitude":-9.08333}
+{"source_id":88940,"state_id":2242,"country_code":"PT","name":"Alhos Vedros","latitude":38.65486,"longitude":-9.02368}
+{"source_id":88945,"state_id":2242,"country_code":"PT","name":"Almada","latitude":38.67902,"longitude":-9.1569}
+{"source_id":88965,"state_id":2242,"country_code":"PT","name":"Amora","latitude":38.62961,"longitude":-9.11557}
+{"source_id":88992,"state_id":2242,"country_code":"PT","name":"Arrentela","latitude":38.625,"longitude":-9.10151}
+{"source_id":89010,"state_id":2242,"country_code":"PT","name":"Azeitão","latitude":38.51919,"longitude":-9.0139}
+{"source_id":89021,"state_id":2242,"country_code":"PT","name":"Barreiro","latitude":38.66314,"longitude":-9.0724}
+{"source_id":89058,"state_id":2242,"country_code":"PT","name":"Cacilhas","latitude":38.68638,"longitude":-9.14938}
+{"source_id":89089,"state_id":2242,"country_code":"PT","name":"Caparica","latitude":38.66179,"longitude":-9.20032}
+{"source_id":89115,"state_id":2242,"country_code":"PT","name":"Cercal","latitude":37.80129,"longitude":-8.674}
+{"source_id":89118,"state_id":2242,"country_code":"PT","name":"Charneca de Caparica","latitude":38.62032,"longitude":-9.19426}
+{"source_id":89124,"state_id":2242,"country_code":"PT","name":"Comporta","latitude":38.38059,"longitude":-8.78608}
+{"source_id":89128,"state_id":2242,"country_code":"PT","name":"Corroios","latitude":38.64004,"longitude":-9.1508}
+{"source_id":89132,"state_id":2242,"country_code":"PT","name":"Costa de Caparica","latitude":38.64458,"longitude":-9.23556}
+{"source_id":89215,"state_id":2242,"country_code":"PT","name":"Grândola","latitude":38.18999,"longitude":-8.61197}
+{"source_id":89236,"state_id":2242,"country_code":"PT","name":"Laranjeiro","latitude":38.65599,"longitude":-9.15376}
+{"source_id":89240,"state_id":2242,"country_code":"PT","name":"Lavradio","latitude":38.66808,"longitude":-9.05204}
+{"source_id":89309,"state_id":2242,"country_code":"PT","name":"Moita","latitude":38.65854,"longitude":-9.0104}
+{"source_id":89326,"state_id":2242,"country_code":"PT","name":"Montijo","latitude":38.7299,"longitude":-8.69364}
+{"source_id":89377,"state_id":2242,"country_code":"PT","name":"Palmela","latitude":38.56902,"longitude":-8.90126}
+{"source_id":89406,"state_id":2242,"country_code":"PT","name":"Piedade","latitude":38.67005,"longitude":-9.15852}
+{"source_id":89407,"state_id":2242,"country_code":"PT","name":"Pinhal Novo","latitude":38.63106,"longitude":-8.91376}
+{"source_id":89426,"state_id":2242,"country_code":"PT","name":"Porto Covo","latitude":37.85256,"longitude":-8.79018}
+{"source_id":89436,"state_id":2242,"country_code":"PT","name":"Pragal","latitude":38.67459,"longitude":-9.16981}
+{"source_id":89450,"state_id":2242,"country_code":"PT","name":"Quinta do Anjo","latitude":38.56753,"longitude":-8.94228}
+{"source_id":89449,"state_id":2242,"country_code":"PT","name":"Quinta Do Conde","latitude":38.56528,"longitude":-9.04316}
+{"source_id":89478,"state_id":2242,"country_code":"PT","name":"Rosairinho","latitude":38.67734,"longitude":-9.00836}
+{"source_id":89489,"state_id":2242,"country_code":"PT","name":"Samouco","latitude":38.72035,"longitude":-9.00471}
+{"source_id":89511,"state_id":2242,"country_code":"PT","name":"Santiago do Cacém","latitude":38.02502,"longitude":-8.67577}
+{"source_id":89512,"state_id":2242,"country_code":"PT","name":"Santo André","latitude":38.06078,"longitude":-8.7822}
+{"source_id":89515,"state_id":2242,"country_code":"PT","name":"Santo António da Charneca","latitude":38.62561,"longitude":-9.03043}
+{"source_id":89522,"state_id":2242,"country_code":"PT","name":"Sarilhos Pequenos","latitude":38.68176,"longitude":-8.98231}
+{"source_id":89523,"state_id":2242,"country_code":"PT","name":"Seixal","latitude":38.61173,"longitude":-9.10371}
+{"source_id":89539,"state_id":2242,"country_code":"PT","name":"Sesimbra","latitude":38.49486,"longitude":-9.12011}
+{"source_id":89540,"state_id":2242,"country_code":"PT","name":"Setúbal","latitude":38.5244,"longitude":-8.8882}
+{"source_id":89545,"state_id":2242,"country_code":"PT","name":"Sines","latitude":37.95622,"longitude":-8.86979}
+{"source_id":89550,"state_id":2242,"country_code":"PT","name":"Sobreda","latitude":38.64961,"longitude":-9.18977}
+{"source_id":89609,"state_id":2242,"country_code":"PT","name":"Trafaria","latitude":38.67222,"longitude":-9.23268}
+{"source_id":88981,"state_id":2245,"country_code":"PT","name":"Arcos de Valdevez","latitude":41.84668,"longitude":-8.41905}
+{"source_id":89073,"state_id":2245,"country_code":"PT","name":"Caminha","latitude":41.84647,"longitude":-8.80133}
+{"source_id":89290,"state_id":2245,"country_code":"PT","name":"Melgaço","latitude":42.08067,"longitude":-8.24844}
+{"source_id":89327,"state_id":2245,"country_code":"PT","name":"Monção","latitude":42.07892,"longitude":-8.48076}
+{"source_id":89384,"state_id":2245,"country_code":"PT","name":"Paredes de Coura","latitude":41.90995,"longitude":-8.57034}
+{"source_id":89416,"state_id":2245,"country_code":"PT","name":"Ponte da Barca","latitude":41.80669,"longitude":-8.31014}
+{"source_id":89417,"state_id":2245,"country_code":"PT","name":"Ponte de Lima","latitude":41.74682,"longitude":-8.57637}
+{"source_id":89629,"state_id":2245,"country_code":"PT","name":"Valença","latitude":42.02821,"longitude":-8.63388}
+{"source_id":89640,"state_id":2245,"country_code":"PT","name":"Viana do Castelo","latitude":41.69371,"longitude":-8.83456}
+{"source_id":166299,"state_id":2245,"country_code":"PT","name":"Vila Nova de Cerveira","latitude":41.9333333,"longitude":-8.7333333}
+{"source_id":88941,"state_id":2234,"country_code":"PT","name":"Alijó","latitude":41.28447,"longitude":-7.48545}
+{"source_id":89044,"state_id":2234,"country_code":"PT","name":"Boticas","latitude":41.68939,"longitude":-7.66914}
+{"source_id":89119,"state_id":2234,"country_code":"PT","name":"Chaves","latitude":41.73961,"longitude":-7.4503}
+{"source_id":89168,"state_id":2234,"country_code":"PT","name":"Favaios","latitude":41.26876,"longitude":-7.50465}
+{"source_id":89210,"state_id":2234,"country_code":"PT","name":"Godim","latitude":41.17104,"longitude":-7.80303}
+{"source_id":89294,"state_id":2234,"country_code":"PT","name":"Mesão Frio","latitude":41.1619,"longitude":-7.87284}
+{"source_id":89313,"state_id":2234,"country_code":"PT","name":"Mondim de Basto","latitude":41.41347,"longitude":-7.95479}
+{"source_id":89316,"state_id":2234,"country_code":"PT","name":"Montalegre","latitude":41.8318,"longitude":-7.78999}
+{"source_id":89339,"state_id":2234,"country_code":"PT","name":"Murça","latitude":41.41825,"longitude":-7.45121}
+{"source_id":89405,"state_id":2234,"country_code":"PT","name":"Peso da Régua","latitude":41.19157,"longitude":-7.83668}
+{"source_id":89468,"state_id":2234,"country_code":"PT","name":"Ribeira de Pena","latitude":41.51021,"longitude":-7.79673}
+{"source_id":89480,"state_id":2234,"country_code":"PT","name":"Sabrosa","latitude":41.26702,"longitude":-7.57601}
+{"source_id":89500,"state_id":2234,"country_code":"PT","name":"Santa Cruz","latitude":41.76007,"longitude":-7.46834}
+{"source_id":89508,"state_id":2234,"country_code":"PT","name":"Santa Marta de Penaguião","latitude":41.20991,"longitude":-7.78386}
+{"source_id":89551,"state_id":2234,"country_code":"PT","name":"Sobreira","latitude":41.52371,"longitude":-7.80234}
+{"source_id":89632,"state_id":2234,"country_code":"PT","name":"Valpaços","latitude":41.62082,"longitude":-7.33607}
+{"source_id":89661,"state_id":2234,"country_code":"PT","name":"Vila Pouca de Aguiar","latitude":41.52079,"longitude":-7.63671}
+{"source_id":89663,"state_id":2234,"country_code":"PT","name":"Vila Real","latitude":41.30021,"longitude":-7.73985}
+{"source_id":166300,"state_id":2234,"country_code":"PT","name":"Vila Real","latitude":41.2952778,"longitude":-7.7461111}
+{"source_id":89680,"state_id":2234,"country_code":"PT","name":"Vilela","latitude":41.22511,"longitude":-7.60338}
+{"source_id":88907,"state_id":2237,"country_code":"PT","name":"Abraveses","latitude":40.68137,"longitude":-7.92102}
+{"source_id":88987,"state_id":2237,"country_code":"PT","name":"Armamar","latitude":41.09718,"longitude":-7.68553}
+{"source_id":89054,"state_id":2237,"country_code":"PT","name":"Cabanas de Viriato","latitude":40.47662,"longitude":-7.97445}
+{"source_id":89076,"state_id":2237,"country_code":"PT","name":"Campo","latitude":40.71086,"longitude":-7.91445}
+{"source_id":89079,"state_id":2237,"country_code":"PT","name":"Campo de Besteiros","latitude":40.55655,"longitude":-8.13432}
+{"source_id":89080,"state_id":2237,"country_code":"PT","name":"Canas de Senhorim","latitude":40.50012,"longitude":-7.89874}
+{"source_id":89097,"state_id":2237,"country_code":"PT","name":"Carregal do Sal","latitude":40.45007,"longitude":-7.99819}
+{"source_id":89109,"state_id":2237,"country_code":"PT","name":"Castro Daire","latitude":40.92279,"longitude":-7.93878}
+{"source_id":89121,"state_id":2237,"country_code":"PT","name":"Cinfães","latitude":41.03986,"longitude":-8.11218}
+{"source_id":89146,"state_id":2237,"country_code":"PT","name":"Ervedosa do Douro","latitude":41.16626,"longitude":-7.47305}
+{"source_id":89235,"state_id":2237,"country_code":"PT","name":"Lamego","latitude":41.10229,"longitude":-7.81025}
+{"source_id":89272,"state_id":2237,"country_code":"PT","name":"Mangualde","latitude":40.60425,"longitude":-7.76115}
+{"source_id":89308,"state_id":2237,"country_code":"PT","name":"Moimenta da Beira","latitude":40.97134,"longitude":-7.62959}
+{"source_id":89331,"state_id":2237,"country_code":"PT","name":"Mortágua","latitude":40.39434,"longitude":-8.25811}
+{"source_id":89345,"state_id":2237,"country_code":"PT","name":"Nelas","latitude":40.53216,"longitude":-7.85152}
+{"source_id":89365,"state_id":2237,"country_code":"PT","name":"Oliveira de Frades","latitude":40.73357,"longitude":-8.17481}
+{"source_id":89395,"state_id":2237,"country_code":"PT","name":"Penalva do Castelo","latitude":40.66791,"longitude":-7.66015}
+{"source_id":89398,"state_id":2237,"country_code":"PT","name":"Penedono","latitude":40.98875,"longitude":-7.39386}
+{"source_id":89462,"state_id":2237,"country_code":"PT","name":"Resende","latitude":41.07688,"longitude":-7.95123}
+{"source_id":89475,"state_id":2237,"country_code":"PT","name":"Rio de Loba","latitude":40.66596,"longitude":-7.87781}
+{"source_id":89498,"state_id":2237,"country_code":"PT","name":"Santa Comba Dão","latitude":40.40442,"longitude":-8.1138}
+{"source_id":89566,"state_id":2237,"country_code":"PT","name":"São João da Pesqueira","latitude":41.14805,"longitude":-7.40489}
+{"source_id":89569,"state_id":2237,"country_code":"PT","name":"São João de Areias","latitude":40.38722,"longitude":-8.06783}
+{"source_id":89583,"state_id":2237,"country_code":"PT","name":"São Pedro do Sul","latitude":40.80073,"longitude":-8.09023}
+{"source_id":89556,"state_id":2237,"country_code":"PT","name":"Sátão","latitude":40.76246,"longitude":-7.676}
+{"source_id":89531,"state_id":2237,"country_code":"PT","name":"Sernancelhe","latitude":40.92097,"longitude":-7.51226}
+{"source_id":89594,"state_id":2237,"country_code":"PT","name":"Tabuaço","latitude":41.09555,"longitude":-7.56735}
+{"source_id":89595,"state_id":2237,"country_code":"PT","name":"Tarouca","latitude":41.02651,"longitude":-7.74998}
+{"source_id":89605,"state_id":2237,"country_code":"PT","name":"Tondela","latitude":40.54052,"longitude":-8.1004}
+{"source_id":89612,"state_id":2237,"country_code":"PT","name":"Treixedo","latitude":40.43246,"longitude":-8.09428}
+{"source_id":89659,"state_id":2237,"country_code":"PT","name":"Vila Nova de Paiva","latitude":40.8659,"longitude":-7.76127}
+{"source_id":89684,"state_id":2237,"country_code":"PT","name":"Viseu","latitude":40.6745,"longitude":-7.91721}
+{"source_id":89687,"state_id":2237,"country_code":"PT","name":"Vouzela","latitude":40.68944,"longitude":-8.1136}

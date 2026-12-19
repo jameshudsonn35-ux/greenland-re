@@ -1,0 +1,59 @@
+{"source_id":64886,"state_id":998,"country_code":"KG","name":"Aydarken","latitude":39.94319,"longitude":71.34184}
+{"source_id":64888,"state_id":998,"country_code":"KG","name":"Batken","latitude":40.06259,"longitude":70.81939}
+{"source_id":64896,"state_id":998,"country_code":"KG","name":"Iradan","latitude":40.26667,"longitude":72.1}
+{"source_id":64909,"state_id":998,"country_code":"KG","name":"Karavan","latitude":40.29513,"longitude":72.18627}
+{"source_id":64915,"state_id":998,"country_code":"KG","name":"Kyzyl-Kyya","latitude":40.25684,"longitude":72.12793}
+{"source_id":64897,"state_id":998,"country_code":"KG","name":"Razzakov","latitude":39.83895,"longitude":69.5276}
+{"source_id":64923,"state_id":998,"country_code":"KG","name":"Suluktu","latitude":39.93652,"longitude":69.56779}
+{"source_id":64891,"state_id":1001,"country_code":"KG","name":"Bishkek","latitude":42.87,"longitude":74.59}
+{"source_id":64884,"state_id":1004,"country_code":"KG","name":"Alamudunskiy Rayon","latitude":42.81985,"longitude":74.59398}
+{"source_id":64890,"state_id":1004,"country_code":"KG","name":"Belovodskoye","latitude":42.82944,"longitude":74.1083}
+{"source_id":64894,"state_id":1004,"country_code":"KG","name":"Chuyskiy Rayon","latitude":42.66667,"longitude":75.33333}
+{"source_id":64898,"state_id":1004,"country_code":"KG","name":"Ivanovka","latitude":42.88778,"longitude":75.085}
+{"source_id":64902,"state_id":1004,"country_code":"KG","name":"Kaindy","latitude":42.82469,"longitude":73.67585}
+{"source_id":64903,"state_id":1004,"country_code":"KG","name":"Kant","latitude":42.89106,"longitude":74.85077}
+{"source_id":64906,"state_id":1004,"country_code":"KG","name":"Kara-Balta","latitude":42.81423,"longitude":73.84813}
+{"source_id":64911,"state_id":1004,"country_code":"KG","name":"Kemin","latitude":42.78611,"longitude":75.69167}
+{"source_id":165135,"state_id":1004,"country_code":"KG","name":"Kojomkul","latitude":42.87378,"longitude":74.44058}
+{"source_id":64917,"state_id":1004,"country_code":"KG","name":"Lebedinovka","latitude":42.88454,"longitude":74.67819}
+{"source_id":64921,"state_id":1004,"country_code":"KG","name":"Sokulukskiy Rayon","latitude":42.83333,"longitude":74.33333}
+{"source_id":64922,"state_id":1004,"country_code":"KG","name":"Sosnovka","latitude":42.63707,"longitude":73.89608}
+{"source_id":64928,"state_id":1004,"country_code":"KG","name":"Tokmok","latitude":42.84194,"longitude":75.30149}
+{"source_id":64934,"state_id":1004,"country_code":"KG","name":"Ysyk-Ata","latitude":42.72665,"longitude":75.07444}
+{"source_id":64882,"state_id":1002,"country_code":"KG","name":"Ak-Suu","latitude":42.49948,"longitude":78.52702}
+{"source_id":64887,"state_id":1002,"country_code":"KG","name":"Balykchy","latitude":42.46017,"longitude":76.18709}
+{"source_id":64892,"state_id":1002,"country_code":"KG","name":"Cholpon-Ata","latitude":42.64944,"longitude":77.08225}
+{"source_id":64901,"state_id":1002,"country_code":"KG","name":"Kadzhi-Say","latitude":42.14107,"longitude":77.17848}
+{"source_id":64908,"state_id":1002,"country_code":"KG","name":"Karakol","latitude":42.49068,"longitude":78.39362}
+{"source_id":64916,"state_id":1002,"country_code":"KG","name":"Kyzyl-Suu","latitude":42.34211,"longitude":78.00644}
+{"source_id":64931,"state_id":1002,"country_code":"KG","name":"Tyup","latitude":42.7276,"longitude":78.36476}
+{"source_id":64883,"state_id":1000,"country_code":"KG","name":"Ala-Buka","latitude":41.40806,"longitude":71.46306}
+{"source_id":64889,"state_id":1000,"country_code":"KG","name":"Bazar-Korgon","latitude":41.0376,"longitude":72.74586}
+{"source_id":165139,"state_id":1000,"country_code":"KG","name":"Kanysh-Kyya","latitude":41.76536,"longitude":71.09181}
+{"source_id":64910,"state_id":1000,"country_code":"KG","name":"Kazarman","latitude":41.405,"longitude":74.037}
+{"source_id":64912,"state_id":1000,"country_code":"KG","name":"Kerben","latitude":41.49399,"longitude":71.75826}
+{"source_id":64913,"state_id":1000,"country_code":"KG","name":"Kochkor-Ata","latitude":41.03709,"longitude":72.4832}
+{"source_id":64899,"state_id":1000,"country_code":"KG","name":"Manas","latitude":40.93333,"longitude":73}
+{"source_id":165136,"state_id":1000,"country_code":"KG","name":"Massy","latitude":41.0601,"longitude":72.63285}
+{"source_id":64924,"state_id":1000,"country_code":"KG","name":"Suzak","latitude":40.8982,"longitude":72.90481}
+{"source_id":64927,"state_id":1000,"country_code":"KG","name":"Tash-Kumyr","latitude":41.34612,"longitude":72.21707}
+{"source_id":64929,"state_id":1000,"country_code":"KG","name":"Toktogul","latitude":41.87442,"longitude":72.94192}
+{"source_id":64930,"state_id":1000,"country_code":"KG","name":"Toktogul District","latitude":41.75,"longitude":73}
+{"source_id":64885,"state_id":999,"country_code":"KG","name":"At-Bashi","latitude":41.16951,"longitude":75.80099}
+{"source_id":165138,"state_id":999,"country_code":"KG","name":"Baetovo","latitude":41.26668,"longitude":74.95698}
+{"source_id":165140,"state_id":999,"country_code":"KG","name":"Chayek","latitude":41.92768,"longitude":74.51699}
+{"source_id":64900,"state_id":999,"country_code":"KG","name":"Jumgal","latitude":41.94924,"longitude":74.40566}
+{"source_id":64918,"state_id":999,"country_code":"KG","name":"Naryn","latitude":41.42866,"longitude":75.99111}
+{"source_id":64920,"state_id":1003,"country_code":"KG","name":"Osh","latitude":40.52828,"longitude":72.7985}
+{"source_id":64893,"state_id":1005,"country_code":"KG","name":"Chong-Alay","latitude":39.47614,"longitude":72.33017}
+{"source_id":64895,"state_id":1005,"country_code":"KG","name":"Daroot-Korgon","latitude":39.55274,"longitude":72.20518}
+{"source_id":64904,"state_id":1005,"country_code":"KG","name":"Kara Kulja","latitude":40.64095,"longitude":73.49411}
+{"source_id":64905,"state_id":1005,"country_code":"KG","name":"Kara Suu","latitude":40.7046,"longitude":72.86666}
+{"source_id":64914,"state_id":1005,"country_code":"KG","name":"Kyzyl-Eshme","latitude":39.56559,"longitude":72.27153}
+{"source_id":64919,"state_id":1005,"country_code":"KG","name":"Nookat","latitude":40.26597,"longitude":72.61834}
+{"source_id":64932,"state_id":1005,"country_code":"KG","name":"Uzgen","latitude":40.76994,"longitude":73.30068}
+{"source_id":64933,"state_id":1005,"country_code":"KG","name":"Uzgen District","latitude":40.55,"longitude":73.3}
+{"source_id":64907,"state_id":997,"country_code":"KG","name":"Kara-Buurinskiy Rayon","latitude":42.5,"longitude":71.41667}
+{"source_id":165137,"state_id":997,"country_code":"KG","name":"Kyzyl-Adyr","latitude":42.61981,"longitude":71.5891}
+{"source_id":64925,"state_id":997,"country_code":"KG","name":"Talas","latitude":42.52277,"longitude":72.24274}
+{"source_id":64926,"state_id":997,"country_code":"KG","name":"Talasskiy Rayon","latitude":42.18647,"longitude":72.69408}

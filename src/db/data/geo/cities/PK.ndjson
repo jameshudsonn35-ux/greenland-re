@@ -1,0 +1,491 @@
+{"source_id":174119,"state_id":3172,"country_code":"PK","name":"Athmuqam","latitude":34.5883333,"longitude":73.9127778}
+{"source_id":165449,"state_id":3172,"country_code":"PK","name":"Bāgh","latitude":33.98111,"longitude":73.77608}
+{"source_id":85368,"state_id":3172,"country_code":"PK","name":"Bhimber","latitude":32.97465,"longitude":74.07846}
+{"source_id":174121,"state_id":3172,"country_code":"PK","name":"Charhoi","latitude":33.301,"longitude":73.954}
+{"source_id":165442,"state_id":3172,"country_code":"PK","name":"Dhirkot","latitude":34.03917,"longitude":73.57694}
+{"source_id":174120,"state_id":3172,"country_code":"PK","name":"Forward Kahuta","latitude":33.8838889,"longitude":74.1041667}
+{"source_id":165450,"state_id":3172,"country_code":"PK","name":"Hajira","latitude":33.77389,"longitude":73.89438}
+{"source_id":165461,"state_id":3172,"country_code":"PK","name":"Hattian Bala","latitude":34.1691,"longitude":73.7432}
+{"source_id":165455,"state_id":3172,"country_code":"PK","name":"Islamgarh","latitude":33.18969,"longitude":73.83834}
+{"source_id":165454,"state_id":3172,"country_code":"PK","name":"Khai Gala","latitude":33.84589,"longitude":73.82722}
+{"source_id":85562,"state_id":3172,"country_code":"PK","name":"Kotli","latitude":33.51836,"longitude":73.9022}
+{"source_id":85628,"state_id":3172,"country_code":"PK","name":"Muzaffarābād","latitude":34.37002,"longitude":73.47082}
+{"source_id":85643,"state_id":3172,"country_code":"PK","name":"New Mirpur","latitude":33.14782,"longitude":73.75187}
+{"source_id":85682,"state_id":3172,"country_code":"PK","name":"Rawalakot","latitude":33.85782,"longitude":73.76043}
+{"source_id":85334,"state_id":3174,"country_code":"PK","name":"Alik Ghund","latitude":30.48976,"longitude":67.52177}
+{"source_id":85342,"state_id":3174,"country_code":"PK","name":"Awārān","latitude":26.21157,"longitude":65.42944}
+{"source_id":85353,"state_id":3174,"country_code":"PK","name":"Barkhan","latitude":29.89773,"longitude":69.52558}
+{"source_id":85360,"state_id":3174,"country_code":"PK","name":"Bela","latitude":26.22718,"longitude":66.31178}
+{"source_id":85362,"state_id":3174,"country_code":"PK","name":"Bhag","latitude":29.04174,"longitude":67.82394}
+{"source_id":85401,"state_id":3174,"country_code":"PK","name":"Chāgai","latitude":28.98765,"longitude":63.59087}
+{"source_id":85385,"state_id":3174,"country_code":"PK","name":"Chaman","latitude":30.91769,"longitude":66.45259}
+{"source_id":85397,"state_id":3174,"country_code":"PK","name":"Chowki Jamali","latitude":28.01944,"longitude":67.92083}
+{"source_id":85402,"state_id":3174,"country_code":"PK","name":"Dadhar","latitude":29.47489,"longitude":67.65167}
+{"source_id":85406,"state_id":3174,"country_code":"PK","name":"Dalbandin","latitude":28.88846,"longitude":64.40616}
+{"source_id":85416,"state_id":3174,"country_code":"PK","name":"Dera Bugti","latitude":29.03619,"longitude":69.15849}
+{"source_id":165444,"state_id":3174,"country_code":"PK","name":"Dera Murad Jamali","latitude":28.54657,"longitude":68.22308}
+{"source_id":85432,"state_id":3174,"country_code":"PK","name":"Duki","latitude":30.15307,"longitude":68.57323}
+{"source_id":85442,"state_id":3174,"country_code":"PK","name":"Gadani","latitude":25.11879,"longitude":66.73219}
+{"source_id":85445,"state_id":3174,"country_code":"PK","name":"Garhi Khairo","latitude":28.06029,"longitude":67.98033}
+{"source_id":85459,"state_id":3174,"country_code":"PK","name":"Gwadar","latitude":25.12163,"longitude":62.32541}
+{"source_id":85465,"state_id":3174,"country_code":"PK","name":"Harnai","latitude":30.10077,"longitude":67.93824}
+{"source_id":174118,"state_id":3174,"country_code":"PK","name":"Hub","latitude":25.0288889,"longitude":66.8819444}
+{"source_id":85497,"state_id":3174,"country_code":"PK","name":"Jāfarābād","latitude":28.30104,"longitude":68.19783}
+{"source_id":85489,"state_id":3174,"country_code":"PK","name":"Jhal Magsi","latitude":28.36881,"longitude":67.543}
+{"source_id":85495,"state_id":3174,"country_code":"PK","name":"Jiwani","latitude":25.04852,"longitude":61.74573}
+{"source_id":85507,"state_id":3174,"country_code":"PK","name":"Kalat","latitude":29.02663,"longitude":66.59361}
+{"source_id":85530,"state_id":3174,"country_code":"PK","name":"Khadan Khak","latitude":30.75236,"longitude":67.71133}
+{"source_id":85543,"state_id":3174,"country_code":"PK","name":"Kharan","latitude":28.58459,"longitude":65.41501}
+{"source_id":85548,"state_id":3174,"country_code":"PK","name":"Khuzdar","latitude":27.81193,"longitude":66.61096}
+{"source_id":85552,"state_id":3174,"country_code":"PK","name":"Kohlu","latitude":29.89651,"longitude":69.25324}
+{"source_id":85556,"state_id":3174,"country_code":"PK","name":"Kot Malik Barkhurdar","latitude":30.20379,"longitude":66.98723}
+{"source_id":85584,"state_id":3174,"country_code":"PK","name":"Loralai","latitude":30.37051,"longitude":68.59795}
+{"source_id":85586,"state_id":3174,"country_code":"PK","name":"Mach","latitude":29.86371,"longitude":67.33018}
+{"source_id":85599,"state_id":3174,"country_code":"PK","name":"Mastung","latitude":29.79966,"longitude":66.84553}
+{"source_id":85605,"state_id":3174,"country_code":"PK","name":"Mehrabpur","latitude":28.10773,"longitude":68.02554}
+{"source_id":85629,"state_id":3174,"country_code":"PK","name":"Mūsa Khel","latitude":30.84937,"longitude":69.90069}
+{"source_id":85635,"state_id":3174,"country_code":"PK","name":"Nasīrābād","latitude":28.62643,"longitude":68.12925}
+{"source_id":85648,"state_id":3174,"country_code":"PK","name":"Nushki","latitude":29.55218,"longitude":66.02288}
+{"source_id":85651,"state_id":3174,"country_code":"PK","name":"Ormara","latitude":25.21018,"longitude":64.63626}
+{"source_id":85656,"state_id":3174,"country_code":"PK","name":"Panjgūr","latitude":26.7375,"longitude":64.2038}
+{"source_id":85658,"state_id":3174,"country_code":"PK","name":"Pasni","latitude":25.26302,"longitude":63.46921}
+{"source_id":85668,"state_id":3174,"country_code":"PK","name":"Pishin","latitude":30.58176,"longitude":66.99406}
+{"source_id":85671,"state_id":3174,"country_code":"PK","name":"Qila Saifullāh","latitude":30.95392,"longitude":68.33996}
+{"source_id":85672,"state_id":3174,"country_code":"PK","name":"Quetta","latitude":30.18414,"longitude":67.00141}
+{"source_id":85721,"state_id":3174,"country_code":"PK","name":"Sibi","latitude":29.54299,"longitude":67.87726}
+{"source_id":85727,"state_id":3174,"country_code":"PK","name":"Sohbatpur","latitude":28.52038,"longitude":68.54298}
+{"source_id":85731,"state_id":3174,"country_code":"PK","name":"Surab","latitude":28.49276,"longitude":66.25999}
+{"source_id":85755,"state_id":3174,"country_code":"PK","name":"Turbat","latitude":26.00122,"longitude":63.04849}
+{"source_id":85760,"state_id":3174,"country_code":"PK","name":"Usta Muhammad","latitude":28.17723,"longitude":68.04367}
+{"source_id":85761,"state_id":3174,"country_code":"PK","name":"Uthal","latitude":25.80722,"longitude":66.62194}
+{"source_id":85771,"state_id":3174,"country_code":"PK","name":"Zhob","latitude":31.34082,"longitude":69.4493}
+{"source_id":85773,"state_id":3174,"country_code":"PK","name":"Ziarat","latitude":30.38244,"longitude":67.72562}
+{"source_id":174101,"state_id":3170,"country_code":"PK","name":"Aliabad","latitude":36.3077778,"longitude":74.6177778}
+{"source_id":174114,"state_id":3170,"country_code":"PK","name":"Altit","latitude":36.3194444,"longitude":74.6825}
+{"source_id":174127,"state_id":3170,"country_code":"PK","name":"Askole","latitude":35.6822222,"longitude":75.8175}
+{"source_id":174102,"state_id":3170,"country_code":"PK","name":"Astore","latitude":35.3575,"longitude":74.8572222}
+{"source_id":85352,"state_id":3170,"country_code":"PK","name":"Barishal","latitude":36.32162,"longitude":74.69502}
+{"source_id":174104,"state_id":3170,"country_code":"PK","name":"Bunji","latitude":35.6533333,"longitude":74.6302778}
+{"source_id":165459,"state_id":3170,"country_code":"PK","name":"Chilas","latitude":35.41287,"longitude":74.10407}
+{"source_id":174103,"state_id":3170,"country_code":"PK","name":"Danyor","latitude":35.9205556,"longitude":74.3783333}
+{"source_id":165458,"state_id":3170,"country_code":"PK","name":"Gahkuch","latitude":36.17683,"longitude":73.76383}
+{"source_id":174133,"state_id":3170,"country_code":"PK","name":"Ghawari","latitude":35.1836111,"longitude":76.0591667}
+{"source_id":85450,"state_id":3170,"country_code":"PK","name":"Gilgit","latitude":35.91869,"longitude":74.31245}
+{"source_id":174131,"state_id":3170,"country_code":"PK","name":"Goma","latitude":35.1485852,"longitude":76.7912153}
+{"source_id":174110,"state_id":3170,"country_code":"PK","name":"Gorikot","latitude":35.2822222,"longitude":74.8425}
+{"source_id":174105,"state_id":3170,"country_code":"PK","name":"Gulmit","latitude":36.385,"longitude":74.865}
+{"source_id":174126,"state_id":3170,"country_code":"PK","name":"Hushe","latitude":35.4525,"longitude":76.3572222}
+{"source_id":174125,"state_id":3170,"country_code":"PK","name":"Hussaini","latitude":36.4255556,"longitude":74.8755556}
+{"source_id":165451,"state_id":3170,"country_code":"PK","name":"Jaglot","latitude":35.68842,"longitude":74.62412}
+{"source_id":174124,"state_id":3170,"country_code":"PK","name":"Jutial","latitude":35.9083333,"longitude":74.3583333}
+{"source_id":165456,"state_id":3170,"country_code":"PK","name":"Karimabad","latitude":36.32692,"longitude":74.66141}
+{"source_id":165462,"state_id":3170,"country_code":"PK","name":"Khaplu","latitude":35.16221,"longitude":76.33381}
+{"source_id":174111,"state_id":3170,"country_code":"PK","name":"Kharmang","latitude":34.9666667,"longitude":76.2097222}
+{"source_id":174128,"state_id":3170,"country_code":"PK","name":"Mehdiabad","latitude":35.1333333,"longitude":75.9583333}
+{"source_id":174116,"state_id":3170,"country_code":"PK","name":"Misgar","latitude":36.7875,"longitude":74.7666667}
+{"source_id":174108,"state_id":3170,"country_code":"PK","name":"Nagarkhas","latitude":36.2761111,"longitude":74.7166667}
+{"source_id":174113,"state_id":3170,"country_code":"PK","name":"Nasirabad","latitude":36.2647222,"longitude":74.525}
+{"source_id":174129,"state_id":3170,"country_code":"PK","name":"Olding","latitude":34.741,"longitude":76.17}
+{"source_id":174107,"state_id":3170,"country_code":"PK","name":"Passu","latitude":36.4655556,"longitude":74.8938889}
+{"source_id":174115,"state_id":3170,"country_code":"PK","name":"Phander","latitude":36.1663889,"longitude":72.9113889}
+{"source_id":174130,"state_id":3170,"country_code":"PK","name":"Sermik","latitude":35.1791667,"longitude":75.9083333}
+{"source_id":165465,"state_id":3170,"country_code":"PK","name":"Shigar","latitude":35.42376,"longitude":75.73911}
+{"source_id":174112,"state_id":3170,"country_code":"PK","name":"Sikandarabad","latitude":36.24257,"longitude":74.37522}
+{"source_id":85724,"state_id":3170,"country_code":"PK","name":"Skardu","latitude":35.29787,"longitude":75.63372}
+{"source_id":174106,"state_id":3170,"country_code":"PK","name":"Sust","latitude":36.69,"longitude":74.821}
+{"source_id":174117,"state_id":3170,"country_code":"PK","name":"Teru","latitude":36.1813889,"longitude":72.7666667}
+{"source_id":174132,"state_id":3170,"country_code":"PK","name":"Thagus","latitude":35.2297,"longitude":76.3986}
+{"source_id":174109,"state_id":3170,"country_code":"PK","name":"Tolti","latitude":35.0286111,"longitude":76.0925}
+{"source_id":174123,"state_id":3169,"country_code":"PK","name":"Golra Sharif","latitude":33.6738889,"longitude":72.9488889}
+{"source_id":85475,"state_id":3169,"country_code":"PK","name":"Islamabad","latitude":33.72148,"longitude":73.04329}
+{"source_id":165457,"state_id":3169,"country_code":"PK","name":"Saidpur","latitude":33.74188,"longitude":73.07046}
+{"source_id":174122,"state_id":3169,"country_code":"PK","name":"Tarnol","latitude":33.6494444,"longitude":72.9080556}
+{"source_id":85329,"state_id":3171,"country_code":"PK","name":"Abbottabad","latitude":34.1463,"longitude":73.21168}
+{"source_id":85333,"state_id":3171,"country_code":"PK","name":"Akora Khattak","latitude":34.00337,"longitude":72.12561}
+{"source_id":85336,"state_id":3171,"country_code":"PK","name":"Alizai","latitude":33.53613,"longitude":70.34607}
+{"source_id":85337,"state_id":3171,"country_code":"PK","name":"Aman Garh","latitude":34.00584,"longitude":71.92971}
+{"source_id":85338,"state_id":3171,"country_code":"PK","name":"Amirabad","latitude":34.18729,"longitude":73.09078}
+{"source_id":85340,"state_id":3171,"country_code":"PK","name":"Ashanagro Koto","latitude":34.10773,"longitude":72.24517}
+{"source_id":85345,"state_id":3171,"country_code":"PK","name":"Baffa","latitude":34.4377,"longitude":73.22368}
+{"source_id":85351,"state_id":3171,"country_code":"PK","name":"Bannu","latitude":32.98527,"longitude":70.60403}
+{"source_id":85356,"state_id":3171,"country_code":"PK","name":"Bat Khela","latitude":34.6178,"longitude":71.97247}
+{"source_id":85357,"state_id":3171,"country_code":"PK","name":"Battagram","latitude":34.67719,"longitude":73.02329}
+{"source_id":85387,"state_id":3171,"country_code":"PK","name":"Charsadda","latitude":34.14822,"longitude":71.7406}
+{"source_id":85390,"state_id":3171,"country_code":"PK","name":"Cherat Cantonement","latitude":33.82342,"longitude":71.89292}
+{"source_id":85395,"state_id":3171,"country_code":"PK","name":"Chitral","latitude":35.8518,"longitude":71.78636}
+{"source_id":165460,"state_id":3171,"country_code":"PK","name":"Daggar","latitude":34.51106,"longitude":72.48438}
+{"source_id":85419,"state_id":3171,"country_code":"PK","name":"Dera Ismail Khan","latitude":31.83129,"longitude":70.9017}
+{"source_id":85430,"state_id":3171,"country_code":"PK","name":"Doaba","latitude":33.4245,"longitude":70.73676}
+{"source_id":85458,"state_id":3171,"country_code":"PK","name":"Gulishah Kach","latitude":32.67087,"longitude":70.33917}
+{"source_id":85463,"state_id":3171,"country_code":"PK","name":"Hangu","latitude":33.53198,"longitude":71.0595}
+{"source_id":85464,"state_id":3171,"country_code":"PK","name":"Haripur","latitude":33.99783,"longitude":72.93493}
+{"source_id":85470,"state_id":3171,"country_code":"PK","name":"Havelian","latitude":34.05348,"longitude":73.15993}
+{"source_id":165446,"state_id":3171,"country_code":"PK","name":"Jahangira","latitude":33.96416,"longitude":72.22097}
+{"source_id":165447,"state_id":3171,"country_code":"PK","name":"Jamrud","latitude":34.00152,"longitude":71.38007}
+{"source_id":85504,"state_id":3171,"country_code":"PK","name":"Kakad Wari Dir Upper","latitude":34.99798,"longitude":72.07295}
+{"source_id":85522,"state_id":3171,"country_code":"PK","name":"Karak","latitude":33.11633,"longitude":71.09354}
+{"source_id":85536,"state_id":3171,"country_code":"PK","name":"Khalabat","latitude":34.05997,"longitude":72.88963}
+{"source_id":85551,"state_id":3171,"country_code":"PK","name":"Kohat","latitude":33.58196,"longitude":71.44929}
+{"source_id":85566,"state_id":3171,"country_code":"PK","name":"Kulachi","latitude":31.93058,"longitude":70.45959}
+{"source_id":85570,"state_id":3171,"country_code":"PK","name":"Lachi","latitude":33.38291,"longitude":71.33733}
+{"source_id":85574,"state_id":3171,"country_code":"PK","name":"Lakki","latitude":32.60724,"longitude":70.91234}
+{"source_id":85577,"state_id":3171,"country_code":"PK","name":"Landi Kotal","latitude":34.0988,"longitude":71.14108}
+{"source_id":85597,"state_id":3171,"country_code":"PK","name":"Mansehra","latitude":34.33023,"longitude":73.19679}
+{"source_id":85598,"state_id":3171,"country_code":"PK","name":"Mardan","latitude":34.19794,"longitude":72.04965}
+{"source_id":85610,"state_id":3171,"country_code":"PK","name":"Mingora","latitude":34.7795,"longitude":72.36265}
+{"source_id":85611,"state_id":3171,"country_code":"PK","name":"Miran Shah","latitude":33.00059,"longitude":70.07117}
+{"source_id":85644,"state_id":3171,"country_code":"PK","name":"Noorabad","latitude":34.25195,"longitude":71.96656}
+{"source_id":85645,"state_id":3171,"country_code":"PK","name":"North Wazīristān Agency","latitude":32.95087,"longitude":69.95764}
+{"source_id":85646,"state_id":3171,"country_code":"PK","name":"Nowshera","latitude":34.01583,"longitude":71.98123}
+{"source_id":85647,"state_id":3171,"country_code":"PK","name":"Nowshera Cantonment","latitude":33.99829,"longitude":71.99834}
+{"source_id":85652,"state_id":3171,"country_code":"PK","name":"Pabbi","latitude":34.00968,"longitude":71.79445}
+{"source_id":85654,"state_id":3171,"country_code":"PK","name":"Paharpur","latitude":32.10502,"longitude":70.97055}
+{"source_id":165463,"state_id":3171,"country_code":"PK","name":"Parachinar","latitude":33.89968,"longitude":70.10012}
+{"source_id":85661,"state_id":3171,"country_code":"PK","name":"Peshawar","latitude":34.008,"longitude":71.57849}
+{"source_id":85686,"state_id":3171,"country_code":"PK","name":"Risalpur Cantonment","latitude":34.06048,"longitude":71.99276}
+{"source_id":165464,"state_id":3171,"country_code":"PK","name":"Saidu Sharif","latitude":34.74655,"longitude":72.35568}
+{"source_id":85700,"state_id":3171,"country_code":"PK","name":"Sarai Naurang","latitude":32.82581,"longitude":70.78107}
+{"source_id":85705,"state_id":3171,"country_code":"PK","name":"Shabqadar","latitude":34.21599,"longitude":71.5548}
+{"source_id":85716,"state_id":3171,"country_code":"PK","name":"Shingli Bala","latitude":34.67872,"longitude":72.98491}
+{"source_id":85717,"state_id":3171,"country_code":"PK","name":"Shinpokh","latitude":34.32959,"longitude":71.17852}
+{"source_id":85708,"state_id":3171,"country_code":"PK","name":"Shorkot","latitude":31.91023,"longitude":70.87757}
+{"source_id":85728,"state_id":3171,"country_code":"PK","name":"South Wazīristān Agency","latitude":32.30397,"longitude":69.68207}
+{"source_id":85733,"state_id":3171,"country_code":"PK","name":"Swabi","latitude":34.12018,"longitude":72.46982}
+{"source_id":85745,"state_id":3171,"country_code":"PK","name":"Tangi","latitude":34.3009,"longitude":71.65238}
+{"source_id":85747,"state_id":3171,"country_code":"PK","name":"Tank","latitude":32.21707,"longitude":70.38315}
+{"source_id":85749,"state_id":3171,"country_code":"PK","name":"Thal","latitude":35.47836,"longitude":72.24383}
+{"source_id":165466,"state_id":3171,"country_code":"PK","name":"Timargara","latitude":34.82659,"longitude":71.84423}
+{"source_id":85754,"state_id":3171,"country_code":"PK","name":"Topi","latitude":34.07034,"longitude":72.62147}
+{"source_id":165443,"state_id":3171,"country_code":"PK","name":"Tordher","latitude":33.99047,"longitude":72.2863}
+{"source_id":85759,"state_id":3171,"country_code":"PK","name":"Upper Dir","latitude":35.2074,"longitude":71.8768}
+{"source_id":85762,"state_id":3171,"country_code":"PK","name":"Utmanzai","latitude":34.18775,"longitude":71.76274}
+{"source_id":85764,"state_id":3171,"country_code":"PK","name":"Wana","latitude":32.29889,"longitude":69.5725}
+{"source_id":85770,"state_id":3171,"country_code":"PK","name":"Zaida","latitude":34.0595,"longitude":72.4669}
+{"source_id":85332,"state_id":3176,"country_code":"PK","name":"Ahmadpur Sial","latitude":30.67791,"longitude":71.74344}
+{"source_id":85331,"state_id":3176,"country_code":"PK","name":"Ahmedpur East","latitude":29.14269,"longitude":71.25771}
+{"source_id":85335,"state_id":3176,"country_code":"PK","name":"Alipur Chatha","latitude":29.38242,"longitude":70.91106}
+{"source_id":85339,"state_id":3176,"country_code":"PK","name":"Arifwala","latitude":30.29058,"longitude":73.06574}
+{"source_id":85341,"state_id":3176,"country_code":"PK","name":"Attock Tehsil","latitude":33.76671,"longitude":72.35977}
+{"source_id":85343,"state_id":3176,"country_code":"PK","name":"Baddomalhi","latitude":31.99042,"longitude":74.6641}
+{"source_id":85347,"state_id":3176,"country_code":"PK","name":"Bahawalnagar","latitude":29.99835,"longitude":73.25272}
+{"source_id":85348,"state_id":3176,"country_code":"PK","name":"Bahawalpur","latitude":29.39779,"longitude":71.6752}
+{"source_id":85349,"state_id":3176,"country_code":"PK","name":"Bakhri Ahmad Khan","latitude":30.73586,"longitude":70.83796}
+{"source_id":85354,"state_id":3176,"country_code":"PK","name":"Basirpur","latitude":30.57759,"longitude":73.83912}
+{"source_id":85355,"state_id":3176,"country_code":"PK","name":"Basti Dosa","latitude":30.78769,"longitude":70.86853}
+{"source_id":85359,"state_id":3176,"country_code":"PK","name":"Begowala","latitude":32.43816,"longitude":74.26794}
+{"source_id":85363,"state_id":3176,"country_code":"PK","name":"Bhakkar","latitude":31.62685,"longitude":71.06471}
+{"source_id":85364,"state_id":3176,"country_code":"PK","name":"Bhalwal","latitude":32.26576,"longitude":72.89809}
+{"source_id":165453,"state_id":3176,"country_code":"PK","name":"Bhaun","latitude":32.86048,"longitude":72.75677}
+{"source_id":85366,"state_id":3176,"country_code":"PK","name":"Bhawana","latitude":31.56884,"longitude":72.64917}
+{"source_id":85367,"state_id":3176,"country_code":"PK","name":"Bhera","latitude":32.48206,"longitude":72.90865}
+{"source_id":85371,"state_id":3176,"country_code":"PK","name":"Bhopalwala","latitude":32.42968,"longitude":74.3635}
+{"source_id":85376,"state_id":3176,"country_code":"PK","name":"Burewala","latitude":30.16667,"longitude":72.65}
+{"source_id":85378,"state_id":3176,"country_code":"PK","name":"Chak Azam Saffo","latitude":30.75202,"longitude":73.02834}
+{"source_id":85380,"state_id":3176,"country_code":"PK","name":"Chak Jhumra","latitude":31.56808,"longitude":73.18317}
+{"source_id":85381,"state_id":3176,"country_code":"PK","name":"Chak One Hundred Twenty Nine Left","latitude":30.42919,"longitude":73.04522}
+{"source_id":85382,"state_id":3176,"country_code":"PK","name":"Chak Thirty-one -Eleven Left","latitude":30.42388,"longitude":72.69737}
+{"source_id":85383,"state_id":3176,"country_code":"PK","name":"Chak Two Hundred Forty-Nine TDA","latitude":31.17772,"longitude":71.2048}
+{"source_id":85384,"state_id":3176,"country_code":"PK","name":"Chakwal","latitude":32.93286,"longitude":72.85394}
+{"source_id":85388,"state_id":3176,"country_code":"PK","name":"Chawinda","latitude":32.34434,"longitude":74.70507}
+{"source_id":85392,"state_id":3176,"country_code":"PK","name":"Chichawatni","latitude":30.5301,"longitude":72.69155}
+{"source_id":85393,"state_id":3176,"country_code":"PK","name":"Chiniot","latitude":31.72091,"longitude":72.97836}
+{"source_id":85394,"state_id":3176,"country_code":"PK","name":"Chishtian","latitude":29.79713,"longitude":72.85772}
+{"source_id":85396,"state_id":3176,"country_code":"PK","name":"Choa Saidan Shah","latitude":32.71962,"longitude":72.98625}
+{"source_id":143765,"state_id":3176,"country_code":"PK","name":"Chuhar Kana","latitude":31.75,"longitude":73.8}
+{"source_id":85400,"state_id":3176,"country_code":"PK","name":"Chunian","latitude":30.96621,"longitude":73.97908}
+{"source_id":85404,"state_id":3176,"country_code":"PK","name":"Daira Din Panah","latitude":30.57053,"longitude":70.93722}
+{"source_id":85405,"state_id":3176,"country_code":"PK","name":"Dajal","latitude":29.55769,"longitude":70.37614}
+{"source_id":85407,"state_id":3176,"country_code":"PK","name":"Dandot RS","latitude":32.64167,"longitude":72.975}
+{"source_id":85409,"state_id":3176,"country_code":"PK","name":"Darya Khan","latitude":31.78447,"longitude":71.10197}
+{"source_id":85411,"state_id":3176,"country_code":"PK","name":"Daska","latitude":32.32422,"longitude":74.35039}
+{"source_id":143767,"state_id":3176,"country_code":"PK","name":"Daud Khel","latitude":32.87498,"longitude":71.57013}
+{"source_id":85414,"state_id":3176,"country_code":"PK","name":"Daultala","latitude":33.19282,"longitude":73.14099}
+{"source_id":85418,"state_id":3176,"country_code":"PK","name":"Dera Ghazi Khan","latitude":30.04587,"longitude":70.64029}
+{"source_id":85421,"state_id":3176,"country_code":"PK","name":"Dhanot","latitude":29.57991,"longitude":71.75213}
+{"source_id":85422,"state_id":3176,"country_code":"PK","name":"Dhaunkal","latitude":32.40613,"longitude":74.13706}
+{"source_id":143766,"state_id":3176,"country_code":"PK","name":"Dhok Awan","latitude":32.84452,"longitude":72.52357}
+{"source_id":85425,"state_id":3176,"country_code":"PK","name":"Dijkot","latitude":31.21735,"longitude":72.99621}
+{"source_id":85426,"state_id":3176,"country_code":"PK","name":"Dinan Bashnoian Wala","latitude":29.76584,"longitude":73.26557}
+{"source_id":85427,"state_id":3176,"country_code":"PK","name":"Dinga","latitude":32.64101,"longitude":73.72039}
+{"source_id":85428,"state_id":3176,"country_code":"PK","name":"Dipalpur","latitude":30.66984,"longitude":73.65306}
+{"source_id":85433,"state_id":3176,"country_code":"PK","name":"Dullewala","latitude":31.83439,"longitude":71.43639}
+{"source_id":85434,"state_id":3176,"country_code":"PK","name":"Dunga Bunga","latitude":29.74975,"longitude":73.24294}
+{"source_id":85435,"state_id":3176,"country_code":"PK","name":"Dunyapur","latitude":29.80275,"longitude":71.74344}
+{"source_id":85436,"state_id":3176,"country_code":"PK","name":"Eminabad","latitude":32.04237,"longitude":74.25996}
+{"source_id":85437,"state_id":3176,"country_code":"PK","name":"Faisalabad","latitude":31.41554,"longitude":73.08969}
+{"source_id":85438,"state_id":3176,"country_code":"PK","name":"Faqirwali","latitude":29.46799,"longitude":73.03489}
+{"source_id":85439,"state_id":3176,"country_code":"PK","name":"Faruka","latitude":31.88642,"longitude":72.41362}
+{"source_id":85440,"state_id":3176,"country_code":"PK","name":"Fazilpur","latitude":32.17629,"longitude":75.06583}
+{"source_id":143768,"state_id":3176,"country_code":"PK","name":"Ferozewala","latitude":29.3,"longitude":70.4333333}
+{"source_id":85441,"state_id":3176,"country_code":"PK","name":"Fort Abbas","latitude":29.19344,"longitude":72.85525}
+{"source_id":85444,"state_id":3176,"country_code":"PK","name":"Garh Maharaja","latitude":30.83383,"longitude":71.90491}
+{"source_id":85451,"state_id":3176,"country_code":"PK","name":"Gojra","latitude":31.14926,"longitude":72.68323}
+{"source_id":85455,"state_id":3176,"country_code":"PK","name":"Gujar Khan","latitude":33.25411,"longitude":73.30433}
+{"source_id":85456,"state_id":3176,"country_code":"PK","name":"Gujranwala","latitude":32.15567,"longitude":74.18705}
+{"source_id":85457,"state_id":3176,"country_code":"PK","name":"Gujrat","latitude":32.5742,"longitude":74.07542}
+{"source_id":85460,"state_id":3176,"country_code":"PK","name":"Hadali","latitude":32.64043,"longitude":74.56898}
+{"source_id":85461,"state_id":3176,"country_code":"PK","name":"Hafizabad","latitude":32.07095,"longitude":73.68802}
+{"source_id":85466,"state_id":3176,"country_code":"PK","name":"Harnoli","latitude":32.27871,"longitude":71.55429}
+{"source_id":85467,"state_id":3176,"country_code":"PK","name":"Harunabad","latitude":29.61206,"longitude":73.13802}
+{"source_id":143770,"state_id":3176,"country_code":"PK","name":"Hasan Abdal","latitude":33.8194861,"longitude":72.6890278}
+{"source_id":85468,"state_id":3176,"country_code":"PK","name":"Hasilpur","latitude":29.69221,"longitude":72.54566}
+{"source_id":85469,"state_id":3176,"country_code":"PK","name":"Haveli Lakha","latitude":30.45097,"longitude":73.69371}
+{"source_id":85471,"state_id":3176,"country_code":"PK","name":"Hazro","latitude":33.9099,"longitude":72.49179}
+{"source_id":85473,"state_id":3176,"country_code":"PK","name":"Hujra Shah Muqeem","latitude":30.74168,"longitude":73.82327}
+{"source_id":165448,"state_id":3176,"country_code":"PK","name":"Jahanian","latitude":30.03928,"longitude":71.8167}
+{"source_id":85478,"state_id":3176,"country_code":"PK","name":"Jahanian Shah","latitude":31.80541,"longitude":72.2774}
+{"source_id":85479,"state_id":3176,"country_code":"PK","name":"Jalalpur Jattan","latitude":32.64118,"longitude":74.20561}
+{"source_id":85480,"state_id":3176,"country_code":"PK","name":"Jalalpur Pirwala","latitude":29.5051,"longitude":71.22202}
+{"source_id":85481,"state_id":3176,"country_code":"PK","name":"Jampur","latitude":29.64235,"longitude":70.59518}
+{"source_id":85483,"state_id":3176,"country_code":"PK","name":"Jand","latitude":33.43304,"longitude":72.01877}
+{"source_id":85484,"state_id":3176,"country_code":"PK","name":"Jandiala Sher Khan","latitude":31.82098,"longitude":73.91815}
+{"source_id":85485,"state_id":3176,"country_code":"PK","name":"Jaranwala","latitude":31.3332,"longitude":73.41868}
+{"source_id":85487,"state_id":3176,"country_code":"PK","name":"Jatoi Shimali","latitude":29.51827,"longitude":70.84474}
+{"source_id":85488,"state_id":3176,"country_code":"PK","name":"Jauharabad","latitude":32.29016,"longitude":72.28182}
+{"source_id":85490,"state_id":3176,"country_code":"PK","name":"Jhang","latitude":31.30568,"longitude":72.32594}
+{"source_id":85491,"state_id":3176,"country_code":"PK","name":"Jhang Sadar","latitude":31.26981,"longitude":72.31687}
+{"source_id":85492,"state_id":3176,"country_code":"PK","name":"Jhawarian","latitude":32.36192,"longitude":72.62275}
+{"source_id":85493,"state_id":3176,"country_code":"PK","name":"Jhelum","latitude":32.93448,"longitude":73.73102}
+{"source_id":85499,"state_id":3176,"country_code":"PK","name":"Kabirwala","latitude":30.40472,"longitude":71.86269}
+{"source_id":85501,"state_id":3176,"country_code":"PK","name":"Kahna Nau","latitude":31.36709,"longitude":74.36899}
+{"source_id":85503,"state_id":3176,"country_code":"PK","name":"Kahuta","latitude":33.59183,"longitude":73.38736}
+{"source_id":85505,"state_id":3176,"country_code":"PK","name":"Kalabagh","latitude":32.96164,"longitude":71.54638}
+{"source_id":85506,"state_id":3176,"country_code":"PK","name":"Kalaswala","latitude":32.20081,"longitude":74.64858}
+{"source_id":85508,"state_id":3176,"country_code":"PK","name":"Kaleke Mandi","latitude":31.97597,"longitude":73.59999}
+{"source_id":85509,"state_id":3176,"country_code":"PK","name":"Kallar Kahar","latitude":32.77998,"longitude":72.69793}
+{"source_id":85510,"state_id":3176,"country_code":"PK","name":"Kalur Kot","latitude":32.15512,"longitude":71.26631}
+{"source_id":85512,"state_id":3176,"country_code":"PK","name":"Kamalia","latitude":30.72708,"longitude":72.64607}
+{"source_id":85513,"state_id":3176,"country_code":"PK","name":"Kamar Mushani","latitude":32.84318,"longitude":71.36192}
+{"source_id":85515,"state_id":3176,"country_code":"PK","name":"Kamoke","latitude":31.97526,"longitude":74.22304}
+{"source_id":85516,"state_id":3176,"country_code":"PK","name":"Kamra","latitude":33.74698,"longitude":73.51229}
+{"source_id":85520,"state_id":3176,"country_code":"PK","name":"Kanganpur","latitude":30.76468,"longitude":74.12286}
+{"source_id":85525,"state_id":3176,"country_code":"PK","name":"Karor","latitude":31.2246,"longitude":70.95153}
+{"source_id":85527,"state_id":3176,"country_code":"PK","name":"Kasur","latitude":31.11866,"longitude":74.45025}
+{"source_id":85528,"state_id":3176,"country_code":"PK","name":"Keshupur","latitude":32.26,"longitude":72.5}
+{"source_id":85535,"state_id":3176,"country_code":"PK","name":"Khairpur Tamewali","latitude":29.58139,"longitude":72.23804}
+{"source_id":85537,"state_id":3176,"country_code":"PK","name":"Khandowa","latitude":32.74255,"longitude":72.73478}
+{"source_id":85538,"state_id":3176,"country_code":"PK","name":"Khanewal","latitude":30.30173,"longitude":71.93212}
+{"source_id":85539,"state_id":3176,"country_code":"PK","name":"Khangah Dogran","latitude":31.83294,"longitude":73.62213}
+{"source_id":85540,"state_id":3176,"country_code":"PK","name":"Khangarh","latitude":29.91446,"longitude":71.16067}
+{"source_id":85541,"state_id":3176,"country_code":"PK","name":"Khanpur","latitude":28.64739,"longitude":70.65694}
+{"source_id":85544,"state_id":3176,"country_code":"PK","name":"Kharian","latitude":32.81612,"longitude":73.88697}
+{"source_id":85545,"state_id":3176,"country_code":"PK","name":"Khewra","latitude":32.6491,"longitude":73.01059}
+{"source_id":85546,"state_id":3176,"country_code":"PK","name":"Khurrianwala","latitude":31.49936,"longitude":73.26763}
+{"source_id":85547,"state_id":3176,"country_code":"PK","name":"Khushab","latitude":32.29667,"longitude":72.3525}
+{"source_id":143771,"state_id":3176,"country_code":"PK","name":"Kohror Pakka","latitude":29.62382,"longitude":71.91673}
+{"source_id":167885,"state_id":3176,"country_code":"PK","name":"Kot Addu","latitude":30.46907,"longitude":70.96699}
+{"source_id":85555,"state_id":3176,"country_code":"PK","name":"Kot Ghulam Muhammad","latitude":32.33311,"longitude":74.54694}
+{"source_id":85557,"state_id":3176,"country_code":"PK","name":"Kot Mumin","latitude":32.18843,"longitude":73.02987}
+{"source_id":85558,"state_id":3176,"country_code":"PK","name":"Kot Radha Kishan","latitude":31.17068,"longitude":74.10126}
+{"source_id":85559,"state_id":3176,"country_code":"PK","name":"Kot Rajkour","latitude":32.41208,"longitude":74.62855}
+{"source_id":85560,"state_id":3176,"country_code":"PK","name":"Kot Samaba","latitude":28.55207,"longitude":70.46837}
+{"source_id":85561,"state_id":3176,"country_code":"PK","name":"Kot Sultan","latitude":30.7737,"longitude":70.93125}
+{"source_id":85564,"state_id":3176,"country_code":"PK","name":"Kotli Loharan","latitude":32.58893,"longitude":74.49466}
+{"source_id":85567,"state_id":3176,"country_code":"PK","name":"Kundian","latitude":32.45775,"longitude":71.47892}
+{"source_id":85568,"state_id":3176,"country_code":"PK","name":"Kunjah","latitude":32.52982,"longitude":73.97486}
+{"source_id":85571,"state_id":3176,"country_code":"PK","name":"Ladhewala Waraich","latitude":32.15692,"longitude":74.11564}
+{"source_id":85572,"state_id":3176,"country_code":"PK","name":"Lahore","latitude":31.558,"longitude":74.35071}
+{"source_id":85575,"state_id":3176,"country_code":"PK","name":"Lala Musa","latitude":32.70138,"longitude":73.95746}
+{"source_id":85576,"state_id":3176,"country_code":"PK","name":"Lalian","latitude":31.82462,"longitude":72.80116}
+{"source_id":85580,"state_id":3176,"country_code":"PK","name":"Layyah","latitude":30.96128,"longitude":70.93904}
+{"source_id":85582,"state_id":3176,"country_code":"PK","name":"Liliani","latitude":32.20393,"longitude":72.9512}
+{"source_id":85583,"state_id":3176,"country_code":"PK","name":"Lodhran","latitude":29.5339,"longitude":71.63244}
+{"source_id":85588,"state_id":3176,"country_code":"PK","name":"Mailsi","latitude":29.80123,"longitude":72.17398}
+{"source_id":85589,"state_id":3176,"country_code":"PK","name":"Malakwal","latitude":32.55449,"longitude":73.21274}
+{"source_id":85592,"state_id":3176,"country_code":"PK","name":"Mamu Kanjan","latitude":30.83044,"longitude":72.79943}
+{"source_id":85593,"state_id":3176,"country_code":"PK","name":"Mananwala","latitude":31.58803,"longitude":73.68927}
+{"source_id":85594,"state_id":3176,"country_code":"PK","name":"Mandi Bahauddin","latitude":32.58704,"longitude":73.49123}
+{"source_id":85595,"state_id":3176,"country_code":"PK","name":"Mangla","latitude":31.89306,"longitude":72.38167}
+{"source_id":85596,"state_id":3176,"country_code":"PK","name":"Mankera","latitude":31.38771,"longitude":71.44047}
+{"source_id":85604,"state_id":3176,"country_code":"PK","name":"Mehmand Chak","latitude":32.78518,"longitude":73.82306}
+{"source_id":85606,"state_id":3176,"country_code":"PK","name":"Mian Channun","latitude":30.44067,"longitude":72.35679}
+{"source_id":85607,"state_id":3176,"country_code":"PK","name":"Mianke Mor","latitude":31.2024,"longitude":73.94857}
+{"source_id":85608,"state_id":3176,"country_code":"PK","name":"Mianwali","latitude":32.57756,"longitude":71.52847}
+{"source_id":85609,"state_id":3176,"country_code":"PK","name":"Minchinabad","latitude":30.16356,"longitude":73.56858}
+{"source_id":85619,"state_id":3176,"country_code":"PK","name":"Mitha Tiwana","latitude":32.2454,"longitude":72.10615}
+{"source_id":85622,"state_id":3176,"country_code":"PK","name":"Moza Shahwala","latitude":30.80563,"longitude":70.84911}
+{"source_id":85623,"state_id":3176,"country_code":"PK","name":"Multan","latitude":30.19679,"longitude":71.47824}
+{"source_id":85624,"state_id":3176,"country_code":"PK","name":"Muridke","latitude":31.80258,"longitude":74.25772}
+{"source_id":85625,"state_id":3176,"country_code":"PK","name":"Murree","latitude":33.90836,"longitude":73.3903}
+{"source_id":85626,"state_id":3176,"country_code":"PK","name":"Mustafabad","latitude":30.89222,"longitude":73.49889}
+{"source_id":85627,"state_id":3176,"country_code":"PK","name":"Muzaffargarh","latitude":30.07258,"longitude":71.19379}
+{"source_id":85631,"state_id":3176,"country_code":"PK","name":"Nankana Sahib","latitude":31.4501,"longitude":73.70653}
+{"source_id":85632,"state_id":3176,"country_code":"PK","name":"Narang Mandi","latitude":31.90376,"longitude":74.51587}
+{"source_id":85633,"state_id":3176,"country_code":"PK","name":"Narowal","latitude":32.10197,"longitude":74.87303}
+{"source_id":85638,"state_id":3176,"country_code":"PK","name":"Naushahra Virkan","latitude":31.96258,"longitude":73.97117}
+{"source_id":85641,"state_id":3176,"country_code":"PK","name":"Nazir Town","latitude":33.30614,"longitude":73.4833}
+{"source_id":85650,"state_id":3176,"country_code":"PK","name":"Okara","latitude":30.81029,"longitude":73.45155}
+{"source_id":143774,"state_id":3176,"country_code":"PK","name":"Pakki Shagwanwali","latitude":30.79033,"longitude":70.87139}
+{"source_id":85655,"state_id":3176,"country_code":"PK","name":"Pakpattan","latitude":30.34314,"longitude":73.38944}
+{"source_id":85659,"state_id":3176,"country_code":"PK","name":"Pasrur","latitude":32.26286,"longitude":74.66327}
+{"source_id":85660,"state_id":3176,"country_code":"PK","name":"Pattoki","latitude":31.02021,"longitude":73.85333}
+{"source_id":85662,"state_id":3176,"country_code":"PK","name":"Phalia","latitude":32.43104,"longitude":73.579}
+{"source_id":85663,"state_id":3176,"country_code":"PK","name":"Pind Dadan Khan","latitude":32.58662,"longitude":73.04456}
+{"source_id":85664,"state_id":3176,"country_code":"PK","name":"Pindi Bhattian","latitude":31.89844,"longitude":73.27339}
+{"source_id":85665,"state_id":3176,"country_code":"PK","name":"Pindi Gheb","latitude":33.24095,"longitude":72.2648}
+{"source_id":85667,"state_id":3176,"country_code":"PK","name":"Pir Mahal","latitude":30.76663,"longitude":72.43455}
+{"source_id":85670,"state_id":3176,"country_code":"PK","name":"Qadirpur Ran","latitude":30.29184,"longitude":71.67164}
+{"source_id":143775,"state_id":3176,"country_code":"PK","name":"Qila Didar Singh","latitude":32.13419,"longitude":74.01631}
+{"source_id":85389,"state_id":3176,"country_code":"PK","name":"Rabwah","latitude":31.75511,"longitude":72.91403}
+{"source_id":85674,"state_id":3176,"country_code":"PK","name":"Rahim Yar Khan","latitude":28.41987,"longitude":70.30345}
+{"source_id":85675,"state_id":3176,"country_code":"PK","name":"Raiwind","latitude":31.24895,"longitude":74.21534}
+{"source_id":85676,"state_id":3176,"country_code":"PK","name":"Raja Jang","latitude":31.22078,"longitude":74.25483}
+{"source_id":85677,"state_id":3176,"country_code":"PK","name":"Rajanpur","latitude":29.10408,"longitude":70.32969}
+{"source_id":85680,"state_id":3176,"country_code":"PK","name":"Rasulnagar","latitude":32.32794,"longitude":73.7804}
+{"source_id":85683,"state_id":3176,"country_code":"PK","name":"Rawalpindi","latitude":33.59733,"longitude":73.0479}
+{"source_id":85685,"state_id":3176,"country_code":"PK","name":"Renala Khurd","latitude":30.87878,"longitude":73.59857}
+{"source_id":85688,"state_id":3176,"country_code":"PK","name":"Rojhan","latitude":28.68735,"longitude":69.9535}
+{"source_id":85690,"state_id":3176,"country_code":"PK","name":"Sadiqabad","latitude":28.3091,"longitude":70.12652}
+{"source_id":85691,"state_id":3176,"country_code":"PK","name":"Sahiwal","latitude":30.66595,"longitude":73.10186}
+{"source_id":85694,"state_id":3176,"country_code":"PK","name":"Sambrial","latitude":32.47835,"longitude":74.35338}
+{"source_id":85696,"state_id":3176,"country_code":"PK","name":"Sangla Hill","latitude":31.71667,"longitude":73.38333}
+{"source_id":85697,"state_id":3176,"country_code":"PK","name":"Sanjwal","latitude":33.76105,"longitude":72.43315}
+{"source_id":85699,"state_id":3176,"country_code":"PK","name":"Sarai Alamgir","latitude":32.90495,"longitude":73.75518}
+{"source_id":85701,"state_id":3176,"country_code":"PK","name":"Sarai Sidhu","latitude":30.59476,"longitude":71.9699}
+{"source_id":85702,"state_id":3176,"country_code":"PK","name":"Sargodha","latitude":32.08586,"longitude":72.67418}
+{"source_id":168148,"state_id":3176,"country_code":"PK","name":"Shahkot","latitude":31.5616667,"longitude":73.4875}
+{"source_id":85709,"state_id":3176,"country_code":"PK","name":"Shahpur","latitude":32.2682,"longitude":72.46884}
+{"source_id":85711,"state_id":3176,"country_code":"PK","name":"Shahr Sultan","latitude":29.57517,"longitude":71.02209}
+{"source_id":85712,"state_id":3176,"country_code":"PK","name":"Shakargarh","latitude":32.26361,"longitude":75.16008}
+{"source_id":85713,"state_id":3176,"country_code":"PK","name":"Sharqpur","latitude":31.46116,"longitude":74.10091}
+{"source_id":85714,"state_id":3176,"country_code":"PK","name":"Sheikhupura","latitude":31.71287,"longitude":73.98556}
+{"source_id":85719,"state_id":3176,"country_code":"PK","name":"Shujaabad","latitude":29.88092,"longitude":71.29344}
+{"source_id":85720,"state_id":3176,"country_code":"PK","name":"Sialkot","latitude":32.49268,"longitude":74.53134}
+{"source_id":85722,"state_id":3176,"country_code":"PK","name":"Sillanwali","latitude":31.82539,"longitude":72.54064}
+{"source_id":85726,"state_id":3176,"country_code":"PK","name":"Sodhra","latitude":32.46211,"longitude":74.18207}
+{"source_id":85729,"state_id":3176,"country_code":"PK","name":"Sukheke Mandi","latitude":31.86541,"longitude":73.50875}
+{"source_id":85732,"state_id":3176,"country_code":"PK","name":"Surkhpur","latitude":32.71816,"longitude":74.44773}
+{"source_id":85735,"state_id":3176,"country_code":"PK","name":"Talagang","latitude":32.92766,"longitude":72.41594}
+{"source_id":85736,"state_id":3176,"country_code":"PK","name":"Talamba","latitude":30.52693,"longitude":72.24079}
+{"source_id":85738,"state_id":3176,"country_code":"PK","name":"Tandlianwala","latitude":31.03359,"longitude":73.13268}
+{"source_id":85748,"state_id":3176,"country_code":"PK","name":"Taunsa","latitude":30.70358,"longitude":70.65054}
+{"source_id":85753,"state_id":3176,"country_code":"PK","name":"Toba Tek Singh","latitude":30.97127,"longitude":72.48275}
+{"source_id":85763,"state_id":3176,"country_code":"PK","name":"Vehari","latitude":30.0445,"longitude":72.3556}
+{"source_id":143779,"state_id":3176,"country_code":"PK","name":"Wah","latitude":33.81,"longitude":72.7097222}
+{"source_id":143780,"state_id":3176,"country_code":"PK","name":"Warburton","latitude":31.55,"longitude":73.8333}
+{"source_id":85766,"state_id":3176,"country_code":"PK","name":"Wazirabad","latitude":32.44324,"longitude":74.12}
+{"source_id":143781,"state_id":3176,"country_code":"PK","name":"West Punjab","latitude":31,"longitude":72}
+{"source_id":85767,"state_id":3176,"country_code":"PK","name":"Yazman","latitude":29.12122,"longitude":71.74459}
+{"source_id":85768,"state_id":3176,"country_code":"PK","name":"Zafarwal","latitude":32.34464,"longitude":74.8999}
+{"source_id":85769,"state_id":3176,"country_code":"PK","name":"Zahir Pir","latitude":28.81284,"longitude":70.52341}
+{"source_id":85330,"state_id":3175,"country_code":"PK","name":"Adilpur","latitude":27.93677,"longitude":69.31941}
+{"source_id":85344,"state_id":3175,"country_code":"PK","name":"Badin","latitude":24.656,"longitude":68.837}
+{"source_id":85346,"state_id":3175,"country_code":"PK","name":"Bagarji","latitude":27.75431,"longitude":68.75866}
+{"source_id":85350,"state_id":3175,"country_code":"PK","name":"Bandhi","latitude":26.58761,"longitude":68.30215}
+{"source_id":85361,"state_id":3175,"country_code":"PK","name":"Berani","latitude":25.78497,"longitude":68.80754}
+{"source_id":85365,"state_id":3175,"country_code":"PK","name":"Bhan","latitude":26.55831,"longitude":67.72139}
+{"source_id":85369,"state_id":3175,"country_code":"PK","name":"Bhiria","latitude":26.91041,"longitude":68.19466}
+{"source_id":85370,"state_id":3175,"country_code":"PK","name":"Bhit Shah","latitude":25.80565,"longitude":68.49143}
+{"source_id":85372,"state_id":3175,"country_code":"PK","name":"Bozdar Wada","latitude":27.183,"longitude":68.6358}
+{"source_id":85373,"state_id":3175,"country_code":"PK","name":"Bulri","latitude":24.86667,"longitude":68.33333}
+{"source_id":85377,"state_id":3175,"country_code":"PK","name":"Chak","latitude":27.85838,"longitude":68.83378}
+{"source_id":85386,"state_id":3175,"country_code":"PK","name":"Chamber","latitude":25.29362,"longitude":68.81176}
+{"source_id":85391,"state_id":3175,"country_code":"PK","name":"Chhor","latitude":25.5126,"longitude":69.78437}
+{"source_id":85399,"state_id":3175,"country_code":"PK","name":"Chuhar Jamali","latitude":24.3944,"longitude":67.99298}
+{"source_id":85403,"state_id":3175,"country_code":"PK","name":"Dadu","latitude":26.73033,"longitude":67.7769}
+{"source_id":165445,"state_id":3175,"country_code":"PK","name":"Daharki","latitude":28.05361,"longitude":69.70249}
+{"source_id":85408,"state_id":3175,"country_code":"PK","name":"Daromehar","latitude":24.79382,"longitude":68.17978}
+{"source_id":85410,"state_id":3175,"country_code":"PK","name":"Darya Khan Marri","latitude":26.67765,"longitude":68.28666}
+{"source_id":85413,"state_id":3175,"country_code":"PK","name":"Daulatpur","latitude":26.50158,"longitude":67.97079}
+{"source_id":85415,"state_id":3175,"country_code":"PK","name":"Daur","latitude":26.45528,"longitude":68.31835}
+{"source_id":85423,"state_id":3175,"country_code":"PK","name":"Dhoro Naro","latitude":25.50484,"longitude":69.5709}
+{"source_id":85424,"state_id":3175,"country_code":"PK","name":"Digri","latitude":25.15657,"longitude":69.11098}
+{"source_id":85429,"state_id":3175,"country_code":"PK","name":"Diplo","latitude":24.46688,"longitude":69.58114}
+{"source_id":85431,"state_id":3175,"country_code":"PK","name":"Dokri","latitude":27.37421,"longitude":68.09715}
+{"source_id":85443,"state_id":3175,"country_code":"PK","name":"Gambat","latitude":27.3517,"longitude":68.5215}
+{"source_id":85446,"state_id":3175,"country_code":"PK","name":"Garhiyasin","latitude":27.90631,"longitude":68.5121}
+{"source_id":85447,"state_id":3175,"country_code":"PK","name":"Gharo","latitude":24.74182,"longitude":67.58534}
+{"source_id":85448,"state_id":3175,"country_code":"PK","name":"Ghauspur","latitude":28.13882,"longitude":69.08245}
+{"source_id":85449,"state_id":3175,"country_code":"PK","name":"Ghotki","latitude":28.00437,"longitude":69.31569}
+{"source_id":85452,"state_id":3175,"country_code":"PK","name":"Goth Garelo","latitude":27.43521,"longitude":68.07572}
+{"source_id":85453,"state_id":3175,"country_code":"PK","name":"Goth Phulji","latitude":26.88099,"longitude":67.68239}
+{"source_id":85454,"state_id":3175,"country_code":"PK","name":"Goth Radhan","latitude":27.19846,"longitude":67.95348}
+{"source_id":85462,"state_id":3175,"country_code":"PK","name":"Hala","latitude":25.81459,"longitude":68.42198}
+{"source_id":85472,"state_id":3175,"country_code":"PK","name":"Hingorja","latitude":27.21088,"longitude":68.41598}
+{"source_id":85474,"state_id":3175,"country_code":"PK","name":"Hyderabad","latitude":25.39242,"longitude":68.37366}
+{"source_id":85476,"state_id":3175,"country_code":"PK","name":"Islamkot","latitude":24.69904,"longitude":70.17982}
+{"source_id":85477,"state_id":3175,"country_code":"PK","name":"Jacobabad","latitude":28.28187,"longitude":68.43761}
+{"source_id":85498,"state_id":3175,"country_code":"PK","name":"Jām Sāhib","latitude":26.29583,"longitude":68.62917}
+{"source_id":85482,"state_id":3175,"country_code":"PK","name":"Jamshoro","latitude":25.43608,"longitude":68.28017}
+{"source_id":85486,"state_id":3175,"country_code":"PK","name":"Jati","latitude":24.35492,"longitude":68.26732}
+{"source_id":85494,"state_id":3175,"country_code":"PK","name":"Jhol","latitude":25.95533,"longitude":68.88871}
+{"source_id":85496,"state_id":3175,"country_code":"PK","name":"Johi","latitude":26.69225,"longitude":67.61431}
+{"source_id":85500,"state_id":3175,"country_code":"PK","name":"Kadhan","latitude":24.48041,"longitude":68.98551}
+{"source_id":85514,"state_id":3175,"country_code":"PK","name":"Kambar","latitude":27.58753,"longitude":68.00066}
+{"source_id":85517,"state_id":3175,"country_code":"PK","name":"Kandhkot","latitude":28.24574,"longitude":69.17974}
+{"source_id":85518,"state_id":3175,"country_code":"PK","name":"Kandiari","latitude":26.9155,"longitude":68.52193}
+{"source_id":85519,"state_id":3175,"country_code":"PK","name":"Kandiaro","latitude":27.05918,"longitude":68.21022}
+{"source_id":85521,"state_id":3175,"country_code":"PK","name":"Karachi","latitude":24.8608,"longitude":67.0104}
+{"source_id":85523,"state_id":3175,"country_code":"PK","name":"Karaundi","latitude":26.89709,"longitude":68.40643}
+{"source_id":85524,"state_id":3175,"country_code":"PK","name":"Kario Ghanwar","latitude":24.80817,"longitude":68.60483}
+{"source_id":85526,"state_id":3175,"country_code":"PK","name":"Kashmor","latitude":28.4326,"longitude":69.58364}
+{"source_id":85529,"state_id":3175,"country_code":"PK","name":"Keti Bandar","latitude":24.14422,"longitude":67.45094}
+{"source_id":85531,"state_id":3175,"country_code":"PK","name":"Khadro","latitude":26.14713,"longitude":68.71777}
+{"source_id":85532,"state_id":3175,"country_code":"PK","name":"Khairpur","latitude":28.06437,"longitude":69.70363}
+{"source_id":85533,"state_id":3175,"country_code":"PK","name":"Khairpur Mir’s","latitude":27.52948,"longitude":68.75915}
+{"source_id":85534,"state_id":3175,"country_code":"PK","name":"Khairpur Nathan Shah","latitude":27.09064,"longitude":67.73489}
+{"source_id":85542,"state_id":3175,"country_code":"PK","name":"Khanpur Mahar","latitude":27.84088,"longitude":69.41302}
+{"source_id":85554,"state_id":3175,"country_code":"PK","name":"Kot Diji","latitude":27.34156,"longitude":68.70821}
+{"source_id":85565,"state_id":3175,"country_code":"PK","name":"Kotri","latitude":25.36566,"longitude":68.30831}
+{"source_id":85569,"state_id":3175,"country_code":"PK","name":"Kunri","latitude":25.17874,"longitude":69.56572}
+{"source_id":85573,"state_id":3175,"country_code":"PK","name":"Lakhi","latitude":27.84884,"longitude":68.69972}
+{"source_id":85578,"state_id":3175,"country_code":"PK","name":"Larkana","latitude":27.55898,"longitude":68.21204}
+{"source_id":85587,"state_id":3175,"country_code":"PK","name":"Madeji","latitude":27.75314,"longitude":68.45166}
+{"source_id":85591,"state_id":3175,"country_code":"PK","name":"Malir Cantonment","latitude":24.94343,"longitude":67.20591}
+{"source_id":85601,"state_id":3175,"country_code":"PK","name":"Matiari","latitude":25.59709,"longitude":68.4467}
+{"source_id":85602,"state_id":3175,"country_code":"PK","name":"Matli","latitude":25.0429,"longitude":68.65591}
+{"source_id":85603,"state_id":3175,"country_code":"PK","name":"Mehar","latitude":27.18027,"longitude":67.82051}
+{"source_id":165452,"state_id":3175,"country_code":"PK","name":"Mian Sahib","latitude":28.15341,"longitude":68.64182}
+{"source_id":85612,"state_id":3175,"country_code":"PK","name":"Miro Khan","latitude":27.75985,"longitude":68.09195}
+{"source_id":85613,"state_id":3175,"country_code":"PK","name":"Mirpur Bhtoro","latitude":24.72852,"longitude":68.2601}
+{"source_id":85615,"state_id":3175,"country_code":"PK","name":"Mirpur Khas","latitude":25.5276,"longitude":69.01255}
+{"source_id":85616,"state_id":3175,"country_code":"PK","name":"Mirpur Mathelo","latitude":28.02136,"longitude":69.54914}
+{"source_id":85617,"state_id":3175,"country_code":"PK","name":"Mirpur Sakro","latitude":24.54692,"longitude":67.62797}
+{"source_id":85618,"state_id":3175,"country_code":"PK","name":"Mirwah Gorchani","latitude":25.30981,"longitude":69.05019}
+{"source_id":85620,"state_id":3175,"country_code":"PK","name":"Mithi","latitude":24.73701,"longitude":69.79707}
+{"source_id":85621,"state_id":3175,"country_code":"PK","name":"Moro","latitude":26.66317,"longitude":68.00016}
+{"source_id":85630,"state_id":3175,"country_code":"PK","name":"Nabisar","latitude":25.06717,"longitude":69.6434}
+{"source_id":85634,"state_id":3175,"country_code":"PK","name":"Nasirabad","latitude":27.38137,"longitude":67.91644}
+{"source_id":85636,"state_id":3175,"country_code":"PK","name":"Naudero","latitude":27.66684,"longitude":68.3609}
+{"source_id":85637,"state_id":3175,"country_code":"PK","name":"Naukot","latitude":24.85822,"longitude":69.40153}
+{"source_id":85639,"state_id":3175,"country_code":"PK","name":"Naushahro Firoz","latitude":26.8401,"longitude":68.12265}
+{"source_id":85640,"state_id":3175,"country_code":"PK","name":"Nawabshah","latitude":26.23939,"longitude":68.40369}
+{"source_id":85642,"state_id":3175,"country_code":"PK","name":"New Bādāh","latitude":27.34167,"longitude":68.03194}
+{"source_id":85653,"state_id":3175,"country_code":"PK","name":"Pad Idan","latitude":26.77455,"longitude":68.30094}
+{"source_id":85657,"state_id":3175,"country_code":"PK","name":"Pano Aqil","latitude":27.85619,"longitude":69.11111}
+{"source_id":85666,"state_id":3175,"country_code":"PK","name":"Pir Jo Goth","latitude":27.59178,"longitude":68.61848}
+{"source_id":85669,"state_id":3175,"country_code":"PK","name":"Pithoro","latitude":25.51122,"longitude":69.37803}
+{"source_id":85678,"state_id":3175,"country_code":"PK","name":"Rajo Khanani","latitude":24.98391,"longitude":68.8537}
+{"source_id":85679,"state_id":3175,"country_code":"PK","name":"Ranipur","latitude":27.2872,"longitude":68.50623}
+{"source_id":85681,"state_id":3175,"country_code":"PK","name":"Ratodero","latitude":27.80227,"longitude":68.28902}
+{"source_id":85687,"state_id":3175,"country_code":"PK","name":"Rohri","latitude":27.69203,"longitude":68.89503}
+{"source_id":85689,"state_id":3175,"country_code":"PK","name":"Rustam","latitude":27.96705,"longitude":68.80386}
+{"source_id":85692,"state_id":3175,"country_code":"PK","name":"Sakrand","latitude":26.13845,"longitude":68.27444}
+{"source_id":85693,"state_id":3175,"country_code":"PK","name":"Samaro","latitude":25.28143,"longitude":69.39623}
+{"source_id":85695,"state_id":3175,"country_code":"PK","name":"Sanghar","latitude":26.04694,"longitude":68.94917}
+{"source_id":85698,"state_id":3175,"country_code":"PK","name":"Sann","latitude":26.0403,"longitude":68.13763}
+{"source_id":85703,"state_id":3175,"country_code":"PK","name":"Sehwan","latitude":26.42495,"longitude":67.86126}
+{"source_id":85704,"state_id":3175,"country_code":"PK","name":"Setharja Old","latitude":27.2127,"longitude":68.46883}
+{"source_id":85706,"state_id":3175,"country_code":"PK","name":"Shahdad Kot","latitude":27.84726,"longitude":67.90679}
+{"source_id":85707,"state_id":3175,"country_code":"PK","name":"Shahdadpur","latitude":25.92539,"longitude":68.6228}
+{"source_id":85710,"state_id":3175,"country_code":"PK","name":"Shahpur Chakar","latitude":26.15411,"longitude":68.65013}
+{"source_id":85715,"state_id":3175,"country_code":"PK","name":"Shikarpur","latitude":27.95558,"longitude":68.63823}
+{"source_id":85723,"state_id":3175,"country_code":"PK","name":"Sinjhoro","latitude":26.03008,"longitude":68.80867}
+{"source_id":85734,"state_id":3175,"country_code":"PK","name":"Sīta Road","latitude":27.03333,"longitude":67.85}
+{"source_id":85725,"state_id":3175,"country_code":"PK","name":"Sobhodero","latitude":27.30475,"longitude":68.39715}
+{"source_id":85730,"state_id":3175,"country_code":"PK","name":"Sukkur","latitude":27.70323,"longitude":68.85889}
+{"source_id":85737,"state_id":3175,"country_code":"PK","name":"Talhar","latitude":24.88454,"longitude":68.81437}
+{"source_id":85739,"state_id":3175,"country_code":"PK","name":"Tando Adam","latitude":25.76818,"longitude":68.66196}
+{"source_id":85740,"state_id":3175,"country_code":"PK","name":"Tando Allahyar","latitude":25.4605,"longitude":68.71745}
+{"source_id":85741,"state_id":3175,"country_code":"PK","name":"Tando Bago","latitude":24.78914,"longitude":68.96535}
+{"source_id":85742,"state_id":3175,"country_code":"PK","name":"Tando Jam","latitude":25.42813,"longitude":68.52923}
+{"source_id":85743,"state_id":3175,"country_code":"PK","name":"Tando Mitha Khan","latitude":25.99625,"longitude":69.20251}
+{"source_id":85744,"state_id":3175,"country_code":"PK","name":"Tando Muhammad Khan","latitude":25.12384,"longitude":68.53677}
+{"source_id":85746,"state_id":3175,"country_code":"PK","name":"Tangwani","latitude":28.27886,"longitude":68.9976}
+{"source_id":85750,"state_id":3175,"country_code":"PK","name":"Tharu Shah","latitude":26.9423,"longitude":68.11759}
+{"source_id":85751,"state_id":3175,"country_code":"PK","name":"Thatta","latitude":24.74745,"longitude":67.92353}
+{"source_id":85752,"state_id":3175,"country_code":"PK","name":"Thul","latitude":28.2403,"longitude":68.7755}
+{"source_id":85756,"state_id":3175,"country_code":"PK","name":"Ubauro","latitude":28.16429,"longitude":69.73114}
+{"source_id":85757,"state_id":3175,"country_code":"PK","name":"Umarkot","latitude":25.36329,"longitude":69.74184}
+{"source_id":143778,"state_id":3175,"country_code":"PK","name":"Umerkot","latitude":25.3613889,"longitude":69.7361111}
+{"source_id":85765,"state_id":3175,"country_code":"PK","name":"Warah","latitude":27.44805,"longitude":67.79654}

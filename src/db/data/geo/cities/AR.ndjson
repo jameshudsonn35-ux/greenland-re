@@ -1,0 +1,1022 @@
+{"source_id":154263,"state_id":4880,"country_code":"AR","name":"Agronomía","latitude":-34.5922264,"longitude":-58.4999764}
+{"source_id":154264,"state_id":4880,"country_code":"AR","name":"Almagro","latitude":-34.6098514,"longitude":-58.4432261}
+{"source_id":154265,"state_id":4880,"country_code":"AR","name":"Balvanera","latitude":-34.6092855,"longitude":-58.4237589}
+{"source_id":154266,"state_id":4880,"country_code":"AR","name":"Barracas","latitude":-34.6444873,"longitude":-58.4051688}
+{"source_id":154267,"state_id":4880,"country_code":"AR","name":"Belgrano","latitude":-34.5554327,"longitude":-58.4713857}
+{"source_id":154268,"state_id":4880,"country_code":"AR","name":"Boedo","latitude":-34.6303842,"longitude":-58.4397417}
+{"source_id":154269,"state_id":4880,"country_code":"AR","name":"Caballito","latitude":-34.6166192,"longitude":-58.4653299}
+{"source_id":154270,"state_id":4880,"country_code":"AR","name":"Chacarita","latitude":-34.5880275,"longitude":-58.4733273}
+{"source_id":154271,"state_id":4880,"country_code":"AR","name":"Coghlan","latitude":-34.5601732,"longitude":-58.4853676}
+{"source_id":154272,"state_id":4880,"country_code":"AR","name":"Colegiales","latitude":-34.5746318,"longitude":-58.461947}
+{"source_id":154273,"state_id":4880,"country_code":"AR","name":"Constitución","latitude":-34.6257702,"longitude":-58.3939347}
+{"source_id":154274,"state_id":4880,"country_code":"AR","name":"Flores","latitude":-34.635286,"longitude":-58.4988147}
+{"source_id":154275,"state_id":4880,"country_code":"AR","name":"Floresta","latitude":-34.6277819,"longitude":-58.5053516}
+{"source_id":154276,"state_id":4880,"country_code":"AR","name":"La Boca","latitude":-34.6375514,"longitude":-58.3822951}
+{"source_id":154277,"state_id":4880,"country_code":"AR","name":"La Paternal","latitude":-34.5963613,"longitude":-58.4778334}
+{"source_id":154278,"state_id":4880,"country_code":"AR","name":"Liniers","latitude":-34.6449483,"longitude":-58.5367029}
+{"source_id":154279,"state_id":4880,"country_code":"AR","name":"Mataderos","latitude":-34.6588853,"longitude":-58.5228812}
+{"source_id":154280,"state_id":4880,"country_code":"AR","name":"Monserrat","latitude":-34.6125406,"longitude":-58.3896419}
+{"source_id":154281,"state_id":4880,"country_code":"AR","name":"Monte Castro","latitude":-34.6187699,"longitude":-58.5174323}
+{"source_id":154282,"state_id":4880,"country_code":"AR","name":"Nueva Pompeya","latitude":-34.6500581,"longitude":-58.4425261}
+{"source_id":154283,"state_id":4880,"country_code":"AR","name":"Núñez","latitude":-34.5427003,"longitude":-58.4816943}
+{"source_id":154284,"state_id":4880,"country_code":"AR","name":"Palermo","latitude":-34.5733558,"longitude":-58.4622154}
+{"source_id":154285,"state_id":4880,"country_code":"AR","name":"Parque Avellaneda","latitude":-34.6507537,"longitude":-58.4984284}
+{"source_id":154286,"state_id":4880,"country_code":"AR","name":"Parque Chacabuco","latitude":-34.6371383,"longitude":-58.4595346}
+{"source_id":154287,"state_id":4880,"country_code":"AR","name":"Parque Chas","latitude":-34.5848615,"longitude":-58.4901063}
+{"source_id":154288,"state_id":4880,"country_code":"AR","name":"Parque Patricios","latitude":-34.6378869,"longitude":-58.4222586}
+{"source_id":154289,"state_id":4880,"country_code":"AR","name":"Puerto Madero","latitude":-34.6135866,"longitude":-58.3728685}
+{"source_id":154290,"state_id":4880,"country_code":"AR","name":"Recoleta","latitude":-34.5847906,"longitude":-58.4169425}
+{"source_id":154291,"state_id":4880,"country_code":"AR","name":"Retiro","latitude":-34.5893608,"longitude":-58.397388}
+{"source_id":154292,"state_id":4880,"country_code":"AR","name":"Saavedra","latitude":-34.5543121,"longitude":-58.5097595}
+{"source_id":154293,"state_id":4880,"country_code":"AR","name":"San Cristóbal","latitude":-34.6242393,"longitude":-58.4121565}
+{"source_id":154294,"state_id":4880,"country_code":"AR","name":"San Nicolás","latitude":-34.6039037,"longitude":-58.3905912}
+{"source_id":154295,"state_id":4880,"country_code":"AR","name":"San Telmo","latitude":-34.6225421,"longitude":-58.3805578}
+{"source_id":154296,"state_id":4880,"country_code":"AR","name":"Vélez Sársfield","latitude":-34.6312982,"longitude":-58.5135192}
+{"source_id":154297,"state_id":4880,"country_code":"AR","name":"Versalles","latitude":-34.6291544,"longitude":-58.5296382}
+{"source_id":154298,"state_id":4880,"country_code":"AR","name":"Villa Crespo","latitude":-34.5981159,"longitude":-58.4617483}
+{"source_id":154299,"state_id":4880,"country_code":"AR","name":"Villa del Parque","latitude":-34.6058765,"longitude":-58.5106441}
+{"source_id":154300,"state_id":4880,"country_code":"AR","name":"Villa Devoto","latitude":-34.6004693,"longitude":-58.5544326}
+{"source_id":154301,"state_id":4880,"country_code":"AR","name":"Villa General Mitre","latitude":-34.6104897,"longitude":-58.4797419}
+{"source_id":154302,"state_id":4880,"country_code":"AR","name":"Villa Lugano","latitude":-34.6748591,"longitude":-58.4970458}
+{"source_id":154303,"state_id":4880,"country_code":"AR","name":"Villa Luro","latitude":-34.6350067,"longitude":-58.5226937}
+{"source_id":154304,"state_id":4880,"country_code":"AR","name":"Villa Ortúzar","latitude":-34.5814874,"longitude":-58.4789875}
+{"source_id":154305,"state_id":4880,"country_code":"AR","name":"Villa Pueyrredón","latitude":-34.5818255,"longitude":-58.5226493}
+{"source_id":154306,"state_id":4880,"country_code":"AR","name":"Villa Real","latitude":-34.6190934,"longitude":-58.5345342}
+{"source_id":154307,"state_id":4880,"country_code":"AR","name":"Villa Riachuelo","latitude":-34.6926622,"longitude":-58.4843481}
+{"source_id":154308,"state_id":4880,"country_code":"AR","name":"Villa Santa Rita","latitude":-34.6163602,"longitude":-58.4935031}
+{"source_id":154309,"state_id":4880,"country_code":"AR","name":"Villa Soldati","latitude":-34.6678924,"longitude":-58.4675651}
+{"source_id":154310,"state_id":4880,"country_code":"AR","name":"Villa Urquiza","latitude":-34.5719241,"longitude":-58.5093464}
+{"source_id":168156,"state_id":3656,"country_code":"AR","name":"9 de Julio","latitude":-35.45,"longitude":-60.8833333}
+{"source_id":154312,"state_id":3656,"country_code":"AR","name":"Adolfo Gonzales Chaves","latitude":-38.0324444,"longitude":-60.0994167}
+{"source_id":164426,"state_id":3656,"country_code":"AR","name":"Adrogué","latitude":-34.80041,"longitude":-58.38384}
+{"source_id":154313,"state_id":3656,"country_code":"AR","name":"Alberti","latitude":-35.0166667,"longitude":-60.2666667}
+{"source_id":168157,"state_id":3656,"country_code":"AR","name":"América","latitude":-35.4833333,"longitude":-62.9666667}
+{"source_id":154315,"state_id":3656,"country_code":"AR","name":"Arrecifes","latitude":-34.0630699,"longitude":-60.1025966}
+{"source_id":154316,"state_id":3656,"country_code":"AR","name":"Avellaneda","latitude":-34.6613414,"longitude":-58.3880266}
+{"source_id":154317,"state_id":3656,"country_code":"AR","name":"Ayacucho","latitude":-37.1524606,"longitude":-58.4882378}
+{"source_id":154318,"state_id":3656,"country_code":"AR","name":"Azul","latitude":-36.7833333,"longitude":-59.85}
+{"source_id":154319,"state_id":3656,"country_code":"AR","name":"Bahía Blanca","latitude":-38.7182431,"longitude":-62.2673389}
+{"source_id":154320,"state_id":3656,"country_code":"AR","name":"Balcarce","latitude":-37.8464122,"longitude":-58.255625}
+{"source_id":164406,"state_id":3656,"country_code":"AR","name":"Banfield","latitude":-34.74563,"longitude":-58.39365}
+{"source_id":154321,"state_id":3656,"country_code":"AR","name":"Baradero","latitude":-33.8126376,"longitude":-59.5046073}
+{"source_id":154346,"state_id":3656,"country_code":"AR","name":"Belén de Escobar","latitude":-34.346148,"longitude":-58.7960955}
+{"source_id":164403,"state_id":3656,"country_code":"AR","name":"Bella Vista","latitude":-34.5651,"longitude":-58.69034}
+{"source_id":154322,"state_id":3656,"country_code":"AR","name":"Benito Juárez","latitude":-37.6666667,"longitude":-59.7833333}
+{"source_id":154323,"state_id":3656,"country_code":"AR","name":"Berazategui","latitude":-34.7678889,"longitude":-58.2132778}
+{"source_id":154324,"state_id":3656,"country_code":"AR","name":"Berisso","latitude":-34.8982132,"longitude":-57.9024365}
+{"source_id":154326,"state_id":3656,"country_code":"AR","name":"Bragado","latitude":-35.0257404,"longitude":-61.2537053}
+{"source_id":154327,"state_id":3656,"country_code":"AR","name":"Brandsen","latitude":-35.1951009,"longitude":-58.4981877}
+{"source_id":164400,"state_id":3656,"country_code":"AR","name":"Burzaco","latitude":-34.82584,"longitude":-58.39502}
+{"source_id":154328,"state_id":3656,"country_code":"AR","name":"Campana","latitude":-34.16327,"longitude":-58.95919}
+{"source_id":154329,"state_id":3656,"country_code":"AR","name":"Cañuelas","latitude":-35.05379,"longitude":-58.76205}
+{"source_id":168152,"state_id":3656,"country_code":"AR","name":"Capilla del Señor","latitude":-34.287194,"longitude":-59.101833}
+{"source_id":154330,"state_id":3656,"country_code":"AR","name":"Capitán Sarmiento","latitude":-34.1666667,"longitude":-59.7833333}
+{"source_id":168151,"state_id":3656,"country_code":"AR","name":"Carhué","latitude":-37.1795889,"longitude":-62.7600806}
+{"source_id":154331,"state_id":3656,"country_code":"AR","name":"Carlos Casares","latitude":-35.6166667,"longitude":-61.3666667}
+{"source_id":154332,"state_id":3656,"country_code":"AR","name":"Carlos Tejedor","latitude":-35.3833333,"longitude":-62.4166667}
+{"source_id":154333,"state_id":3656,"country_code":"AR","name":"Carmen de Areco","latitude":-34.3666667,"longitude":-59.8166667}
+{"source_id":154402,"state_id":3656,"country_code":"AR","name":"Carmen de Patagones","latitude":-40.7833333,"longitude":-62.9666667}
+{"source_id":164398,"state_id":3656,"country_code":"AR","name":"Castelar","latitude":-34.65142,"longitude":-58.64074}
+{"source_id":154334,"state_id":3656,"country_code":"AR","name":"Castelli","latitude":-36.0905556,"longitude":-57.8083333}
+{"source_id":154335,"state_id":3656,"country_code":"AR","name":"Chacabuco","latitude":-34.6333333,"longitude":-60.4666667}
+{"source_id":154336,"state_id":3656,"country_code":"AR","name":"Chascomús","latitude":-35.575,"longitude":-58.0088889}
+{"source_id":154337,"state_id":3656,"country_code":"AR","name":"Chivilcoy","latitude":-34.9,"longitude":-60.0166667}
+{"source_id":154338,"state_id":3656,"country_code":"AR","name":"Colón","latitude":-33.8833333,"longitude":-61.1}
+{"source_id":154339,"state_id":3656,"country_code":"AR","name":"Coronel Dorrego","latitude":-38.71867,"longitude":-61.28733}
+{"source_id":154340,"state_id":3656,"country_code":"AR","name":"Coronel Pringles","latitude":-37.9851128,"longitude":-61.3499771}
+{"source_id":154342,"state_id":3656,"country_code":"AR","name":"Coronel Suárez","latitude":-37.45467,"longitude":-61.93343}
+{"source_id":164444,"state_id":3656,"country_code":"AR","name":"Coronel Vidal","latitude":-37.44652,"longitude":-57.72939}
+{"source_id":154343,"state_id":3656,"country_code":"AR","name":"Daireaux","latitude":-36.6,"longitude":-61.75}
+{"source_id":154344,"state_id":3656,"country_code":"AR","name":"Dolores","latitude":-36.31321,"longitude":-57.67918}
+{"source_id":164404,"state_id":3656,"country_code":"AR","name":"Don Torcuato","latitude":-34.49459,"longitude":-58.62729}
+{"source_id":154345,"state_id":3656,"country_code":"AR","name":"Ensenada","latitude":-34.85,"longitude":-57.9}
+{"source_id":154347,"state_id":3656,"country_code":"AR","name":"Esteban Echeverríar","latitude":-34.8240618,"longitude":-58.6335857}
+{"source_id":154349,"state_id":3656,"country_code":"AR","name":"Ezeiza","latitude":-34.8333333,"longitude":-58.5166667}
+{"source_id":154350,"state_id":3656,"country_code":"AR","name":"Florencio Varela","latitude":-34.7975,"longitude":-58.2759}
+{"source_id":154351,"state_id":3656,"country_code":"AR","name":"Florentino Ameghino","latitude":-34.8455496,"longitude":-62.4665112}
+{"source_id":154353,"state_id":3656,"country_code":"AR","name":"General Alvear","latitude":-36.0333333,"longitude":-60.0166667}
+{"source_id":154354,"state_id":3656,"country_code":"AR","name":"General Arenales","latitude":-34.30337,"longitude":-61.30708}
+{"source_id":154355,"state_id":3656,"country_code":"AR","name":"General Belgrano","latitude":-35.7666667,"longitude":-58.5}
+{"source_id":168158,"state_id":3656,"country_code":"AR","name":"General Conesa","latitude":-36.5,"longitude":-57.3166667}
+{"source_id":154356,"state_id":3656,"country_code":"AR","name":"General Guido","latitude":-36.6406274,"longitude":-57.7920703}
+{"source_id":154360,"state_id":3656,"country_code":"AR","name":"General Juan Madariaga","latitude":-37.0166667,"longitude":-57.1333333}
+{"source_id":154357,"state_id":3656,"country_code":"AR","name":"General La Madrid","latitude":-37.25,"longitude":-61.25}
+{"source_id":154358,"state_id":3656,"country_code":"AR","name":"General Las Heras","latitude":-34.9333333,"longitude":-58.95}
+{"source_id":154359,"state_id":3656,"country_code":"AR","name":"General Lavalle","latitude":-36.40809,"longitude":-56.94336}
+{"source_id":164410,"state_id":3656,"country_code":"AR","name":"General Pacheco","latitude":-34.45256,"longitude":-58.64312}
+{"source_id":154362,"state_id":3656,"country_code":"AR","name":"General Pinto","latitude":-34.7666667,"longitude":-61.8666667}
+{"source_id":154364,"state_id":3656,"country_code":"AR","name":"General Rodríguez","latitude":-34.6166667,"longitude":-58.95}
+{"source_id":154365,"state_id":3656,"country_code":"AR","name":"General San Martín","latitude":-34.5771751,"longitude":-58.5376418}
+{"source_id":154367,"state_id":3656,"country_code":"AR","name":"General Villegas","latitude":-35.0333333,"longitude":-63.0166667}
+{"source_id":154368,"state_id":3656,"country_code":"AR","name":"Guaminí","latitude":-37.0166667,"longitude":-62.4166667}
+{"source_id":168154,"state_id":3656,"country_code":"AR","name":"Henderson","latitude":-36.2833333,"longitude":-61.7166667}
+{"source_id":154370,"state_id":3656,"country_code":"AR","name":"Hurlingham","latitude":-34.6,"longitude":-58.6333333}
+{"source_id":164413,"state_id":3656,"country_code":"AR","name":"Ingeniero Pablo Nogués","latitude":-34.47775,"longitude":-58.70652}
+{"source_id":164397,"state_id":3656,"country_code":"AR","name":"Isidro Casanova","latitude":-34.7,"longitude":-58.58745}
+{"source_id":154371,"state_id":3656,"country_code":"AR","name":"Ituzaingó","latitude":-34.658223,"longitude":-58.667213}
+{"source_id":154372,"state_id":3656,"country_code":"AR","name":"José C. Paz","latitude":-34.5166667,"longitude":-58.7666667}
+{"source_id":154373,"state_id":3656,"country_code":"AR","name":"Junín","latitude":-34.5833333,"longitude":-60.95}
+{"source_id":154374,"state_id":3656,"country_code":"AR","name":"La Costa","latitude":-36.6606871,"longitude":-57.4016253}
+{"source_id":154376,"state_id":3656,"country_code":"AR","name":"La Plata","latitude":-34.9333333,"longitude":-57.95}
+{"source_id":164434,"state_id":3656,"country_code":"AR","name":"La Unión","latitude":-34.87558,"longitude":-58.54192}
+{"source_id":164396,"state_id":3656,"country_code":"AR","name":"Laferrere","latitude":-34.75049,"longitude":-58.58464}
+{"source_id":154377,"state_id":3656,"country_code":"AR","name":"Lanús","latitude":-34.7019804,"longitude":-58.4726123}
+{"source_id":154378,"state_id":3656,"country_code":"AR","name":"Laprida","latitude":-37.5333333,"longitude":-60.8166667}
+{"source_id":154379,"state_id":3656,"country_code":"AR","name":"Las Flores","latitude":-36.01427,"longitude":-59.09986}
+{"source_id":154381,"state_id":3656,"country_code":"AR","name":"Lezama","latitude":-35.8636945,"longitude":-58.1566247}
+{"source_id":154382,"state_id":3656,"country_code":"AR","name":"Lincoln","latitude":-34.8683333,"longitude":-61.5294444}
+{"source_id":154383,"state_id":3656,"country_code":"AR","name":"Lobería","latitude":-38.1635278,"longitude":-58.7823056}
+{"source_id":154384,"state_id":3656,"country_code":"AR","name":"Lobos","latitude":-35.1863889,"longitude":-59.0961111}
+{"source_id":154385,"state_id":3656,"country_code":"AR","name":"Lomas de Zamora","latitude":-34.7666667,"longitude":-58.4}
+{"source_id":164408,"state_id":3656,"country_code":"AR","name":"Los Polvorines","latitude":-34.50316,"longitude":-58.70596}
+{"source_id":168153,"state_id":3656,"country_code":"AR","name":"Los Toldos","latitude":-34.995,"longitude":-61.0367}
+{"source_id":154386,"state_id":3656,"country_code":"AR","name":"Luján","latitude":-34.5702778,"longitude":-59.105}
+{"source_id":154387,"state_id":3656,"country_code":"AR","name":"Magdalena","latitude":-35.0833333,"longitude":-57.5166667}
+{"source_id":154388,"state_id":3656,"country_code":"AR","name":"Maipú","latitude":-36.8666667,"longitude":-57.8666667}
+{"source_id":164432,"state_id":3656,"country_code":"AR","name":"Mar de Ajó","latitude":-36.72881,"longitude":-56.68265}
+{"source_id":164395,"state_id":3656,"country_code":"AR","name":"Mar del Plata","latitude":-38.00042,"longitude":-57.5562}
+{"source_id":154391,"state_id":3656,"country_code":"AR","name":"Marcos Paz","latitude":-34.7666667,"longitude":-58.8333333}
+{"source_id":168159,"state_id":3656,"country_code":"AR","name":"Médanos","latitude":-38.8166667,"longitude":-62.6666667}
+{"source_id":154392,"state_id":3656,"country_code":"AR","name":"Mercedes","latitude":-34.65,"longitude":-59.4333333}
+{"source_id":168155,"state_id":3656,"country_code":"AR","name":"Merlo","latitude":-34.6653,"longitude":-58.7275}
+{"source_id":164421,"state_id":3656,"country_code":"AR","name":"Miramar","latitude":-38.27161,"longitude":-57.8389}
+{"source_id":164401,"state_id":3656,"country_code":"AR","name":"Monte Chingolo","latitude":-34.7296,"longitude":-58.35421}
+{"source_id":154395,"state_id":3656,"country_code":"AR","name":"Monte Hermoso","latitude":-38.9839,"longitude":-61.2981}
+{"source_id":154396,"state_id":3656,"country_code":"AR","name":"Moreno","latitude":-34.6576194,"longitude":-58.7872417}
+{"source_id":154397,"state_id":3656,"country_code":"AR","name":"Morón","latitude":-34.65,"longitude":-58.6166667}
+{"source_id":164431,"state_id":3656,"country_code":"AR","name":"Muñiz","latitude":-34.55622,"longitude":-58.70739}
+{"source_id":154398,"state_id":3656,"country_code":"AR","name":"Navarro","latitude":-35.006379,"longitude":-59.2789969}
+{"source_id":154399,"state_id":3656,"country_code":"AR","name":"Necochea","latitude":-38.1737893,"longitude":-59.8077058}
+{"source_id":154401,"state_id":3656,"country_code":"AR","name":"Olavarría","latitude":-36.9,"longitude":-60.3333333}
+{"source_id":154403,"state_id":3656,"country_code":"AR","name":"Pehuajó","latitude":-35.8,"longitude":-61.9}
+{"source_id":154404,"state_id":3656,"country_code":"AR","name":"Pellegrini","latitude":-36.2666667,"longitude":-63.1333333}
+{"source_id":154405,"state_id":3656,"country_code":"AR","name":"Pergamino","latitude":-33.8836111,"longitude":-60.5669444}
+{"source_id":164437,"state_id":3656,"country_code":"AR","name":"Pigüé","latitude":-37.60255,"longitude":-62.40836}
+{"source_id":154406,"state_id":3656,"country_code":"AR","name":"Pila","latitude":-36.2142244,"longitude":-59.0599965}
+{"source_id":154407,"state_id":3656,"country_code":"AR","name":"Pilar","latitude":-34.45875,"longitude":-58.9141944}
+{"source_id":154408,"state_id":3656,"country_code":"AR","name":"Pinamar","latitude":-37.1,"longitude":-56.85}
+{"source_id":164422,"state_id":3656,"country_code":"AR","name":"Pontevedra","latitude":-34.74947,"longitude":-58.70158}
+{"source_id":154409,"state_id":3656,"country_code":"AR","name":"Presidente Perón","latitude":-34.9422568,"longitude":-58.4656626}
+{"source_id":154410,"state_id":3656,"country_code":"AR","name":"Puan","latitude":-37.5485306,"longitude":-62.7715417}
+{"source_id":164405,"state_id":3656,"country_code":"AR","name":"Punta Alta","latitude":-38.8805,"longitude":-62.07503}
+{"source_id":154412,"state_id":3656,"country_code":"AR","name":"Quilmes","latitude":-34.7166667,"longitude":-58.2666667}
+{"source_id":154413,"state_id":3656,"country_code":"AR","name":"Ramallo","latitude":-33.4833333,"longitude":-60}
+{"source_id":164455,"state_id":3656,"country_code":"AR","name":"Ranchos","latitude":-35.51601,"longitude":-58.3188}
+{"source_id":154414,"state_id":3656,"country_code":"AR","name":"Rauch","latitude":-36.7743887,"longitude":-59.0882016}
+{"source_id":164402,"state_id":3656,"country_code":"AR","name":"Remedios de Escalada de San Martín","latitude":-34.72589,"longitude":-58.39663}
+{"source_id":154416,"state_id":3656,"country_code":"AR","name":"Rojas","latitude":-34.1833333,"longitude":-60.7333333}
+{"source_id":154417,"state_id":3656,"country_code":"AR","name":"Roque Pérez","latitude":-35.4166667,"longitude":-59.3166667}
+{"source_id":154419,"state_id":3656,"country_code":"AR","name":"Saladillo","latitude":-35.6333333,"longitude":-59.7666667}
+{"source_id":154420,"state_id":3656,"country_code":"AR","name":"Salliqueló","latitude":-36.75151,"longitude":-62.95913}
+{"source_id":154421,"state_id":3656,"country_code":"AR","name":"Salto","latitude":-34.2833333,"longitude":-60.2333333}
+{"source_id":154422,"state_id":3656,"country_code":"AR","name":"San Andrés de Giles","latitude":-34.4333333,"longitude":-59.4333333}
+{"source_id":154423,"state_id":3656,"country_code":"AR","name":"San Antonio de Areco","latitude":-34.25,"longitude":-59.4666667}
+{"source_id":164416,"state_id":3656,"country_code":"AR","name":"San Antonio de Padua","latitude":-34.66267,"longitude":-58.69819}
+{"source_id":154325,"state_id":3656,"country_code":"AR","name":"San Carlos de Bolívar","latitude":-36.25,"longitude":-61.1}
+{"source_id":154424,"state_id":3656,"country_code":"AR","name":"San Cayetano","latitude":-38.34677,"longitude":-59.60938}
+{"source_id":154425,"state_id":3656,"country_code":"AR","name":"San Fernando","latitude":-34.4406879,"longitude":-58.5574801}
+{"source_id":154426,"state_id":3656,"country_code":"AR","name":"San Isidro","latitude":-34.4666667,"longitude":-58.5166667}
+{"source_id":164399,"state_id":3656,"country_code":"AR","name":"San Justo","latitude":-34.68107,"longitude":-58.56379}
+{"source_id":154427,"state_id":3656,"country_code":"AR","name":"San Miguel","latitude":-34.5430845,"longitude":-58.7118165}
+{"source_id":154394,"state_id":3656,"country_code":"AR","name":"San Miguel del Monte","latitude":-35.4416667,"longitude":-58.8083333}
+{"source_id":154428,"state_id":3656,"country_code":"AR","name":"San Nicolás de Los Arroyos","latitude":-33.3333333,"longitude":-60.2166667}
+{"source_id":154429,"state_id":3656,"country_code":"AR","name":"San Pedro","latitude":-33.6794444,"longitude":-59.6669444}
+{"source_id":154430,"state_id":3656,"country_code":"AR","name":"San Vicente","latitude":-35.0248544,"longitude":-58.4241138}
+{"source_id":164438,"state_id":3656,"country_code":"AR","name":"Santa Teresita","latitude":-36.54059,"longitude":-56.69294}
+{"source_id":164417,"state_id":3656,"country_code":"AR","name":"Santos Lugares","latitude":-34.60306,"longitude":-58.54074}
+{"source_id":164407,"state_id":3656,"country_code":"AR","name":"Sarandí","latitude":-34.68161,"longitude":-58.34639}
+{"source_id":154431,"state_id":3656,"country_code":"AR","name":"Suipacha","latitude":-34.7666667,"longitude":-59.6833333}
+{"source_id":154432,"state_id":3656,"country_code":"AR","name":"Tandil","latitude":-37.3166667,"longitude":-59.1333333}
+{"source_id":154433,"state_id":3656,"country_code":"AR","name":"Tapalqué","latitude":-36.35,"longitude":-60.0166667}
+{"source_id":154434,"state_id":3656,"country_code":"AR","name":"Tigre","latitude":-34.4166667,"longitude":-58.5833333}
+{"source_id":154436,"state_id":3656,"country_code":"AR","name":"Tornquist","latitude":-38.1,"longitude":-62.2333333}
+{"source_id":164411,"state_id":3656,"country_code":"AR","name":"Tortuguitas","latitude":-34.47513,"longitude":-58.75367}
+{"source_id":154437,"state_id":3656,"country_code":"AR","name":"Trenque Lauquen","latitude":-35.9833333,"longitude":-62.7333333}
+{"source_id":154438,"state_id":3656,"country_code":"AR","name":"Tres Arroyos","latitude":-38.3771786,"longitude":-60.2755589}
+{"source_id":154439,"state_id":3656,"country_code":"AR","name":"Tres de Febrero","latitude":-34.5999932,"longitude":-58.667063}
+{"source_id":154440,"state_id":3656,"country_code":"AR","name":"Tres Lomas","latitude":-36.45,"longitude":-62.85}
+{"source_id":164428,"state_id":3656,"country_code":"AR","name":"Tristán Suárez","latitude":-34.88982,"longitude":-58.56761}
+{"source_id":164412,"state_id":3656,"country_code":"AR","name":"Valentín Alsina","latitude":-34.67137,"longitude":-58.40904}
+{"source_id":164441,"state_id":3656,"country_code":"AR","name":"Vedia","latitude":-34.49791,"longitude":-61.54231}
+{"source_id":154441,"state_id":3656,"country_code":"AR","name":"Veinticinco de Mayo","latitude":-35.5513848,"longitude":-60.8464665}
+{"source_id":164463,"state_id":3656,"country_code":"AR","name":"Verónica","latitude":-35.38732,"longitude":-57.33839}
+{"source_id":154442,"state_id":3656,"country_code":"AR","name":"Vicente López","latitude":-34.529314,"longitude":-58.5890661}
+{"source_id":164409,"state_id":3656,"country_code":"AR","name":"Villa de Mayo","latitude":-34.5108,"longitude":-58.68059}
+{"source_id":154443,"state_id":3656,"country_code":"AR","name":"Villa Gesell","latitude":-37.255634,"longitude":-56.9680922}
+{"source_id":164435,"state_id":3656,"country_code":"AR","name":"Villa Sarmiento","latitude":-34.63364,"longitude":-58.57047}
+{"source_id":154445,"state_id":3656,"country_code":"AR","name":"Zárate","latitude":-34.0833333,"longitude":-59.0333333}
+{"source_id":659,"state_id":3647,"country_code":"AR","name":"Ancasti","latitude":-28.81247,"longitude":-65.50145}
+{"source_id":661,"state_id":3647,"country_code":"AR","name":"Andalgalá","latitude":-27.58185,"longitude":-66.31626}
+{"source_id":663,"state_id":3647,"country_code":"AR","name":"Antofagasta de la Sierra","latitude":-26.0594,"longitude":-67.40636}
+{"source_id":166332,"state_id":3647,"country_code":"AR","name":"Bañado de Ovanta","latitude":-28.1,"longitude":-65.3166667}
+{"source_id":726,"state_id":3647,"country_code":"AR","name":"Capayán","latitude":-28.77436,"longitude":-66.04749}
+{"source_id":164445,"state_id":3647,"country_code":"AR","name":"Chumbicha","latitude":-28.85319,"longitude":-66.23756}
+{"source_id":877,"state_id":3647,"country_code":"AR","name":"Departamento de El Alto","latitude":-28.41667,"longitude":-65.41667}
+{"source_id":1060,"state_id":3647,"country_code":"AR","name":"El Rodeo","latitude":-28.21518,"longitude":-65.8742}
+{"source_id":1078,"state_id":3647,"country_code":"AR","name":"Fiambalá","latitude":-27.67225,"longitude":-67.6187}
+{"source_id":1142,"state_id":3647,"country_code":"AR","name":"Hualfín","latitude":-27.22896,"longitude":-66.83131}
+{"source_id":1145,"state_id":3647,"country_code":"AR","name":"Huillapima","latitude":-28.72533,"longitude":-65.9787}
+{"source_id":1149,"state_id":3647,"country_code":"AR","name":"Icaño","latitude":-28.91934,"longitude":-65.32817}
+{"source_id":164450,"state_id":3647,"country_code":"AR","name":"La Puerta","latitude":-28.15635,"longitude":-65.79387}
+{"source_id":1239,"state_id":3647,"country_code":"AR","name":"Londres","latitude":-27.71439,"longitude":-67.13349}
+{"source_id":1243,"state_id":3647,"country_code":"AR","name":"Los Altos","latitude":-28.04845,"longitude":-65.49945}
+{"source_id":1256,"state_id":3647,"country_code":"AR","name":"Los Varela","latitude":-27.93003,"longitude":-65.87153}
+{"source_id":1294,"state_id":3647,"country_code":"AR","name":"Mutquín","latitude":-28.32104,"longitude":-66.14253}
+{"source_id":1340,"state_id":3647,"country_code":"AR","name":"Pomán","latitude":-28.39455,"longitude":-66.22052}
+{"source_id":1350,"state_id":3647,"country_code":"AR","name":"Puerta de Corral Quemado","latitude":-27.23,"longitude":-66.93635}
+{"source_id":1197,"state_id":3647,"country_code":"AR","name":"Puerta de San José","latitude":-27.55,"longitude":-67.01667}
+{"source_id":1378,"state_id":3647,"country_code":"AR","name":"Recreo","latitude":-29.28184,"longitude":-65.06096}
+{"source_id":1408,"state_id":3647,"country_code":"AR","name":"San Antonio","latitude":-28.01009,"longitude":-65.70874}
+{"source_id":1421,"state_id":3647,"country_code":"AR","name":"San Fernando del Valle de Catamarca","latitude":-28.46957,"longitude":-65.78524}
+{"source_id":164423,"state_id":3647,"country_code":"AR","name":"San Isidro","latitude":-28.45775,"longitude":-65.72498}
+{"source_id":164439,"state_id":3647,"country_code":"AR","name":"San José","latitude":-28.38756,"longitude":-65.70087}
+{"source_id":1464,"state_id":3647,"country_code":"AR","name":"Santa María","latitude":-26.69547,"longitude":-66.04732}
+{"source_id":166317,"state_id":3647,"country_code":"AR","name":"Saujil","latitude":-28.1738086,"longitude":-66.2114866}
+{"source_id":1505,"state_id":3647,"country_code":"AR","name":"Tinogasta","latitude":-28.06319,"longitude":-67.56488}
+{"source_id":677,"state_id":3640,"country_code":"AR","name":"Avia Terai","latitude":-26.68532,"longitude":-60.7292}
+{"source_id":685,"state_id":3640,"country_code":"AR","name":"Barranqueras","latitude":-27.48132,"longitude":-58.93925}
+{"source_id":686,"state_id":3640,"country_code":"AR","name":"Basail","latitude":-27.88539,"longitude":-59.28245}
+{"source_id":719,"state_id":3640,"country_code":"AR","name":"Campo Largo","latitude":-26.80077,"longitude":-60.84215}
+{"source_id":730,"state_id":3640,"country_code":"AR","name":"Capitán Solari","latitude":-26.80215,"longitude":-59.56089}
+{"source_id":753,"state_id":3640,"country_code":"AR","name":"Charadai","latitude":-27.65503,"longitude":-59.86291}
+{"source_id":754,"state_id":3640,"country_code":"AR","name":"Charata","latitude":-27.21438,"longitude":-61.18795}
+{"source_id":765,"state_id":3640,"country_code":"AR","name":"Chorotis","latitude":-27.91578,"longitude":-61.39982}
+{"source_id":767,"state_id":3640,"country_code":"AR","name":"Ciervo Petiso","latitude":-26.58041,"longitude":-59.63094}
+{"source_id":776,"state_id":3640,"country_code":"AR","name":"Colonia Benítez","latitude":-27.33099,"longitude":-58.94622}
+{"source_id":778,"state_id":3640,"country_code":"AR","name":"Colonia Elisa","latitude":-26.93041,"longitude":-59.51861}
+{"source_id":782,"state_id":3640,"country_code":"AR","name":"Colonias Unidas","latitude":-26.69825,"longitude":-59.63154}
+{"source_id":791,"state_id":3640,"country_code":"AR","name":"Concepción del Bermejo","latitude":-26.59926,"longitude":-60.94617}
+{"source_id":799,"state_id":3640,"country_code":"AR","name":"Coronel Du Graty","latitude":-27.68038,"longitude":-60.91462}
+{"source_id":804,"state_id":3640,"country_code":"AR","name":"Corzuela","latitude":-26.95374,"longitude":-60.96928}
+{"source_id":807,"state_id":3640,"country_code":"AR","name":"Coté-Lai","latitude":-27.5,"longitude":-59.6}
+{"source_id":1081,"state_id":3640,"country_code":"AR","name":"Fontana","latitude":-27.41813,"longitude":-59.02392}
+{"source_id":1088,"state_id":3640,"country_code":"AR","name":"Gancedo","latitude":-27.49038,"longitude":-61.67571}
+{"source_id":1105,"state_id":3640,"country_code":"AR","name":"General José de San Martín","latitude":-26.53743,"longitude":-59.34158}
+{"source_id":1109,"state_id":3640,"country_code":"AR","name":"General Pinedo","latitude":-27.31667,"longitude":-61.28333}
+{"source_id":1114,"state_id":3640,"country_code":"AR","name":"General Vedia","latitude":-26.93382,"longitude":-58.6604}
+{"source_id":1135,"state_id":3640,"country_code":"AR","name":"Hermoso Campo","latitude":-27.60816,"longitude":-61.34441}
+{"source_id":737,"state_id":3640,"country_code":"AR","name":"Juan José Castelli","latitude":-25.94679,"longitude":-60.61947}
+{"source_id":1181,"state_id":3640,"country_code":"AR","name":"La Clotilde","latitude":-27.13333,"longitude":-60.66667}
+{"source_id":1186,"state_id":3640,"country_code":"AR","name":"La Eduvigis","latitude":-26.83607,"longitude":-59.06211}
+{"source_id":1187,"state_id":3640,"country_code":"AR","name":"La Escondida","latitude":-27.10724,"longitude":-59.44784}
+{"source_id":1191,"state_id":3640,"country_code":"AR","name":"La Leonesa","latitude":-27.03786,"longitude":-58.70347}
+{"source_id":1201,"state_id":3640,"country_code":"AR","name":"La Tigra","latitude":-27.10996,"longitude":-60.58719}
+{"source_id":1203,"state_id":3640,"country_code":"AR","name":"La Verde","latitude":-27.12634,"longitude":-59.37352}
+{"source_id":1208,"state_id":3640,"country_code":"AR","name":"Laguna Limpia","latitude":-26.49565,"longitude":-59.68083}
+{"source_id":1213,"state_id":3640,"country_code":"AR","name":"Lapachito","latitude":-27.15997,"longitude":-59.38605}
+{"source_id":1216,"state_id":3640,"country_code":"AR","name":"Las Breñas","latitude":-27.08966,"longitude":-61.08161}
+{"source_id":1218,"state_id":3640,"country_code":"AR","name":"Las Garcitas","latitude":-26.61802,"longitude":-59.80135}
+{"source_id":1249,"state_id":3640,"country_code":"AR","name":"Los Frentones","latitude":-26.4077,"longitude":-61.41367}
+{"source_id":1260,"state_id":3640,"country_code":"AR","name":"Machagai","latitude":-26.92614,"longitude":-60.04955}
+{"source_id":1264,"state_id":3640,"country_code":"AR","name":"Makallé","latitude":-27.20687,"longitude":-59.28696}
+{"source_id":1270,"state_id":3640,"country_code":"AR","name":"Margarita Belén","latitude":-27.2616,"longitude":-58.97219}
+{"source_id":1296,"state_id":3640,"country_code":"AR","name":"Napenay","latitude":-26.73333,"longitude":-60.61667}
+{"source_id":1314,"state_id":3640,"country_code":"AR","name":"Pampa Almirón","latitude":-26.70039,"longitude":-59.12331}
+{"source_id":1316,"state_id":3640,"country_code":"AR","name":"Pampa del Indio","latitude":-26.04982,"longitude":-59.93728}
+{"source_id":1317,"state_id":3640,"country_code":"AR","name":"Pampa del Infierno","latitude":-26.50517,"longitude":-61.17436}
+{"source_id":1347,"state_id":3640,"country_code":"AR","name":"Presidencia de la Plaza","latitude":-27.00147,"longitude":-59.84243}
+{"source_id":1345,"state_id":3640,"country_code":"AR","name":"Presidencia Roca","latitude":-26.1409,"longitude":-59.59541}
+{"source_id":1346,"state_id":3640,"country_code":"AR","name":"Presidencia Roque Sáenz Peña","latitude":-26.78522,"longitude":-60.43876}
+{"source_id":1351,"state_id":3640,"country_code":"AR","name":"Puerto Bermejo","latitude":-26.92739,"longitude":-58.50917}
+{"source_id":1363,"state_id":3640,"country_code":"AR","name":"Puerto Tirol","latitude":-27.37218,"longitude":-59.08206}
+{"source_id":1364,"state_id":3640,"country_code":"AR","name":"Puerto Vilelas","latitude":-27.51414,"longitude":-58.93906}
+{"source_id":1370,"state_id":3640,"country_code":"AR","name":"Quitilipi","latitude":-26.86913,"longitude":-60.21683}
+{"source_id":1379,"state_id":3640,"country_code":"AR","name":"Resistencia","latitude":-27.46056,"longitude":-58.98389}
+{"source_id":1405,"state_id":3640,"country_code":"AR","name":"Samuhú","latitude":-27.52116,"longitude":-60.39167}
+{"source_id":1414,"state_id":3640,"country_code":"AR","name":"San Bernardo","latitude":-27.28782,"longitude":-60.71252}
+{"source_id":1471,"state_id":3640,"country_code":"AR","name":"Santa Sylvina","latitude":-27.83261,"longitude":-61.13747}
+{"source_id":1493,"state_id":3640,"country_code":"AR","name":"Taco Pozo","latitude":-25.61557,"longitude":-63.26708}
+{"source_id":1515,"state_id":3640,"country_code":"AR","name":"Tres Isletas","latitude":-26.34067,"longitude":-60.43207}
+{"source_id":1586,"state_id":3640,"country_code":"AR","name":"Villa Ángela","latitude":-27.57383,"longitude":-60.71526}
+{"source_id":1542,"state_id":3640,"country_code":"AR","name":"Villa Berthet","latitude":-27.29174,"longitude":-60.41263}
+{"source_id":655,"state_id":3651,"country_code":"AR","name":"Alto Río Senguer","latitude":-45.04105,"longitude":-70.81982}
+{"source_id":715,"state_id":3651,"country_code":"AR","name":"Camarones","latitude":-44.79709,"longitude":-65.70994}
+{"source_id":787,"state_id":3651,"country_code":"AR","name":"Comodoro Rivadavia","latitude":-45.86413,"longitude":-67.49656}
+{"source_id":1019,"state_id":3651,"country_code":"AR","name":"Departamento de Telsen","latitude":-42.41667,"longitude":-67.16667}
+{"source_id":1042,"state_id":3651,"country_code":"AR","name":"Dolavón","latitude":-43.30684,"longitude":-65.70651}
+{"source_id":1058,"state_id":3651,"country_code":"AR","name":"El Maitén","latitude":-42.04924,"longitude":-71.16693}
+{"source_id":1070,"state_id":3651,"country_code":"AR","name":"Esquel","latitude":-42.91147,"longitude":-71.31947}
+{"source_id":1087,"state_id":3651,"country_code":"AR","name":"Gaimán","latitude":-43.2897,"longitude":-65.4929}
+{"source_id":1092,"state_id":3651,"country_code":"AR","name":"Gastre","latitude":-42.26186,"longitude":-69.22112}
+{"source_id":1115,"state_id":3651,"country_code":"AR","name":"Gobernador Costa","latitude":-44.04992,"longitude":-70.59798}
+{"source_id":1141,"state_id":3651,"country_code":"AR","name":"Hoyo de Epuyén","latitude":-42.07189,"longitude":-71.50811}
+{"source_id":1169,"state_id":3651,"country_code":"AR","name":"José de San Martín","latitude":-44.05032,"longitude":-70.46967}
+{"source_id":1206,"state_id":3651,"country_code":"AR","name":"Lago Puelo","latitude":-42.06684,"longitude":-71.60384}
+{"source_id":1229,"state_id":3651,"country_code":"AR","name":"Las Plumas","latitude":-43.72058,"longitude":-67.28319}
+{"source_id":164451,"state_id":3651,"country_code":"AR","name":"Leleque","latitude":-42.41295,"longitude":-71.07115}
+{"source_id":164446,"state_id":3651,"country_code":"AR","name":"Paso de Indios","latitude":-43.86439,"longitude":-69.04659}
+{"source_id":1359,"state_id":3651,"country_code":"AR","name":"Puerto Madryn","latitude":-42.7692,"longitude":-65.03851}
+{"source_id":1371,"state_id":3651,"country_code":"AR","name":"Rada Tilly","latitude":-45.92462,"longitude":-67.55424}
+{"source_id":1374,"state_id":3651,"country_code":"AR","name":"Rawson","latitude":-43.30016,"longitude":-65.10228}
+{"source_id":1393,"state_id":3651,"country_code":"AR","name":"Río Mayo","latitude":-45.68573,"longitude":-70.25797}
+{"source_id":1394,"state_id":3651,"country_code":"AR","name":"Río Pico","latitude":-44.17905,"longitude":-71.36847}
+{"source_id":1477,"state_id":3651,"country_code":"AR","name":"Sarmiento","latitude":-45.58815,"longitude":-69.06996}
+{"source_id":1499,"state_id":3651,"country_code":"AR","name":"Tecka","latitude":-43.49489,"longitude":-70.8102}
+{"source_id":1512,"state_id":3651,"country_code":"AR","name":"Trelew","latitude":-43.24895,"longitude":-65.30505}
+{"source_id":1516,"state_id":3651,"country_code":"AR","name":"Trevelin","latitude":-43.0858,"longitude":-71.46386}
+{"source_id":639,"state_id":3642,"country_code":"AR","name":"Achiras","latitude":-33.17538,"longitude":-64.99331}
+{"source_id":640,"state_id":3642,"country_code":"AR","name":"Adelia María","latitude":-33.63152,"longitude":-64.02097}
+{"source_id":641,"state_id":3642,"country_code":"AR","name":"Agua de Oro","latitude":-31.06661,"longitude":-64.30017}
+{"source_id":647,"state_id":3642,"country_code":"AR","name":"Alejandro Roca","latitude":-33.35369,"longitude":-63.71849}
+{"source_id":648,"state_id":3642,"country_code":"AR","name":"Alejo Ledesma","latitude":-33.60643,"longitude":-62.62304}
+{"source_id":651,"state_id":3642,"country_code":"AR","name":"Almafuerte","latitude":-32.19296,"longitude":-64.25559}
+{"source_id":653,"state_id":3642,"country_code":"AR","name":"Alta Gracia","latitude":-31.65292,"longitude":-64.42826}
+{"source_id":656,"state_id":3642,"country_code":"AR","name":"Altos de Chipión","latitude":-30.9559,"longitude":-62.33727}
+{"source_id":668,"state_id":3642,"country_code":"AR","name":"Arias","latitude":-33.64411,"longitude":-62.40272}
+{"source_id":671,"state_id":3642,"country_code":"AR","name":"Arroyito","latitude":-31.42022,"longitude":-63.05002}
+{"source_id":672,"state_id":3642,"country_code":"AR","name":"Arroyo Cabral","latitude":-32.49119,"longitude":-63.40126}
+{"source_id":681,"state_id":3642,"country_code":"AR","name":"Balnearia","latitude":-31.0088,"longitude":-62.66733}
+{"source_id":688,"state_id":3642,"country_code":"AR","name":"Bell Ville","latitude":-32.62591,"longitude":-62.68873}
+{"source_id":695,"state_id":3642,"country_code":"AR","name":"Berrotarán","latitude":-32.451,"longitude":-64.38867}
+{"source_id":701,"state_id":3642,"country_code":"AR","name":"Brinkmann","latitude":-30.86589,"longitude":-62.03742}
+{"source_id":702,"state_id":3642,"country_code":"AR","name":"Buchardo","latitude":-34.72263,"longitude":-63.5092}
+{"source_id":716,"state_id":3642,"country_code":"AR","name":"Camilo Aldao","latitude":-33.12745,"longitude":-62.09453}
+{"source_id":744,"state_id":3642,"country_code":"AR","name":"Cañada de Luque","latitude":-30.73341,"longitude":-63.72375}
+{"source_id":723,"state_id":3642,"country_code":"AR","name":"Canals","latitude":-33.56542,"longitude":-62.88927}
+{"source_id":727,"state_id":3642,"country_code":"AR","name":"Capilla del Monte","latitude":-30.86088,"longitude":-64.52515}
+{"source_id":733,"state_id":3642,"country_code":"AR","name":"Carnerillo","latitude":-32.91371,"longitude":-64.02175}
+{"source_id":734,"state_id":3642,"country_code":"AR","name":"Carrilobo","latitude":-31.87296,"longitude":-63.11715}
+{"source_id":742,"state_id":3642,"country_code":"AR","name":"Cavanagh","latitude":-33.47606,"longitude":-62.33888}
+{"source_id":755,"state_id":3642,"country_code":"AR","name":"Charras","latitude":-33.024,"longitude":-64.04719}
+{"source_id":757,"state_id":3642,"country_code":"AR","name":"Chazón","latitude":-33.07872,"longitude":-63.27657}
+{"source_id":769,"state_id":3642,"country_code":"AR","name":"Cintra","latitude":-32.30673,"longitude":-62.65214}
+{"source_id":780,"state_id":3642,"country_code":"AR","name":"Colonia La Tordilla","latitude":-31.23746,"longitude":-63.06134}
+{"source_id":781,"state_id":3642,"country_code":"AR","name":"Colonia San Bartolomé","latitude":-31.5278,"longitude":-62.72436}
+{"source_id":815,"state_id":3642,"country_code":"AR","name":"Córdoba","latitude":-31.4135,"longitude":-64.18105}
+{"source_id":797,"state_id":3642,"country_code":"AR","name":"Coronel Baigorria","latitude":-32.8477,"longitude":-64.36107}
+{"source_id":800,"state_id":3642,"country_code":"AR","name":"Coronel Moldes","latitude":-33.6227,"longitude":-64.59711}
+{"source_id":801,"state_id":3642,"country_code":"AR","name":"Corral de Bustos","latitude":-33.28205,"longitude":-62.18463}
+{"source_id":802,"state_id":3642,"country_code":"AR","name":"Corralito","latitude":-32.02462,"longitude":-64.19216}
+{"source_id":805,"state_id":3642,"country_code":"AR","name":"Cosquín","latitude":-31.24508,"longitude":-64.46563}
+{"source_id":806,"state_id":3642,"country_code":"AR","name":"Costa Sacate","latitude":-31.6477,"longitude":-63.75935}
+{"source_id":809,"state_id":3642,"country_code":"AR","name":"Cruz Alta","latitude":-33.00887,"longitude":-61.80746}
+{"source_id":811,"state_id":3642,"country_code":"AR","name":"Cruz del Eje","latitude":-30.72644,"longitude":-64.80387}
+{"source_id":812,"state_id":3642,"country_code":"AR","name":"Cuesta Blanca","latitude":-31.48658,"longitude":-64.5715}
+{"source_id":816,"state_id":3642,"country_code":"AR","name":"Dalmacio Vélez Sársfield","latitude":-32.61072,"longitude":-63.58038}
+{"source_id":1039,"state_id":3642,"country_code":"AR","name":"Deán Funes","latitude":-30.42036,"longitude":-64.34984}
+{"source_id":818,"state_id":3642,"country_code":"AR","name":"Del Campillo","latitude":-34.37659,"longitude":-64.49504}
+{"source_id":1037,"state_id":3642,"country_code":"AR","name":"Despeñaderos","latitude":-31.81626,"longitude":-64.28989}
+{"source_id":1038,"state_id":3642,"country_code":"AR","name":"Devoto","latitude":-31.40431,"longitude":-62.30634}
+{"source_id":1049,"state_id":3642,"country_code":"AR","name":"El Arañado","latitude":-31.7412,"longitude":-62.89322}
+{"source_id":1063,"state_id":3642,"country_code":"AR","name":"El Tío","latitude":-31.38357,"longitude":-62.82938}
+{"source_id":1064,"state_id":3642,"country_code":"AR","name":"Elena","latitude":-32.57205,"longitude":-64.39481}
+{"source_id":1066,"state_id":3642,"country_code":"AR","name":"Embalse","latitude":-32.18,"longitude":-64.41809}
+{"source_id":1073,"state_id":3642,"country_code":"AR","name":"Etruria","latitude":-32.94008,"longitude":-63.2466}
+{"source_id":1096,"state_id":3642,"country_code":"AR","name":"General Baldissera","latitude":-33.12246,"longitude":-62.3063}
+{"source_id":1097,"state_id":3642,"country_code":"AR","name":"General Cabrera","latitude":-32.81313,"longitude":-63.87243}
+{"source_id":1106,"state_id":3642,"country_code":"AR","name":"General Levalle","latitude":-34.01472,"longitude":-63.92413}
+{"source_id":1111,"state_id":3642,"country_code":"AR","name":"General Roca","latitude":-32.73196,"longitude":-61.91599}
+{"source_id":1129,"state_id":3642,"country_code":"AR","name":"Guatimozín","latitude":-33.46149,"longitude":-62.43844}
+{"source_id":1136,"state_id":3642,"country_code":"AR","name":"Hernando","latitude":-32.42657,"longitude":-63.73333}
+{"source_id":1143,"state_id":3642,"country_code":"AR","name":"Huanchillas","latitude":-33.66653,"longitude":-63.63701}
+{"source_id":1144,"state_id":3642,"country_code":"AR","name":"Huerta Grande","latitude":-31.07524,"longitude":-64.49063}
+{"source_id":1146,"state_id":3642,"country_code":"AR","name":"Huinca Renancó","latitude":-34.84038,"longitude":-64.3758}
+{"source_id":1150,"state_id":3642,"country_code":"AR","name":"Idiazábal","latitude":-32.81411,"longitude":-63.03252}
+{"source_id":1156,"state_id":3642,"country_code":"AR","name":"Inriville","latitude":-32.94424,"longitude":-62.23028}
+{"source_id":1159,"state_id":3642,"country_code":"AR","name":"Isla Verde","latitude":-33.24104,"longitude":-62.40297}
+{"source_id":1160,"state_id":3642,"country_code":"AR","name":"Italó","latitude":-34.79237,"longitude":-63.78199}
+{"source_id":1165,"state_id":3642,"country_code":"AR","name":"James Craik","latitude":-32.1612,"longitude":-63.46688}
+{"source_id":1167,"state_id":3642,"country_code":"AR","name":"Jesús María","latitude":-30.98153,"longitude":-64.09424}
+{"source_id":1462,"state_id":3642,"country_code":"AR","name":"Jovita","latitude":-34.51776,"longitude":-63.94409}
+{"source_id":1173,"state_id":3642,"country_code":"AR","name":"Justiniano Posse","latitude":-32.88411,"longitude":-62.67788}
+{"source_id":1178,"state_id":3642,"country_code":"AR","name":"La Calera","latitude":-31.34377,"longitude":-64.33529}
+{"source_id":1179,"state_id":3642,"country_code":"AR","name":"La Carlota","latitude":-33.41993,"longitude":-63.29769}
+{"source_id":1180,"state_id":3642,"country_code":"AR","name":"La Cesira","latitude":-33.95115,"longitude":-62.97238}
+{"source_id":1185,"state_id":3642,"country_code":"AR","name":"La Cumbre","latitude":-30.98201,"longitude":-64.49139}
+{"source_id":1188,"state_id":3642,"country_code":"AR","name":"La Falda","latitude":-31.08841,"longitude":-64.48987}
+{"source_id":1189,"state_id":3642,"country_code":"AR","name":"La Francia","latitude":-31.40675,"longitude":-62.63396}
+{"source_id":1190,"state_id":3642,"country_code":"AR","name":"La Granja","latitude":-31.00919,"longitude":-64.26869}
+{"source_id":1194,"state_id":3642,"country_code":"AR","name":"La Para","latitude":-30.89416,"longitude":-63.00107}
+{"source_id":1196,"state_id":3642,"country_code":"AR","name":"La Playosa","latitude":-32.10002,"longitude":-63.03088}
+{"source_id":1204,"state_id":3642,"country_code":"AR","name":"Laborde","latitude":-33.15319,"longitude":-62.85661}
+{"source_id":1205,"state_id":3642,"country_code":"AR","name":"Laboulaye","latitude":-34.12662,"longitude":-63.39119}
+{"source_id":1207,"state_id":3642,"country_code":"AR","name":"Laguna Larga","latitude":-31.77652,"longitude":-63.80104}
+{"source_id":1215,"state_id":3642,"country_code":"AR","name":"Las Acequias","latitude":-33.28155,"longitude":-63.9761}
+{"source_id":1221,"state_id":3642,"country_code":"AR","name":"Las Higueras","latitude":-33.09231,"longitude":-64.28899}
+{"source_id":1222,"state_id":3642,"country_code":"AR","name":"Las Junturas","latitude":-31.83125,"longitude":-63.45016}
+{"source_id":1228,"state_id":3642,"country_code":"AR","name":"Las Perdices","latitude":-32.69794,"longitude":-63.70634}
+{"source_id":1232,"state_id":3642,"country_code":"AR","name":"Las Varas","latitude":-31.8026,"longitude":-62.61655}
+{"source_id":1233,"state_id":3642,"country_code":"AR","name":"Las Varillas","latitude":-31.87208,"longitude":-62.71946}
+{"source_id":1234,"state_id":3642,"country_code":"AR","name":"Leones","latitude":-32.66174,"longitude":-62.29678}
+{"source_id":1246,"state_id":3642,"country_code":"AR","name":"Los Cocos","latitude":-30.92497,"longitude":-64.50207}
+{"source_id":1248,"state_id":3642,"country_code":"AR","name":"Los Cóndores","latitude":-32.31983,"longitude":-64.27751}
+{"source_id":1254,"state_id":3642,"country_code":"AR","name":"Los Surgentes","latitude":-32.98454,"longitude":-62.02191}
+{"source_id":1266,"state_id":3642,"country_code":"AR","name":"Malagueño","latitude":-31.46467,"longitude":-64.3584}
+{"source_id":1267,"state_id":3642,"country_code":"AR","name":"Malvinas Argentinas","latitude":-31.38194,"longitude":-64.05545}
+{"source_id":1269,"state_id":3642,"country_code":"AR","name":"Marcos Juárez","latitude":-32.6978,"longitude":-62.10672}
+{"source_id":1273,"state_id":3642,"country_code":"AR","name":"Marull","latitude":-30.99471,"longitude":-62.82576}
+{"source_id":1274,"state_id":3642,"country_code":"AR","name":"Mattaldi","latitude":-34.48194,"longitude":-64.17255}
+{"source_id":1277,"state_id":3642,"country_code":"AR","name":"Mendiolaza","latitude":-31.26738,"longitude":-64.30087}
+{"source_id":1282,"state_id":3642,"country_code":"AR","name":"Mina Clavero","latitude":-31.72101,"longitude":-65.00619}
+{"source_id":1283,"state_id":3642,"country_code":"AR","name":"Miramar","latitude":-30.91859,"longitude":-62.67814}
+{"source_id":1286,"state_id":3642,"country_code":"AR","name":"Monte Buey","latitude":-32.91642,"longitude":-62.45669}
+{"source_id":1288,"state_id":3642,"country_code":"AR","name":"Monte Cristo","latitude":-31.34312,"longitude":-63.94437}
+{"source_id":1289,"state_id":3642,"country_code":"AR","name":"Monte Maíz","latitude":-33.20462,"longitude":-62.60085}
+{"source_id":1292,"state_id":3642,"country_code":"AR","name":"Morrison","latitude":-32.5948,"longitude":-62.83455}
+{"source_id":1293,"state_id":3642,"country_code":"AR","name":"Morteros","latitude":-30.71164,"longitude":-61.99862}
+{"source_id":1299,"state_id":3642,"country_code":"AR","name":"Noetinger","latitude":-32.36597,"longitude":-62.31126}
+{"source_id":1305,"state_id":3642,"country_code":"AR","name":"Obispo Trejo","latitude":-30.78128,"longitude":-63.41349}
+{"source_id":1306,"state_id":3642,"country_code":"AR","name":"Oliva","latitude":-32.04158,"longitude":-63.56978}
+{"source_id":1307,"state_id":3642,"country_code":"AR","name":"Oncativo","latitude":-31.91353,"longitude":-63.68201}
+{"source_id":1308,"state_id":3642,"country_code":"AR","name":"Ordóñez","latitude":-32.84057,"longitude":-62.86552}
+{"source_id":1321,"state_id":3642,"country_code":"AR","name":"Pascanas","latitude":-33.1255,"longitude":-63.04084}
+{"source_id":1322,"state_id":3642,"country_code":"AR","name":"Pasco","latitude":-32.74733,"longitude":-63.34232}
+{"source_id":1333,"state_id":3642,"country_code":"AR","name":"Pilar","latitude":-31.6789,"longitude":-63.87964}
+{"source_id":1335,"state_id":3642,"country_code":"AR","name":"Piquillín","latitude":-31.30158,"longitude":-63.75788}
+{"source_id":1341,"state_id":3642,"country_code":"AR","name":"Porteña","latitude":-31.01391,"longitude":-62.0665}
+{"source_id":1343,"state_id":3642,"country_code":"AR","name":"Pozo del Molle","latitude":-32.0186,"longitude":-62.91984}
+{"source_id":1368,"state_id":3642,"country_code":"AR","name":"Quilino","latitude":-30.21397,"longitude":-64.50063}
+{"source_id":1388,"state_id":3642,"country_code":"AR","name":"Río Ceballos","latitude":-31.16486,"longitude":-64.32241}
+{"source_id":1390,"state_id":3642,"country_code":"AR","name":"Río Cuarto","latitude":-33.13067,"longitude":-64.34992}
+{"source_id":1395,"state_id":3642,"country_code":"AR","name":"Río Segundo","latitude":-31.6526,"longitude":-63.9099}
+{"source_id":1396,"state_id":3642,"country_code":"AR","name":"Río Tercero","latitude":-32.17301,"longitude":-64.11405}
+{"source_id":1398,"state_id":3642,"country_code":"AR","name":"Sacanta","latitude":-31.663,"longitude":-63.04505}
+{"source_id":1400,"state_id":3642,"country_code":"AR","name":"Saldán","latitude":-31.30262,"longitude":-64.307}
+{"source_id":1401,"state_id":3642,"country_code":"AR","name":"Salsacate","latitude":-31.31842,"longitude":-65.09003}
+{"source_id":1402,"state_id":3642,"country_code":"AR","name":"Salsipuedes","latitude":-31.13725,"longitude":-64.29589}
+{"source_id":1404,"state_id":3642,"country_code":"AR","name":"Sampacho","latitude":-33.3839,"longitude":-64.72211}
+{"source_id":1406,"state_id":3642,"country_code":"AR","name":"San Agustín","latitude":-31.97681,"longitude":-64.374}
+{"source_id":1410,"state_id":3642,"country_code":"AR","name":"San Antonio de Litín","latitude":-32.21377,"longitude":-62.63237}
+{"source_id":1412,"state_id":3642,"country_code":"AR","name":"San Basilio","latitude":-33.49763,"longitude":-64.31495}
+{"source_id":1415,"state_id":3642,"country_code":"AR","name":"San Carlos Minas","latitude":-31.17761,"longitude":-65.10245}
+{"source_id":1422,"state_id":3642,"country_code":"AR","name":"San Francisco","latitude":-31.42797,"longitude":-62.08266}
+{"source_id":1424,"state_id":3642,"country_code":"AR","name":"San Francisco del Chañar","latitude":-29.7883,"longitude":-63.94411}
+{"source_id":1432,"state_id":3642,"country_code":"AR","name":"San José de la Dormida","latitude":-30.3544,"longitude":-63.94871}
+{"source_id":1457,"state_id":3642,"country_code":"AR","name":"Santa Eufemia","latitude":-33.17659,"longitude":-63.28281}
+{"source_id":1467,"state_id":3642,"country_code":"AR","name":"Santa Rosa de Calamuchita","latitude":-32.06905,"longitude":-64.53631}
+{"source_id":1468,"state_id":3642,"country_code":"AR","name":"Santa Rosa de Río Primero","latitude":-31.15231,"longitude":-63.40191}
+{"source_id":1472,"state_id":3642,"country_code":"AR","name":"Santiago Temple","latitude":-31.38731,"longitude":-63.41821}
+{"source_id":1479,"state_id":3642,"country_code":"AR","name":"Saturnino María Laspiur","latitude":-31.70287,"longitude":-62.48202}
+{"source_id":1481,"state_id":3642,"country_code":"AR","name":"Sebastián Elcano","latitude":-30.16105,"longitude":-63.5936}
+{"source_id":1484,"state_id":3642,"country_code":"AR","name":"Serrano","latitude":-34.46971,"longitude":-63.53842}
+{"source_id":1485,"state_id":3642,"country_code":"AR","name":"Serrezuela","latitude":-30.63761,"longitude":-65.38692}
+{"source_id":1497,"state_id":3642,"country_code":"AR","name":"Tancacha","latitude":-32.24309,"longitude":-63.9807}
+{"source_id":1502,"state_id":3642,"country_code":"AR","name":"Ticino","latitude":-32.6935,"longitude":-63.43606}
+{"source_id":1517,"state_id":3642,"country_code":"AR","name":"Tío Pujio","latitude":-32.2879,"longitude":-63.35598}
+{"source_id":1507,"state_id":3642,"country_code":"AR","name":"Toledo","latitude":-31.55574,"longitude":-64.00947}
+{"source_id":1519,"state_id":3642,"country_code":"AR","name":"Ucacha","latitude":-33.03203,"longitude":-63.50666}
+{"source_id":1521,"state_id":3642,"country_code":"AR","name":"Unquillo","latitude":-31.23073,"longitude":-64.31615}
+{"source_id":1526,"state_id":3642,"country_code":"AR","name":"Valle Hermoso","latitude":-31.11732,"longitude":-64.48084}
+{"source_id":1532,"state_id":3642,"country_code":"AR","name":"Viamonte","latitude":-33.74647,"longitude":-63.09764}
+{"source_id":1535,"state_id":3642,"country_code":"AR","name":"Vicuña Mackenna","latitude":-33.91965,"longitude":-64.39215}
+{"source_id":1537,"state_id":3642,"country_code":"AR","name":"Villa Allende","latitude":-31.29458,"longitude":-64.29538}
+{"source_id":1538,"state_id":3642,"country_code":"AR","name":"Villa Ascasubi","latitude":-32.16351,"longitude":-63.89157}
+{"source_id":1541,"state_id":3642,"country_code":"AR","name":"Villa Berna","latitude":-31.91419,"longitude":-64.73249}
+{"source_id":1544,"state_id":3642,"country_code":"AR","name":"Villa Carlos Paz","latitude":-31.42414,"longitude":-64.49778}
+{"source_id":1546,"state_id":3642,"country_code":"AR","name":"Villa Concepción del Tío","latitude":-31.32259,"longitude":-62.81354}
+{"source_id":1548,"state_id":3642,"country_code":"AR","name":"Villa Cura Brochero","latitude":-31.70578,"longitude":-65.01796}
+{"source_id":166324,"state_id":3642,"country_code":"AR","name":"Villa de María","latitude":-29.9054129,"longitude":-63.7222036}
+{"source_id":1581,"state_id":3642,"country_code":"AR","name":"Villa de Soto","latitude":-30.85523,"longitude":-64.99947}
+{"source_id":1582,"state_id":3642,"country_code":"AR","name":"Villa del Dique","latitude":-32.17667,"longitude":-64.45543}
+{"source_id":1583,"state_id":3642,"country_code":"AR","name":"Villa del Rosario","latitude":-31.5566,"longitude":-63.53452}
+{"source_id":1585,"state_id":3642,"country_code":"AR","name":"Villa del Totoral","latitude":-30.81667,"longitude":-63.71667}
+{"source_id":1549,"state_id":3642,"country_code":"AR","name":"Villa Dolores","latitude":-31.94585,"longitude":-65.18958}
+{"source_id":1552,"state_id":3642,"country_code":"AR","name":"Villa General Belgrano","latitude":-31.97828,"longitude":-64.55627}
+{"source_id":1556,"state_id":3642,"country_code":"AR","name":"Villa Giardino","latitude":-31.03333,"longitude":-64.48333}
+{"source_id":1558,"state_id":3642,"country_code":"AR","name":"Villa Huidobro","latitude":-34.83826,"longitude":-64.58686}
+{"source_id":1560,"state_id":3642,"country_code":"AR","name":"Villa Las Rosas","latitude":-31.95021,"longitude":-65.05354}
+{"source_id":1563,"state_id":3642,"country_code":"AR","name":"Villa María","latitude":-32.40751,"longitude":-63.24016}
+{"source_id":1567,"state_id":3642,"country_code":"AR","name":"Villa Nueva","latitude":-32.43293,"longitude":-63.24763}
+{"source_id":1573,"state_id":3642,"country_code":"AR","name":"Villa Reducción","latitude":-33.20105,"longitude":-63.86234}
+{"source_id":1575,"state_id":3642,"country_code":"AR","name":"Villa Rumipal","latitude":-32.1879,"longitude":-64.48027}
+{"source_id":1578,"state_id":3642,"country_code":"AR","name":"Villa Tulumba","latitude":-30.39552,"longitude":-64.12241}
+{"source_id":1580,"state_id":3642,"country_code":"AR","name":"Villa Valeria","latitude":-34.34093,"longitude":-64.9203}
+{"source_id":1591,"state_id":3642,"country_code":"AR","name":"Wenceslao Escalante","latitude":-33.17303,"longitude":-62.77078}
+{"source_id":658,"state_id":3638,"country_code":"AR","name":"Alvear","latitude":-29.09683,"longitude":-56.55043}
+{"source_id":166306,"state_id":3638,"country_code":"AR","name":"Bella Vista","latitude":-28.5073653,"longitude":-59.0452284}
+{"source_id":698,"state_id":3638,"country_code":"AR","name":"Bonpland","latitude":-29.81708,"longitude":-57.42974}
+{"source_id":756,"state_id":3638,"country_code":"AR","name":"Chavarría","latitude":-28.95489,"longitude":-58.57277}
+{"source_id":789,"state_id":3638,"country_code":"AR","name":"Concepción","latitude":-28.39175,"longitude":-57.88777}
+{"source_id":803,"state_id":3638,"country_code":"AR","name":"Corrientes","latitude":-27.46784,"longitude":-58.8344}
+{"source_id":810,"state_id":3638,"country_code":"AR","name":"Cruz de los Milagros","latitude":-28.83646,"longitude":-59.00476}
+{"source_id":813,"state_id":3638,"country_code":"AR","name":"Curuzú Cuatiá","latitude":-29.79171,"longitude":-58.0546}
+{"source_id":1068,"state_id":3638,"country_code":"AR","name":"Empedrado","latitude":-27.95178,"longitude":-58.80584}
+{"source_id":1071,"state_id":3638,"country_code":"AR","name":"Esquina","latitude":-30.01476,"longitude":-59.5289}
+{"source_id":1077,"state_id":3638,"country_code":"AR","name":"Felipe Yofré","latitude":-29.10226,"longitude":-58.33772}
+{"source_id":1089,"state_id":3638,"country_code":"AR","name":"Garruchos","latitude":-28.17208,"longitude":-55.65406}
+{"source_id":1118,"state_id":3638,"country_code":"AR","name":"Gobernador Juan E. Martínez","latitude":-28.91161,"longitude":-58.93594}
+{"source_id":1121,"state_id":3638,"country_code":"AR","name":"Gobernador Virasora","latitude":-28.05,"longitude":-56.03333}
+{"source_id":1123,"state_id":3638,"country_code":"AR","name":"Goya","latitude":-29.13995,"longitude":-59.26343}
+{"source_id":1134,"state_id":3638,"country_code":"AR","name":"Herlitzka","latitude":-27.56516,"longitude":-58.25557}
+{"source_id":1163,"state_id":3638,"country_code":"AR","name":"Itá Ibaté","latitude":-27.42573,"longitude":-57.33758}
+{"source_id":1161,"state_id":3638,"country_code":"AR","name":"Itatí","latitude":-27.27043,"longitude":-58.24458}
+{"source_id":1162,"state_id":3638,"country_code":"AR","name":"Ituzaingó","latitude":-27.58162,"longitude":-56.68231}
+{"source_id":1171,"state_id":3638,"country_code":"AR","name":"Juan Pujol","latitude":-30.41873,"longitude":-57.85612}
+{"source_id":1184,"state_id":3638,"country_code":"AR","name":"La Cruz","latitude":-29.17443,"longitude":-56.64326}
+{"source_id":166316,"state_id":3638,"country_code":"AR","name":"Lavalle","latitude":-29.0276667,"longitude":-59.1819722}
+{"source_id":1235,"state_id":3638,"country_code":"AR","name":"Libertad","latitude":-30.043,"longitude":-57.8202}
+{"source_id":1237,"state_id":3638,"country_code":"AR","name":"Lomas de Vallejos","latitude":-27.73501,"longitude":-57.9185}
+{"source_id":1242,"state_id":3638,"country_code":"AR","name":"Loreto","latitude":-27.76834,"longitude":-57.27531}
+{"source_id":1271,"state_id":3638,"country_code":"AR","name":"Mariano I. Loza","latitude":-29.37667,"longitude":-58.19436}
+{"source_id":1275,"state_id":3638,"country_code":"AR","name":"Mburucuyá","latitude":-28.04532,"longitude":-58.22835}
+{"source_id":1279,"state_id":3638,"country_code":"AR","name":"Mercedes","latitude":-29.18416,"longitude":-58.07519}
+{"source_id":1284,"state_id":3638,"country_code":"AR","name":"Mocoretá","latitude":-30.61891,"longitude":-57.96344}
+{"source_id":1287,"state_id":3638,"country_code":"AR","name":"Monte Caseros","latitude":-30.25359,"longitude":-57.63626}
+{"source_id":1301,"state_id":3638,"country_code":"AR","name":"Nuestra Señora del Rosario de Caa Catí","latitude":-27.75072,"longitude":-57.62073}
+{"source_id":1303,"state_id":3638,"country_code":"AR","name":"Nueve de Julio","latitude":-28.84051,"longitude":-58.8265}
+{"source_id":1311,"state_id":3638,"country_code":"AR","name":"Palmar Grande","latitude":-27.94195,"longitude":-57.90057}
+{"source_id":1323,"state_id":3638,"country_code":"AR","name":"Paso de la Patria","latitude":-27.31676,"longitude":-58.57197}
+{"source_id":1324,"state_id":3638,"country_code":"AR","name":"Paso de los Libres","latitude":-29.71251,"longitude":-57.08771}
+{"source_id":1325,"state_id":3638,"country_code":"AR","name":"Pedro R. Fernández","latitude":-28.75097,"longitude":-58.65583}
+{"source_id":1327,"state_id":3638,"country_code":"AR","name":"Perugorría","latitude":-29.34132,"longitude":-58.61059}
+{"source_id":1349,"state_id":3638,"country_code":"AR","name":"Pueblo Libertador","latitude":-30.22087,"longitude":-59.38981}
+{"source_id":1382,"state_id":3638,"country_code":"AR","name":"Riachuelo","latitude":-27.58191,"longitude":-58.74497}
+{"source_id":1399,"state_id":3638,"country_code":"AR","name":"Saladas","latitude":-28.25384,"longitude":-58.62591}
+{"source_id":696,"state_id":3638,"country_code":"AR","name":"San Antonio de Itatí","latitude":-27.55067,"longitude":-57.5346}
+{"source_id":1416,"state_id":3638,"country_code":"AR","name":"San Carlos","latitude":-27.74586,"longitude":-55.89731}
+{"source_id":1419,"state_id":3638,"country_code":"AR","name":"San Cosme","latitude":-27.37123,"longitude":-58.51214}
+{"source_id":1437,"state_id":3638,"country_code":"AR","name":"San Lorenzo","latitude":-28.13306,"longitude":-58.76733}
+{"source_id":1439,"state_id":3638,"country_code":"AR","name":"San Luis del Palmar","latitude":-27.5079,"longitude":-58.55454}
+{"source_id":1443,"state_id":3638,"country_code":"AR","name":"San Miguel","latitude":-27.99585,"longitude":-57.58964}
+{"source_id":166331,"state_id":3638,"country_code":"AR","name":"San Roque","latitude":-28.5741667,"longitude":-58.7088889}
+{"source_id":1461,"state_id":3638,"country_code":"AR","name":"Santa Lucía","latitude":-28.98746,"longitude":-59.10287}
+{"source_id":1466,"state_id":3638,"country_code":"AR","name":"Santa Rosa","latitude":-28.26318,"longitude":-58.11891}
+{"source_id":1476,"state_id":3638,"country_code":"AR","name":"Santo Tomé","latitude":-28.54939,"longitude":-56.04077}
+{"source_id":166334,"state_id":3638,"country_code":"AR","name":"Sauce","latitude":-30.0666667,"longitude":-58.7666667}
+{"source_id":1594,"state_id":3638,"country_code":"AR","name":"Yapeyú","latitude":-29.46914,"longitude":-56.81841}
+{"source_id":1595,"state_id":3638,"country_code":"AR","name":"Yataity Calle","latitude":-29.01913,"longitude":-58.90846}
+{"source_id":645,"state_id":3654,"country_code":"AR","name":"Aldea San Antonio","latitude":-32.62317,"longitude":-58.70512}
+{"source_id":665,"state_id":3654,"country_code":"AR","name":"Aranguren","latitude":-32.24252,"longitude":-60.16107}
+{"source_id":700,"state_id":3654,"country_code":"AR","name":"Bovril","latitude":-31.34311,"longitude":-59.44512}
+{"source_id":735,"state_id":3654,"country_code":"AR","name":"Caseros","latitude":-32.46325,"longitude":-58.47872}
+{"source_id":745,"state_id":3654,"country_code":"AR","name":"Ceibas","latitude":-33.43333,"longitude":-58.75}
+{"source_id":751,"state_id":3654,"country_code":"AR","name":"Chajarí","latitude":-30.75048,"longitude":-57.97962}
+{"source_id":783,"state_id":3654,"country_code":"AR","name":"Colón","latitude":-32.22312,"longitude":-58.14426}
+{"source_id":779,"state_id":3654,"country_code":"AR","name":"Colonia Elía","latitude":-32.67144,"longitude":-58.32538}
+{"source_id":792,"state_id":3654,"country_code":"AR","name":"Concepción del Uruguay","latitude":-32.48463,"longitude":-58.23217}
+{"source_id":793,"state_id":3654,"country_code":"AR","name":"Concordia","latitude":-31.39296,"longitude":-58.02089}
+{"source_id":794,"state_id":3654,"country_code":"AR","name":"Conscripto Bernardi","latitude":-31.04837,"longitude":-59.08435}
+{"source_id":808,"state_id":3654,"country_code":"AR","name":"Crespo","latitude":-32.02873,"longitude":-60.30658}
+{"source_id":1040,"state_id":3654,"country_code":"AR","name":"Diamante","latitude":-32.06641,"longitude":-60.63837}
+{"source_id":1075,"state_id":3654,"country_code":"AR","name":"Federación","latitude":-31.00621,"longitude":-57.89962}
+{"source_id":1076,"state_id":3654,"country_code":"AR","name":"Federal","latitude":-30.95465,"longitude":-58.78326}
+{"source_id":1098,"state_id":3654,"country_code":"AR","name":"General Campos","latitude":-31.52311,"longitude":-58.4049}
+{"source_id":1104,"state_id":3654,"country_code":"AR","name":"General Galarza","latitude":-32.72034,"longitude":-59.39615}
+{"source_id":1110,"state_id":3654,"country_code":"AR","name":"General Ramírez","latitude":-32.17601,"longitude":-60.20079}
+{"source_id":1119,"state_id":3654,"country_code":"AR","name":"Gobernador Mansilla","latitude":-32.54453,"longitude":-59.3548}
+{"source_id":1126,"state_id":3654,"country_code":"AR","name":"Gualeguay","latitude":-33.14156,"longitude":-59.30966}
+{"source_id":1127,"state_id":3654,"country_code":"AR","name":"Gualeguaychú","latitude":-33.00937,"longitude":-58.51722}
+{"source_id":1132,"state_id":3654,"country_code":"AR","name":"Hasenkamp","latitude":-31.51226,"longitude":-59.83545}
+{"source_id":1137,"state_id":3654,"country_code":"AR","name":"Hernández","latitude":-32.3373,"longitude":-60.0216}
+{"source_id":1139,"state_id":3654,"country_code":"AR","name":"Herrera","latitude":-32.43401,"longitude":-58.63177}
+{"source_id":1183,"state_id":3654,"country_code":"AR","name":"La Criolla","latitude":-31.26904,"longitude":-58.10558}
+{"source_id":1195,"state_id":3654,"country_code":"AR","name":"La Paz","latitude":-30.74179,"longitude":-59.64517}
+{"source_id":1214,"state_id":3654,"country_code":"AR","name":"Larroque","latitude":-33.03595,"longitude":-59.00125}
+{"source_id":1245,"state_id":3654,"country_code":"AR","name":"Los Charrúas","latitude":-31.17548,"longitude":-58.18774}
+{"source_id":1247,"state_id":3654,"country_code":"AR","name":"Los Conquistadores","latitude":-30.5908,"longitude":-58.46773}
+{"source_id":1257,"state_id":3654,"country_code":"AR","name":"Lucas González","latitude":-32.3843,"longitude":-59.53013}
+{"source_id":1261,"state_id":3654,"country_code":"AR","name":"Maciá","latitude":-32.1722,"longitude":-59.39947}
+{"source_id":1564,"state_id":3654,"country_code":"AR","name":"María Grande","latitude":-31.66565,"longitude":-59.90182}
+{"source_id":1300,"state_id":3654,"country_code":"AR","name":"Nogoyá","latitude":-32.39387,"longitude":-59.78953}
+{"source_id":1309,"state_id":3654,"country_code":"AR","name":"Oro Verde","latitude":-31.82508,"longitude":-60.51749}
+{"source_id":1319,"state_id":3654,"country_code":"AR","name":"Paraná","latitude":-31.73271,"longitude":-60.52897}
+{"source_id":1332,"state_id":3654,"country_code":"AR","name":"Piedras Blancas","latitude":-31.18592,"longitude":-59.95181}
+{"source_id":1348,"state_id":3654,"country_code":"AR","name":"Pronunciamiento","latitude":-32.3448,"longitude":-58.44268}
+{"source_id":1355,"state_id":3654,"country_code":"AR","name":"Puerto Ibicuy","latitude":-33.75305,"longitude":-59.17762}
+{"source_id":1365,"state_id":3654,"country_code":"AR","name":"Puerto Yeruá","latitude":-31.53713,"longitude":-58.01527}
+{"source_id":1385,"state_id":3654,"country_code":"AR","name":"Rosario del Tala","latitude":-32.30286,"longitude":-59.14545}
+{"source_id":1413,"state_id":3654,"country_code":"AR","name":"San Benito","latitude":-31.78371,"longitude":-60.44156}
+{"source_id":1426,"state_id":3654,"country_code":"AR","name":"San Gustavo","latitude":-30.68961,"longitude":-59.3984}
+{"source_id":1430,"state_id":3654,"country_code":"AR","name":"San José de Feliciano","latitude":-30.38452,"longitude":-58.75167}
+{"source_id":1435,"state_id":3654,"country_code":"AR","name":"San Justo","latitude":-32.44654,"longitude":-58.43569}
+{"source_id":1450,"state_id":3654,"country_code":"AR","name":"San Salvador","latitude":-31.62487,"longitude":-58.50524}
+{"source_id":1453,"state_id":3654,"country_code":"AR","name":"Santa Ana","latitude":-30.90004,"longitude":-57.93162}
+{"source_id":1454,"state_id":3654,"country_code":"AR","name":"Santa Anita","latitude":-32.17476,"longitude":-58.78622}
+{"source_id":1456,"state_id":3654,"country_code":"AR","name":"Santa Elena","latitude":-30.94432,"longitude":-59.78832}
+{"source_id":1480,"state_id":3654,"country_code":"AR","name":"Sauce de Luna","latitude":-31.23794,"longitude":-59.21872}
+{"source_id":1482,"state_id":3654,"country_code":"AR","name":"Seguí","latitude":-31.95642,"longitude":-60.12488}
+{"source_id":1492,"state_id":3654,"country_code":"AR","name":"Tabossi","latitude":-31.80135,"longitude":-59.93477}
+{"source_id":1518,"state_id":3654,"country_code":"AR","name":"Ubajay","latitude":-31.79358,"longitude":-58.3135}
+{"source_id":1522,"state_id":3654,"country_code":"AR","name":"Urdinarrain","latitude":-32.68573,"longitude":-58.89323}
+{"source_id":1531,"state_id":3654,"country_code":"AR","name":"Viale","latitude":-31.86782,"longitude":-60.00722}
+{"source_id":1533,"state_id":3654,"country_code":"AR","name":"Victoria","latitude":-32.61841,"longitude":-60.15478}
+{"source_id":1584,"state_id":3654,"country_code":"AR","name":"Villa del Rosario","latitude":-30.79567,"longitude":-57.91257}
+{"source_id":1043,"state_id":3654,"country_code":"AR","name":"Villa Domínguez","latitude":-31.9871,"longitude":-58.96197}
+{"source_id":1550,"state_id":3654,"country_code":"AR","name":"Villa Elisa","latitude":-32.1632,"longitude":-58.40082}
+{"source_id":1557,"state_id":3654,"country_code":"AR","name":"Villa Hernandarias","latitude":-31.23097,"longitude":-59.98464}
+{"source_id":1562,"state_id":3654,"country_code":"AR","name":"Villa Mantero","latitude":-32.39727,"longitude":-58.74596}
+{"source_id":1571,"state_id":3654,"country_code":"AR","name":"Villa Paranacito","latitude":-33.71381,"longitude":-58.65844}
+{"source_id":1579,"state_id":3654,"country_code":"AR","name":"Villa Urquiza","latitude":-31.64757,"longitude":-60.37516}
+{"source_id":1587,"state_id":3654,"country_code":"AR","name":"Villaguay","latitude":-31.8653,"longitude":-59.02689}
+{"source_id":772,"state_id":3652,"country_code":"AR","name":"Clorinda","latitude":-25.28481,"longitude":-57.71851}
+{"source_id":785,"state_id":3652,"country_code":"AR","name":"Comandante Fontana","latitude":-25.33453,"longitude":-59.68212}
+{"source_id":1053,"state_id":3652,"country_code":"AR","name":"El Colorado","latitude":-26.30808,"longitude":-59.37291}
+{"source_id":1072,"state_id":3652,"country_code":"AR","name":"Estanislao del Campo","latitude":-25.05504,"longitude":-60.09218}
+{"source_id":1082,"state_id":3652,"country_code":"AR","name":"Formosa","latitude":-26.18489,"longitude":-58.17313}
+{"source_id":1102,"state_id":3652,"country_code":"AR","name":"General Enrique Mosconi","latitude":-23.21667,"longitude":-62.3}
+{"source_id":1138,"state_id":3652,"country_code":"AR","name":"Herradura","latitude":-26.48705,"longitude":-58.31198}
+{"source_id":1148,"state_id":3652,"country_code":"AR","name":"Ibarreta","latitude":-25.21438,"longitude":-59.85851}
+{"source_id":1151,"state_id":3652,"country_code":"AR","name":"Ingeniero Guillermo N. Juárez","latitude":-23.9,"longitude":-61.85}
+{"source_id":1209,"state_id":3652,"country_code":"AR","name":"Laguna Naick-Neck","latitude":-25.24769,"longitude":-58.09383}
+{"source_id":1211,"state_id":3652,"country_code":"AR","name":"Laguna Yema","latitude":-24.25391,"longitude":-61.24466}
+{"source_id":1225,"state_id":3652,"country_code":"AR","name":"Las Lomitas","latitude":-24.70955,"longitude":-60.59303}
+{"source_id":1312,"state_id":3652,"country_code":"AR","name":"Palo Santo","latitude":-25.56332,"longitude":-59.33781}
+{"source_id":1336,"state_id":3652,"country_code":"AR","name":"Pirané","latitude":-25.73239,"longitude":-59.10879}
+{"source_id":1344,"state_id":3652,"country_code":"AR","name":"Pozo del Tigre","latitude":-24.89682,"longitude":-60.32359}
+{"source_id":1381,"state_id":3652,"country_code":"AR","name":"Riacho Eh-Eh","latitude":-25.36209,"longitude":-58.2775}
+{"source_id":1423,"state_id":3652,"country_code":"AR","name":"San Francisco de Laishi","latitude":-26.24262,"longitude":-58.63039}
+{"source_id":1551,"state_id":3652,"country_code":"AR","name":"Villa Escolar","latitude":-26.62209,"longitude":-58.67134}
+{"source_id":1553,"state_id":3652,"country_code":"AR","name":"Villa General Guemes","latitude":-24.7553,"longitude":-59.4894}
+{"source_id":638,"state_id":3645,"country_code":"AR","name":"Abra Pampa","latitude":-22.72049,"longitude":-65.69697}
+{"source_id":709,"state_id":3645,"country_code":"AR","name":"Caimancito","latitude":-23.74069,"longitude":-64.5937}
+{"source_id":713,"state_id":3645,"country_code":"AR","name":"Calilegua","latitude":-23.77368,"longitude":-64.77002}
+{"source_id":1047,"state_id":3645,"country_code":"AR","name":"El Aguilar","latitude":-23.21572,"longitude":-65.68005}
+{"source_id":1083,"state_id":3645,"country_code":"AR","name":"Fraile Pintado","latitude":-23.94079,"longitude":-64.79943}
+{"source_id":1147,"state_id":3645,"country_code":"AR","name":"Humahuaca","latitude":-23.20544,"longitude":-65.35048}
+{"source_id":1155,"state_id":3645,"country_code":"AR","name":"La Esperanza","latitude":-24.22554,"longitude":-64.83896}
+{"source_id":1193,"state_id":3645,"country_code":"AR","name":"La Mendieta","latitude":-24.31187,"longitude":-64.96377}
+{"source_id":1199,"state_id":3645,"country_code":"AR","name":"La Quiaca","latitude":-22.10236,"longitude":-65.59299}
+{"source_id":1236,"state_id":3645,"country_code":"AR","name":"Libertador General San Martín","latitude":-23.80644,"longitude":-64.78757}
+{"source_id":1262,"state_id":3645,"country_code":"AR","name":"Maimará","latitude":-23.62392,"longitude":-65.40797}
+{"source_id":1310,"state_id":3645,"country_code":"AR","name":"Palma Sola","latitude":-23.97771,"longitude":-64.30311}
+{"source_id":1313,"state_id":3645,"country_code":"AR","name":"Palpalá","latitude":-24.25647,"longitude":-65.21163}
+{"source_id":166318,"state_id":3645,"country_code":"AR","name":"Rinconada","latitude":-22.4402778,"longitude":-66.1672222}
+{"source_id":164456,"state_id":3645,"country_code":"AR","name":"San Antonio","latitude":-24.36841,"longitude":-65.33409}
+{"source_id":1447,"state_id":3645,"country_code":"AR","name":"San Pedro de Jujuy","latitude":-24.23127,"longitude":-64.86614}
+{"source_id":1451,"state_id":3645,"country_code":"AR","name":"San Salvador de Jujuy","latitude":-24.19457,"longitude":-65.29712}
+{"source_id":164458,"state_id":3645,"country_code":"AR","name":"Santa Catalina","latitude":-21.94567,"longitude":-66.05188}
+{"source_id":1455,"state_id":3645,"country_code":"AR","name":"Santa Clara","latitude":-24.30921,"longitude":-64.66253}
+{"source_id":1503,"state_id":3645,"country_code":"AR","name":"Tilcara","latitude":-23.57817,"longitude":-65.39516}
+{"source_id":166336,"state_id":3645,"country_code":"AR","name":"Tumbaya","latitude":-23.8575495,"longitude":-65.4670199}
+{"source_id":1597,"state_id":3645,"country_code":"AR","name":"Yuto","latitude":-23.64342,"longitude":-64.47194}
+{"source_id":164447,"state_id":3655,"country_code":"AR","name":"Algarrobo del Águila","latitude":-36.40053,"longitude":-67.14457}
+{"source_id":652,"state_id":3655,"country_code":"AR","name":"Alpachiri","latitude":-37.37704,"longitude":-63.77445}
+{"source_id":654,"state_id":3655,"country_code":"AR","name":"Alta Italia","latitude":-35.3335,"longitude":-64.11496}
+{"source_id":662,"state_id":3655,"country_code":"AR","name":"Anguil","latitude":-36.52567,"longitude":-64.01025}
+{"source_id":666,"state_id":3655,"country_code":"AR","name":"Arata","latitude":-35.63895,"longitude":-64.35621}
+{"source_id":692,"state_id":3655,"country_code":"AR","name":"Bernardo Larroudé","latitude":-35.02449,"longitude":-63.58253}
+{"source_id":694,"state_id":3655,"country_code":"AR","name":"Bernasconi","latitude":-37.90459,"longitude":-63.7424}
+{"source_id":712,"state_id":3655,"country_code":"AR","name":"Caleufú","latitude":-35.59559,"longitude":-64.55778}
+{"source_id":740,"state_id":3655,"country_code":"AR","name":"Catriló","latitude":-36.40597,"longitude":-63.42168}
+{"source_id":775,"state_id":3655,"country_code":"AR","name":"Colonia Barón","latitude":-36.15152,"longitude":-63.85404}
+{"source_id":1041,"state_id":3655,"country_code":"AR","name":"Doblas","latitude":-37.14967,"longitude":-64.01183}
+{"source_id":1046,"state_id":3655,"country_code":"AR","name":"Eduardo Castex","latitude":-35.91501,"longitude":-64.29448}
+{"source_id":1065,"state_id":3655,"country_code":"AR","name":"Embajador Martini","latitude":-35.38633,"longitude":-64.28092}
+{"source_id":1094,"state_id":3655,"country_code":"AR","name":"General Acha","latitude":-37.37698,"longitude":-64.60431}
+{"source_id":1107,"state_id":3655,"country_code":"AR","name":"General Manuel J. Campos","latitude":-37.46025,"longitude":-63.58537}
+{"source_id":1108,"state_id":3655,"country_code":"AR","name":"General Pico","latitude":-35.65662,"longitude":-63.75682}
+{"source_id":1113,"state_id":3655,"country_code":"AR","name":"General San Martín","latitude":-37.97904,"longitude":-63.60449}
+{"source_id":1130,"state_id":3655,"country_code":"AR","name":"Guatraché","latitude":-37.66776,"longitude":-63.53021}
+{"source_id":1153,"state_id":3655,"country_code":"AR","name":"Ingeniero Luiggi","latitude":-35.38585,"longitude":-64.46519}
+{"source_id":1157,"state_id":3655,"country_code":"AR","name":"Intendente Alvear","latitude":-35.23383,"longitude":-63.59205}
+{"source_id":1164,"state_id":3655,"country_code":"AR","name":"Jacinto Arauz","latitude":-38.08606,"longitude":-63.43169}
+{"source_id":1175,"state_id":3655,"country_code":"AR","name":"La Adela","latitude":-38.98333,"longitude":-64.08333}
+{"source_id":1192,"state_id":3655,"country_code":"AR","name":"La Maruja","latitude":-35.6736,"longitude":-64.93997}
+{"source_id":1240,"state_id":3655,"country_code":"AR","name":"Lonquimay","latitude":-36.46546,"longitude":-63.62429}
+{"source_id":1259,"state_id":3655,"country_code":"AR","name":"Macachín","latitude":-37.13598,"longitude":-63.6665}
+{"source_id":1281,"state_id":3655,"country_code":"AR","name":"Miguel Riglos","latitude":-36.85398,"longitude":-63.68842}
+{"source_id":1320,"state_id":3655,"country_code":"AR","name":"Parera","latitude":-35.146,"longitude":-64.50089}
+{"source_id":1367,"state_id":3655,"country_code":"AR","name":"Quemú Quemú","latitude":-36.05463,"longitude":-63.56428}
+{"source_id":1373,"state_id":3655,"country_code":"AR","name":"Rancul","latitude":-35.06862,"longitude":-64.68107}
+{"source_id":1375,"state_id":3655,"country_code":"AR","name":"Realicó","latitude":-35.03658,"longitude":-64.2447}
+{"source_id":1459,"state_id":3655,"country_code":"AR","name":"Santa Isabel","latitude":-36.22724,"longitude":-66.9424}
+{"source_id":1465,"state_id":3655,"country_code":"AR","name":"Santa Rosa","latitude":-36.61667,"longitude":-64.28333}
+{"source_id":1500,"state_id":3655,"country_code":"AR","name":"Telén","latitude":-36.26429,"longitude":-65.51018}
+{"source_id":166335,"state_id":3655,"country_code":"AR","name":"Toay","latitude":-36.675,"longitude":-64.3785}
+{"source_id":1513,"state_id":3655,"country_code":"AR","name":"Trenel","latitude":-35.69837,"longitude":-64.13218}
+{"source_id":1523,"state_id":3655,"country_code":"AR","name":"Uriburu","latitude":-36.50682,"longitude":-63.86225}
+{"source_id":1527,"state_id":3655,"country_code":"AR","name":"Veinticinco de Mayo","latitude":-37.7741,"longitude":-67.71638}
+{"source_id":1534,"state_id":3655,"country_code":"AR","name":"Victorica","latitude":-36.21505,"longitude":-65.43586}
+{"source_id":1592,"state_id":3655,"country_code":"AR","name":"Winifreda","latitude":-36.22643,"longitude":-64.23388}
+{"source_id":164436,"state_id":3653,"country_code":"AR","name":"Aimogasta","latitude":-28.56003,"longitude":-66.80737}
+{"source_id":164448,"state_id":3653,"country_code":"AR","name":"Aminga","latitude":-28.84771,"longitude":-66.93024}
+{"source_id":667,"state_id":3653,"country_code":"AR","name":"Arauco","latitude":-28.58071,"longitude":-66.7925}
+{"source_id":738,"state_id":3653,"country_code":"AR","name":"Castro Barros","latitude":-30.57952,"longitude":-65.72696}
+{"source_id":752,"state_id":3653,"country_code":"AR","name":"Chamical","latitude":-30.36002,"longitude":-66.31399}
+{"source_id":761,"state_id":3653,"country_code":"AR","name":"Chilecito","latitude":-29.16195,"longitude":-67.4974}
+{"source_id":910,"state_id":3653,"country_code":"AR","name":"Departamento de Independencia","latitude":-30.16667,"longitude":-67.41667}
+{"source_id":164449,"state_id":3653,"country_code":"AR","name":"Famatina","latitude":-28.92264,"longitude":-67.52016}
+{"source_id":1200,"state_id":3653,"country_code":"AR","name":"La Rioja","latitude":-29.41105,"longitude":-66.85067}
+{"source_id":164453,"state_id":3653,"country_code":"AR","name":"Milagro","latitude":-31.00831,"longitude":-65.99103}
+{"source_id":164457,"state_id":3653,"country_code":"AR","name":"San Blas","latitude":-28.4078,"longitude":-67.09189}
+{"source_id":164460,"state_id":3653,"country_code":"AR","name":"Tama","latitude":-30.50726,"longitude":-66.52954}
+{"source_id":164462,"state_id":3653,"country_code":"AR","name":"Ulapes","latitude":-31.57323,"longitude":-66.23709}
+{"source_id":1543,"state_id":3653,"country_code":"AR","name":"Villa Bustos","latitude":-29.28636,"longitude":-67.02067}
+{"source_id":164465,"state_id":3653,"country_code":"AR","name":"Villa Castelli","latitude":-29.01447,"longitude":-68.22339}
+{"source_id":164467,"state_id":3653,"country_code":"AR","name":"Villa Unión","latitude":-29.31654,"longitude":-68.22745}
+{"source_id":1588,"state_id":3653,"country_code":"AR","name":"Vinchina","latitude":-28.75964,"longitude":-68.20692}
+{"source_id":905,"state_id":3646,"country_code":"AR","name":"Departamento de Guaymallén","latitude":-32.88333,"longitude":-68.7}
+{"source_id":926,"state_id":3646,"country_code":"AR","name":"Departamento de Lavalle","latitude":-32.5,"longitude":-68}
+{"source_id":932,"state_id":3646,"country_code":"AR","name":"Departamento de Luján","latitude":-33,"longitude":-69.33333}
+{"source_id":983,"state_id":3646,"country_code":"AR","name":"Departamento de San Carlos","latitude":-34,"longitude":-69}
+{"source_id":1027,"state_id":3646,"country_code":"AR","name":"Departamento de Tupungato","latitude":-33.25,"longitude":-69.25}
+{"source_id":164418,"state_id":3646,"country_code":"AR","name":"General Alvear","latitude":-34.97747,"longitude":-67.69618}
+{"source_id":1122,"state_id":3646,"country_code":"AR","name":"Godoy Cruz","latitude":-32.92863,"longitude":-68.8351}
+{"source_id":164442,"state_id":3646,"country_code":"AR","name":"La Consulta","latitude":-33.73385,"longitude":-69.11988}
+{"source_id":164443,"state_id":3646,"country_code":"AR","name":"La Paz","latitude":-33.4617,"longitude":-67.55228}
+{"source_id":1219,"state_id":3646,"country_code":"AR","name":"Las Heras","latitude":-32.85273,"longitude":-68.82837}
+{"source_id":164452,"state_id":3646,"country_code":"AR","name":"Maipú","latitude":-32.98462,"longitude":-68.78821}
+{"source_id":164429,"state_id":3646,"country_code":"AR","name":"Malargüe","latitude":-35.47791,"longitude":-69.58521}
+{"source_id":1278,"state_id":3646,"country_code":"AR","name":"Mendoza","latitude":-32.89084,"longitude":-68.82717}
+{"source_id":164419,"state_id":3646,"country_code":"AR","name":"Rivadavia","latitude":-33.19097,"longitude":-68.4622}
+{"source_id":1440,"state_id":3646,"country_code":"AR","name":"San Martín","latitude":-33.08103,"longitude":-68.46814}
+{"source_id":1448,"state_id":3646,"country_code":"AR","name":"San Rafael","latitude":-34.61772,"longitude":-68.33007}
+{"source_id":164459,"state_id":3646,"country_code":"AR","name":"Santa Rosa","latitude":-33.25407,"longitude":-68.15066}
+{"source_id":164414,"state_id":3646,"country_code":"AR","name":"Tunuyán","latitude":-33.58125,"longitude":-69.01537}
+{"source_id":643,"state_id":3644,"country_code":"AR","name":"Alba Posse","latitude":-27.56978,"longitude":-54.68262}
+{"source_id":650,"state_id":3644,"country_code":"AR","name":"Almafuerte","latitude":-27.50825,"longitude":-55.40258}
+{"source_id":164425,"state_id":3644,"country_code":"AR","name":"Apóstoles","latitude":-27.91421,"longitude":-55.75355}
+{"source_id":669,"state_id":3644,"country_code":"AR","name":"Aristóbulo del Valle","latitude":-27.09625,"longitude":-54.89626}
+{"source_id":674,"state_id":3644,"country_code":"AR","name":"Arroyo del Medio","latitude":-27.69748,"longitude":-55.40376}
+{"source_id":678,"state_id":3644,"country_code":"AR","name":"Azara","latitude":-28.0616,"longitude":-55.67797}
+{"source_id":693,"state_id":3644,"country_code":"AR","name":"Bernardo de Irigoyen","latitude":-26.2552,"longitude":-53.64581}
+{"source_id":699,"state_id":3644,"country_code":"AR","name":"Bonpland","latitude":-27.48218,"longitude":-55.47756}
+{"source_id":718,"state_id":3644,"country_code":"AR","name":"Campo Grande","latitude":-27.2077,"longitude":-54.97977}
+{"source_id":721,"state_id":3644,"country_code":"AR","name":"Campo Ramón","latitude":-27.4549,"longitude":-55.02122}
+{"source_id":722,"state_id":3644,"country_code":"AR","name":"Campo Viera","latitude":-27.33271,"longitude":-55.05651}
+{"source_id":724,"state_id":3644,"country_code":"AR","name":"Candelaria","latitude":-27.4595,"longitude":-55.74536}
+{"source_id":728,"state_id":3644,"country_code":"AR","name":"Capioví","latitude":-26.92998,"longitude":-55.06084}
+{"source_id":731,"state_id":3644,"country_code":"AR","name":"Caraguatay","latitude":-26.60587,"longitude":-54.78093}
+{"source_id":748,"state_id":3644,"country_code":"AR","name":"Cerro Azul","latitude":-27.6331,"longitude":-55.4962}
+{"source_id":749,"state_id":3644,"country_code":"AR","name":"Cerro Corá","latitude":-27.5131,"longitude":-55.60896}
+{"source_id":774,"state_id":3644,"country_code":"AR","name":"Colonia Aurora","latitude":-27.47428,"longitude":-54.52498}
+{"source_id":790,"state_id":3644,"country_code":"AR","name":"Concepción de la Sierra","latitude":-27.98311,"longitude":-55.52031}
+{"source_id":1044,"state_id":3644,"country_code":"AR","name":"Dos Arroyos","latitude":-27.69946,"longitude":-55.25207}
+{"source_id":1045,"state_id":3644,"country_code":"AR","name":"Dos de Mayo","latitude":-27.02277,"longitude":-54.68669}
+{"source_id":1048,"state_id":3644,"country_code":"AR","name":"El Alcázar","latitude":-26.71459,"longitude":-54.81523}
+{"source_id":1061,"state_id":3644,"country_code":"AR","name":"El Soberbio","latitude":-27.29847,"longitude":-54.19877}
+{"source_id":166310,"state_id":3644,"country_code":"AR","name":"Eldorado","latitude":-26.4,"longitude":-54.6333333}
+{"source_id":1080,"state_id":3644,"country_code":"AR","name":"Florentino Ameghino","latitude":-27.56667,"longitude":-55.13333}
+{"source_id":1090,"state_id":3644,"country_code":"AR","name":"Garuhapé","latitude":-26.81768,"longitude":-54.95665}
+{"source_id":1091,"state_id":3644,"country_code":"AR","name":"Garupá","latitude":-27.48171,"longitude":-55.82921}
+{"source_id":1095,"state_id":3644,"country_code":"AR","name":"General Alvear","latitude":-27.42611,"longitude":-55.16916}
+{"source_id":1120,"state_id":3644,"country_code":"AR","name":"Gobernador Roca","latitude":-27.18636,"longitude":-55.46433}
+{"source_id":1128,"state_id":3644,"country_code":"AR","name":"Guaraní","latitude":-27.52323,"longitude":-55.16077}
+{"source_id":1166,"state_id":3644,"country_code":"AR","name":"Jardín América","latitude":-27.04346,"longitude":-55.22698}
+{"source_id":164430,"state_id":3644,"country_code":"AR","name":"Leandro N. Alem","latitude":-27.60376,"longitude":-55.32365}
+{"source_id":1241,"state_id":3644,"country_code":"AR","name":"Loreto","latitude":-27.33177,"longitude":-55.52499}
+{"source_id":1250,"state_id":3644,"country_code":"AR","name":"Los Helechos","latitude":-27.55051,"longitude":-55.07908}
+{"source_id":1295,"state_id":3644,"country_code":"AR","name":"Mártires","latitude":-27.42265,"longitude":-55.37659}
+{"source_id":1285,"state_id":3644,"country_code":"AR","name":"Mojón Grande","latitude":-27.71165,"longitude":-55.15631}
+{"source_id":1290,"state_id":3644,"country_code":"AR","name":"Montecarlo","latitude":-26.5662,"longitude":-54.757}
+{"source_id":1304,"state_id":3644,"country_code":"AR","name":"Oberá","latitude":-27.48706,"longitude":-55.11994}
+{"source_id":1318,"state_id":3644,"country_code":"AR","name":"Panambí","latitude":-27.72369,"longitude":-54.91515}
+{"source_id":1328,"state_id":3644,"country_code":"AR","name":"Picada Gobernador López","latitude":-27.67069,"longitude":-55.24585}
+{"source_id":1342,"state_id":3644,"country_code":"AR","name":"Posadas","latitude":-27.36708,"longitude":-55.89608}
+{"source_id":1353,"state_id":3644,"country_code":"AR","name":"Puerto Eldorado","latitude":-26.40843,"longitude":-54.69463}
+{"source_id":1354,"state_id":3644,"country_code":"AR","name":"Puerto Esperanza","latitude":-26.02267,"longitude":-54.61356}
+{"source_id":1356,"state_id":3644,"country_code":"AR","name":"Puerto Iguazú","latitude":-25.59912,"longitude":-54.57355}
+{"source_id":1357,"state_id":3644,"country_code":"AR","name":"Puerto Leoni","latitude":-26.98762,"longitude":-55.16569}
+{"source_id":1358,"state_id":3644,"country_code":"AR","name":"Puerto Libertad","latitude":-25.91958,"longitude":-54.58229}
+{"source_id":1360,"state_id":3644,"country_code":"AR","name":"Puerto Piray","latitude":-26.46937,"longitude":-54.70736}
+{"source_id":1361,"state_id":3644,"country_code":"AR","name":"Puerto Rico","latitude":-26.79598,"longitude":-55.02402}
+{"source_id":1387,"state_id":3644,"country_code":"AR","name":"Ruiz de Montoya","latitude":-26.98333,"longitude":-55.05}
+{"source_id":166326,"state_id":3644,"country_code":"AR","name":"San Ignacio","latitude":-27.2583992,"longitude":-55.5392216}
+{"source_id":166327,"state_id":3644,"country_code":"AR","name":"San Javier","latitude":-27.8738956,"longitude":-55.1347737}
+{"source_id":1429,"state_id":3644,"country_code":"AR","name":"San José","latitude":-27.76979,"longitude":-55.7826}
+{"source_id":1446,"state_id":3644,"country_code":"AR","name":"San Pedro","latitude":-26.62207,"longitude":-54.10842}
+{"source_id":1452,"state_id":3644,"country_code":"AR","name":"San Vicente","latitude":-26.61667,"longitude":-54.13333}
+{"source_id":166307,"state_id":3644,"country_code":"AR","name":"Santa Ana","latitude":-27.369202,"longitude":-55.581715}
+{"source_id":1463,"state_id":3644,"country_code":"AR","name":"Santa María","latitude":-27.9349,"longitude":-55.40742}
+{"source_id":1474,"state_id":3644,"country_code":"AR","name":"Santo Pipó","latitude":-27.14132,"longitude":-55.40867}
+{"source_id":1514,"state_id":3644,"country_code":"AR","name":"Tres Capones","latitude":-28.00641,"longitude":-55.60471}
+{"source_id":1528,"state_id":3644,"country_code":"AR","name":"Veinticinco de Mayo","latitude":-27.37679,"longitude":-54.74312}
+{"source_id":1590,"state_id":3644,"country_code":"AR","name":"Wanda","latitude":-25.96879,"longitude":-54.56285}
+{"source_id":657,"state_id":3648,"country_code":"AR","name":"Aluminé","latitude":-39.23686,"longitude":-70.9197}
+{"source_id":660,"state_id":3648,"country_code":"AR","name":"Andacollo","latitude":-37.17945,"longitude":-70.66912}
+{"source_id":680,"state_id":3648,"country_code":"AR","name":"Añelo","latitude":-38.35441,"longitude":-68.7884}
+{"source_id":684,"state_id":3648,"country_code":"AR","name":"Barrancas","latitude":-36.82344,"longitude":-69.91564}
+{"source_id":706,"state_id":3648,"country_code":"AR","name":"Buta Ranquil","latitude":-37.05222,"longitude":-69.87713}
+{"source_id":746,"state_id":3648,"country_code":"AR","name":"Centenario","latitude":-38.82955,"longitude":-68.1318}
+{"source_id":766,"state_id":3648,"country_code":"AR","name":"Chos Malal","latitude":-37.37809,"longitude":-70.27085}
+{"source_id":814,"state_id":3648,"country_code":"AR","name":"Cutral-Có","latitude":-38.93424,"longitude":-69.23052}
+{"source_id":1057,"state_id":3648,"country_code":"AR","name":"El Huecú","latitude":-37.64522,"longitude":-70.58006}
+{"source_id":1172,"state_id":3648,"country_code":"AR","name":"Junín de los Andes","latitude":-39.95043,"longitude":-71.06936}
+{"source_id":1217,"state_id":3648,"country_code":"AR","name":"Las Coloradas","latitude":-39.55534,"longitude":-70.59491}
+{"source_id":1223,"state_id":3648,"country_code":"AR","name":"Las Lajas","latitude":-38.52322,"longitude":-70.36745}
+{"source_id":1226,"state_id":3648,"country_code":"AR","name":"Las Ovejas","latitude":-36.98881,"longitude":-70.74991}
+{"source_id":1238,"state_id":3648,"country_code":"AR","name":"Loncopué","latitude":-38.07284,"longitude":-70.61609}
+{"source_id":1272,"state_id":3648,"country_code":"AR","name":"Mariano Moreno","latitude":-38.75029,"longitude":-70.02367}
+{"source_id":1298,"state_id":3648,"country_code":"AR","name":"Neuquén","latitude":-38.95161,"longitude":-68.0591}
+{"source_id":1330,"state_id":3648,"country_code":"AR","name":"Picún Leufú","latitude":-39.51614,"longitude":-69.28765}
+{"source_id":1331,"state_id":3648,"country_code":"AR","name":"Piedra del Águila","latitude":-40.04811,"longitude":-70.0741}
+{"source_id":1337,"state_id":3648,"country_code":"AR","name":"Plaza Huincul","latitude":-38.92598,"longitude":-69.20863}
+{"source_id":1338,"state_id":3648,"country_code":"AR","name":"Plottier","latitude":-38.96667,"longitude":-68.23333}
+{"source_id":1442,"state_id":3648,"country_code":"AR","name":"San Martín de los Andes","latitude":-40.15789,"longitude":-71.35337}
+{"source_id":1483,"state_id":3648,"country_code":"AR","name":"Senillosa","latitude":-39.01412,"longitude":-68.43281}
+{"source_id":1559,"state_id":3648,"country_code":"AR","name":"Villa La Angostura","latitude":-40.76173,"longitude":-71.64631}
+{"source_id":1589,"state_id":3648,"country_code":"AR","name":"Vista Alegre","latitude":-38.75,"longitude":-68.18333}
+{"source_id":1598,"state_id":3648,"country_code":"AR","name":"Zapala","latitude":-38.89916,"longitude":-70.05442}
+{"source_id":649,"state_id":3639,"country_code":"AR","name":"Allen","latitude":-38.97736,"longitude":-67.82714}
+{"source_id":739,"state_id":3639,"country_code":"AR","name":"Catriel","latitude":-37.87907,"longitude":-67.7956}
+{"source_id":750,"state_id":3639,"country_code":"AR","name":"Cervantes","latitude":-39.05444,"longitude":-67.39426}
+{"source_id":759,"state_id":3639,"country_code":"AR","name":"Chichinales","latitude":-39.11505,"longitude":-66.92714}
+{"source_id":763,"state_id":3639,"country_code":"AR","name":"Chimpay","latitude":-39.16482,"longitude":-66.14236}
+{"source_id":764,"state_id":3639,"country_code":"AR","name":"Choele Choel","latitude":-39.28941,"longitude":-65.6606}
+{"source_id":768,"state_id":3639,"country_code":"AR","name":"Cinco Saltos","latitude":-38.82225,"longitude":-68.06293}
+{"source_id":770,"state_id":3639,"country_code":"AR","name":"Cipolletti","latitude":-38.93392,"longitude":-67.99032}
+{"source_id":784,"state_id":3639,"country_code":"AR","name":"Comallo","latitude":-41.02993,"longitude":-70.26784}
+{"source_id":795,"state_id":3639,"country_code":"AR","name":"Contraalmirante Cordero","latitude":-38.72423,"longitude":-68.15284}
+{"source_id":798,"state_id":3639,"country_code":"AR","name":"Coronel Belisle","latitude":-39.18688,"longitude":-65.95422}
+{"source_id":817,"state_id":3639,"country_code":"AR","name":"Darwin","latitude":-39.20334,"longitude":-65.73952}
+{"source_id":1050,"state_id":3639,"country_code":"AR","name":"El Bolsón","latitude":-41.96051,"longitude":-71.53336}
+{"source_id":1054,"state_id":3639,"country_code":"AR","name":"El Cuy","latitude":-39.92685,"longitude":-68.34208}
+{"source_id":1085,"state_id":3639,"country_code":"AR","name":"Fray Luis Beltrán","latitude":-39.31369,"longitude":-65.76002}
+{"source_id":1099,"state_id":3639,"country_code":"AR","name":"General Conesa","latitude":-40.10408,"longitude":-64.45592}
+{"source_id":1100,"state_id":3639,"country_code":"AR","name":"General Enrique Godoy","latitude":-39.07891,"longitude":-67.15807}
+{"source_id":1103,"state_id":3639,"country_code":"AR","name":"General Fernández Oro","latitude":-38.95297,"longitude":-67.92489}
+{"source_id":1112,"state_id":3639,"country_code":"AR","name":"General Roca","latitude":-39.03333,"longitude":-67.58333}
+{"source_id":1152,"state_id":3639,"country_code":"AR","name":"Ingeniero Jacobacci","latitude":-41.3292,"longitude":-69.55015}
+{"source_id":1154,"state_id":3639,"country_code":"AR","name":"Ingeniero Luis A. Huergo","latitude":-39.07146,"longitude":-67.2379}
+{"source_id":1212,"state_id":3639,"country_code":"AR","name":"Lamarque","latitude":-39.42304,"longitude":-65.70208}
+{"source_id":1253,"state_id":3639,"country_code":"AR","name":"Los Menucos","latitude":-40.84402,"longitude":-68.08718}
+{"source_id":1263,"state_id":3639,"country_code":"AR","name":"Mainqué","latitude":-39.06667,"longitude":-67.3}
+{"source_id":1268,"state_id":3639,"country_code":"AR","name":"Maquinchao","latitude":-41.24912,"longitude":-68.70321}
+{"source_id":1599,"state_id":3639,"country_code":"AR","name":"Ñorquincó","latitude":-41.85072,"longitude":-70.90173}
+{"source_id":1334,"state_id":3639,"country_code":"AR","name":"Pilcaniyeu","latitude":-41.12288,"longitude":-70.72152}
+{"source_id":1389,"state_id":3639,"country_code":"AR","name":"Río Colorado","latitude":-38.99397,"longitude":-64.09295}
+{"source_id":1409,"state_id":3639,"country_code":"AR","name":"San Antonio Oeste","latitude":-40.73193,"longitude":-64.94769}
+{"source_id":1418,"state_id":3639,"country_code":"AR","name":"San Carlos de Bariloche","latitude":-41.14557,"longitude":-71.30822}
+{"source_id":1486,"state_id":3639,"country_code":"AR","name":"Sierra Colorada","latitude":-40.58487,"longitude":-67.75674}
+{"source_id":1487,"state_id":3639,"country_code":"AR","name":"Sierra Grande","latitude":-41.60603,"longitude":-65.35574}
+{"source_id":1525,"state_id":3639,"country_code":"AR","name":"Valcheta","latitude":-40.67989,"longitude":-66.16283}
+{"source_id":1536,"state_id":3639,"country_code":"AR","name":"Viedma","latitude":-40.81345,"longitude":-62.99668}
+{"source_id":1574,"state_id":3639,"country_code":"AR","name":"Villa Regina","latitude":-39.1,"longitude":-67.06667}
+{"source_id":664,"state_id":3643,"country_code":"AR","name":"Apolinario Saravia","latitude":-24.43276,"longitude":-63.99535}
+{"source_id":707,"state_id":3643,"country_code":"AR","name":"Cachi","latitude":-25.12033,"longitude":-66.16519}
+{"source_id":166305,"state_id":3643,"country_code":"AR","name":"Cafayate","latitude":-26.07,"longitude":-65.98}
+{"source_id":720,"state_id":3643,"country_code":"AR","name":"Campo Quijano","latitude":-24.90982,"longitude":-65.63656}
+{"source_id":760,"state_id":3643,"country_code":"AR","name":"Chicoana","latitude":-25.10502,"longitude":-65.53473}
+{"source_id":857,"state_id":3643,"country_code":"AR","name":"Departamento de Cerrillos","latitude":-25,"longitude":-65.41667}
+{"source_id":1052,"state_id":3643,"country_code":"AR","name":"El Carril","latitude":-25.0741,"longitude":-65.49174}
+{"source_id":1055,"state_id":3643,"country_code":"AR","name":"El Galpón","latitude":-25.38069,"longitude":-64.65259}
+{"source_id":1059,"state_id":3643,"country_code":"AR","name":"El Quebrachal","latitude":-25.28333,"longitude":-64.06667}
+{"source_id":1067,"state_id":3643,"country_code":"AR","name":"Embarcación","latitude":-23.21003,"longitude":-64.09965}
+{"source_id":164415,"state_id":3643,"country_code":"AR","name":"General Güemes","latitude":-24.67445,"longitude":-65.0466}
+{"source_id":1101,"state_id":3643,"country_code":"AR","name":"General Mosconi","latitude":-22.59588,"longitude":-63.81255}
+{"source_id":166311,"state_id":3643,"country_code":"AR","name":"Guachipas","latitude":-25.52247,"longitude":-65.50932}
+{"source_id":166313,"state_id":3643,"country_code":"AR","name":"Iruya","latitude":-22.791417,"longitude":-65.216306}
+{"source_id":1168,"state_id":3643,"country_code":"AR","name":"Joaquín V. González","latitude":-25.11364,"longitude":-64.12628}
+{"source_id":166338,"state_id":3643,"country_code":"AR","name":"La Caldera","latitude":-24.6,"longitude":-65.3833333}
+{"source_id":166314,"state_id":3643,"country_code":"AR","name":"La Poma","latitude":-24.7166667,"longitude":-66.2166667}
+{"source_id":166315,"state_id":3643,"country_code":"AR","name":"La Viña","latitude":-25.4677778,"longitude":-65.5627778}
+{"source_id":1224,"state_id":3643,"country_code":"AR","name":"Las Lajitas","latitude":-24.72762,"longitude":-64.19335}
+{"source_id":164427,"state_id":3643,"country_code":"AR","name":"Pichanal","latitude":-23.31644,"longitude":-64.21826}
+{"source_id":164433,"state_id":3643,"country_code":"AR","name":"Profesor Salvador Mazza","latitude":-22.04897,"longitude":-63.69075}
+{"source_id":166320,"state_id":3643,"country_code":"AR","name":"Rivadavia","latitude":-24.1833333,"longitude":-62.8833333}
+{"source_id":166323,"state_id":3643,"country_code":"AR","name":"Rosario de la Frontera","latitude":-25.8,"longitude":-64.9666667}
+{"source_id":166322,"state_id":3643,"country_code":"AR","name":"Rosario de Lerma","latitude":-24.9833333,"longitude":-65.5833333}
+{"source_id":1403,"state_id":3643,"country_code":"AR","name":"Salta","latitude":-24.7859,"longitude":-65.41166}
+{"source_id":1411,"state_id":3643,"country_code":"AR","name":"San Antonio de los Cobres","latitude":-24.21804,"longitude":-66.31877}
+{"source_id":166325,"state_id":3643,"country_code":"AR","name":"San Carlos","latitude":-25.9,"longitude":-65.9333333}
+{"source_id":164420,"state_id":3643,"country_code":"AR","name":"San José de Metán","latitude":-25.49711,"longitude":-64.97106}
+{"source_id":164424,"state_id":3643,"country_code":"AR","name":"San Lorenzo","latitude":-24.73623,"longitude":-65.48727}
+{"source_id":1449,"state_id":3643,"country_code":"AR","name":"San Ramón de la Nueva Orán","latitude":-23.13705,"longitude":-64.32426}
+{"source_id":1469,"state_id":3643,"country_code":"AR","name":"Santa Rosa de Tastil","latitude":-24.45166,"longitude":-65.97452}
+{"source_id":1498,"state_id":3643,"country_code":"AR","name":"Tartagal","latitude":-22.51637,"longitude":-63.80131}
+{"source_id":644,"state_id":3634,"country_code":"AR","name":"Albardón","latitude":-31.43722,"longitude":-68.52556}
+{"source_id":714,"state_id":3634,"country_code":"AR","name":"Calingasta","latitude":-31.33394,"longitude":-69.4208}
+{"source_id":741,"state_id":3634,"country_code":"AR","name":"Caucete","latitude":-31.65179,"longitude":-68.28105}
+{"source_id":762,"state_id":3634,"country_code":"AR","name":"Chimbas","latitude":-31.48333,"longitude":-68.53333}
+{"source_id":821,"state_id":3634,"country_code":"AR","name":"Departamento de Albardón","latitude":-31.28333,"longitude":-68.41667}
+{"source_id":827,"state_id":3634,"country_code":"AR","name":"Departamento de Angaco","latitude":-31.2,"longitude":-68.13333}
+{"source_id":1302,"state_id":3634,"country_code":"AR","name":"Nueve de Julio","latitude":-31.66914,"longitude":-68.39023}
+{"source_id":166319,"state_id":3634,"country_code":"AR","name":"Rivadavia","latitude":-31.5303,"longitude":-68.5947}
+{"source_id":166312,"state_id":3634,"country_code":"AR","name":"Rodeo","latitude":-30.2164,"longitude":-69.1394}
+{"source_id":1407,"state_id":3634,"country_code":"AR","name":"San Agustín de Valle Fértil","latitude":-30.63353,"longitude":-67.46821}
+{"source_id":1431,"state_id":3634,"country_code":"AR","name":"San José de Jáchal","latitude":-30.24057,"longitude":-68.74693}
+{"source_id":1433,"state_id":3634,"country_code":"AR","name":"San Juan","latitude":-31.5375,"longitude":-68.53639}
+{"source_id":1460,"state_id":3634,"country_code":"AR","name":"Santa Lucía","latitude":-31.53987,"longitude":-68.49503}
+{"source_id":164461,"state_id":3634,"country_code":"AR","name":"Tamberías","latitude":-31.45868,"longitude":-69.422}
+{"source_id":164464,"state_id":3634,"country_code":"AR","name":"Villa Aberastain","latitude":-31.65805,"longitude":-68.57953}
+{"source_id":1540,"state_id":3634,"country_code":"AR","name":"Villa Basilio Nievas","latitude":-31.55,"longitude":-68.73333}
+{"source_id":166337,"state_id":3634,"country_code":"AR","name":"Villa Ibáñez","latitude":-31.4644444,"longitude":-68.7194444}
+{"source_id":164466,"state_id":3634,"country_code":"AR","name":"Villa Krause","latitude":-31.56667,"longitude":-68.53333}
+{"source_id":164440,"state_id":3634,"country_code":"AR","name":"Villa Media Agua","latitude":-31.9831,"longitude":-68.42499}
+{"source_id":1572,"state_id":3634,"country_code":"AR","name":"Villa Paula de Sarmiento","latitude":-31.4933,"longitude":-68.53838}
+{"source_id":166330,"state_id":3634,"country_code":"AR","name":"Villa San Martín","latitude":-31.5164,"longitude":-68.3536}
+{"source_id":703,"state_id":3636,"country_code":"AR","name":"Buena Esperanza","latitude":-34.75647,"longitude":-65.25379}
+{"source_id":725,"state_id":3636,"country_code":"AR","name":"Candelaria","latitude":-32.06036,"longitude":-65.82477}
+{"source_id":788,"state_id":3636,"country_code":"AR","name":"Concarán","latitude":-32.56009,"longitude":-65.2427}
+{"source_id":1174,"state_id":3636,"country_code":"AR","name":"Justo Daract","latitude":-33.8594,"longitude":-65.18277}
+{"source_id":1198,"state_id":3636,"country_code":"AR","name":"La Punta","latitude":-33.18368,"longitude":-66.3127}
+{"source_id":1202,"state_id":3636,"country_code":"AR","name":"La Toma","latitude":-33.05258,"longitude":-65.62385}
+{"source_id":1258,"state_id":3636,"country_code":"AR","name":"Luján","latitude":-32.36674,"longitude":-65.93642}
+{"source_id":1280,"state_id":3636,"country_code":"AR","name":"Merlo","latitude":-32.34288,"longitude":-65.01396}
+{"source_id":1297,"state_id":3636,"country_code":"AR","name":"Naschel","latitude":-32.91656,"longitude":-65.37535}
+{"source_id":1425,"state_id":3636,"country_code":"AR","name":"San Francisco del Monte de Oro","latitude":-32.59825,"longitude":-66.12539}
+{"source_id":1438,"state_id":3636,"country_code":"AR","name":"San Luis","latitude":-33.29501,"longitude":-66.33563}
+{"source_id":1470,"state_id":3636,"country_code":"AR","name":"Santa Rosa del Conlara","latitude":-32.34286,"longitude":-65.20323}
+{"source_id":1504,"state_id":3636,"country_code":"AR","name":"Tilisarao","latitude":-32.73292,"longitude":-65.29109}
+{"source_id":1520,"state_id":3636,"country_code":"AR","name":"Unión","latitude":-35.15282,"longitude":-65.94602}
+{"source_id":1555,"state_id":3636,"country_code":"AR","name":"Villa General Roca","latitude":-32.66535,"longitude":-66.45052}
+{"source_id":1565,"state_id":3636,"country_code":"AR","name":"Villa Mercedes","latitude":-33.67571,"longitude":-65.45783}
+{"source_id":637,"state_id":3649,"country_code":"AR","name":"28 de Noviembre","latitude":-51.5839,"longitude":-72.21382}
+{"source_id":711,"state_id":3649,"country_code":"AR","name":"Caleta Olivia","latitude":-46.43929,"longitude":-67.52814}
+{"source_id":786,"state_id":3649,"country_code":"AR","name":"Comandante Luis Piedrabuena","latitude":-49.98513,"longitude":-68.91467}
+{"source_id":1051,"state_id":3649,"country_code":"AR","name":"El Calafate","latitude":-50.34075,"longitude":-72.27682}
+{"source_id":1116,"state_id":3649,"country_code":"AR","name":"Gobernador Gregores","latitude":-48.75057,"longitude":-70.24741}
+{"source_id":1220,"state_id":3649,"country_code":"AR","name":"Las Heras","latitude":-46.54186,"longitude":-68.93593}
+{"source_id":1244,"state_id":3649,"country_code":"AR","name":"Los Antiguos","latitude":-46.54972,"longitude":-71.63086}
+{"source_id":1326,"state_id":3649,"country_code":"AR","name":"Perito Moreno","latitude":-46.58995,"longitude":-70.92975}
+{"source_id":1329,"state_id":3649,"country_code":"AR","name":"Pico Truncado","latitude":-46.7949,"longitude":-67.95731}
+{"source_id":1352,"state_id":3649,"country_code":"AR","name":"Puerto Deseado","latitude":-47.75034,"longitude":-65.89382}
+{"source_id":1362,"state_id":3649,"country_code":"AR","name":"Puerto Santa Cruz","latitude":-50.0191,"longitude":-68.52321}
+{"source_id":1391,"state_id":3649,"country_code":"AR","name":"Río Gallegos","latitude":-51.62261,"longitude":-69.21813}
+{"source_id":1397,"state_id":3649,"country_code":"AR","name":"Río Turbio","latitude":-51.53587,"longitude":-72.33673}
+{"source_id":1434,"state_id":3649,"country_code":"AR","name":"San Julián","latitude":-49.30554,"longitude":-67.72743}
+{"source_id":1593,"state_id":3649,"country_code":"AR","name":"Yacimiento Río Turbio","latitude":-51.57321,"longitude":-72.3508}
+{"source_id":670,"state_id":3641,"country_code":"AR","name":"Armstrong","latitude":-32.78215,"longitude":-61.60222}
+{"source_id":673,"state_id":3641,"country_code":"AR","name":"Arroyo Seco","latitude":-33.15489,"longitude":-60.50863}
+{"source_id":675,"state_id":3641,"country_code":"AR","name":"Arrufó","latitude":-30.23281,"longitude":-61.72862}
+{"source_id":676,"state_id":3641,"country_code":"AR","name":"Avellaneda","latitude":-29.11761,"longitude":-59.65834}
+{"source_id":689,"state_id":3641,"country_code":"AR","name":"Bella Italia","latitude":-31.28182,"longitude":-61.41092}
+{"source_id":710,"state_id":3641,"country_code":"AR","name":"Calchaquí","latitude":-29.88767,"longitude":-60.28697}
+{"source_id":743,"state_id":3641,"country_code":"AR","name":"Cañada de Gómez","latitude":-32.81636,"longitude":-61.39493}
+{"source_id":729,"state_id":3641,"country_code":"AR","name":"Capitán Bermúdez","latitude":-32.82262,"longitude":-60.71852}
+{"source_id":732,"state_id":3641,"country_code":"AR","name":"Carcarañá","latitude":-32.85679,"longitude":-61.15331}
+{"source_id":736,"state_id":3641,"country_code":"AR","name":"Casilda","latitude":-33.04417,"longitude":-61.16806}
+{"source_id":747,"state_id":3641,"country_code":"AR","name":"Ceres","latitude":-29.881,"longitude":-61.94504}
+{"source_id":758,"state_id":3641,"country_code":"AR","name":"Chañar Ladeado","latitude":-33.32524,"longitude":-62.03831}
+{"source_id":796,"state_id":3641,"country_code":"AR","name":"Coronda","latitude":-31.97263,"longitude":-60.91983}
+{"source_id":1062,"state_id":3641,"country_code":"AR","name":"El Trébol","latitude":-32.2008,"longitude":-61.7014}
+{"source_id":1069,"state_id":3641,"country_code":"AR","name":"Esperanza","latitude":-31.4488,"longitude":-60.93173}
+{"source_id":1079,"state_id":3641,"country_code":"AR","name":"Firmat","latitude":-33.45937,"longitude":-61.4832}
+{"source_id":1084,"state_id":3641,"country_code":"AR","name":"Fray Luis A. Beltrán","latitude":-32.79122,"longitude":-60.72819}
+{"source_id":1086,"state_id":3641,"country_code":"AR","name":"Funes","latitude":-32.91568,"longitude":-60.80995}
+{"source_id":1131,"state_id":3641,"country_code":"AR","name":"Gálvez","latitude":-32.02927,"longitude":-61.22103}
+{"source_id":1093,"state_id":3641,"country_code":"AR","name":"Gato Colorado","latitude":-28.02219,"longitude":-61.18663}
+{"source_id":1117,"state_id":3641,"country_code":"AR","name":"Gobernador Gálvez","latitude":-33.03016,"longitude":-60.64045}
+{"source_id":1124,"state_id":3641,"country_code":"AR","name":"Granadero Baigorria","latitude":-32.85683,"longitude":-60.71754}
+{"source_id":1133,"state_id":3641,"country_code":"AR","name":"Helvecia","latitude":-31.09834,"longitude":-60.0883}
+{"source_id":1140,"state_id":3641,"country_code":"AR","name":"Hersilia","latitude":-30.00447,"longitude":-61.8408}
+{"source_id":1210,"state_id":3641,"country_code":"AR","name":"Laguna Paiva","latitude":-31.30391,"longitude":-60.65894}
+{"source_id":1227,"state_id":3641,"country_code":"AR","name":"Las Parejas","latitude":-32.68478,"longitude":-61.51637}
+{"source_id":1230,"state_id":3641,"country_code":"AR","name":"Las Rosas","latitude":-32.47661,"longitude":-61.58041}
+{"source_id":1231,"state_id":3641,"country_code":"AR","name":"Las Toscas","latitude":-28.3529,"longitude":-59.25795}
+{"source_id":1252,"state_id":3641,"country_code":"AR","name":"Los Laureles","latitude":-29.36847,"longitude":-59.73634}
+{"source_id":1265,"state_id":3641,"country_code":"AR","name":"Malabrigo","latitude":-29.34636,"longitude":-59.96957}
+{"source_id":1276,"state_id":3641,"country_code":"AR","name":"Melincué","latitude":-33.65847,"longitude":-61.45459}
+{"source_id":1366,"state_id":3641,"country_code":"AR","name":"Pérez","latitude":-32.99835,"longitude":-60.76791}
+{"source_id":1372,"state_id":3641,"country_code":"AR","name":"Rafaela","latitude":-31.25033,"longitude":-61.4867}
+{"source_id":1376,"state_id":3641,"country_code":"AR","name":"Reconquista","latitude":-29.15,"longitude":-59.65}
+{"source_id":1377,"state_id":3641,"country_code":"AR","name":"Recreo","latitude":-31.49076,"longitude":-60.73299}
+{"source_id":1383,"state_id":3641,"country_code":"AR","name":"Roldán","latitude":-32.89846,"longitude":-60.90681}
+{"source_id":1384,"state_id":3641,"country_code":"AR","name":"Rosario","latitude":-32.94682,"longitude":-60.63932}
+{"source_id":1386,"state_id":3641,"country_code":"AR","name":"Rufino","latitude":-34.26827,"longitude":-62.71262}
+{"source_id":1417,"state_id":3641,"country_code":"AR","name":"San Carlos Centro","latitude":-31.72864,"longitude":-61.09192}
+{"source_id":1420,"state_id":3641,"country_code":"AR","name":"San Cristóbal","latitude":-30.31053,"longitude":-61.23724}
+{"source_id":1427,"state_id":3641,"country_code":"AR","name":"San Javier","latitude":-30.57781,"longitude":-59.9317}
+{"source_id":1428,"state_id":3641,"country_code":"AR","name":"San Jorge","latitude":-31.89618,"longitude":-61.85984}
+{"source_id":1436,"state_id":3641,"country_code":"AR","name":"San Justo","latitude":-30.78913,"longitude":-60.59189}
+{"source_id":166328,"state_id":3641,"country_code":"AR","name":"San Lorenzo","latitude":-32.75,"longitude":-60.7333333}
+{"source_id":1458,"state_id":3641,"country_code":"AR","name":"Santa Fe","latitude":-31.64881,"longitude":-60.70868}
+{"source_id":1475,"state_id":3641,"country_code":"AR","name":"Santo Tomé","latitude":-31.66274,"longitude":-60.7653}
+{"source_id":1478,"state_id":3641,"country_code":"AR","name":"Sastre","latitude":-31.76762,"longitude":-61.82887}
+{"source_id":1490,"state_id":3641,"country_code":"AR","name":"Sunchales","latitude":-30.94404,"longitude":-61.56148}
+{"source_id":1494,"state_id":3641,"country_code":"AR","name":"Tacuarendí","latitude":-28.41265,"longitude":-59.26}
+{"source_id":1509,"state_id":3641,"country_code":"AR","name":"Tostado","latitude":-29.23202,"longitude":-61.76917}
+{"source_id":1510,"state_id":3641,"country_code":"AR","name":"Totoras","latitude":-32.5844,"longitude":-61.16852}
+{"source_id":1529,"state_id":3641,"country_code":"AR","name":"Venado Tuerto","latitude":-33.74556,"longitude":-61.96885}
+{"source_id":1530,"state_id":3641,"country_code":"AR","name":"Vera","latitude":-29.4593,"longitude":-60.21261}
+{"source_id":1545,"state_id":3641,"country_code":"AR","name":"Villa Cañás","latitude":-34.00565,"longitude":-61.60757}
+{"source_id":1547,"state_id":3641,"country_code":"AR","name":"Villa Constitución","latitude":-33.22778,"longitude":-60.3297}
+{"source_id":1566,"state_id":3641,"country_code":"AR","name":"Villa Mugueta","latitude":-33.31129,"longitude":-61.05515}
+{"source_id":1568,"state_id":3641,"country_code":"AR","name":"Villa Ocampo","latitude":-28.48752,"longitude":-59.35515}
+{"source_id":1577,"state_id":3641,"country_code":"AR","name":"Villa Trinidad","latitude":-30.21329,"longitude":-61.87597}
+{"source_id":679,"state_id":3635,"country_code":"AR","name":"Añatuya","latitude":-28.46064,"longitude":-62.83472}
+{"source_id":691,"state_id":3635,"country_code":"AR","name":"Beltrán","latitude":-27.82913,"longitude":-64.06098}
+{"source_id":166329,"state_id":3635,"country_code":"AR","name":"Brea Pozo","latitude":-28.25,"longitude":-63.95}
+{"source_id":717,"state_id":3635,"country_code":"AR","name":"Campo Gallo","latitude":-26.58333,"longitude":-62.85}
+{"source_id":771,"state_id":3635,"country_code":"AR","name":"Clodomira","latitude":-27.5744,"longitude":-64.13108}
+{"source_id":777,"state_id":3635,"country_code":"AR","name":"Colonia Dora","latitude":-28.6,"longitude":-62.95}
+{"source_id":930,"state_id":3635,"country_code":"AR","name":"Departamento de Loreto","latitude":-28.55,"longitude":-64.33333}
+{"source_id":1056,"state_id":3635,"country_code":"AR","name":"El Hoyo","latitude":-27.02872,"longitude":-63.23197}
+{"source_id":166321,"state_id":3635,"country_code":"AR","name":"Fernández","latitude":-27.9166667,"longitude":-63.8833333}
+{"source_id":166308,"state_id":3635,"country_code":"AR","name":"Frías","latitude":-28.6333333,"longitude":-65.1333333}
+{"source_id":166333,"state_id":3635,"country_code":"AR","name":"Garza","latitude":-28.15,"longitude":-63.5166667}
+{"source_id":1176,"state_id":3635,"country_code":"AR","name":"La Banda","latitude":-27.73348,"longitude":-64.24278}
+{"source_id":1251,"state_id":3635,"country_code":"AR","name":"Los Juríes","latitude":-28.46539,"longitude":-62.10862}
+{"source_id":1255,"state_id":3635,"country_code":"AR","name":"Los Telares","latitude":-28.98479,"longitude":-63.44889}
+{"source_id":164454,"state_id":3635,"country_code":"AR","name":"Nueva Esperanza","latitude":-26.19907,"longitude":-64.23792}
+{"source_id":1315,"state_id":3635,"country_code":"AR","name":"Pampa de los Guanacos","latitude":-26.23002,"longitude":-61.83774}
+{"source_id":1369,"state_id":3635,"country_code":"AR","name":"Quimilí","latitude":-27.64615,"longitude":-62.41655}
+{"source_id":1445,"state_id":3635,"country_code":"AR","name":"San Pedro","latitude":-27.95386,"longitude":-65.16651}
+{"source_id":1473,"state_id":3635,"country_code":"AR","name":"Santiago del Estero","latitude":-27.79511,"longitude":-64.26149}
+{"source_id":1489,"state_id":3635,"country_code":"AR","name":"Sumampa","latitude":-29.3847,"longitude":-63.46907}
+{"source_id":1491,"state_id":3635,"country_code":"AR","name":"Suncho Corral","latitude":-27.93357,"longitude":-63.42938}
+{"source_id":1501,"state_id":3635,"country_code":"AR","name":"Termas de Río Hondo","latitude":-27.49362,"longitude":-64.85972}
+{"source_id":1506,"state_id":3635,"country_code":"AR","name":"Tintina","latitude":-27.02687,"longitude":-62.70643}
+{"source_id":1539,"state_id":3635,"country_code":"AR","name":"Villa Atamisqui","latitude":-28.49609,"longitude":-63.81609}
+{"source_id":1554,"state_id":3635,"country_code":"AR","name":"Villa General Mitre","latitude":-29.1431,"longitude":-62.65248}
+{"source_id":1569,"state_id":3635,"country_code":"AR","name":"Villa Ojo de Agua","latitude":-29.50003,"longitude":-63.69377}
+{"source_id":1392,"state_id":3650,"country_code":"AR","name":"Río Grande","latitude":-53.78769,"longitude":-67.70946}
+{"source_id":1508,"state_id":3650,"country_code":"AR","name":"Tolhuin","latitude":-54.51083,"longitude":-67.1955}
+{"source_id":1524,"state_id":3650,"country_code":"AR","name":"Ushuaia","latitude":-54.81084,"longitude":-68.31591}
+{"source_id":642,"state_id":3637,"country_code":"AR","name":"Aguilares","latitude":-27.4338,"longitude":-65.61427}
+{"source_id":646,"state_id":3637,"country_code":"AR","name":"Alderetes","latitude":-26.81667,"longitude":-65.13333}
+{"source_id":166309,"state_id":3637,"country_code":"AR","name":"Banda del Río Salí","latitude":-26.8333333,"longitude":-65.1666667}
+{"source_id":690,"state_id":3637,"country_code":"AR","name":"Bella Vista","latitude":-27.03424,"longitude":-65.30196}
+{"source_id":705,"state_id":3637,"country_code":"AR","name":"Burruyacú","latitude":-26.49918,"longitude":-64.74206}
+{"source_id":840,"state_id":3637,"country_code":"AR","name":"Departamento de Burruyacú","latitude":-26.5,"longitude":-64.91667}
+{"source_id":933,"state_id":3637,"country_code":"AR","name":"Departamento de Lules","latitude":-26.92886,"longitude":-65.33848}
+{"source_id":1074,"state_id":3637,"country_code":"AR","name":"Famaillá","latitude":-27.05413,"longitude":-65.40329}
+{"source_id":1125,"state_id":3637,"country_code":"AR","name":"Graneros","latitude":-27.64934,"longitude":-65.4383}
+{"source_id":1182,"state_id":3637,"country_code":"AR","name":"La Cocha","latitude":-27.76927,"longitude":-65.58711}
+{"source_id":1291,"state_id":3637,"country_code":"AR","name":"Monteros","latitude":-27.16741,"longitude":-65.49832}
+{"source_id":1444,"state_id":3637,"country_code":"AR","name":"San Miguel de Tucumán","latitude":-26.82414,"longitude":-65.2226}
+{"source_id":1488,"state_id":3637,"country_code":"AR","name":"Simoca","latitude":-27.26272,"longitude":-65.35647}
+{"source_id":1496,"state_id":3637,"country_code":"AR","name":"Tafí del Valle","latitude":-26.85275,"longitude":-65.70983}
+{"source_id":1495,"state_id":3637,"country_code":"AR","name":"Tafí Viejo","latitude":-26.73201,"longitude":-65.25921}
+{"source_id":1511,"state_id":3637,"country_code":"AR","name":"Trancas","latitude":-26.23136,"longitude":-65.28093}
+{"source_id":1596,"state_id":3637,"country_code":"AR","name":"Yerba Buena","latitude":-26.81667,"longitude":-65.31667}

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="26" y1="28" x2="606" y2="385" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#DCE8DF"/><stop offset="1" stop-color="#A9C6B7"/>
+    </linearGradient>
+    <linearGradient id="bottle" x1="262" y1="117" x2="385" y2="325" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7F1DE"/><stop offset="1" stop-color="#C9D2B9"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h640v400H0z"/>
+  <circle cx="535" cy="83" r="116" fill="#FFF" fill-opacity=".23"/>
+  <path d="M55 327c66-32 133-33 197-3 58 27 119 23 181-9 54-28 102-31 152-8v93H55v-73Z" fill="#668B78" fill-opacity=".2"/>
+  <path d="M118 225c-3-45 21-76 70-94 32 41 30 80-8 119-35 8-55 0-62-25Z" fill="#6F947D"/>
+  <path d="M133 237c21-31 43-59 67-83" stroke="#E3ECE4" stroke-width="4" stroke-linecap="round"/>
+  <path d="M470 202c-1-37 19-62 59-77 25 33 23 65-7 95-28 6-45 0-52-18Z" fill="#769882"/>
+  <path d="M482 214c17-25 35-47 55-66" stroke="#E4ECE4" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="324" cy="329" rx="128" ry="22" fill="#3E6555" fill-opacity=".17"/>
+  <rect x="279" y="113" width="90" height="42" rx="10" fill="#759385"/>
+  <rect x="264" y="143" width="120" height="178" rx="25" fill="url(#bottle)"/>
+  <path d="M280 187c26-20 60-20 88 0v92h-88v-92Z" fill="#E6DCC1"/>
+  <path d="M295 216c19-20 40-20 60 0M295 237h60" stroke="#738A76" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="325" cy="201" r="7" fill="#B58A68"/>
+  <path d="M216 282c15-25 30-38 48-40M386 282c15-25 30-38 48-40" stroke="#D9B99D" stroke-width="4" stroke-linecap="round"/>
+  <path d="M217 282c-14-14-14-28 0-41 16 6 22 19 17 39M430 282c-14-14-14-28 0-41 16 6 22 19 17 39" fill="#E0C6A7"/>
+  <text x="324" y="370" fill="#476252" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="3" text-anchor="middle">ROOM TO EXHALE</text>
+</svg>

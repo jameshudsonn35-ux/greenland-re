@@ -1,0 +1,1385 @@
+{"source_id":17357,"state_id":1639,"country_code":"CH","name":"Aarau","latitude":47.39254,"longitude":8.04422}
+{"source_id":17359,"state_id":1639,"country_code":"CH","name":"Aarburg","latitude":47.32067,"longitude":7.89986}
+{"source_id":167614,"state_id":1639,"country_code":"CH","name":"Aristau","latitude":47.28692,"longitude":8.36356}
+{"source_id":167615,"state_id":1639,"country_code":"CH","name":"Auw","latitude":47.21082,"longitude":8.36583}
+{"source_id":17431,"state_id":1639,"country_code":"CH","name":"Bad Zurzach","latitude":47.58764,"longitude":8.29365}
+{"source_id":17432,"state_id":1639,"country_code":"CH","name":"Baden","latitude":47.47333,"longitude":8.30592}
+{"source_id":167620,"state_id":1639,"country_code":"CH","name":"Berikon","latitude":47.35155,"longitude":8.37232}
+{"source_id":17467,"state_id":1639,"country_code":"CH","name":"Besenbüren","latitude":47.31439,"longitude":8.34586}
+{"source_id":167624,"state_id":1639,"country_code":"CH","name":"Birmenstorf","latitude":47.46152,"longitude":8.24816}
+{"source_id":167625,"state_id":1639,"country_code":"CH","name":"Birr","latitude":47.43432,"longitude":8.20891}
+{"source_id":17549,"state_id":1639,"country_code":"CH","name":"Boniswil","latitude":47.31725,"longitude":8.18963}
+{"source_id":17558,"state_id":1639,"country_code":"CH","name":"Bremgarten","latitude":47.35109,"longitude":8.34214}
+{"source_id":167629,"state_id":1639,"country_code":"CH","name":"Brittnau","latitude":47.25954,"longitude":7.94689}
+{"source_id":17570,"state_id":1639,"country_code":"CH","name":"Brugg","latitude":47.48096,"longitude":8.20869}
+{"source_id":17579,"state_id":1639,"country_code":"CH","name":"Buchs","latitude":47.39358,"longitude":8.08233}
+{"source_id":17588,"state_id":1639,"country_code":"CH","name":"Buttwil","latitude":47.26828,"longitude":8.31064}
+{"source_id":167643,"state_id":1639,"country_code":"CH","name":"Densbüren","latitude":47.4526,"longitude":8.0533}
+{"source_id":167648,"state_id":1639,"country_code":"CH","name":"Dottikon","latitude":47.38437,"longitude":8.23981}
+{"source_id":17717,"state_id":1639,"country_code":"CH","name":"Dürrenäsch","latitude":47.32094,"longitude":8.15874}
+{"source_id":167653,"state_id":1639,"country_code":"CH","name":"Egliswil","latitude":47.34922,"longitude":8.18553}
+{"source_id":17734,"state_id":1639,"country_code":"CH","name":"Ehrendingen","latitude":47.5025,"longitude":8.34729}
+{"source_id":167656,"state_id":1639,"country_code":"CH","name":"Eiken","latitude":47.53361,"longitude":7.98801}
+{"source_id":17749,"state_id":1639,"country_code":"CH","name":"Endingen","latitude":47.53742,"longitude":8.29036}
+{"source_id":167667,"state_id":1639,"country_code":"CH","name":"Frick","latitude":47.51169,"longitude":8.02471}
+{"source_id":167670,"state_id":1639,"country_code":"CH","name":"Gebenstorf","latitude":47.48136,"longitude":8.23949}
+{"source_id":167677,"state_id":1639,"country_code":"CH","name":"Gipf-Oberfrick","latitude":47.49875,"longitude":8.00497}
+{"source_id":167679,"state_id":1639,"country_code":"CH","name":"Gontenschwil","latitude":47.27166,"longitude":8.14396}
+{"source_id":17880,"state_id":1639,"country_code":"CH","name":"Gränichen","latitude":47.3593,"longitude":8.10243}
+{"source_id":167698,"state_id":1639,"country_code":"CH","name":"Hägglingen","latitude":47.38851,"longitude":8.25285}
+{"source_id":17895,"state_id":1639,"country_code":"CH","name":"Hausen","latitude":47.46396,"longitude":8.20988}
+{"source_id":167702,"state_id":1639,"country_code":"CH","name":"Jonen","latitude":47.2975,"longitude":8.39282}
+{"source_id":167705,"state_id":1639,"country_code":"CH","name":"Kaiseraugst","latitude":47.53966,"longitude":7.72605}
+{"source_id":17967,"state_id":1639,"country_code":"CH","name":"Kaisten","latitude":47.5416,"longitude":8.04337}
+{"source_id":167706,"state_id":1639,"country_code":"CH","name":"Killwangen","latitude":47.43223,"longitude":8.35097}
+{"source_id":17985,"state_id":1639,"country_code":"CH","name":"Klingnau","latitude":47.58361,"longitude":8.2488}
+{"source_id":17999,"state_id":1639,"country_code":"CH","name":"Koblenz","latitude":47.60972,"longitude":8.2375}
+{"source_id":167712,"state_id":1639,"country_code":"CH","name":"Kölliken","latitude":47.33337,"longitude":8.02237}
+{"source_id":167713,"state_id":1639,"country_code":"CH","name":"Künten","latitude":47.38887,"longitude":8.33045}
+{"source_id":167715,"state_id":1639,"country_code":"CH","name":"Küttigen","latitude":47.41484,"longitude":8.04979}
+{"source_id":18043,"state_id":1639,"country_code":"CH","name":"Laufenburg","latitude":47.55985,"longitude":8.06225}
+{"source_id":18044,"state_id":1639,"country_code":"CH","name":"Lauffohr (Brugg)","latitude":47.50154,"longitude":8.23122}
+{"source_id":18062,"state_id":1639,"country_code":"CH","name":"Leibstadt","latitude":47.5879,"longitude":8.17611}
+{"source_id":18066,"state_id":1639,"country_code":"CH","name":"Lenzburg","latitude":47.38853,"longitude":8.17503}
+{"source_id":167730,"state_id":1639,"country_code":"CH","name":"Magden","latitude":47.52868,"longitude":7.81128}
+{"source_id":167738,"state_id":1639,"country_code":"CH","name":"Meisterschwanden","latitude":47.29489,"longitude":8.22867}
+{"source_id":18148,"state_id":1639,"country_code":"CH","name":"Mellingen","latitude":47.41903,"longitude":8.27331}
+{"source_id":167739,"state_id":1639,"country_code":"CH","name":"Menziken","latitude":47.23965,"longitude":8.18996}
+{"source_id":18154,"state_id":1639,"country_code":"CH","name":"Merenschwand","latitude":47.25944,"longitude":8.37633}
+{"source_id":18191,"state_id":1639,"country_code":"CH","name":"Möhlin","latitude":47.55915,"longitude":7.84329}
+{"source_id":167742,"state_id":1639,"country_code":"CH","name":"Muhen","latitude":47.33578,"longitude":8.05536}
+{"source_id":18177,"state_id":1639,"country_code":"CH","name":"Mumpf","latitude":47.54563,"longitude":7.92123}
+{"source_id":167743,"state_id":1639,"country_code":"CH","name":"Murgenthal","latitude":47.27145,"longitude":7.83935}
+{"source_id":167744,"state_id":1639,"country_code":"CH","name":"Muri","latitude":47.27428,"longitude":8.33854}
+{"source_id":167749,"state_id":1639,"country_code":"CH","name":"Neuenhof","latitude":47.44985,"longitude":8.32682}
+{"source_id":18227,"state_id":1639,"country_code":"CH","name":"Niederlenz","latitude":47.40079,"longitude":8.1764}
+{"source_id":167755,"state_id":1639,"country_code":"CH","name":"Niederrohrdorf","latitude":47.42409,"longitude":8.30404}
+{"source_id":167760,"state_id":1639,"country_code":"CH","name":"Oberentfelden","latitude":47.35639,"longitude":8.04594}
+{"source_id":167763,"state_id":1639,"country_code":"CH","name":"Oberlunkhofen","latitude":47.31244,"longitude":8.39242}
+{"source_id":167765,"state_id":1639,"country_code":"CH","name":"Oberrohrdorf","latitude":47.41833,"longitude":8.31983}
+{"source_id":167766,"state_id":1639,"country_code":"CH","name":"Oberrüti","latitude":47.16673,"longitude":8.39441}
+{"source_id":167767,"state_id":1639,"country_code":"CH","name":"Obersiggenthal","latitude":47.4875,"longitude":8.29652}
+{"source_id":18281,"state_id":1639,"country_code":"CH","name":"Oftringen","latitude":47.31382,"longitude":7.92533}
+{"source_id":167771,"state_id":1639,"country_code":"CH","name":"Othmarsingen","latitude":47.40125,"longitude":8.21383}
+{"source_id":167782,"state_id":1639,"country_code":"CH","name":"Reinach","latitude":47.25732,"longitude":8.18091}
+{"source_id":18366,"state_id":1639,"country_code":"CH","name":"Rheinfelden","latitude":47.55437,"longitude":7.79403}
+{"source_id":167787,"state_id":1639,"country_code":"CH","name":"Rothrist","latitude":47.30508,"longitude":7.89196}
+{"source_id":18397,"state_id":1639,"country_code":"CH","name":"Rudolfstetten","latitude":47.37101,"longitude":8.38083}
+{"source_id":18399,"state_id":1639,"country_code":"CH","name":"Rupperswil","latitude":47.40131,"longitude":8.12877}
+{"source_id":167791,"state_id":1639,"country_code":"CH","name":"Safenwil","latitude":47.32163,"longitude":7.98254}
+{"source_id":167796,"state_id":1639,"country_code":"CH","name":"Sarmenstorf","latitude":47.31109,"longitude":8.2495}
+{"source_id":167799,"state_id":1639,"country_code":"CH","name":"Schafisheim","latitude":47.37664,"longitude":8.14263}
+{"source_id":18462,"state_id":1639,"country_code":"CH","name":"Schinznach Bad","latitude":47.44992,"longitude":8.16833}
+{"source_id":18463,"state_id":1639,"country_code":"CH","name":"Schinznach Dorf","latitude":47.4465,"longitude":8.14089}
+{"source_id":167803,"state_id":1639,"country_code":"CH","name":"Schöftland","latitude":47.3059,"longitude":8.05119}
+{"source_id":167801,"state_id":1639,"country_code":"CH","name":"Schwaderloch","latitude":47.58541,"longitude":8.14455}
+{"source_id":167806,"state_id":1639,"country_code":"CH","name":"Seengen","latitude":47.32503,"longitude":8.20724}
+{"source_id":167809,"state_id":1639,"country_code":"CH","name":"Seon","latitude":47.34848,"longitude":8.16072}
+{"source_id":167810,"state_id":1639,"country_code":"CH","name":"Sins","latitude":47.19296,"longitude":8.39384}
+{"source_id":18534,"state_id":1639,"country_code":"CH","name":"Spreitenbach","latitude":47.42285,"longitude":8.36792}
+{"source_id":167811,"state_id":1639,"country_code":"CH","name":"Staffelbach","latitude":47.28395,"longitude":8.04208}
+{"source_id":167813,"state_id":1639,"country_code":"CH","name":"Staufen","latitude":47.38197,"longitude":8.16681}
+{"source_id":18551,"state_id":1639,"country_code":"CH","name":"Stein","latitude":47.54403,"longitude":7.95256}
+{"source_id":167817,"state_id":1639,"country_code":"CH","name":"Strengelbach","latitude":47.27917,"longitude":7.92895}
+{"source_id":18562,"state_id":1639,"country_code":"CH","name":"Suhr","latitude":47.37172,"longitude":8.07967}
+{"source_id":18564,"state_id":1639,"country_code":"CH","name":"Sulz","latitude":47.53602,"longitude":8.09628}
+{"source_id":18577,"state_id":1639,"country_code":"CH","name":"Tegerfelden","latitude":47.55809,"longitude":8.28914}
+{"source_id":167819,"state_id":1639,"country_code":"CH","name":"Teufenthal","latitude":47.32896,"longitude":8.11777}
+{"source_id":18614,"state_id":1639,"country_code":"CH","name":"Turgi","latitude":47.49201,"longitude":8.25412}
+{"source_id":167826,"state_id":1639,"country_code":"CH","name":"Uerkheim","latitude":47.30353,"longitude":8.0232}
+{"source_id":18633,"state_id":1639,"country_code":"CH","name":"Unterkulm","latitude":47.30998,"longitude":8.11371}
+{"source_id":167829,"state_id":1639,"country_code":"CH","name":"Unterlunkhofen","latitude":47.3212,"longitude":8.38102}
+{"source_id":167830,"state_id":1639,"country_code":"CH","name":"Untersiggenthal","latitude":47.50213,"longitude":8.25554}
+{"source_id":167833,"state_id":1639,"country_code":"CH","name":"Veltheim","latitude":47.43796,"longitude":8.14722}
+{"source_id":18683,"state_id":1639,"country_code":"CH","name":"Villigen","latitude":47.52682,"longitude":8.21486}
+{"source_id":18684,"state_id":1639,"country_code":"CH","name":"Villmergen","latitude":47.35009,"longitude":8.24762}
+{"source_id":18685,"state_id":1639,"country_code":"CH","name":"Villnachern","latitude":47.47098,"longitude":8.15975}
+{"source_id":167834,"state_id":1639,"country_code":"CH","name":"Vordemwald","latitude":47.27585,"longitude":7.90114}
+{"source_id":167840,"state_id":1639,"country_code":"CH","name":"Waltenschwil","latitude":47.33339,"longitude":8.29791}
+{"source_id":167841,"state_id":1639,"country_code":"CH","name":"Wegenstetten","latitude":47.49797,"longitude":7.93141}
+{"source_id":18736,"state_id":1639,"country_code":"CH","name":"Wettingen","latitude":47.47049,"longitude":8.31636}
+{"source_id":167847,"state_id":1639,"country_code":"CH","name":"Windisch","latitude":47.47899,"longitude":8.21842}
+{"source_id":167849,"state_id":1639,"country_code":"CH","name":"Wittnau","latitude":47.48139,"longitude":7.97577}
+{"source_id":18761,"state_id":1639,"country_code":"CH","name":"Wohlen","latitude":47.35066,"longitude":8.27517}
+{"source_id":167851,"state_id":1639,"country_code":"CH","name":"Wölflinswil","latitude":47.4607,"longitude":7.99835}
+{"source_id":167852,"state_id":1639,"country_code":"CH","name":"Würenlingen","latitude":47.53356,"longitude":8.25666}
+{"source_id":167853,"state_id":1639,"country_code":"CH","name":"Würenlos","latitude":47.44205,"longitude":8.36261}
+{"source_id":18796,"state_id":1639,"country_code":"CH","name":"Zofingen","latitude":47.28779,"longitude":7.94586}
+{"source_id":17487,"state_id":1655,"country_code":"CH","name":"Bezirk Hinterland","latitude":47.3647,"longitude":9.2735}
+{"source_id":17500,"state_id":1655,"country_code":"CH","name":"Bezirk Mittelland","latitude":47.377,"longitude":9.43469}
+{"source_id":17517,"state_id":1655,"country_code":"CH","name":"Bezirk Vorderland","latitude":47.44167,"longitude":9.53869}
+{"source_id":17597,"state_id":1655,"country_code":"CH","name":"Bühler","latitude":47.37348,"longitude":9.42507}
+{"source_id":17819,"state_id":1655,"country_code":"CH","name":"Gais","latitude":47.3615,"longitude":9.45356}
+{"source_id":167687,"state_id":1655,"country_code":"CH","name":"Heiden","latitude":47.44255,"longitude":9.53293}
+{"source_id":17907,"state_id":1655,"country_code":"CH","name":"Herisau","latitude":47.38615,"longitude":9.27916}
+{"source_id":18359,"state_id":1655,"country_code":"CH","name":"Rehetobel","latitude":47.42611,"longitude":9.483}
+{"source_id":18477,"state_id":1655,"country_code":"CH","name":"Schwellbrunn","latitude":47.35255,"longitude":9.24894}
+{"source_id":18532,"state_id":1655,"country_code":"CH","name":"Speicher","latitude":47.4109,"longitude":9.44335}
+{"source_id":18579,"state_id":1655,"country_code":"CH","name":"Teufen","latitude":47.3908,"longitude":9.38644}
+{"source_id":18605,"state_id":1655,"country_code":"CH","name":"Trogen","latitude":47.40782,"longitude":9.46498}
+{"source_id":18643,"state_id":1655,"country_code":"CH","name":"Urnäsch","latitude":47.31669,"longitude":9.2795}
+{"source_id":18712,"state_id":1655,"country_code":"CH","name":"Waldstatt","latitude":47.35627,"longitude":9.28345}
+{"source_id":18720,"state_id":1655,"country_code":"CH","name":"Walzenhausen","latitude":47.44867,"longitude":9.60495}
+{"source_id":17400,"state_id":1649,"country_code":"CH","name":"Appenzell","latitude":47.33103,"longitude":9.40996}
+{"source_id":17852,"state_id":1649,"country_code":"CH","name":"Gonten","latitude":47.32725,"longitude":9.34705}
+{"source_id":17894,"state_id":1649,"country_code":"CH","name":"Haslen","latitude":47.36931,"longitude":9.36752}
+{"source_id":18245,"state_id":1649,"country_code":"CH","name":"Oberegg","latitude":47.42531,"longitude":9.55134}
+{"source_id":17371,"state_id":1641,"country_code":"CH","name":"Aesch","latitude":47.47104,"longitude":7.5973}
+{"source_id":17386,"state_id":1641,"country_code":"CH","name":"Allschwil","latitude":47.55074,"longitude":7.53599}
+{"source_id":167613,"state_id":1641,"country_code":"CH","name":"Arisdorf","latitude":47.51323,"longitude":7.76515}
+{"source_id":17408,"state_id":1641,"country_code":"CH","name":"Arlesheim","latitude":47.49412,"longitude":7.61979}
+{"source_id":17530,"state_id":1641,"country_code":"CH","name":"Binningen","latitude":47.54021,"longitude":7.56932}
+{"source_id":17538,"state_id":1641,"country_code":"CH","name":"Birsfelden","latitude":47.5529,"longitude":7.62322}
+{"source_id":167627,"state_id":1641,"country_code":"CH","name":"Bottmingen","latitude":47.52343,"longitude":7.57211}
+{"source_id":167628,"state_id":1641,"country_code":"CH","name":"Brislach","latitude":47.41763,"longitude":7.5434}
+{"source_id":17575,"state_id":1641,"country_code":"CH","name":"Bubendorf","latitude":47.44586,"longitude":7.73759}
+{"source_id":167633,"state_id":1641,"country_code":"CH","name":"Buus","latitude":47.50635,"longitude":7.86414}
+{"source_id":167645,"state_id":1641,"country_code":"CH","name":"Diegten","latitude":47.4138,"longitude":7.81085}
+{"source_id":167662,"state_id":1641,"country_code":"CH","name":"Ettingen","latitude":47.48225,"longitude":7.54654}
+{"source_id":167666,"state_id":1641,"country_code":"CH","name":"Frenkendorf","latitude":47.50686,"longitude":7.71648}
+{"source_id":167668,"state_id":1641,"country_code":"CH","name":"Füllinsdorf","latitude":47.50688,"longitude":7.73129}
+{"source_id":167671,"state_id":1641,"country_code":"CH","name":"Gelterkinden","latitude":47.46497,"longitude":7.85174}
+{"source_id":167684,"state_id":1641,"country_code":"CH","name":"Grellingen","latitude":47.44231,"longitude":7.58906}
+{"source_id":167699,"state_id":1641,"country_code":"CH","name":"Hölstein","latitude":47.4229,"longitude":7.77041}
+{"source_id":17956,"state_id":1641,"country_code":"CH","name":"Itingen","latitude":47.46651,"longitude":7.78502}
+{"source_id":167717,"state_id":1641,"country_code":"CH","name":"Langenbruck","latitude":47.34917,"longitude":7.76802}
+{"source_id":167729,"state_id":1641,"country_code":"CH","name":"Läufelfingen","latitude":47.39457,"longitude":7.85578}
+{"source_id":18042,"state_id":1641,"country_code":"CH","name":"Laufen","latitude":47.42193,"longitude":7.49946}
+{"source_id":167719,"state_id":1641,"country_code":"CH","name":"Lausen","latitude":47.47139,"longitude":7.7603}
+{"source_id":167724,"state_id":1641,"country_code":"CH","name":"Liesberg","latitude":47.40398,"longitude":7.42787}
+{"source_id":18083,"state_id":1641,"country_code":"CH","name":"Liestal","latitude":47.48455,"longitude":7.73446}
+{"source_id":18200,"state_id":1641,"country_code":"CH","name":"Münchenstein","latitude":47.51848,"longitude":7.60966}
+{"source_id":18185,"state_id":1641,"country_code":"CH","name":"Muttenz","latitude":47.52271,"longitude":7.64511}
+{"source_id":167758,"state_id":1641,"country_code":"CH","name":"Oberdorf","latitude":47.39353,"longitude":7.75169}
+{"source_id":18270,"state_id":1641,"country_code":"CH","name":"Oberwil","latitude":47.51407,"longitude":7.55786}
+{"source_id":167769,"state_id":1641,"country_code":"CH","name":"Ormalingen","latitude":47.46936,"longitude":7.87248}
+{"source_id":167776,"state_id":1641,"country_code":"CH","name":"Pfeffingen","latitude":47.45984,"longitude":7.58975}
+{"source_id":18324,"state_id":1641,"country_code":"CH","name":"Pratteln","latitude":47.52071,"longitude":7.69356}
+{"source_id":167781,"state_id":1641,"country_code":"CH","name":"Reigoldswil","latitude":47.39824,"longitude":7.68718}
+{"source_id":18403,"state_id":1641,"country_code":"CH","name":"Röschenz","latitude":47.42366,"longitude":7.48024}
+{"source_id":167804,"state_id":1641,"country_code":"CH","name":"Schönenbuch","latitude":47.53853,"longitude":7.50572}
+{"source_id":167807,"state_id":1641,"country_code":"CH","name":"Seltisberg","latitude":47.46249,"longitude":7.72039}
+{"source_id":18526,"state_id":1641,"country_code":"CH","name":"Sissach","latitude":47.46408,"longitude":7.80888}
+{"source_id":167820,"state_id":1641,"country_code":"CH","name":"Therwil","latitude":47.49941,"longitude":7.55669}
+{"source_id":167837,"state_id":1641,"country_code":"CH","name":"Wahlen","latitude":47.40226,"longitude":7.51511}
+{"source_id":18710,"state_id":1641,"country_code":"CH","name":"Waldenburg","latitude":47.38333,"longitude":7.75}
+{"source_id":167855,"state_id":1641,"country_code":"CH","name":"Zunzgen","latitude":47.44925,"longitude":7.80789}
+{"source_id":167857,"state_id":1641,"country_code":"CH","name":"Zwingen","latitude":47.43825,"longitude":7.53027}
+{"source_id":149129,"state_id":4957,"country_code":"CH","name":"Basel","latitude":47.554722,"longitude":7.590556}
+{"source_id":149130,"state_id":4957,"country_code":"CH","name":"Bettingen","latitude":47.571389,"longitude":7.664167}
+{"source_id":149131,"state_id":4957,"country_code":"CH","name":"Riehen","latitude":47.583333,"longitude":7.633333}
+{"source_id":17358,"state_id":1645,"country_code":"CH","name":"Aarberg","latitude":47.04439,"longitude":7.27578}
+{"source_id":17360,"state_id":1645,"country_code":"CH","name":"Aarwangen","latitude":47.23845,"longitude":7.76854}
+{"source_id":17362,"state_id":1645,"country_code":"CH","name":"Adelboden","latitude":46.49142,"longitude":7.56031}
+{"source_id":17373,"state_id":1645,"country_code":"CH","name":"Aeschi b. Spiez","latitude":46.65848,"longitude":7.6965}
+{"source_id":17404,"state_id":1645,"country_code":"CH","name":"Arch","latitude":47.16533,"longitude":7.43139}
+{"source_id":17417,"state_id":1645,"country_code":"CH","name":"Attiswil","latitude":47.24673,"longitude":7.61353}
+{"source_id":17592,"state_id":1645,"country_code":"CH","name":"Bäriswil","latitude":47.01947,"longitude":7.52709}
+{"source_id":17593,"state_id":1645,"country_code":"CH","name":"Bätterkinden","latitude":47.13164,"longitude":7.53817}
+{"source_id":17447,"state_id":1645,"country_code":"CH","name":"Beatenberg","latitude":46.69896,"longitude":7.79428}
+{"source_id":17454,"state_id":1645,"country_code":"CH","name":"Bellmund","latitude":47.10852,"longitude":7.24608}
+{"source_id":17456,"state_id":1645,"country_code":"CH","name":"Belp","latitude":46.89129,"longitude":7.49825}
+{"source_id":17462,"state_id":1645,"country_code":"CH","name":"Bern","latitude":46.94809,"longitude":7.44744}
+{"source_id":17594,"state_id":1645,"country_code":"CH","name":"Bévilard","latitude":47.23711,"longitude":7.28325}
+{"source_id":17526,"state_id":1645,"country_code":"CH","name":"Biel/Bienne","latitude":47.13713,"longitude":7.24608}
+{"source_id":17528,"state_id":1645,"country_code":"CH","name":"Biglen","latitude":46.92629,"longitude":7.62508}
+{"source_id":17542,"state_id":1645,"country_code":"CH","name":"Blumenstein","latitude":46.7421,"longitude":7.52136}
+{"source_id":17545,"state_id":1645,"country_code":"CH","name":"Bolligen","latitude":46.9751,"longitude":7.49697}
+{"source_id":17546,"state_id":1645,"country_code":"CH","name":"Boltigen","latitude":46.62847,"longitude":7.39054}
+{"source_id":17595,"state_id":1645,"country_code":"CH","name":"Bönigen","latitude":46.68736,"longitude":7.8935}
+{"source_id":17556,"state_id":1645,"country_code":"CH","name":"Bowil","latitude":46.89304,"longitude":7.69757}
+{"source_id":17560,"state_id":1645,"country_code":"CH","name":"Brienz","latitude":46.7545,"longitude":8.03847}
+{"source_id":17572,"state_id":1645,"country_code":"CH","name":"Brügg","latitude":47.1237,"longitude":7.27887}
+{"source_id":17577,"state_id":1645,"country_code":"CH","name":"Buchholterberg","latitude":46.81351,"longitude":7.67463}
+{"source_id":17583,"state_id":1645,"country_code":"CH","name":"Burgdorf","latitude":47.05901,"longitude":7.62786}
+{"source_id":17584,"state_id":1645,"country_code":"CH","name":"Burgistein","latitude":46.78464,"longitude":7.49988}
+{"source_id":17653,"state_id":1645,"country_code":"CH","name":"Corgémont","latitude":47.19457,"longitude":7.14517}
+{"source_id":17664,"state_id":1645,"country_code":"CH","name":"Court","latitude":47.23956,"longitude":7.33655}
+{"source_id":17665,"state_id":1645,"country_code":"CH","name":"Courtelary","latitude":47.17822,"longitude":7.07236}
+{"source_id":17708,"state_id":1645,"country_code":"CH","name":"Därligen","latitude":46.66175,"longitude":7.80808}
+{"source_id":17686,"state_id":1645,"country_code":"CH","name":"Diemtigen","latitude":46.64928,"longitude":7.56477}
+{"source_id":17716,"state_id":1645,"country_code":"CH","name":"Dürrenroth","latitude":47.08953,"longitude":7.7917}
+{"source_id":17731,"state_id":1645,"country_code":"CH","name":"Eggiwil","latitude":46.87575,"longitude":7.79567}
+{"source_id":17758,"state_id":1645,"country_code":"CH","name":"Eriswil","latitude":47.07816,"longitude":7.85149}
+{"source_id":17759,"state_id":1645,"country_code":"CH","name":"Erlach","latitude":47.0422,"longitude":7.09728}
+{"source_id":17764,"state_id":1645,"country_code":"CH","name":"Erlenbach im Simmental","latitude":46.66021,"longitude":7.55445}
+{"source_id":17767,"state_id":1645,"country_code":"CH","name":"Ersigen","latitude":47.09368,"longitude":7.59507}
+{"source_id":17777,"state_id":1645,"country_code":"CH","name":"Evilard","latitude":47.15046,"longitude":7.23895}
+{"source_id":17784,"state_id":1645,"country_code":"CH","name":"Ferenbalm","latitude":46.9488,"longitude":7.21124}
+{"source_id":17802,"state_id":1645,"country_code":"CH","name":"Fraubrunnen","latitude":47.0862,"longitude":7.52727}
+{"source_id":17805,"state_id":1645,"country_code":"CH","name":"Frauenkappelen","latitude":46.95425,"longitude":7.33835}
+{"source_id":17812,"state_id":1645,"country_code":"CH","name":"Frutigen","latitude":46.58723,"longitude":7.64945}
+{"source_id":17870,"state_id":1645,"country_code":"CH","name":"Grindelwald","latitude":46.62396,"longitude":8.03601}
+{"source_id":17874,"state_id":1645,"country_code":"CH","name":"Grossaffoltern","latitude":47.06534,"longitude":7.35689}
+{"source_id":17884,"state_id":1645,"country_code":"CH","name":"Gstaad","latitude":46.47215,"longitude":7.28685}
+{"source_id":17885,"state_id":1645,"country_code":"CH","name":"Guggisberg","latitude":46.76756,"longitude":7.32946}
+{"source_id":17902,"state_id":1645,"country_code":"CH","name":"Heimberg","latitude":46.79482,"longitude":7.60433}
+{"source_id":17903,"state_id":1645,"country_code":"CH","name":"Heimiswil","latitude":47.06755,"longitude":7.66665}
+{"source_id":17908,"state_id":1645,"country_code":"CH","name":"Hermiswil","latitude":46.83125,"longitude":7.47775}
+{"source_id":17910,"state_id":1645,"country_code":"CH","name":"Herzogenbuchsee","latitude":47.18795,"longitude":7.7062}
+{"source_id":17913,"state_id":1645,"country_code":"CH","name":"Hilterfingen","latitude":46.73521,"longitude":7.66185}
+{"source_id":17915,"state_id":1645,"country_code":"CH","name":"Hindelbank","latitude":47.0427,"longitude":7.54143}
+{"source_id":17936,"state_id":1645,"country_code":"CH","name":"Huttwil","latitude":47.11502,"longitude":7.86209}
+{"source_id":17952,"state_id":1645,"country_code":"CH","name":"Ins","latitude":47.00584,"longitude":7.10609}
+{"source_id":17953,"state_id":1645,"country_code":"CH","name":"Interlaken","latitude":46.68387,"longitude":7.86638}
+{"source_id":17957,"state_id":1645,"country_code":"CH","name":"Jegenstorf","latitude":47.04802,"longitude":7.50787}
+{"source_id":17968,"state_id":1645,"country_code":"CH","name":"Kallnach","latitude":47.02032,"longitude":7.23545}
+{"source_id":17970,"state_id":1645,"country_code":"CH","name":"Kandersteg","latitude":46.49467,"longitude":7.67326}
+{"source_id":17971,"state_id":1645,"country_code":"CH","name":"Kappelen","latitude":47.06015,"longitude":7.2686}
+{"source_id":17972,"state_id":1645,"country_code":"CH","name":"Kehrsatz","latitude":46.91035,"longitude":7.47096}
+{"source_id":17981,"state_id":1645,"country_code":"CH","name":"Kirchberg","latitude":47.08538,"longitude":7.58288}
+{"source_id":17982,"state_id":1645,"country_code":"CH","name":"Kirchlindach","latitude":46.99965,"longitude":7.41735}
+{"source_id":18011,"state_id":1645,"country_code":"CH","name":"Köniz","latitude":46.92436,"longitude":7.41457}
+{"source_id":18002,"state_id":1645,"country_code":"CH","name":"Konolfingen","latitude":46.87909,"longitude":7.62013}
+{"source_id":18003,"state_id":1645,"country_code":"CH","name":"Koppigen","latitude":47.13125,"longitude":7.60525}
+{"source_id":18004,"state_id":1645,"country_code":"CH","name":"Krauchthal","latitude":47.00964,"longitude":7.5664}
+{"source_id":18023,"state_id":1645,"country_code":"CH","name":"La Neuveville","latitude":47.06592,"longitude":7.09717}
+{"source_id":18036,"state_id":1645,"country_code":"CH","name":"Langenthal","latitude":47.21526,"longitude":7.79607}
+{"source_id":18037,"state_id":1645,"country_code":"CH","name":"Langnau","latitude":46.93936,"longitude":7.78738}
+{"source_id":18045,"state_id":1645,"country_code":"CH","name":"Laupen","latitude":46.90214,"longitude":7.23973}
+{"source_id":18047,"state_id":1645,"country_code":"CH","name":"Lauperswil","latitude":46.96564,"longitude":7.74214}
+{"source_id":18051,"state_id":1645,"country_code":"CH","name":"Lauterbrunnen","latitude":46.59307,"longitude":7.90938}
+{"source_id":18063,"state_id":1645,"country_code":"CH","name":"Lengnau","latitude":47.18155,"longitude":7.36814}
+{"source_id":18064,"state_id":1645,"country_code":"CH","name":"Lenk","latitude":46.45826,"longitude":7.44298}
+{"source_id":18077,"state_id":1645,"country_code":"CH","name":"Leuzigen","latitude":47.17458,"longitude":7.45775}
+{"source_id":153791,"state_id":1645,"country_code":"CH","name":"Liebefeld","latitude":46.9333579,"longitude":7.3960684}
+{"source_id":18085,"state_id":1645,"country_code":"CH","name":"Linden","latitude":46.8469,"longitude":7.67831}
+{"source_id":18093,"state_id":1645,"country_code":"CH","name":"Lotzwil","latitude":47.19135,"longitude":7.79102}
+{"source_id":18112,"state_id":1645,"country_code":"CH","name":"Lützelflüh","latitude":47.00757,"longitude":7.69165}
+{"source_id":18107,"state_id":1645,"country_code":"CH","name":"Lyss","latitude":47.0741,"longitude":7.30655}
+{"source_id":18108,"state_id":1645,"country_code":"CH","name":"Lyssach","latitude":47.06445,"longitude":7.58228}
+{"source_id":18113,"state_id":1645,"country_code":"CH","name":"Madiswil","latitude":47.16463,"longitude":7.79858}
+{"source_id":18118,"state_id":1645,"country_code":"CH","name":"Malleray","latitude":47.23839,"longitude":7.27286}
+{"source_id":18129,"state_id":1645,"country_code":"CH","name":"Matten","latitude":46.67833,"longitude":7.86889}
+{"source_id":18142,"state_id":1645,"country_code":"CH","name":"Meinisberg","latitude":47.15965,"longitude":7.34801}
+{"source_id":18143,"state_id":1645,"country_code":"CH","name":"Meiringen","latitude":46.72709,"longitude":8.1872}
+{"source_id":18146,"state_id":1645,"country_code":"CH","name":"Melchnau","latitude":47.18213,"longitude":7.85128}
+{"source_id":18175,"state_id":1645,"country_code":"CH","name":"Moutier","latitude":47.27818,"longitude":7.36951}
+{"source_id":18195,"state_id":1645,"country_code":"CH","name":"Mühleberg","latitude":46.95466,"longitude":7.26102}
+{"source_id":18197,"state_id":1645,"country_code":"CH","name":"Mühlethurnen","latitude":46.81345,"longitude":7.50881}
+{"source_id":18199,"state_id":1645,"country_code":"CH","name":"Münchenbuchsee","latitude":47.02175,"longitude":7.45036}
+{"source_id":18201,"state_id":1645,"country_code":"CH","name":"Münchenwiler","latitude":46.91334,"longitude":7.12556}
+{"source_id":18204,"state_id":1645,"country_code":"CH","name":"Münsingen","latitude":46.87298,"longitude":7.561}
+{"source_id":18206,"state_id":1645,"country_code":"CH","name":"Müntschemier","latitude":46.99548,"longitude":7.14626}
+{"source_id":18183,"state_id":1645,"country_code":"CH","name":"Muri","latitude":46.93122,"longitude":7.48658}
+{"source_id":18219,"state_id":1645,"country_code":"CH","name":"Nidau","latitude":47.12545,"longitude":7.24033}
+{"source_id":18220,"state_id":1645,"country_code":"CH","name":"Niederbipp","latitude":47.27175,"longitude":7.69583}
+{"source_id":18240,"state_id":1645,"country_code":"CH","name":"Oberbipp","latitude":47.2607,"longitude":7.66359}
+{"source_id":18242,"state_id":1645,"country_code":"CH","name":"Oberburg","latitude":47.03665,"longitude":7.62745}
+{"source_id":18243,"state_id":1645,"country_code":"CH","name":"Oberdiessbach","latitude":46.84117,"longitude":7.6173}
+{"source_id":18289,"state_id":1645,"country_code":"CH","name":"Orpund","latitude":47.13891,"longitude":7.30775}
+{"source_id":18291,"state_id":1645,"country_code":"CH","name":"Orvin","latitude":47.16068,"longitude":7.21368}
+{"source_id":18332,"state_id":1645,"country_code":"CH","name":"Péry","latitude":47.19398,"longitude":7.24913}
+{"source_id":18314,"state_id":1645,"country_code":"CH","name":"Pieterlen","latitude":47.17501,"longitude":7.33791}
+{"source_id":18334,"state_id":1645,"country_code":"CH","name":"Radelfingen","latitude":47.02146,"longitude":7.27178}
+{"source_id":18343,"state_id":1645,"country_code":"CH","name":"Reconvilier","latitude":47.23431,"longitude":7.22239}
+{"source_id":18376,"state_id":1645,"country_code":"CH","name":"Riggisberg","latitude":46.81028,"longitude":7.48014}
+{"source_id":18377,"state_id":1645,"country_code":"CH","name":"Ringgenberg","latitude":46.70114,"longitude":7.89445}
+{"source_id":18382,"state_id":1645,"country_code":"CH","name":"Roggwil","latitude":47.24119,"longitude":7.82141}
+{"source_id":18385,"state_id":1645,"country_code":"CH","name":"Rohrbach","latitude":47.13521,"longitude":7.81334}
+{"source_id":18396,"state_id":1645,"country_code":"CH","name":"Rubigen","latitude":46.89868,"longitude":7.5446}
+{"source_id":18404,"state_id":1645,"country_code":"CH","name":"Rüderswil","latitude":46.98374,"longitude":7.72167}
+{"source_id":18405,"state_id":1645,"country_code":"CH","name":"Rüeggisberg","latitude":46.82216,"longitude":7.4389}
+{"source_id":18408,"state_id":1645,"country_code":"CH","name":"Rüschegg","latitude":46.77977,"longitude":7.39167}
+{"source_id":18415,"state_id":1645,"country_code":"CH","name":"Saanen","latitude":46.48945,"longitude":7.26003}
+{"source_id":18425,"state_id":1645,"country_code":"CH","name":"Saint-Imier","latitude":47.15284,"longitude":6.99692}
+{"source_id":18443,"state_id":1645,"country_code":"CH","name":"Sankt Stephan","latitude":46.50827,"longitude":7.39559}
+{"source_id":18488,"state_id":1645,"country_code":"CH","name":"Schüpfen","latitude":47.03661,"longitude":7.37723}
+{"source_id":18491,"state_id":1645,"country_code":"CH","name":"Seeberg","latitude":47.15585,"longitude":7.66567}
+{"source_id":18493,"state_id":1645,"country_code":"CH","name":"Seedorf","latitude":47.03445,"longitude":7.31249}
+{"source_id":18502,"state_id":1645,"country_code":"CH","name":"Seftigen","latitude":46.78765,"longitude":7.53937}
+{"source_id":18519,"state_id":1645,"country_code":"CH","name":"Signau","latitude":46.91944,"longitude":7.72418}
+{"source_id":18520,"state_id":1645,"country_code":"CH","name":"Sigriswil","latitude":46.71656,"longitude":7.71335}
+{"source_id":18533,"state_id":1645,"country_code":"CH","name":"Spiez","latitude":46.68473,"longitude":7.69111}
+{"source_id":18550,"state_id":1645,"country_code":"CH","name":"Steffisburg","latitude":46.77807,"longitude":7.63249}
+{"source_id":18558,"state_id":1645,"country_code":"CH","name":"Stettlen","latitude":46.95835,"longitude":7.52508}
+{"source_id":18566,"state_id":1645,"country_code":"CH","name":"Sumiswald","latitude":47.02747,"longitude":7.74526}
+{"source_id":18617,"state_id":1645,"country_code":"CH","name":"Täuffelen","latitude":47.0663,"longitude":7.19883}
+{"source_id":18576,"state_id":1645,"country_code":"CH","name":"Tavannes","latitude":47.22079,"longitude":7.19759}
+{"source_id":18590,"state_id":1645,"country_code":"CH","name":"Thierachern","latitude":46.75319,"longitude":7.57442}
+{"source_id":18591,"state_id":1645,"country_code":"CH","name":"Thun","latitude":46.75118,"longitude":7.62166}
+{"source_id":18597,"state_id":1645,"country_code":"CH","name":"Toffen","latitude":46.86031,"longitude":7.49216}
+{"source_id":18598,"state_id":1645,"country_code":"CH","name":"Trachselwald","latitude":47.01699,"longitude":7.73639}
+{"source_id":18599,"state_id":1645,"country_code":"CH","name":"Tramelan","latitude":47.22298,"longitude":7.10287}
+{"source_id":18608,"state_id":1645,"country_code":"CH","name":"Trub","latitude":46.94168,"longitude":7.87996}
+{"source_id":18609,"state_id":1645,"country_code":"CH","name":"Trubschachen","latitude":46.92228,"longitude":7.8452}
+{"source_id":18626,"state_id":1645,"country_code":"CH","name":"Uetendorf","latitude":46.77392,"longitude":7.57251}
+{"source_id":18635,"state_id":1645,"country_code":"CH","name":"Unterseen","latitude":46.6853,"longitude":7.84722}
+{"source_id":18644,"state_id":1645,"country_code":"CH","name":"Urtenen","latitude":47.02667,"longitude":7.50081}
+{"source_id":18651,"state_id":1645,"country_code":"CH","name":"Uttigen","latitude":46.79435,"longitude":7.57789}
+{"source_id":18653,"state_id":1645,"country_code":"CH","name":"Utzenstorf","latitude":47.13248,"longitude":7.55355}
+{"source_id":18663,"state_id":1645,"country_code":"CH","name":"Vechigen","latitude":46.94616,"longitude":7.56065}
+{"source_id":18714,"state_id":1645,"country_code":"CH","name":"Walkringen","latitude":46.94856,"longitude":7.6204}
+{"source_id":18723,"state_id":1645,"country_code":"CH","name":"Wangen an der Aare","latitude":47.23208,"longitude":7.65253}
+{"source_id":18724,"state_id":1645,"country_code":"CH","name":"Wattenwil","latitude":46.76973,"longitude":7.50835}
+{"source_id":18744,"state_id":1645,"country_code":"CH","name":"Wichtrach","latitude":46.8501,"longitude":7.57748}
+{"source_id":18745,"state_id":1645,"country_code":"CH","name":"Wiedlisbach","latitude":47.25194,"longitude":7.6461}
+{"source_id":18752,"state_id":1645,"country_code":"CH","name":"Wilderswil","latitude":46.66369,"longitude":7.86175}
+{"source_id":18756,"state_id":1645,"country_code":"CH","name":"Wimmis","latitude":46.67587,"longitude":7.63972}
+{"source_id":18762,"state_id":1645,"country_code":"CH","name":"Wohlen","latitude":46.97118,"longitude":7.35685}
+{"source_id":18768,"state_id":1645,"country_code":"CH","name":"Worb","latitude":46.92984,"longitude":7.56306}
+{"source_id":18769,"state_id":1645,"country_code":"CH","name":"Worben","latitude":47.10279,"longitude":7.29518}
+{"source_id":18770,"state_id":1645,"country_code":"CH","name":"Wynau","latitude":47.2557,"longitude":7.81626}
+{"source_id":18771,"state_id":1645,"country_code":"CH","name":"Wynigen","latitude":47.10586,"longitude":7.66681}
+{"source_id":18772,"state_id":1645,"country_code":"CH","name":"Wyssachen","latitude":47.07851,"longitude":7.82922}
+{"source_id":18808,"state_id":1645,"country_code":"CH","name":"Zäziwil","latitude":46.90196,"longitude":7.66185}
+{"source_id":18798,"state_id":1645,"country_code":"CH","name":"Zollikofen","latitude":46.99905,"longitude":7.45809}
+{"source_id":18806,"state_id":1645,"country_code":"CH","name":"Zweisimmen","latitude":46.55539,"longitude":7.37302}
+{"source_id":17390,"state_id":1640,"country_code":"CH","name":"Alterswil","latitude":46.79587,"longitude":7.25877}
+{"source_id":17415,"state_id":1640,"country_code":"CH","name":"Attalens","latitude":46.50555,"longitude":6.85039}
+{"source_id":17426,"state_id":1640,"country_code":"CH","name":"Avry-sur-Matran","latitude":46.78753,"longitude":7.06735}
+{"source_id":17440,"state_id":1640,"country_code":"CH","name":"Bas-Vully","latitude":46.96194,"longitude":7.11251}
+{"source_id":17450,"state_id":1640,"country_code":"CH","name":"Belfaux","latitude":46.82171,"longitude":7.10674}
+{"source_id":17596,"state_id":1640,"country_code":"CH","name":"Bösingen","latitude":46.89229,"longitude":7.2277}
+{"source_id":17566,"state_id":1640,"country_code":"CH","name":"Broc","latitude":46.60513,"longitude":7.09891}
+{"source_id":17581,"state_id":1640,"country_code":"CH","name":"Bulle","latitude":46.61797,"longitude":7.0569}
+{"source_id":17627,"state_id":1640,"country_code":"CH","name":"Charmey","latitude":46.61957,"longitude":7.16486}
+{"source_id":17641,"state_id":1640,"country_code":"CH","name":"Châtel-Saint-Denis","latitude":46.52691,"longitude":6.90083}
+{"source_id":17654,"state_id":1640,"country_code":"CH","name":"Corminboeuf","latitude":46.81029,"longitude":7.10535}
+{"source_id":17661,"state_id":1640,"country_code":"CH","name":"Courgevaux","latitude":46.90648,"longitude":7.11215}
+{"source_id":17671,"state_id":1640,"country_code":"CH","name":"Cugy","latitude":46.81479,"longitude":6.88888}
+{"source_id":17702,"state_id":1640,"country_code":"CH","name":"Domdidier","latitude":46.86716,"longitude":7.01337}
+{"source_id":167650,"state_id":1640,"country_code":"CH","name":"Düdingen","latitude":46.84916,"longitude":7.1915}
+{"source_id":17723,"state_id":1640,"country_code":"CH","name":"Ecublens","latitude":46.60735,"longitude":6.80895}
+{"source_id":17757,"state_id":1640,"country_code":"CH","name":"Ependes","latitude":46.75368,"longitude":7.14609}
+{"source_id":17774,"state_id":1640,"country_code":"CH","name":"Estavayer-le-Lac","latitude":46.84876,"longitude":6.8465}
+{"source_id":17790,"state_id":1640,"country_code":"CH","name":"Flamatt","latitude":46.88994,"longitude":7.32204}
+{"source_id":17809,"state_id":1640,"country_code":"CH","name":"Fribourg","latitude":46.80237,"longitude":7.15128}
+{"source_id":17832,"state_id":1640,"country_code":"CH","name":"Giffers","latitude":46.7623,"longitude":7.20845}
+{"source_id":17837,"state_id":1640,"country_code":"CH","name":"Givisiez","latitude":46.81201,"longitude":7.12639}
+{"source_id":17871,"state_id":1640,"country_code":"CH","name":"Grolley","latitude":46.8336,"longitude":7.07116}
+{"source_id":17877,"state_id":1640,"country_code":"CH","name":"Gruyères","latitude":46.58338,"longitude":7.08207}
+{"source_id":167688,"state_id":1640,"country_code":"CH","name":"Heitenried","latitude":46.82762,"longitude":7.29944}
+{"source_id":17974,"state_id":1640,"country_code":"CH","name":"Kerzers","latitude":46.97586,"longitude":7.1957}
+{"source_id":18025,"state_id":1640,"country_code":"CH","name":"La Roche","latitude":46.6962,"longitude":7.13721}
+{"source_id":18028,"state_id":1640,"country_code":"CH","name":"La Tour-de-Trême","latitude":46.61061,"longitude":7.06496}
+{"source_id":18122,"state_id":1640,"country_code":"CH","name":"Marly","latitude":46.77611,"longitude":7.16459}
+{"source_id":18123,"state_id":1640,"country_code":"CH","name":"Marsens","latitude":46.65644,"longitude":7.05948}
+{"source_id":18190,"state_id":1640,"country_code":"CH","name":"Mézières","latitude":46.67958,"longitude":6.9263}
+{"source_id":18184,"state_id":1640,"country_code":"CH","name":"Murten/Morat","latitude":46.92827,"longitude":7.11715}
+{"source_id":18265,"state_id":1640,"country_code":"CH","name":"Oberschrot","latitude":46.74126,"longitude":7.28149}
+{"source_id":18315,"state_id":1640,"country_code":"CH","name":"Plaffeien","latitude":46.74198,"longitude":7.28666}
+{"source_id":18323,"state_id":1640,"country_code":"CH","name":"Praroman","latitude":46.75145,"longitude":7.17778}
+{"source_id":167779,"state_id":1640,"country_code":"CH","name":"Rechthalten","latitude":46.76766,"longitude":7.24028}
+{"source_id":18368,"state_id":1640,"country_code":"CH","name":"Riaz","latitude":46.64224,"longitude":7.06183}
+{"source_id":18389,"state_id":1640,"country_code":"CH","name":"Romont","latitude":46.69652,"longitude":6.91898}
+{"source_id":18398,"state_id":1640,"country_code":"CH","name":"Rue","latitude":46.61916,"longitude":6.82225}
+{"source_id":18569,"state_id":1640,"country_code":"CH","name":"Sâles","latitude":46.63473,"longitude":6.97336}
+{"source_id":18437,"state_id":1640,"country_code":"CH","name":"Sankt Antoni","latitude":46.82207,"longitude":7.26091}
+{"source_id":18473,"state_id":1640,"country_code":"CH","name":"Schmitten","latitude":46.8575,"longitude":7.25031}
+{"source_id":167818,"state_id":1640,"country_code":"CH","name":"Tafers","latitude":46.81483,"longitude":7.21852}
+{"source_id":18601,"state_id":1640,"country_code":"CH","name":"Treyvaux","latitude":46.72796,"longitude":7.13769}
+{"source_id":167825,"state_id":1640,"country_code":"CH","name":"Ueberstorf","latitude":46.86587,"longitude":7.30998}
+{"source_id":18679,"state_id":1640,"country_code":"CH","name":"Villars-sur-Glâne","latitude":46.79054,"longitude":7.11717}
+{"source_id":18681,"state_id":1640,"country_code":"CH","name":"Villaz-Saint-Pierre","latitude":46.72074,"longitude":6.95638}
+{"source_id":18695,"state_id":1640,"country_code":"CH","name":"Vuadens","latitude":46.61545,"longitude":7.01732}
+{"source_id":17383,"state_id":1647,"country_code":"CH","name":"Aire-la-Ville","latitude":46.19057,"longitude":6.04287}
+{"source_id":17399,"state_id":1647,"country_code":"CH","name":"Anières","latitude":46.27673,"longitude":6.22204}
+{"source_id":17451,"state_id":1647,"country_code":"CH","name":"Bellevue","latitude":46.25739,"longitude":6.15475}
+{"source_id":17464,"state_id":1647,"country_code":"CH","name":"Bernex","latitude":46.1765,"longitude":6.07544}
+{"source_id":17612,"state_id":1647,"country_code":"CH","name":"Carouge","latitude":46.18096,"longitude":6.13921}
+{"source_id":167636,"state_id":1647,"country_code":"CH","name":"Chancy","latitude":46.15003,"longitude":5.97153}
+{"source_id":17643,"state_id":1647,"country_code":"CH","name":"Chêne-Bougeries","latitude":46.19843,"longitude":6.18642}
+{"source_id":167638,"state_id":1647,"country_code":"CH","name":"Chêne-Bourg","latitude":46.19534,"longitude":6.19406}
+{"source_id":17649,"state_id":1647,"country_code":"CH","name":"Confignon","latitude":46.17341,"longitude":6.08437}
+{"source_id":167640,"state_id":1647,"country_code":"CH","name":"Corsier","latitude":46.26297,"longitude":6.22461}
+{"source_id":17676,"state_id":1647,"country_code":"CH","name":"Dardagny","latitude":46.19564,"longitude":5.99497}
+{"source_id":17827,"state_id":1647,"country_code":"CH","name":"Geneva","latitude":46.20222,"longitude":6.14569}
+{"source_id":167704,"state_id":1647,"country_code":"CH","name":"Jussy","latitude":46.2359,"longitude":6.26701}
+{"source_id":18032,"state_id":1647,"country_code":"CH","name":"Lancy","latitude":46.18981,"longitude":6.11441}
+{"source_id":18055,"state_id":1647,"country_code":"CH","name":"Le Grand-Saconnex","latitude":46.23188,"longitude":6.12091}
+{"source_id":18068,"state_id":1647,"country_code":"CH","name":"Les Avanchets","latitude":46.22168,"longitude":6.10814}
+{"source_id":167737,"state_id":1647,"country_code":"CH","name":"Meinier","latitude":46.24706,"longitude":6.23423}
+{"source_id":18158,"state_id":1647,"country_code":"CH","name":"Meyrin","latitude":46.23424,"longitude":6.08025}
+{"source_id":18284,"state_id":1647,"country_code":"CH","name":"Onex","latitude":46.18396,"longitude":6.10237}
+{"source_id":18316,"state_id":1647,"country_code":"CH","name":"Plan-les-Ouates","latitude":46.16789,"longitude":6.11664}
+{"source_id":167778,"state_id":1647,"country_code":"CH","name":"Puplinge","latitude":46.21043,"longitude":6.23114}
+{"source_id":167797,"state_id":1647,"country_code":"CH","name":"Satigny","latitude":46.21462,"longitude":6.03553}
+{"source_id":18595,"state_id":1647,"country_code":"CH","name":"Thônex","latitude":46.18815,"longitude":6.19904}
+{"source_id":18606,"state_id":1647,"country_code":"CH","name":"Troinex","latitude":46.16313,"longitude":6.14745}
+{"source_id":18661,"state_id":1647,"country_code":"CH","name":"Vandœuvres","latitude":46.22179,"longitude":6.20285}
+{"source_id":18670,"state_id":1647,"country_code":"CH","name":"Vernier","latitude":46.21702,"longitude":6.08497}
+{"source_id":18672,"state_id":1647,"country_code":"CH","name":"Versoix","latitude":46.28382,"longitude":6.16214}
+{"source_id":18676,"state_id":1647,"country_code":"CH","name":"Veyrier","latitude":46.16699,"longitude":6.18436}
+{"source_id":17529,"state_id":1661,"country_code":"CH","name":"Bilten","latitude":47.14995,"longitude":9.02551}
+{"source_id":17751,"state_id":1661,"country_code":"CH","name":"Ennenda","latitude":47.03363,"longitude":9.07888}
+{"source_id":17839,"state_id":1661,"country_code":"CH","name":"Glarus","latitude":47.04057,"longitude":9.06804}
+{"source_id":18086,"state_id":1661,"country_code":"CH","name":"Linthal","latitude":46.92127,"longitude":8.99799}
+{"source_id":18097,"state_id":1661,"country_code":"CH","name":"Luchsingen","latitude":46.9664,"longitude":9.03715}
+{"source_id":18162,"state_id":1661,"country_code":"CH","name":"Mollis","latitude":47.08878,"longitude":9.07242}
+{"source_id":18235,"state_id":1661,"country_code":"CH","name":"Näfels","latitude":47.09775,"longitude":9.06361}
+{"source_id":18211,"state_id":1661,"country_code":"CH","name":"Netstal","latitude":47.06337,"longitude":9.05734}
+{"source_id":18229,"state_id":1661,"country_code":"CH","name":"Niederurnen","latitude":47.12598,"longitude":9.05428}
+{"source_id":18268,"state_id":1661,"country_code":"CH","name":"Oberurnen","latitude":47.11412,"longitude":9.05866}
+{"source_id":18475,"state_id":1661,"country_code":"CH","name":"Schwanden","latitude":46.99541,"longitude":9.0701}
+{"source_id":17409,"state_id":1660,"country_code":"CH","name":"Arosa","latitude":46.77793,"longitude":9.67621}
+{"source_id":17411,"state_id":1660,"country_code":"CH","name":"Arvigo","latitude":46.30211,"longitude":9.113}
+{"source_id":17547,"state_id":1660,"country_code":"CH","name":"Bonaduz","latitude":46.81103,"longitude":9.39821}
+{"source_id":17559,"state_id":1660,"country_code":"CH","name":"Breíl","latitude":46.76986,"longitude":9.06036}
+{"source_id":17571,"state_id":1660,"country_code":"CH","name":"Brusio","latitude":46.25953,"longitude":10.12385}
+{"source_id":17585,"state_id":1660,"country_code":"CH","name":"Buseno","latitude":46.27381,"longitude":9.10735}
+{"source_id":17615,"state_id":1660,"country_code":"CH","name":"Cauco","latitude":46.33541,"longitude":9.12129}
+{"source_id":17617,"state_id":1660,"country_code":"CH","name":"Cazis","latitude":46.7194,"longitude":9.43271}
+{"source_id":17618,"state_id":1660,"country_code":"CH","name":"Celerina","latitude":46.51217,"longitude":9.85794}
+{"source_id":17638,"state_id":1660,"country_code":"CH","name":"Chur","latitude":46.84986,"longitude":9.53287}
+{"source_id":17639,"state_id":1660,"country_code":"CH","name":"Churwalden","latitude":46.78143,"longitude":9.54377}
+{"source_id":17677,"state_id":1660,"country_code":"CH","name":"Davos","latitude":46.80429,"longitude":9.83723}
+{"source_id":17699,"state_id":1660,"country_code":"CH","name":"Disentis","latitude":46.70341,"longitude":8.8509}
+{"source_id":17700,"state_id":1660,"country_code":"CH","name":"Domat","latitude":46.83483,"longitude":9.45075}
+{"source_id":17783,"state_id":1660,"country_code":"CH","name":"Felsberg","latitude":46.84566,"longitude":9.47588}
+{"source_id":17793,"state_id":1660,"country_code":"CH","name":"Flims","latitude":46.83705,"longitude":9.28458}
+{"source_id":17882,"state_id":1660,"country_code":"CH","name":"Grüsch","latitude":46.97965,"longitude":9.64639}
+{"source_id":17917,"state_id":1660,"country_code":"CH","name":"Hinterrhein","latitude":46.53333,"longitude":9.2}
+{"source_id":17947,"state_id":1660,"country_code":"CH","name":"Igis","latitude":46.94531,"longitude":9.57218}
+{"source_id":17948,"state_id":1660,"country_code":"CH","name":"Ilanz","latitude":46.77413,"longitude":9.20461}
+{"source_id":17958,"state_id":1660,"country_code":"CH","name":"Jenaz","latitude":46.92892,"longitude":9.71275}
+{"source_id":17986,"state_id":1660,"country_code":"CH","name":"Klosters Serneus","latitude":46.88918,"longitude":9.83826}
+{"source_id":18024,"state_id":1660,"country_code":"CH","name":"La Punt Chamues-ch","latitude":46.57887,"longitude":9.92015}
+{"source_id":18029,"state_id":1660,"country_code":"CH","name":"Laax","latitude":46.80452,"longitude":9.25787}
+{"source_id":18033,"state_id":1660,"country_code":"CH","name":"Landquart","latitude":46.95,"longitude":9.56667}
+{"source_id":18067,"state_id":1660,"country_code":"CH","name":"Lenzerheide","latitude":46.72215,"longitude":9.55905}
+{"source_id":18105,"state_id":1660,"country_code":"CH","name":"Luzein","latitude":46.91957,"longitude":9.7608}
+{"source_id":18116,"state_id":1660,"country_code":"CH","name":"Maienfeld","latitude":47.00472,"longitude":9.53115}
+{"source_id":18117,"state_id":1660,"country_code":"CH","name":"Malans","latitude":46.98096,"longitude":9.57527}
+{"source_id":18155,"state_id":1660,"country_code":"CH","name":"Mesocco","latitude":46.3939,"longitude":9.23333}
+{"source_id":18318,"state_id":1660,"country_code":"CH","name":"Pontresina","latitude":46.4955,"longitude":9.90126}
+{"source_id":18321,"state_id":1660,"country_code":"CH","name":"Poschiavo","latitude":46.32441,"longitude":10.05823}
+{"source_id":18367,"state_id":1660,"country_code":"CH","name":"Rhäzüns","latitude":46.79891,"longitude":9.39764}
+{"source_id":18435,"state_id":1660,"country_code":"CH","name":"Samedan","latitude":46.53399,"longitude":9.87276}
+{"source_id":18457,"state_id":1660,"country_code":"CH","name":"Scharans","latitude":46.71814,"longitude":9.45903}
+{"source_id":18460,"state_id":1660,"country_code":"CH","name":"Schiers","latitude":46.96973,"longitude":9.6872}
+{"source_id":18490,"state_id":1660,"country_code":"CH","name":"Scuol","latitude":46.79671,"longitude":10.29804}
+{"source_id":18522,"state_id":1660,"country_code":"CH","name":"Silvaplana","latitude":46.4581,"longitude":9.79514}
+{"source_id":18535,"state_id":1660,"country_code":"CH","name":"St. Moritz","latitude":46.49937,"longitude":9.84327}
+{"source_id":18572,"state_id":1660,"country_code":"CH","name":"Tamins","latitude":46.82964,"longitude":9.40648}
+{"source_id":18594,"state_id":1660,"country_code":"CH","name":"Thusis","latitude":46.69724,"longitude":9.43938}
+{"source_id":18596,"state_id":1660,"country_code":"CH","name":"Tiefencastel","latitude":46.66014,"longitude":9.57883}
+{"source_id":18604,"state_id":1660,"country_code":"CH","name":"Trimmis","latitude":46.90075,"longitude":9.5612}
+{"source_id":18610,"state_id":1660,"country_code":"CH","name":"Trun","latitude":46.74292,"longitude":8.98716}
+{"source_id":18637,"state_id":1660,"country_code":"CH","name":"Untervaz","latitude":46.9275,"longitude":9.53422}
+{"source_id":18660,"state_id":1660,"country_code":"CH","name":"Vals Platz","latitude":46.61647,"longitude":9.18025}
+{"source_id":18794,"state_id":1660,"country_code":"CH","name":"Zernez","latitude":46.69862,"longitude":10.09268}
+{"source_id":18795,"state_id":1660,"country_code":"CH","name":"Zizers","latitude":46.93575,"longitude":9.56491}
+{"source_id":18804,"state_id":1660,"country_code":"CH","name":"Zuoz","latitude":46.60206,"longitude":9.95965}
+{"source_id":167609,"state_id":1658,"country_code":"CH","name":"Alle","latitude":47.42542,"longitude":7.13018}
+{"source_id":17442,"state_id":1658,"country_code":"CH","name":"Bassecourt","latitude":47.33808,"longitude":7.24373}
+{"source_id":17548,"state_id":1658,"country_code":"CH","name":"Boncourt","latitude":47.49493,"longitude":7.01297}
+{"source_id":17659,"state_id":1658,"country_code":"CH","name":"Courfaivre","latitude":47.33461,"longitude":7.28186}
+{"source_id":17660,"state_id":1658,"country_code":"CH","name":"Courgenay","latitude":47.40483,"longitude":7.12522}
+{"source_id":17662,"state_id":1658,"country_code":"CH","name":"Courrendlin","latitude":47.33853,"longitude":7.37243}
+{"source_id":17663,"state_id":1658,"country_code":"CH","name":"Courroux","latitude":47.36069,"longitude":7.37371}
+{"source_id":17666,"state_id":1658,"country_code":"CH","name":"Courtételle","latitude":47.34074,"longitude":7.31827}
+{"source_id":17680,"state_id":1658,"country_code":"CH","name":"Delémont","latitude":47.36493,"longitude":7.34453}
+{"source_id":17799,"state_id":1658,"country_code":"CH","name":"Fontenais","latitude":47.40292,"longitude":7.08108}
+{"source_id":17844,"state_id":1658,"country_code":"CH","name":"Glovelier","latitude":47.33534,"longitude":7.20556}
+{"source_id":167721,"state_id":1658,"country_code":"CH","name":"Le Noirmont","latitude":47.22464,"longitude":6.95784}
+{"source_id":18069,"state_id":1658,"country_code":"CH","name":"Les Bois","latitude":47.17715,"longitude":6.90498}
+{"source_id":167723,"state_id":1658,"country_code":"CH","name":"Les Breuleux","latitude":47.21099,"longitude":7.00792}
+{"source_id":18319,"state_id":1658,"country_code":"CH","name":"Porrentruy","latitude":47.41728,"longitude":7.07573}
+{"source_id":18420,"state_id":1658,"country_code":"CH","name":"Saignelégier","latitude":47.25619,"longitude":6.99648}
+{"source_id":18677,"state_id":1658,"country_code":"CH","name":"Vicques","latitude":47.35,"longitude":7.41342}
+{"source_id":17363,"state_id":1663,"country_code":"CH","name":"Adligenswil","latitude":47.06521,"longitude":8.36124}
+{"source_id":17391,"state_id":1663,"country_code":"CH","name":"Altishofen","latitude":47.19916,"longitude":7.96964}
+{"source_id":17437,"state_id":1663,"country_code":"CH","name":"Ballwil","latitude":47.15371,"longitude":8.32233}
+{"source_id":17466,"state_id":1663,"country_code":"CH","name":"Beromünster","latitude":47.20612,"longitude":8.19265}
+{"source_id":167631,"state_id":1663,"country_code":"CH","name":"Buchrain","latitude":47.09625,"longitude":8.34729}
+{"source_id":167634,"state_id":1663,"country_code":"CH","name":"Büron","latitude":47.21192,"longitude":8.0942}
+{"source_id":17587,"state_id":1663,"country_code":"CH","name":"Buttisholz","latitude":47.11442,"longitude":8.09425}
+{"source_id":17674,"state_id":1663,"country_code":"CH","name":"Dagmersellen","latitude":47.21405,"longitude":7.98519}
+{"source_id":17718,"state_id":1663,"country_code":"CH","name":"Ebikon","latitude":47.07937,"longitude":8.34041}
+{"source_id":167654,"state_id":1663,"country_code":"CH","name":"Eich","latitude":47.15116,"longitude":8.16695}
+{"source_id":17746,"state_id":1663,"country_code":"CH","name":"Emmen","latitude":47.07819,"longitude":8.27331}
+{"source_id":17753,"state_id":1663,"country_code":"CH","name":"Entlebuch","latitude":46.99559,"longitude":8.06354}
+{"source_id":17754,"state_id":1663,"country_code":"CH","name":"Entlebuch District","latitude":46.9259,"longitude":8.01427}
+{"source_id":17772,"state_id":1663,"country_code":"CH","name":"Escholzmatt","latitude":46.9135,"longitude":7.93426}
+{"source_id":17776,"state_id":1663,"country_code":"CH","name":"Ettiswil","latitude":47.15031,"longitude":8.01759}
+{"source_id":17797,"state_id":1663,"country_code":"CH","name":"Flühli","latitude":46.88391,"longitude":8.01558}
+{"source_id":167675,"state_id":1663,"country_code":"CH","name":"Geuensee","latitude":47.1997,"longitude":8.10689}
+{"source_id":17875,"state_id":1663,"country_code":"CH","name":"Grosswangen","latitude":47.1331,"longitude":8.05041}
+{"source_id":17887,"state_id":1663,"country_code":"CH","name":"Gunzwil","latitude":47.21072,"longitude":8.17932}
+{"source_id":17893,"state_id":1663,"country_code":"CH","name":"Hasle","latitude":46.97787,"longitude":8.05326}
+{"source_id":167691,"state_id":1663,"country_code":"CH","name":"Hildisrieden","latitude":47.15068,"longitude":8.22582}
+{"source_id":17920,"state_id":1663,"country_code":"CH","name":"Hitzkirch","latitude":47.22403,"longitude":8.26425}
+{"source_id":167693,"state_id":1663,"country_code":"CH","name":"Hochdorf","latitude":47.16841,"longitude":8.29179}
+{"source_id":17926,"state_id":1663,"country_code":"CH","name":"Hohenrain","latitude":47.18083,"longitude":8.31802}
+{"source_id":17935,"state_id":1663,"country_code":"CH","name":"Horw","latitude":47.01692,"longitude":8.30956}
+{"source_id":17955,"state_id":1663,"country_code":"CH","name":"Inwil","latitude":47.1253,"longitude":8.34885}
+{"source_id":167710,"state_id":1663,"country_code":"CH","name":"Knutwil","latitude":47.19953,"longitude":8.07315}
+{"source_id":18008,"state_id":1663,"country_code":"CH","name":"Kriens","latitude":47.0311,"longitude":8.28547}
+{"source_id":18087,"state_id":1663,"country_code":"CH","name":"Littau","latitude":47.05,"longitude":8.26274}
+{"source_id":167727,"state_id":1663,"country_code":"CH","name":"Luthern","latitude":47.05753,"longitude":7.91692}
+{"source_id":18106,"state_id":1663,"country_code":"CH","name":"Luzern","latitude":47.05048,"longitude":8.30635}
+{"source_id":167731,"state_id":1663,"country_code":"CH","name":"Malters","latitude":47.03628,"longitude":8.18193}
+{"source_id":167735,"state_id":1663,"country_code":"CH","name":"Mauensee","latitude":47.16703,"longitude":8.06793}
+{"source_id":167736,"state_id":1663,"country_code":"CH","name":"Meggen","latitude":47.04691,"longitude":8.37467}
+{"source_id":18139,"state_id":1663,"country_code":"CH","name":"Meierskappel","latitude":47.1247,"longitude":8.44274}
+{"source_id":167740,"state_id":1663,"country_code":"CH","name":"Menznau","latitude":47.08364,"longitude":8.03971}
+{"source_id":167747,"state_id":1663,"country_code":"CH","name":"Nebikon","latitude":47.19185,"longitude":7.97769}
+{"source_id":18214,"state_id":1663,"country_code":"CH","name":"Neudorf","latitude":47.17699,"longitude":8.20911}
+{"source_id":167750,"state_id":1663,"country_code":"CH","name":"Neuenkirch","latitude":47.09989,"longitude":8.20416}
+{"source_id":167756,"state_id":1663,"country_code":"CH","name":"Nottwil","latitude":47.13469,"longitude":8.13774}
+{"source_id":167762,"state_id":1663,"country_code":"CH","name":"Oberkirch","latitude":47.15642,"longitude":8.11567}
+{"source_id":167775,"state_id":1663,"country_code":"CH","name":"Pfaffnau","latitude":47.22772,"longitude":7.89719}
+{"source_id":18361,"state_id":1663,"country_code":"CH","name":"Reiden","latitude":47.24719,"longitude":7.97135}
+{"source_id":18402,"state_id":1663,"country_code":"CH","name":"Römerswil","latitude":47.16881,"longitude":8.24528}
+{"source_id":167784,"state_id":1663,"country_code":"CH","name":"Root","latitude":47.11458,"longitude":8.39021}
+{"source_id":167789,"state_id":1663,"country_code":"CH","name":"Ruswil","latitude":47.08425,"longitude":8.12645}
+{"source_id":18459,"state_id":1663,"country_code":"CH","name":"Schenkon","latitude":47.17765,"longitude":8.13204}
+{"source_id":18486,"state_id":1663,"country_code":"CH","name":"Schötz","latitude":47.16896,"longitude":7.9887}
+{"source_id":18489,"state_id":1663,"country_code":"CH","name":"Schüpfheim","latitude":46.95161,"longitude":8.01723}
+{"source_id":18476,"state_id":1663,"country_code":"CH","name":"Schwarzenberg","latitude":47.01705,"longitude":8.17261}
+{"source_id":18508,"state_id":1663,"country_code":"CH","name":"Sempach","latitude":47.13577,"longitude":8.19149}
+{"source_id":18567,"state_id":1663,"country_code":"CH","name":"Sursee","latitude":47.17088,"longitude":8.11113}
+{"source_id":18568,"state_id":1663,"country_code":"CH","name":"Sursee District","latitude":47.15591,"longitude":8.13704}
+{"source_id":18602,"state_id":1663,"country_code":"CH","name":"Triengen","latitude":47.23573,"longitude":8.07652}
+{"source_id":167824,"state_id":1663,"country_code":"CH","name":"Udligenswil","latitude":47.09005,"longitude":8.40335}
+{"source_id":18690,"state_id":1663,"country_code":"CH","name":"Vitznau","latitude":47.01014,"longitude":8.4842}
+{"source_id":18726,"state_id":1663,"country_code":"CH","name":"Wauwil","latitude":47.18457,"longitude":8.021}
+{"source_id":167842,"state_id":1663,"country_code":"CH","name":"Weggis","latitude":47.03208,"longitude":8.43219}
+{"source_id":18735,"state_id":1663,"country_code":"CH","name":"Werthenstein","latitude":47.05578,"longitude":8.10182}
+{"source_id":167845,"state_id":1663,"country_code":"CH","name":"Wikon","latitude":47.26339,"longitude":7.96801}
+{"source_id":18754,"state_id":1663,"country_code":"CH","name":"Willisau","latitude":47.12183,"longitude":7.99418}
+{"source_id":18755,"state_id":1663,"country_code":"CH","name":"Willisau District","latitude":47.14097,"longitude":7.95933}
+{"source_id":18766,"state_id":1663,"country_code":"CH","name":"Wolhusen","latitude":47.05983,"longitude":8.07389}
+{"source_id":167854,"state_id":1663,"country_code":"CH","name":"Zell","latitude":47.13673,"longitude":7.92495}
+{"source_id":17423,"state_id":1659,"country_code":"CH","name":"Auvernier","latitude":46.97545,"longitude":6.87903}
+{"source_id":17469,"state_id":1659,"country_code":"CH","name":"Bevaix","latitude":46.92958,"longitude":6.8147}
+{"source_id":17554,"state_id":1659,"country_code":"CH","name":"Boudry","latitude":46.94991,"longitude":6.83757}
+{"source_id":17555,"state_id":1659,"country_code":"CH","name":"Boudry District","latitude":46.94594,"longitude":6.82842}
+{"source_id":17619,"state_id":1659,"country_code":"CH","name":"Cernier","latitude":47.05878,"longitude":6.9004}
+{"source_id":17642,"state_id":1659,"country_code":"CH","name":"Chézard-Saint-Martin","latitude":47.06629,"longitude":6.93332}
+{"source_id":17655,"state_id":1659,"country_code":"CH","name":"Cornaux","latitude":47.0396,"longitude":7.01872}
+{"source_id":17657,"state_id":1659,"country_code":"CH","name":"Cortaillod","latitude":46.94306,"longitude":6.8444}
+{"source_id":17667,"state_id":1659,"country_code":"CH","name":"Couvet","latitude":46.92525,"longitude":6.6327}
+{"source_id":17701,"state_id":1659,"country_code":"CH","name":"Dombresson","latitude":47.07192,"longitude":6.9592}
+{"source_id":17792,"state_id":1659,"country_code":"CH","name":"Fleurier","latitude":46.90224,"longitude":6.58253}
+{"source_id":17798,"state_id":1659,"country_code":"CH","name":"Fontainemelon","latitude":47.05495,"longitude":6.8868}
+{"source_id":17855,"state_id":1659,"country_code":"CH","name":"Gorgier","latitude":46.90143,"longitude":6.77985}
+{"source_id":17861,"state_id":1659,"country_code":"CH","name":"Grand-Savagnier","latitude":47.05101,"longitude":6.95489}
+{"source_id":18021,"state_id":1659,"country_code":"CH","name":"La Chaux-de-Fonds","latitude":47.09993,"longitude":6.82586}
+{"source_id":18022,"state_id":1659,"country_code":"CH","name":"La Chaux-de-Fonds District","latitude":47.12159,"longitude":6.84064}
+{"source_id":167720,"state_id":1659,"country_code":"CH","name":"Le Landeron","latitude":47.05702,"longitude":7.07052}
+{"source_id":18057,"state_id":1659,"country_code":"CH","name":"Le Locle","latitude":47.05619,"longitude":6.74913}
+{"source_id":18058,"state_id":1659,"country_code":"CH","name":"Le Locle District","latitude":47.01927,"longitude":6.69635}
+{"source_id":18070,"state_id":1659,"country_code":"CH","name":"Les Brenets","latitude":47.06774,"longitude":6.70478}
+{"source_id":18072,"state_id":1659,"country_code":"CH","name":"Les Geneveys-sur-Coffrane","latitude":47.01528,"longitude":6.8513}
+{"source_id":18073,"state_id":1659,"country_code":"CH","name":"Les Ponts-de-Martel","latitude":46.99735,"longitude":6.73059}
+{"source_id":18121,"state_id":1659,"country_code":"CH","name":"Marin-Epagnier","latitude":47.01017,"longitude":6.99941}
+{"source_id":18212,"state_id":1659,"country_code":"CH","name":"Neuchâtel","latitude":46.99179,"longitude":6.931}
+{"source_id":18213,"state_id":1659,"country_code":"CH","name":"Neuchâtel District","latitude":47.01799,"longitude":6.99337}
+{"source_id":18304,"state_id":1659,"country_code":"CH","name":"Peseux","latitude":46.98704,"longitude":6.88903}
+{"source_id":18422,"state_id":1659,"country_code":"CH","name":"Saint-Aubin-Sauges","latitude":46.89419,"longitude":6.77251}
+{"source_id":18423,"state_id":1659,"country_code":"CH","name":"Saint-Blaise","latitude":47.01511,"longitude":6.98832}
+{"source_id":18600,"state_id":1659,"country_code":"CH","name":"Travers","latitude":46.94018,"longitude":6.67595}
+{"source_id":18656,"state_id":1659,"country_code":"CH","name":"Val-de-Ruz","latitude":47.04008,"longitude":6.90829}
+{"source_id":18657,"state_id":1659,"country_code":"CH","name":"Val-de-Travers","latitude":46.90357,"longitude":6.5631}
+{"source_id":167617,"state_id":1652,"country_code":"CH","name":"Beckenried","latitude":46.96653,"longitude":8.47575}
+{"source_id":167632,"state_id":1652,"country_code":"CH","name":"Buochs","latitude":46.97398,"longitude":8.42279}
+{"source_id":167642,"state_id":1652,"country_code":"CH","name":"Dallenwil","latitude":46.9242,"longitude":8.38785}
+{"source_id":167658,"state_id":1652,"country_code":"CH","name":"Emmetten","latitude":46.95658,"longitude":8.51467}
+{"source_id":167659,"state_id":1652,"country_code":"CH","name":"Ennetbürgen","latitude":46.98423,"longitude":8.41003}
+{"source_id":17906,"state_id":1652,"country_code":"CH","name":"Hergiswil","latitude":46.98429,"longitude":8.30944}
+{"source_id":18546,"state_id":1652,"country_code":"CH","name":"Stans","latitude":46.95805,"longitude":8.36609}
+{"source_id":167812,"state_id":1652,"country_code":"CH","name":"Stansstad","latitude":46.9768,"longitude":8.33553}
+{"source_id":18763,"state_id":1652,"country_code":"CH","name":"Wolfenschiessen","latitude":46.90322,"longitude":8.39423}
+{"source_id":17387,"state_id":1650,"country_code":"CH","name":"Alpnach","latitude":46.94227,"longitude":8.2718}
+{"source_id":17750,"state_id":1650,"country_code":"CH","name":"Engelberg","latitude":46.82107,"longitude":8.40133}
+{"source_id":17835,"state_id":1650,"country_code":"CH","name":"Giswil","latitude":46.83333,"longitude":8.18065}
+{"source_id":17973,"state_id":1650,"country_code":"CH","name":"Kerns","latitude":46.90121,"longitude":8.27514}
+{"source_id":18101,"state_id":1650,"country_code":"CH","name":"Lungern","latitude":46.78578,"longitude":8.15984}
+{"source_id":18418,"state_id":1650,"country_code":"CH","name":"Sachseln","latitude":46.86718,"longitude":8.23344}
+{"source_id":18447,"state_id":1650,"country_code":"CH","name":"Sarnen","latitude":46.89611,"longitude":8.24531}
+{"source_id":17461,"state_id":1654,"country_code":"CH","name":"Beringen","latitude":47.69763,"longitude":8.57431}
+{"source_id":17502,"state_id":1654,"country_code":"CH","name":"Bezirk Oberklettgau","latitude":47.69893,"longitude":8.51774}
+{"source_id":17505,"state_id":1654,"country_code":"CH","name":"Bezirk Reiat","latitude":47.74752,"longitude":8.70821}
+{"source_id":17507,"state_id":1654,"country_code":"CH","name":"Bezirk Schaffhausen","latitude":47.6944,"longitude":8.63525}
+{"source_id":17508,"state_id":1654,"country_code":"CH","name":"Bezirk Schleitheim","latitude":47.75,"longitude":8.51111}
+{"source_id":17512,"state_id":1654,"country_code":"CH","name":"Bezirk Stein","latitude":47.66429,"longitude":8.84683}
+{"source_id":17515,"state_id":1654,"country_code":"CH","name":"Bezirk Unterklettgau","latitude":47.68,"longitude":8.46333}
+{"source_id":17892,"state_id":1654,"country_code":"CH","name":"Hallau","latitude":47.69648,"longitude":8.45827}
+{"source_id":18110,"state_id":1654,"country_code":"CH","name":"Löhningen","latitude":47.70121,"longitude":8.55236}
+{"source_id":18217,"state_id":1654,"country_code":"CH","name":"Neuhausen","latitude":47.68579,"longitude":8.61474}
+{"source_id":167751,"state_id":1654,"country_code":"CH","name":"Neunkirch","latitude":47.69012,"longitude":8.49981}
+{"source_id":18336,"state_id":1654,"country_code":"CH","name":"Ramsen","latitude":47.70797,"longitude":8.80949}
+{"source_id":18455,"state_id":1654,"country_code":"CH","name":"Schaffhausen","latitude":47.69732,"longitude":8.63493}
+{"source_id":18464,"state_id":1654,"country_code":"CH","name":"Schleitheim","latitude":47.74818,"longitude":8.48213}
+{"source_id":18552,"state_id":1654,"country_code":"CH","name":"Stein am Rhein","latitude":47.65933,"longitude":8.85964}
+{"source_id":18556,"state_id":1654,"country_code":"CH","name":"Stetten","latitude":47.74025,"longitude":8.66298}
+{"source_id":18588,"state_id":1654,"country_code":"CH","name":"Thayngen","latitude":47.74717,"longitude":8.70724}
+{"source_id":18751,"state_id":1654,"country_code":"CH","name":"Wilchingen","latitude":47.66745,"longitude":8.46774}
+{"source_id":17389,"state_id":1653,"country_code":"CH","name":"Altendorf","latitude":47.18994,"longitude":8.83823}
+{"source_id":17410,"state_id":1653,"country_code":"CH","name":"Arth","latitude":47.06337,"longitude":8.52349}
+{"source_id":17590,"state_id":1653,"country_code":"CH","name":"Bäch","latitude":47.20388,"longitude":8.73224}
+{"source_id":17738,"state_id":1653,"country_code":"CH","name":"Einsiedeln","latitude":47.12849,"longitude":8.74735}
+{"source_id":167664,"state_id":1653,"country_code":"CH","name":"Feusisberg","latitude":47.18707,"longitude":8.74724}
+{"source_id":17806,"state_id":1653,"country_code":"CH","name":"Freienbach","latitude":47.20534,"longitude":8.75842}
+{"source_id":167674,"state_id":1653,"country_code":"CH","name":"Gersau","latitude":46.99419,"longitude":8.525}
+{"source_id":17848,"state_id":1653,"country_code":"CH","name":"Goldau","latitude":47.04761,"longitude":8.54616}
+{"source_id":17946,"state_id":1653,"country_code":"CH","name":"Ibach","latitude":47.01105,"longitude":8.64538}
+{"source_id":167701,"state_id":1653,"country_code":"CH","name":"Ingenbohl","latitude":46.9988,"longitude":8.61529}
+{"source_id":167714,"state_id":1653,"country_code":"CH","name":"Küssnacht","latitude":47.08557,"longitude":8.44206}
+{"source_id":167716,"state_id":1653,"country_code":"CH","name":"Lachen","latitude":47.19224,"longitude":8.85324}
+{"source_id":18179,"state_id":1653,"country_code":"CH","name":"Muotathal","latitude":46.97676,"longitude":8.76499}
+{"source_id":18310,"state_id":1653,"country_code":"CH","name":"Pfäffikon","latitude":47.20109,"longitude":8.77816}
+{"source_id":167780,"state_id":1653,"country_code":"CH","name":"Reichenburg","latitude":47.17097,"longitude":8.97704}
+{"source_id":167786,"state_id":1653,"country_code":"CH","name":"Rothenthurm","latitude":47.1042,"longitude":8.67585}
+{"source_id":167798,"state_id":1653,"country_code":"CH","name":"Sattel","latitude":47.08246,"longitude":8.63565}
+{"source_id":18461,"state_id":1653,"country_code":"CH","name":"Schindellegi","latitude":47.1746,"longitude":8.71345}
+{"source_id":18487,"state_id":1653,"country_code":"CH","name":"Schübelbach","latitude":47.17326,"longitude":8.92811}
+{"source_id":18481,"state_id":1653,"country_code":"CH","name":"Schwyz","latitude":47.02076,"longitude":8.65414}
+{"source_id":18516,"state_id":1653,"country_code":"CH","name":"Siebnen","latitude":47.17449,"longitude":8.89781}
+{"source_id":167814,"state_id":1653,"country_code":"CH","name":"Steinen","latitude":47.04975,"longitude":8.61214}
+{"source_id":167822,"state_id":1653,"country_code":"CH","name":"Tuggen","latitude":47.20291,"longitude":8.94896}
+{"source_id":18632,"state_id":1653,"country_code":"CH","name":"Unteriberg","latitude":47.06258,"longitude":8.8052}
+{"source_id":167835,"state_id":1653,"country_code":"CH","name":"Vorderthal","latitude":47.12172,"longitude":8.90225}
+{"source_id":18767,"state_id":1653,"country_code":"CH","name":"Wollerau","latitude":47.19478,"longitude":8.71903}
+{"source_id":17438,"state_id":1662,"country_code":"CH","name":"Balsthal","latitude":47.31613,"longitude":7.69318}
+{"source_id":167621,"state_id":1662,"country_code":"CH","name":"Bettlach","latitude":47.20062,"longitude":7.42405}
+{"source_id":167622,"state_id":1662,"country_code":"CH","name":"Biberist","latitude":47.18009,"longitude":7.56246}
+{"source_id":17557,"state_id":1662,"country_code":"CH","name":"Breitenbach","latitude":47.40668,"longitude":7.54554}
+{"source_id":167635,"state_id":1662,"country_code":"CH","name":"Büsserach","latitude":47.39415,"longitude":7.54117}
+{"source_id":17679,"state_id":1662,"country_code":"CH","name":"Deitingen","latitude":47.21515,"longitude":7.6188}
+{"source_id":167644,"state_id":1662,"country_code":"CH","name":"Derendingen","latitude":47.1985,"longitude":7.58844}
+{"source_id":17704,"state_id":1662,"country_code":"CH","name":"Dornach","latitude":47.48038,"longitude":7.61644}
+{"source_id":167651,"state_id":1662,"country_code":"CH","name":"Egerkingen","latitude":47.31957,"longitude":7.78424}
+{"source_id":17765,"state_id":1662,"country_code":"CH","name":"Erlinsbach","latitude":47.39753,"longitude":8.00797}
+{"source_id":17814,"state_id":1662,"country_code":"CH","name":"Fulenbach","latitude":47.27103,"longitude":7.83136}
+{"source_id":167672,"state_id":1662,"country_code":"CH","name":"Gerlafingen","latitude":47.17087,"longitude":7.57249}
+{"source_id":17868,"state_id":1662,"country_code":"CH","name":"Grenchen","latitude":47.1921,"longitude":7.39586}
+{"source_id":167685,"state_id":1662,"country_code":"CH","name":"Gunzgen","latitude":47.31375,"longitude":7.83102}
+{"source_id":167697,"state_id":1662,"country_code":"CH","name":"Hägendorf","latitude":47.33497,"longitude":7.84133}
+{"source_id":167692,"state_id":1662,"country_code":"CH","name":"Himmelried","latitude":47.42136,"longitude":7.59985}
+{"source_id":167695,"state_id":1662,"country_code":"CH","name":"Hochwald","latitude":47.45389,"longitude":7.64459}
+{"source_id":17984,"state_id":1662,"country_code":"CH","name":"Kleinlützel","latitude":47.42518,"longitude":7.41607}
+{"source_id":167711,"state_id":1662,"country_code":"CH","name":"Kriegstetten","latitude":47.17449,"longitude":7.59799}
+{"source_id":167718,"state_id":1662,"country_code":"CH","name":"Langendorf","latitude":47.21974,"longitude":7.51469}
+{"source_id":18046,"state_id":1662,"country_code":"CH","name":"Laupersdorf","latitude":47.3126,"longitude":7.65465}
+{"source_id":167725,"state_id":1662,"country_code":"CH","name":"Lostorf","latitude":47.38372,"longitude":7.94655}
+{"source_id":18102,"state_id":1662,"country_code":"CH","name":"Luterbach","latitude":47.21426,"longitude":7.58463}
+{"source_id":167733,"state_id":1662,"country_code":"CH","name":"Matzendorf","latitude":47.30374,"longitude":7.6282}
+{"source_id":18156,"state_id":1662,"country_code":"CH","name":"Messen","latitude":47.09155,"longitude":7.44528}
+{"source_id":18224,"state_id":1662,"country_code":"CH","name":"Niedergösgen","latitude":47.37157,"longitude":7.98837}
+{"source_id":167757,"state_id":1662,"country_code":"CH","name":"Nunningen","latitude":47.3941,"longitude":7.61951}
+{"source_id":18241,"state_id":1662,"country_code":"CH","name":"Oberbuchsiten","latitude":47.31334,"longitude":7.76836}
+{"source_id":18254,"state_id":1662,"country_code":"CH","name":"Obergösgen","latitude":47.36538,"longitude":7.95173}
+{"source_id":18279,"state_id":1662,"country_code":"CH","name":"Oensingen","latitude":47.28764,"longitude":7.71612}
+{"source_id":18283,"state_id":1662,"country_code":"CH","name":"Olten","latitude":47.34999,"longitude":7.90329}
+{"source_id":18375,"state_id":1662,"country_code":"CH","name":"Riedholz","latitude":47.23158,"longitude":7.56829}
+{"source_id":18381,"state_id":1662,"country_code":"CH","name":"Rodersdorf","latitude":47.48082,"longitude":7.45767}
+{"source_id":18384,"state_id":1662,"country_code":"CH","name":"Rohr","latitude":47.41029,"longitude":7.95333}
+{"source_id":167805,"state_id":1662,"country_code":"CH","name":"Schönenwerd","latitude":47.3691,"longitude":8.00167}
+{"source_id":167808,"state_id":1662,"country_code":"CH","name":"Selzach","latitude":47.20531,"longitude":7.45521}
+{"source_id":18528,"state_id":1662,"country_code":"CH","name":"Solothurn","latitude":47.20791,"longitude":7.53714}
+{"source_id":18561,"state_id":1662,"country_code":"CH","name":"Subingen","latitude":47.19852,"longitude":7.61949}
+{"source_id":167821,"state_id":1662,"country_code":"CH","name":"Trimbach","latitude":47.36561,"longitude":7.8868}
+{"source_id":18721,"state_id":1662,"country_code":"CH","name":"Wangen","latitude":47.34365,"longitude":7.86982}
+{"source_id":18734,"state_id":1662,"country_code":"CH","name":"Welschenrohr","latitude":47.28052,"longitude":7.52664}
+{"source_id":167850,"state_id":1662,"country_code":"CH","name":"Wolfwil","latitude":47.26871,"longitude":7.79652}
+{"source_id":18800,"state_id":1662,"country_code":"CH","name":"Zuchwil","latitude":47.20173,"longitude":7.56649}
+{"source_id":17393,"state_id":1644,"country_code":"CH","name":"Altstätten","latitude":47.37766,"longitude":9.54746}
+{"source_id":17394,"state_id":1644,"country_code":"CH","name":"Amden","latitude":47.14888,"longitude":9.14233}
+{"source_id":167612,"state_id":1644,"country_code":"CH","name":"Andwil","latitude":47.43855,"longitude":9.27436}
+{"source_id":17419,"state_id":1644,"country_code":"CH","name":"Au","latitude":47.43093,"longitude":9.63448}
+{"source_id":17430,"state_id":1644,"country_code":"CH","name":"Bad Ragaz","latitude":47.00601,"longitude":9.50266}
+{"source_id":17435,"state_id":1644,"country_code":"CH","name":"Balgach","latitude":47.40556,"longitude":9.60702}
+{"source_id":167619,"state_id":1644,"country_code":"CH","name":"Benken","latitude":47.19942,"longitude":9.00735}
+{"source_id":17567,"state_id":1644,"country_code":"CH","name":"Bronschhofen","latitude":47.47835,"longitude":9.03454}
+{"source_id":17580,"state_id":1644,"country_code":"CH","name":"Buchs","latitude":47.16743,"longitude":9.47794}
+{"source_id":17606,"state_id":1644,"country_code":"CH","name":"Bütschwil","latitude":47.36022,"longitude":9.07213}
+{"source_id":17678,"state_id":1644,"country_code":"CH","name":"Degersheim","latitude":47.37429,"longitude":9.20019}
+{"source_id":167647,"state_id":1644,"country_code":"CH","name":"Diepoldsau","latitude":47.386,"longitude":9.65558}
+{"source_id":17720,"state_id":1644,"country_code":"CH","name":"Ebnat-Kappel","latitude":47.26195,"longitude":9.12473}
+{"source_id":17730,"state_id":1644,"country_code":"CH","name":"Eggersriet","latitude":47.44202,"longitude":9.46901}
+{"source_id":167655,"state_id":1644,"country_code":"CH","name":"Eichberg","latitude":47.34374,"longitude":9.5314}
+{"source_id":17769,"state_id":1644,"country_code":"CH","name":"Eschenbach","latitude":47.23981,"longitude":8.92156}
+{"source_id":17791,"state_id":1644,"country_code":"CH","name":"Flawil","latitude":47.41301,"longitude":9.18324}
+{"source_id":17794,"state_id":1644,"country_code":"CH","name":"Flums","latitude":47.09058,"longitude":9.34301}
+{"source_id":167669,"state_id":1644,"country_code":"CH","name":"Gams","latitude":47.20429,"longitude":9.44172}
+{"source_id":17822,"state_id":1644,"country_code":"CH","name":"Ganterschwil","latitude":47.38103,"longitude":9.09239}
+{"source_id":167678,"state_id":1644,"country_code":"CH","name":"Goldach","latitude":47.47401,"longitude":9.46711}
+{"source_id":17849,"state_id":1644,"country_code":"CH","name":"Goldingen","latitude":47.26477,"longitude":8.96167}
+{"source_id":17850,"state_id":1644,"country_code":"CH","name":"Gommiswald","latitude":47.23128,"longitude":9.02355}
+{"source_id":17856,"state_id":1644,"country_code":"CH","name":"Gossau","latitude":47.41551,"longitude":9.25482}
+{"source_id":17859,"state_id":1644,"country_code":"CH","name":"Grabs","latitude":47.18248,"longitude":9.44395}
+{"source_id":17890,"state_id":1644,"country_code":"CH","name":"Haag (Rheintal)","latitude":47.20989,"longitude":9.48931}
+{"source_id":17938,"state_id":1644,"country_code":"CH","name":"Häggenschwil","latitude":47.49462,"longitude":9.34487}
+{"source_id":17959,"state_id":1644,"country_code":"CH","name":"Jona","latitude":47.22983,"longitude":8.83884}
+{"source_id":167703,"state_id":1644,"country_code":"CH","name":"Jonschwil","latitude":47.42402,"longitude":9.08689}
+{"source_id":17969,"state_id":1644,"country_code":"CH","name":"Kaltbrunn","latitude":47.21367,"longitude":9.0259}
+{"source_id":167707,"state_id":1644,"country_code":"CH","name":"Kirchberg","latitude":47.41159,"longitude":9.0402}
+{"source_id":18009,"state_id":1644,"country_code":"CH","name":"Krummenau","latitude":47.24755,"longitude":9.17064}
+{"source_id":18081,"state_id":1644,"country_code":"CH","name":"Lichtensteig","latitude":47.32381,"longitude":9.08758}
+{"source_id":18111,"state_id":1644,"country_code":"CH","name":"Lütisburg","latitude":47.39451,"longitude":9.08312}
+{"source_id":18160,"state_id":1644,"country_code":"CH","name":"Mogelsberg","latitude":47.36222,"longitude":9.13541}
+{"source_id":167745,"state_id":1644,"country_code":"CH","name":"Mörschwil","latitude":47.47097,"longitude":9.42278}
+{"source_id":18173,"state_id":1644,"country_code":"CH","name":"Mosnang","latitude":47.36252,"longitude":9.04296}
+{"source_id":18178,"state_id":1644,"country_code":"CH","name":"Muolen","latitude":47.52102,"longitude":9.32484}
+{"source_id":167752,"state_id":1644,"country_code":"CH","name":"Niederbüren","latitude":47.46547,"longitude":9.20568}
+{"source_id":18226,"state_id":1644,"country_code":"CH","name":"Niederhelfenschwil","latitude":47.47487,"longitude":9.18543}
+{"source_id":18255,"state_id":1644,"country_code":"CH","name":"Oberhelfenschwil","latitude":47.35673,"longitude":9.11076}
+{"source_id":18262,"state_id":1644,"country_code":"CH","name":"Oberriet","latitude":47.32088,"longitude":9.56808}
+{"source_id":18269,"state_id":1644,"country_code":"CH","name":"Oberuzwil","latitude":47.43076,"longitude":9.12724}
+{"source_id":18333,"state_id":1644,"country_code":"CH","name":"Quarten","latitude":47.107,"longitude":9.24199}
+{"source_id":18338,"state_id":1644,"country_code":"CH","name":"Rapperswil","latitude":47.22557,"longitude":8.82228}
+{"source_id":18341,"state_id":1644,"country_code":"CH","name":"Rebstein","latitude":47.39812,"longitude":9.58503}
+{"source_id":18365,"state_id":1644,"country_code":"CH","name":"Rheineck","latitude":47.4663,"longitude":9.59028}
+{"source_id":18392,"state_id":1644,"country_code":"CH","name":"Rorschach","latitude":47.478,"longitude":9.4903}
+{"source_id":18410,"state_id":1644,"country_code":"CH","name":"Rüthi","latitude":47.2948,"longitude":9.53857}
+{"source_id":18438,"state_id":1644,"country_code":"CH","name":"Sankt Gallen","latitude":47.42391,"longitude":9.37477}
+{"source_id":18439,"state_id":1644,"country_code":"CH","name":"Sankt Gallenkappel","latitude":47.24368,"longitude":8.96438}
+{"source_id":18440,"state_id":1644,"country_code":"CH","name":"Sankt Margrethen","latitude":47.45253,"longitude":9.63741}
+{"source_id":18442,"state_id":1644,"country_code":"CH","name":"Sankt Peterzell","latitude":47.31782,"longitude":9.17599}
+{"source_id":167795,"state_id":1644,"country_code":"CH","name":"Sargans","latitude":47.04896,"longitude":9.44103}
+{"source_id":18482,"state_id":1644,"country_code":"CH","name":"Schänis","latitude":47.15995,"longitude":9.04549}
+{"source_id":167800,"state_id":1644,"country_code":"CH","name":"Schmerikon","latitude":47.22538,"longitude":8.94836}
+{"source_id":18509,"state_id":1644,"country_code":"CH","name":"Sennwald","latitude":47.26063,"longitude":9.50268}
+{"source_id":18515,"state_id":1644,"country_code":"CH","name":"Sevelen","latitude":47.12213,"longitude":9.48601}
+{"source_id":18581,"state_id":1644,"country_code":"CH","name":"Thal","latitude":47.46677,"longitude":9.56643}
+{"source_id":167832,"state_id":1644,"country_code":"CH","name":"Uznach","latitude":47.22421,"longitude":8.98263}
+{"source_id":18655,"state_id":1644,"country_code":"CH","name":"Uzwil","latitude":47.43653,"longitude":9.13422}
+{"source_id":18711,"state_id":1644,"country_code":"CH","name":"Waldkirch","latitude":47.46859,"longitude":9.28665}
+{"source_id":18713,"state_id":1644,"country_code":"CH","name":"Walenstadt","latitude":47.12411,"longitude":9.31194}
+{"source_id":18725,"state_id":1644,"country_code":"CH","name":"Wattwil","latitude":47.29955,"longitude":9.08657}
+{"source_id":18727,"state_id":1644,"country_code":"CH","name":"Weesen","latitude":47.13447,"longitude":9.09644}
+{"source_id":18749,"state_id":1644,"country_code":"CH","name":"Wil","latitude":47.46152,"longitude":9.04552}
+{"source_id":18753,"state_id":1644,"country_code":"CH","name":"Wildhaus","latitude":47.20583,"longitude":9.35402}
+{"source_id":167848,"state_id":1644,"country_code":"CH","name":"Wittenbach","latitude":47.46108,"longitude":9.38601}
+{"source_id":167856,"state_id":1644,"country_code":"CH","name":"Zuzwil","latitude":47.47452,"longitude":9.11196}
+{"source_id":17356,"state_id":1657,"country_code":"CH","name":"Aadorf","latitude":47.49204,"longitude":8.90099}
+{"source_id":17374,"state_id":1657,"country_code":"CH","name":"Affeltrangen","latitude":47.52581,"longitude":9.03307}
+{"source_id":167610,"state_id":1657,"country_code":"CH","name":"Altnau","latitude":47.61052,"longitude":9.2616}
+{"source_id":17395,"state_id":1657,"country_code":"CH","name":"Amriswil","latitude":47.54699,"longitude":9.29586}
+{"source_id":17402,"state_id":1657,"country_code":"CH","name":"Arbon","latitude":47.51667,"longitude":9.43333}
+{"source_id":17459,"state_id":1657,"country_code":"CH","name":"Berg","latitude":47.57879,"longitude":9.16635}
+{"source_id":17552,"state_id":1657,"country_code":"CH","name":"Bottighofen","latitude":47.63643,"longitude":9.20882}
+{"source_id":17603,"state_id":1657,"country_code":"CH","name":"Bürglen","latitude":47.54921,"longitude":9.1495}
+{"source_id":17688,"state_id":1657,"country_code":"CH","name":"Diessenhofen","latitude":47.68908,"longitude":8.74958}
+{"source_id":17733,"state_id":1657,"country_code":"CH","name":"Egnach","latitude":47.54268,"longitude":9.38048}
+{"source_id":17760,"state_id":1657,"country_code":"CH","name":"Erlen","latitude":47.54814,"longitude":9.23415}
+{"source_id":17766,"state_id":1657,"country_code":"CH","name":"Ermatingen","latitude":47.67057,"longitude":9.08573}
+{"source_id":167661,"state_id":1657,"country_code":"CH","name":"Eschenz","latitude":47.64793,"longitude":8.87472}
+{"source_id":17771,"state_id":1657,"country_code":"CH","name":"Eschlikon","latitude":47.46361,"longitude":8.96381}
+{"source_id":17789,"state_id":1657,"country_code":"CH","name":"Fischingen","latitude":47.41422,"longitude":8.96862}
+{"source_id":17803,"state_id":1657,"country_code":"CH","name":"Frauenfeld","latitude":47.55776,"longitude":8.89893}
+{"source_id":17818,"state_id":1657,"country_code":"CH","name":"Gachnang","latitude":47.53935,"longitude":8.85311}
+{"source_id":17858,"state_id":1657,"country_code":"CH","name":"Gottlieben","latitude":47.6638,"longitude":9.13371}
+{"source_id":167686,"state_id":1657,"country_code":"CH","name":"Güttingen","latitude":47.60349,"longitude":9.28742}
+{"source_id":17928,"state_id":1657,"country_code":"CH","name":"Homburg","latitude":47.63469,"longitude":9.00756}
+{"source_id":17934,"state_id":1657,"country_code":"CH","name":"Horn","latitude":47.49425,"longitude":9.46246}
+{"source_id":17945,"state_id":1657,"country_code":"CH","name":"Hüttwilen","latitude":47.60674,"longitude":8.87343}
+{"source_id":18005,"state_id":1657,"country_code":"CH","name":"Kreuzlingen","latitude":47.65051,"longitude":9.17504}
+{"source_id":18041,"state_id":1657,"country_code":"CH","name":"Langrickenbach","latitude":47.59353,"longitude":9.24727}
+{"source_id":18189,"state_id":1657,"country_code":"CH","name":"Märstetten-Dorf","latitude":47.59252,"longitude":9.06851}
+{"source_id":167734,"state_id":1657,"country_code":"CH","name":"Matzingen","latitude":47.51957,"longitude":8.93365}
+{"source_id":18198,"state_id":1657,"country_code":"CH","name":"Müllheim","latitude":47.60195,"longitude":9.00357}
+{"source_id":167746,"state_id":1657,"country_code":"CH","name":"Münchwilen","latitude":47.47719,"longitude":8.99677}
+{"source_id":18205,"state_id":1657,"country_code":"CH","name":"Münsterlingen","latitude":47.63197,"longitude":9.23271}
+{"source_id":18309,"state_id":1657,"country_code":"CH","name":"Pfyn","latitude":47.59693,"longitude":8.9542}
+{"source_id":18373,"state_id":1657,"country_code":"CH","name":"Rickenbach bei Wil","latitude":47.44856,"longitude":9.04902}
+{"source_id":167783,"state_id":1657,"country_code":"CH","name":"Roggwil","latitude":47.49981,"longitude":9.3958}
+{"source_id":18388,"state_id":1657,"country_code":"CH","name":"Romanshorn","latitude":47.56586,"longitude":9.37869}
+{"source_id":167794,"state_id":1657,"country_code":"CH","name":"Salmsach","latitude":47.55433,"longitude":9.37229}
+{"source_id":18525,"state_id":1657,"country_code":"CH","name":"Sirnach","latitude":47.46222,"longitude":8.99763}
+{"source_id":18549,"state_id":1657,"country_code":"CH","name":"Steckborn","latitude":47.66667,"longitude":8.98333}
+{"source_id":167816,"state_id":1657,"country_code":"CH","name":"Stettfurt","latitude":47.52588,"longitude":8.95317}
+{"source_id":18563,"state_id":1657,"country_code":"CH","name":"Sulgen","latitude":47.53967,"longitude":9.18585}
+{"source_id":167823,"state_id":1657,"country_code":"CH","name":"Tägerwilen","latitude":47.65698,"longitude":9.13999}
+{"source_id":18593,"state_id":1657,"country_code":"CH","name":"Thundorf","latitude":47.54594,"longitude":8.96358}
+{"source_id":18652,"state_id":1657,"country_code":"CH","name":"Uttwil","latitude":47.5844,"longitude":9.34101}
+{"source_id":18698,"state_id":1657,"country_code":"CH","name":"Wagenhausen","latitude":47.66003,"longitude":8.84782}
+{"source_id":18781,"state_id":1657,"country_code":"CH","name":"Wängi","latitude":47.49654,"longitude":8.95325}
+{"source_id":18730,"state_id":1657,"country_code":"CH","name":"Weinfelden","latitude":47.56667,"longitude":9.1}
+{"source_id":18747,"state_id":1657,"country_code":"CH","name":"Wigoltingen","latitude":47.5977,"longitude":9.03141}
+{"source_id":17361,"state_id":1643,"country_code":"CH","name":"Acquarossa","latitude":46.45473,"longitude":8.94261}
+{"source_id":17380,"state_id":1643,"country_code":"CH","name":"Agno","latitude":45.99863,"longitude":8.9003}
+{"source_id":17384,"state_id":1643,"country_code":"CH","name":"Airolo","latitude":46.52855,"longitude":8.61189}
+{"source_id":17413,"state_id":1643,"country_code":"CH","name":"Arzo","latitude":45.87606,"longitude":8.94103}
+{"source_id":17414,"state_id":1643,"country_code":"CH","name":"Ascona","latitude":46.15451,"longitude":8.77327}
+{"source_id":17434,"state_id":1643,"country_code":"CH","name":"Balerna","latitude":45.84638,"longitude":9.00724}
+{"source_id":17452,"state_id":1643,"country_code":"CH","name":"Bellinzona","latitude":46.19278,"longitude":9.01703}
+{"source_id":17524,"state_id":1643,"country_code":"CH","name":"Biasca","latitude":46.35972,"longitude":8.96965}
+{"source_id":17533,"state_id":1643,"country_code":"CH","name":"Bioggio","latitude":46.01357,"longitude":8.91103}
+{"source_id":17544,"state_id":1643,"country_code":"CH","name":"Bodio","latitude":46.37808,"longitude":8.90991}
+{"source_id":17564,"state_id":1643,"country_code":"CH","name":"Brissago","latitude":46.12013,"longitude":8.71181}
+{"source_id":17607,"state_id":1643,"country_code":"CH","name":"Cadempino","latitude":46.03672,"longitude":8.93403}
+{"source_id":17608,"state_id":1643,"country_code":"CH","name":"Cadenazzo","latitude":46.15172,"longitude":8.94719}
+{"source_id":17609,"state_id":1643,"country_code":"CH","name":"Cadro","latitude":46.04595,"longitude":8.98725}
+{"source_id":17610,"state_id":1643,"country_code":"CH","name":"Camorino","latitude":46.16483,"longitude":9.00547}
+{"source_id":17611,"state_id":1643,"country_code":"CH","name":"Canobbio","latitude":46.03592,"longitude":8.96605}
+{"source_id":17613,"state_id":1643,"country_code":"CH","name":"Caslano","latitude":45.97364,"longitude":8.87739}
+{"source_id":17614,"state_id":1643,"country_code":"CH","name":"Castel San Pietro","latitude":45.86211,"longitude":9.00843}
+{"source_id":17620,"state_id":1643,"country_code":"CH","name":"Cevio","latitude":46.31479,"longitude":8.60332}
+{"source_id":17636,"state_id":1643,"country_code":"CH","name":"Chiasso","latitude":45.83203,"longitude":9.03119}
+{"source_id":17645,"state_id":1643,"country_code":"CH","name":"Claro","latitude":46.25763,"longitude":9.02252}
+{"source_id":17648,"state_id":1643,"country_code":"CH","name":"Comano","latitude":46.03635,"longitude":8.95526}
+{"source_id":17670,"state_id":1643,"country_code":"CH","name":"Cugnasco","latitude":46.17473,"longitude":8.91684}
+{"source_id":17780,"state_id":1643,"country_code":"CH","name":"Faido","latitude":46.477,"longitude":8.80125}
+{"source_id":17836,"state_id":1643,"country_code":"CH","name":"Giubiasco","latitude":46.17246,"longitude":9.00793}
+{"source_id":17854,"state_id":1643,"country_code":"CH","name":"Gordola","latitude":46.18256,"longitude":8.86657}
+{"source_id":17863,"state_id":1643,"country_code":"CH","name":"Gravesano","latitude":46.04208,"longitude":8.91832}
+{"source_id":18053,"state_id":1643,"country_code":"CH","name":"Lavertezzo","latitude":46.25893,"longitude":8.83756}
+{"source_id":18084,"state_id":1643,"country_code":"CH","name":"Ligornetto","latitude":45.86161,"longitude":8.95166}
+{"source_id":18088,"state_id":1643,"country_code":"CH","name":"Locarno","latitude":46.17086,"longitude":8.79953}
+{"source_id":18090,"state_id":1643,"country_code":"CH","name":"Lodrino","latitude":46.30016,"longitude":8.97986}
+{"source_id":18091,"state_id":1643,"country_code":"CH","name":"Losone","latitude":46.16866,"longitude":8.75928}
+{"source_id":18098,"state_id":1643,"country_code":"CH","name":"Lugano","latitude":46.01008,"longitude":8.96004}
+{"source_id":167726,"state_id":1643,"country_code":"CH","name":"Lumino","latitude":46.2302,"longitude":9.0642}
+{"source_id":18114,"state_id":1643,"country_code":"CH","name":"Magadino","latitude":46.14892,"longitude":8.8561}
+{"source_id":18120,"state_id":1643,"country_code":"CH","name":"Malvaglia","latitude":46.40588,"longitude":8.9819}
+{"source_id":18128,"state_id":1643,"country_code":"CH","name":"Massagno","latitude":46.01257,"longitude":8.94354}
+{"source_id":18145,"state_id":1643,"country_code":"CH","name":"Melano","latitude":45.92202,"longitude":8.98435}
+{"source_id":18147,"state_id":1643,"country_code":"CH","name":"Melide","latitude":45.95455,"longitude":8.94725}
+{"source_id":18149,"state_id":1643,"country_code":"CH","name":"Mendrisio","latitude":45.87019,"longitude":8.9816}
+{"source_id":18159,"state_id":1643,"country_code":"CH","name":"Minusio","latitude":46.17769,"longitude":8.81473}
+{"source_id":18163,"state_id":1643,"country_code":"CH","name":"Montagnola","latitude":45.98323,"longitude":8.91786}
+{"source_id":18166,"state_id":1643,"country_code":"CH","name":"Monte Carasso","latitude":46.18649,"longitude":8.99892}
+{"source_id":18170,"state_id":1643,"country_code":"CH","name":"Morbio Inferiore","latitude":45.84915,"longitude":9.01907}
+{"source_id":18180,"state_id":1643,"country_code":"CH","name":"Muralto","latitude":46.17323,"longitude":8.80219}
+{"source_id":18231,"state_id":1643,"country_code":"CH","name":"Novazzano","latitude":45.84073,"longitude":8.98236}
+{"source_id":18325,"state_id":1643,"country_code":"CH","name":"Pregassona","latitude":46.02021,"longitude":8.97429}
+{"source_id":18331,"state_id":1643,"country_code":"CH","name":"Pura","latitude":45.98647,"longitude":8.86877}
+{"source_id":18378,"state_id":1643,"country_code":"CH","name":"Riva San Vitale","latitude":45.90123,"longitude":8.97167}
+{"source_id":18507,"state_id":1643,"country_code":"CH","name":"Sementina","latitude":46.18363,"longitude":8.99162}
+{"source_id":18530,"state_id":1643,"country_code":"CH","name":"Sorengo","latitude":45.99766,"longitude":8.93783}
+{"source_id":18536,"state_id":1643,"country_code":"CH","name":"Stabio","latitude":45.84846,"longitude":8.93642}
+{"source_id":18578,"state_id":1643,"country_code":"CH","name":"Tesserete","latitude":46.06813,"longitude":8.96501}
+{"source_id":18671,"state_id":1643,"country_code":"CH","name":"Verscio","latitude":46.18482,"longitude":8.73224}
+{"source_id":18678,"state_id":1643,"country_code":"CH","name":"Viganello","latitude":46.01342,"longitude":8.96879}
+{"source_id":17388,"state_id":1642,"country_code":"CH","name":"Altdorf","latitude":46.88042,"longitude":8.64441}
+{"source_id":17397,"state_id":1642,"country_code":"CH","name":"Andermatt","latitude":46.63565,"longitude":8.59388}
+{"source_id":17416,"state_id":1642,"country_code":"CH","name":"Attinghausen","latitude":46.86255,"longitude":8.63036}
+{"source_id":17444,"state_id":1642,"country_code":"CH","name":"Bauen","latitude":46.93559,"longitude":8.57836}
+{"source_id":17602,"state_id":1642,"country_code":"CH","name":"Bürglen","latitude":46.87565,"longitude":8.66539}
+{"source_id":17768,"state_id":1642,"country_code":"CH","name":"Erstfeld","latitude":46.81885,"longitude":8.65052}
+{"source_id":17796,"state_id":1642,"country_code":"CH","name":"Flüelen","latitude":46.90478,"longitude":8.62396}
+{"source_id":18458,"state_id":1642,"country_code":"CH","name":"Schattdorf","latitude":46.8655,"longitude":8.65465}
+{"source_id":18492,"state_id":1642,"country_code":"CH","name":"Seedorf","latitude":46.88199,"longitude":8.61611}
+{"source_id":18521,"state_id":1642,"country_code":"CH","name":"Silenen","latitude":46.7891,"longitude":8.67325}
+{"source_id":17405,"state_id":1648,"country_code":"CH","name":"Ardon","latitude":46.20951,"longitude":7.26012}
+{"source_id":17427,"state_id":1648,"country_code":"CH","name":"Ayent","latitude":46.28249,"longitude":7.41028}
+{"source_id":17433,"state_id":1648,"country_code":"CH","name":"Bagnes","latitude":46.08333,"longitude":7.21667}
+{"source_id":17439,"state_id":1648,"country_code":"CH","name":"Baltschieder","latitude":46.30888,"longitude":7.8657}
+{"source_id":17441,"state_id":1648,"country_code":"CH","name":"Basse-Nendaz","latitude":46.18993,"longitude":7.31209}
+{"source_id":17561,"state_id":1648,"country_code":"CH","name":"Brig","latitude":46.31667,"longitude":7.98333}
+{"source_id":17621,"state_id":1648,"country_code":"CH","name":"Chalais","latitude":46.26758,"longitude":7.51145}
+{"source_id":17623,"state_id":1648,"country_code":"CH","name":"Chamoson","latitude":46.20275,"longitude":7.22319}
+{"source_id":17624,"state_id":1648,"country_code":"CH","name":"Champéry","latitude":46.17543,"longitude":6.86903}
+{"source_id":17628,"state_id":1648,"country_code":"CH","name":"Charrat","latitude":46.1249,"longitude":7.13138}
+{"source_id":17632,"state_id":1648,"country_code":"CH","name":"Chermignon-d’en Haut","latitude":46.28844,"longitude":7.47487}
+{"source_id":17637,"state_id":1648,"country_code":"CH","name":"Chippis","latitude":46.2802,"longitude":7.53962}
+{"source_id":17646,"state_id":1648,"country_code":"CH","name":"Collombey-Muraz","latitude":46.27385,"longitude":6.94789}
+{"source_id":17650,"state_id":1648,"country_code":"CH","name":"Conthey","latitude":46.2237,"longitude":7.30283}
+{"source_id":17778,"state_id":1648,"country_code":"CH","name":"Evionnaz","latitude":46.18096,"longitude":7.02232}
+{"source_id":17779,"state_id":1648,"country_code":"CH","name":"Evolène","latitude":46.11422,"longitude":7.49407}
+{"source_id":17788,"state_id":1648,"country_code":"CH","name":"Fiesch","latitude":46.39981,"longitude":8.13533}
+{"source_id":17815,"state_id":1648,"country_code":"CH","name":"Fully","latitude":46.13851,"longitude":7.11468}
+{"source_id":17820,"state_id":1648,"country_code":"CH","name":"Gampel","latitude":46.31599,"longitude":7.7421}
+{"source_id":17879,"state_id":1648,"country_code":"CH","name":"Grächen","latitude":46.19529,"longitude":7.83745}
+{"source_id":17869,"state_id":1648,"country_code":"CH","name":"Grimisuat","latitude":46.25938,"longitude":7.38408}
+{"source_id":17881,"state_id":1648,"country_code":"CH","name":"Grône","latitude":46.25288,"longitude":7.45947}
+{"source_id":17941,"state_id":1648,"country_code":"CH","name":"Hérémence","latitude":46.18032,"longitude":7.40477}
+{"source_id":18065,"state_id":1648,"country_code":"CH","name":"Lens","latitude":46.28298,"longitude":7.44976}
+{"source_id":18074,"state_id":1648,"country_code":"CH","name":"Leuk","latitude":46.31736,"longitude":7.63412}
+{"source_id":18076,"state_id":1648,"country_code":"CH","name":"Leukerbad","latitude":46.37943,"longitude":7.62687}
+{"source_id":18080,"state_id":1648,"country_code":"CH","name":"Leytron","latitude":46.1866,"longitude":7.2078}
+{"source_id":18126,"state_id":1648,"country_code":"CH","name":"Martigny-Combe","latitude":46.07817,"longitude":7.05099}
+{"source_id":18127,"state_id":1648,"country_code":"CH","name":"Martigny-Ville","latitude":46.10276,"longitude":7.07245}
+{"source_id":18165,"state_id":1648,"country_code":"CH","name":"Montana","latitude":46.31338,"longitude":7.48839}
+{"source_id":18167,"state_id":1648,"country_code":"CH","name":"Monthey","latitude":46.25451,"longitude":6.95406}
+{"source_id":18207,"state_id":1648,"country_code":"CH","name":"Naters","latitude":46.32536,"longitude":7.98912}
+{"source_id":18290,"state_id":1648,"country_code":"CH","name":"Orsières","latitude":46.02903,"longitude":7.14437}
+{"source_id":18337,"state_id":1648,"country_code":"CH","name":"Randogne","latitude":46.30952,"longitude":7.50058}
+{"source_id":18339,"state_id":1648,"country_code":"CH","name":"Raron","latitude":46.31196,"longitude":7.80029}
+{"source_id":18374,"state_id":1648,"country_code":"CH","name":"Riddes","latitude":46.17276,"longitude":7.2236}
+{"source_id":18416,"state_id":1648,"country_code":"CH","name":"Saas-Fee","latitude":46.10805,"longitude":7.92741}
+{"source_id":18417,"state_id":1648,"country_code":"CH","name":"Saas-Grund","latitude":46.12281,"longitude":7.93651}
+{"source_id":18421,"state_id":1648,"country_code":"CH","name":"Saillon","latitude":46.17035,"longitude":7.18771}
+{"source_id":18427,"state_id":1648,"country_code":"CH","name":"Saint-Léonard","latitude":46.25152,"longitude":7.41714}
+{"source_id":18428,"state_id":1648,"country_code":"CH","name":"Saint-Maurice","latitude":46.21826,"longitude":7.0032}
+{"source_id":18432,"state_id":1648,"country_code":"CH","name":"Salgesch","latitude":46.31155,"longitude":7.5712}
+{"source_id":18434,"state_id":1648,"country_code":"CH","name":"Salvan","latitude":46.1189,"longitude":7.02078}
+{"source_id":18441,"state_id":1648,"country_code":"CH","name":"Sankt Niklaus","latitude":46.17717,"longitude":7.80349}
+{"source_id":18452,"state_id":1648,"country_code":"CH","name":"Savièse","latitude":46.25115,"longitude":7.34558}
+{"source_id":18453,"state_id":1648,"country_code":"CH","name":"Saxon","latitude":46.14937,"longitude":7.17514}
+{"source_id":18517,"state_id":1648,"country_code":"CH","name":"Sierre","latitude":46.29192,"longitude":7.53559}
+{"source_id":18527,"state_id":1648,"country_code":"CH","name":"Sitten","latitude":46.22739,"longitude":7.35559}
+{"source_id":18545,"state_id":1648,"country_code":"CH","name":"Stalden","latitude":46.23341,"longitude":7.87273}
+{"source_id":18573,"state_id":1648,"country_code":"CH","name":"Tanay","latitude":46.34503,"longitude":6.83041}
+{"source_id":18607,"state_id":1648,"country_code":"CH","name":"Troistorrents","latitude":46.2289,"longitude":6.91589}
+{"source_id":18615,"state_id":1648,"country_code":"CH","name":"Turtmann","latitude":46.30028,"longitude":7.702}
+{"source_id":18662,"state_id":1648,"country_code":"CH","name":"Varen","latitude":46.3186,"longitude":7.60743}
+{"source_id":18668,"state_id":1648,"country_code":"CH","name":"Verbier","latitude":46.1002,"longitude":7.22651}
+{"source_id":18669,"state_id":1648,"country_code":"CH","name":"Vernayaz","latitude":46.13667,"longitude":7.03906}
+{"source_id":167836,"state_id":1648,"country_code":"CH","name":"Vétroz","latitude":46.22171,"longitude":7.27858}
+{"source_id":18675,"state_id":1648,"country_code":"CH","name":"Vex","latitude":46.21239,"longitude":7.39826}
+{"source_id":18686,"state_id":1648,"country_code":"CH","name":"Vionnaz","latitude":46.31101,"longitude":6.90062}
+{"source_id":18687,"state_id":1648,"country_code":"CH","name":"Visp","latitude":46.2937,"longitude":7.88149}
+{"source_id":18689,"state_id":1648,"country_code":"CH","name":"Visperterminen","latitude":46.25899,"longitude":7.90192}
+{"source_id":18694,"state_id":1648,"country_code":"CH","name":"Vouvry","latitude":46.33746,"longitude":6.8895}
+{"source_id":18793,"state_id":1648,"country_code":"CH","name":"Zermatt","latitude":46.01998,"longitude":7.74863}
+{"source_id":17381,"state_id":1651,"country_code":"CH","name":"Aigle","latitude":46.3181,"longitude":6.96457}
+{"source_id":17401,"state_id":1651,"country_code":"CH","name":"Apples","latitude":46.55237,"longitude":6.42889}
+{"source_id":17412,"state_id":1651,"country_code":"CH","name":"Arzier","latitude":46.45962,"longitude":6.20813}
+{"source_id":17422,"state_id":1651,"country_code":"CH","name":"Aubonne","latitude":46.49514,"longitude":6.39155}
+{"source_id":17425,"state_id":1651,"country_code":"CH","name":"Avenches","latitude":46.88004,"longitude":7.04071}
+{"source_id":17436,"state_id":1651,"country_code":"CH","name":"Ballens","latitude":46.55485,"longitude":6.3731}
+{"source_id":17446,"state_id":1651,"country_code":"CH","name":"Bavois","latitude":46.68403,"longitude":6.5671}
+{"source_id":17449,"state_id":1651,"country_code":"CH","name":"Begnins","latitude":46.44152,"longitude":6.24762}
+{"source_id":167618,"state_id":1651,"country_code":"CH","name":"Belmont-sur-Lausanne","latitude":46.51891,"longitude":6.67636}
+{"source_id":17465,"state_id":1651,"country_code":"CH","name":"Berolle","latitude":46.55798,"longitude":6.33551}
+{"source_id":17470,"state_id":1651,"country_code":"CH","name":"Bex","latitude":46.24965,"longitude":7.0098}
+{"source_id":17539,"state_id":1651,"country_code":"CH","name":"Bière","latitude":46.53761,"longitude":6.33362}
+{"source_id":17543,"state_id":1651,"country_code":"CH","name":"Blécherette","latitude":46.53932,"longitude":6.62227}
+{"source_id":17541,"state_id":1651,"country_code":"CH","name":"Blonay","latitude":46.46778,"longitude":6.89615}
+{"source_id":17551,"state_id":1651,"country_code":"CH","name":"Bottens","latitude":46.61596,"longitude":6.66149}
+{"source_id":17586,"state_id":1651,"country_code":"CH","name":"Bussigny","latitude":46.5511,"longitude":6.55597}
+{"source_id":17616,"state_id":1651,"country_code":"CH","name":"Caux","latitude":46.43241,"longitude":6.93855}
+{"source_id":17626,"state_id":1651,"country_code":"CH","name":"Chardonne","latitude":46.47676,"longitude":6.8268}
+{"source_id":17640,"state_id":1651,"country_code":"CH","name":"Château-d'Oex","latitude":46.47455,"longitude":7.13155}
+{"source_id":17629,"state_id":1651,"country_code":"CH","name":"Chavannes","latitude":46.53005,"longitude":6.57068}
+{"source_id":17630,"state_id":1651,"country_code":"CH","name":"Chavannes-le-Veyron","latitude":46.607,"longitude":6.45086}
+{"source_id":17631,"state_id":1651,"country_code":"CH","name":"Chavornay","latitude":46.70244,"longitude":6.5694}
+{"source_id":17633,"state_id":1651,"country_code":"CH","name":"Cheseaux","latitude":46.58624,"longitude":6.60587}
+{"source_id":17634,"state_id":1651,"country_code":"CH","name":"Chevilly","latitude":46.64272,"longitude":6.47661}
+{"source_id":167637,"state_id":1651,"country_code":"CH","name":"Chexbres","latitude":46.48208,"longitude":6.77805}
+{"source_id":17647,"state_id":1651,"country_code":"CH","name":"Colombier","latitude":46.55709,"longitude":6.47284}
+{"source_id":167639,"state_id":1651,"country_code":"CH","name":"Coppet","latitude":46.31682,"longitude":6.19114}
+{"source_id":17658,"state_id":1651,"country_code":"CH","name":"Cossonay","latitude":46.61443,"longitude":6.50631}
+{"source_id":17668,"state_id":1651,"country_code":"CH","name":"Crissier","latitude":46.54586,"longitude":6.57567}
+{"source_id":17669,"state_id":1651,"country_code":"CH","name":"Cuarnens","latitude":46.62545,"longitude":6.43713}
+{"source_id":17672,"state_id":1651,"country_code":"CH","name":"Cully","latitude":46.48892,"longitude":6.72945}
+{"source_id":17721,"state_id":1651,"country_code":"CH","name":"Echallens","latitude":46.6413,"longitude":6.63317}
+{"source_id":17722,"state_id":1651,"country_code":"CH","name":"Ecublens","latitude":46.52899,"longitude":6.56261}
+{"source_id":17756,"state_id":1651,"country_code":"CH","name":"Epalinges","latitude":46.54896,"longitude":6.66831}
+{"source_id":17785,"state_id":1651,"country_code":"CH","name":"Ferreyres","latitude":46.65804,"longitude":6.4852}
+{"source_id":167665,"state_id":1651,"country_code":"CH","name":"Founex","latitude":46.33277,"longitude":6.19243}
+{"source_id":17811,"state_id":1651,"country_code":"CH","name":"Froideville","latitude":46.60123,"longitude":6.68085}
+{"source_id":17826,"state_id":1651,"country_code":"CH","name":"Genolier","latitude":46.43537,"longitude":6.21809}
+{"source_id":167676,"state_id":1651,"country_code":"CH","name":"Gimel","latitude":46.50945,"longitude":6.30736}
+{"source_id":17838,"state_id":1651,"country_code":"CH","name":"Gland","latitude":46.42082,"longitude":6.2701}
+{"source_id":167681,"state_id":1651,"country_code":"CH","name":"Grancy","latitude":46.59214,"longitude":6.46391}
+{"source_id":167682,"state_id":1651,"country_code":"CH","name":"Grandson","latitude":46.80946,"longitude":6.646}
+{"source_id":17878,"state_id":1651,"country_code":"CH","name":"Gryon","latitude":46.27377,"longitude":7.05975}
+{"source_id":17961,"state_id":1651,"country_code":"CH","name":"Jongny","latitude":46.47883,"longitude":6.84114}
+{"source_id":18026,"state_id":1651,"country_code":"CH","name":"La Sarraz","latitude":46.65863,"longitude":6.51077}
+{"source_id":18027,"state_id":1651,"country_code":"CH","name":"La Tour-de-Peilz","latitude":46.45312,"longitude":6.85856}
+{"source_id":18048,"state_id":1651,"country_code":"CH","name":"Lausanne","latitude":46.516,"longitude":6.63282}
+{"source_id":18054,"state_id":1651,"country_code":"CH","name":"Le Chenit","latitude":46.60688,"longitude":6.23062}
+{"source_id":18059,"state_id":1651,"country_code":"CH","name":"Le Mont-sur-Lausanne","latitude":46.55815,"longitude":6.63145}
+{"source_id":167722,"state_id":1651,"country_code":"CH","name":"Le Vaud","latitude":46.47753,"longitude":6.23603}
+{"source_id":18079,"state_id":1651,"country_code":"CH","name":"Leysin","latitude":46.34183,"longitude":7.01151}
+{"source_id":18094,"state_id":1651,"country_code":"CH","name":"Lucens","latitude":46.70854,"longitude":6.83931}
+{"source_id":167728,"state_id":1651,"country_code":"CH","name":"Lutry","latitude":46.50241,"longitude":6.68647}
+{"source_id":18137,"state_id":1651,"country_code":"CH","name":"Mauraz","latitude":46.60558,"longitude":6.42074}
+{"source_id":18161,"state_id":1651,"country_code":"CH","name":"Mollens","latitude":46.5776,"longitude":6.3632}
+{"source_id":18164,"state_id":1651,"country_code":"CH","name":"Montagny","latitude":46.79289,"longitude":6.61222}
+{"source_id":18169,"state_id":1651,"country_code":"CH","name":"Montreux","latitude":46.43301,"longitude":6.91143}
+{"source_id":18171,"state_id":1651,"country_code":"CH","name":"Morges","latitude":46.51127,"longitude":6.49854}
+{"source_id":18174,"state_id":1651,"country_code":"CH","name":"Moudon","latitude":46.66758,"longitude":6.79781}
+{"source_id":18233,"state_id":1651,"country_code":"CH","name":"Nyon","latitude":46.38318,"longitude":6.23955}
+{"source_id":18282,"state_id":1651,"country_code":"CH","name":"Ollon","latitude":46.29524,"longitude":6.99314}
+{"source_id":18286,"state_id":1651,"country_code":"CH","name":"Orbe","latitude":46.72504,"longitude":6.53069}
+{"source_id":18288,"state_id":1651,"country_code":"CH","name":"Oron-la-Ville","latitude":46.57094,"longitude":6.82557}
+{"source_id":167773,"state_id":1651,"country_code":"CH","name":"Pailly","latitude":46.70123,"longitude":6.6754}
+{"source_id":18297,"state_id":1651,"country_code":"CH","name":"Palézieux","latitude":46.54191,"longitude":6.83989}
+{"source_id":18298,"state_id":1651,"country_code":"CH","name":"Pampigny","latitude":46.58093,"longitude":6.42941}
+{"source_id":18299,"state_id":1651,"country_code":"CH","name":"Paudex","latitude":46.50548,"longitude":6.66819}
+{"source_id":18300,"state_id":1651,"country_code":"CH","name":"Payerne","latitude":46.82192,"longitude":6.93817}
+{"source_id":167774,"state_id":1651,"country_code":"CH","name":"Penthalaz","latitude":46.61077,"longitude":6.52519}
+{"source_id":18302,"state_id":1651,"country_code":"CH","name":"Penthéréaz","latitude":46.68171,"longitude":6.6039}
+{"source_id":18303,"state_id":1651,"country_code":"CH","name":"Perroy","latitude":46.4669,"longitude":6.35349}
+{"source_id":18317,"state_id":1651,"country_code":"CH","name":"Pompaples","latitude":46.66699,"longitude":6.50966}
+{"source_id":18322,"state_id":1651,"country_code":"CH","name":"Prangins","latitude":46.39518,"longitude":6.2496}
+{"source_id":18327,"state_id":1651,"country_code":"CH","name":"Préverenges","latitude":46.51854,"longitude":6.52682}
+{"source_id":18326,"state_id":1651,"country_code":"CH","name":"Prilly","latitude":46.53698,"longitude":6.60456}
+{"source_id":18328,"state_id":1651,"country_code":"CH","name":"Puidoux","latitude":46.50093,"longitude":6.78249}
+{"source_id":18329,"state_id":1651,"country_code":"CH","name":"Pully","latitude":46.51027,"longitude":6.66183}
+{"source_id":18364,"state_id":1651,"country_code":"CH","name":"Renens","latitude":46.53989,"longitude":6.5881}
+{"source_id":18386,"state_id":1651,"country_code":"CH","name":"Rolle","latitude":46.4582,"longitude":6.33499}
+{"source_id":18387,"state_id":1651,"country_code":"CH","name":"Romanel-sur-Lausanne","latitude":46.56403,"longitude":6.60538}
+{"source_id":18424,"state_id":1651,"country_code":"CH","name":"Saint-Cergue","latitude":46.4459,"longitude":6.15737}
+{"source_id":167792,"state_id":1651,"country_code":"CH","name":"Saint-Livres","latitude":46.50794,"longitude":6.38753}
+{"source_id":167793,"state_id":1651,"country_code":"CH","name":"Saint-Prex","latitude":46.47963,"longitude":6.45992}
+{"source_id":18431,"state_id":1651,"country_code":"CH","name":"Sainte-Croix","latitude":46.82203,"longitude":6.50283}
+{"source_id":18450,"state_id":1651,"country_code":"CH","name":"Saubraz","latitude":46.51606,"longitude":6.33018}
+{"source_id":18451,"state_id":1651,"country_code":"CH","name":"Savigny","latitude":46.53844,"longitude":6.73222}
+{"source_id":18531,"state_id":1651,"country_code":"CH","name":"Sottens","latitude":46.65521,"longitude":6.74197}
+{"source_id":18611,"state_id":1651,"country_code":"CH","name":"Trélex","latitude":46.41538,"longitude":6.20813}
+{"source_id":18659,"state_id":1651,"country_code":"CH","name":"Vallorbe","latitude":46.71256,"longitude":6.37894}
+{"source_id":18673,"state_id":1651,"country_code":"CH","name":"Vevey","latitude":46.46299,"longitude":6.84345}
+{"source_id":18680,"state_id":1651,"country_code":"CH","name":"Villars-sur-Ollon","latitude":46.29832,"longitude":7.05631}
+{"source_id":18682,"state_id":1651,"country_code":"CH","name":"Villeneuve","latitude":46.39869,"longitude":6.92654}
+{"source_id":18696,"state_id":1651,"country_code":"CH","name":"Vuarrens","latitude":46.68578,"longitude":6.64793}
+{"source_id":18790,"state_id":1651,"country_code":"CH","name":"Yverdon-les-Bains","latitude":46.77852,"longitude":6.64115}
+{"source_id":18791,"state_id":1651,"country_code":"CH","name":"Yvonand","latitude":46.80034,"longitude":6.74249}
+{"source_id":17428,"state_id":1646,"country_code":"CH","name":"Baar","latitude":47.19625,"longitude":8.52954}
+{"source_id":17622,"state_id":1646,"country_code":"CH","name":"Cham","latitude":47.18213,"longitude":8.46358}
+{"source_id":17944,"state_id":1646,"country_code":"CH","name":"Hünenberg","latitude":47.17536,"longitude":8.42497}
+{"source_id":18152,"state_id":1646,"country_code":"CH","name":"Menzingen","latitude":47.17764,"longitude":8.59215}
+{"source_id":18395,"state_id":1646,"country_code":"CH","name":"Rotkreuz","latitude":47.14283,"longitude":8.4314}
+{"source_id":18554,"state_id":1646,"country_code":"CH","name":"Steinhausen","latitude":47.1951,"longitude":8.48581}
+{"source_id":167831,"state_id":1646,"country_code":"CH","name":"Unterägeri","latitude":47.13645,"longitude":8.5853}
+{"source_id":167838,"state_id":1646,"country_code":"CH","name":"Walchwil","latitude":47.10169,"longitude":8.51693}
+{"source_id":18801,"state_id":1646,"country_code":"CH","name":"Zug","latitude":47.17242,"longitude":8.51745}
+{"source_id":17364,"state_id":1656,"country_code":"CH","name":"Adliswil","latitude":47.30997,"longitude":8.52462}
+{"source_id":17365,"state_id":1656,"country_code":"CH","name":"Adliswil / Adliswil (Stadtkern)","latitude":47.31128,"longitude":8.52675}
+{"source_id":17366,"state_id":1656,"country_code":"CH","name":"Adliswil / Hündli-Zopf","latitude":47.31637,"longitude":8.51888}
+{"source_id":17367,"state_id":1656,"country_code":"CH","name":"Adliswil / Oberleimbach","latitude":47.3202,"longitude":8.51508}
+{"source_id":17368,"state_id":1656,"country_code":"CH","name":"Adliswil / Sonnenberg","latitude":47.30958,"longitude":8.52055}
+{"source_id":17369,"state_id":1656,"country_code":"CH","name":"Adliswil / Sood","latitude":47.3187,"longitude":8.52425}
+{"source_id":17370,"state_id":1656,"country_code":"CH","name":"Adliswil / Tal","latitude":47.31142,"longitude":8.53446}
+{"source_id":17372,"state_id":1656,"country_code":"CH","name":"Aesch","latitude":47.3297,"longitude":8.6541}
+{"source_id":17375,"state_id":1656,"country_code":"CH","name":"Affoltern / Hasenbüel","latitude":47.27324,"longitude":8.45218}
+{"source_id":17376,"state_id":1656,"country_code":"CH","name":"Affoltern / Oberdorf","latitude":47.27852,"longitude":8.45651}
+{"source_id":17377,"state_id":1656,"country_code":"CH","name":"Affoltern / Sonnenberg","latitude":47.28055,"longitude":8.46008}
+{"source_id":17378,"state_id":1656,"country_code":"CH","name":"Affoltern / Unterdorf","latitude":47.28277,"longitude":8.45409}
+{"source_id":17379,"state_id":1656,"country_code":"CH","name":"Affoltern am Albis","latitude":47.27743,"longitude":8.45128}
+{"source_id":167611,"state_id":1656,"country_code":"CH","name":"Andelfingen","latitude":47.59447,"longitude":8.67826}
+{"source_id":17418,"state_id":1656,"country_code":"CH","name":"Au","latitude":47.24185,"longitude":8.64406}
+{"source_id":17420,"state_id":1656,"country_code":"CH","name":"Au / Mittel-Dorf","latitude":47.24303,"longitude":8.64591}
+{"source_id":17421,"state_id":1656,"country_code":"CH","name":"Au / Unter-Dorf","latitude":47.2473,"longitude":8.6327}
+{"source_id":167616,"state_id":1656,"country_code":"CH","name":"Bachenbülach","latitude":47.50317,"longitude":8.54556}
+{"source_id":17591,"state_id":1656,"country_code":"CH","name":"Bäretswil","latitude":47.33709,"longitude":8.85645}
+{"source_id":17443,"state_id":1656,"country_code":"CH","name":"Bassersdorf","latitude":47.44342,"longitude":8.62851}
+{"source_id":17445,"state_id":1656,"country_code":"CH","name":"Bauma","latitude":47.36745,"longitude":8.87905}
+{"source_id":17457,"state_id":1656,"country_code":"CH","name":"Benglen","latitude":47.36077,"longitude":8.63687}
+{"source_id":17531,"state_id":1656,"country_code":"CH","name":"Binz","latitude":47.35635,"longitude":8.62657}
+{"source_id":17532,"state_id":1656,"country_code":"CH","name":"Binzikon","latitude":47.27632,"longitude":8.75851}
+{"source_id":17534,"state_id":1656,"country_code":"CH","name":"Birchwil","latitude":47.45431,"longitude":8.63477}
+{"source_id":167623,"state_id":1656,"country_code":"CH","name":"Birmensdorf","latitude":47.35515,"longitude":8.44256}
+{"source_id":167626,"state_id":1656,"country_code":"CH","name":"Bonstetten","latitude":47.31505,"longitude":8.46836}
+{"source_id":167630,"state_id":1656,"country_code":"CH","name":"Brütten","latitude":47.47318,"longitude":8.67569}
+{"source_id":17574,"state_id":1656,"country_code":"CH","name":"Brüttisellen","latitude":47.42173,"longitude":8.63263}
+{"source_id":17576,"state_id":1656,"country_code":"CH","name":"Bubikon","latitude":47.26698,"longitude":8.8179}
+{"source_id":17598,"state_id":1656,"country_code":"CH","name":"Bülach","latitude":47.52197,"longitude":8.54049}
+{"source_id":17599,"state_id":1656,"country_code":"CH","name":"Bülach / Gstückt","latitude":47.52337,"longitude":8.54879}
+{"source_id":17600,"state_id":1656,"country_code":"CH","name":"Bülach / Seematt","latitude":47.51716,"longitude":8.54651}
+{"source_id":17601,"state_id":1656,"country_code":"CH","name":"Bülach / Soligänter","latitude":47.52632,"longitude":8.54106}
+{"source_id":167641,"state_id":1656,"country_code":"CH","name":"Dachsen","latitude":47.66515,"longitude":8.6179}
+{"source_id":17706,"state_id":1656,"country_code":"CH","name":"Dällikon / Dällikon (Dorf)","latitude":47.43983,"longitude":8.43813}
+{"source_id":167649,"state_id":1656,"country_code":"CH","name":"Dänikon","latitude":47.44674,"longitude":8.40648}
+{"source_id":167646,"state_id":1656,"country_code":"CH","name":"Dielsdorf","latitude":47.48146,"longitude":8.4585}
+{"source_id":17689,"state_id":1656,"country_code":"CH","name":"Dietikon","latitude":47.40165,"longitude":8.40015}
+{"source_id":17690,"state_id":1656,"country_code":"CH","name":"Dietikon / Almend","latitude":47.40477,"longitude":8.39168}
+{"source_id":17691,"state_id":1656,"country_code":"CH","name":"Dietikon / Guggenbühl","latitude":47.40009,"longitude":8.40818}
+{"source_id":17692,"state_id":1656,"country_code":"CH","name":"Dietikon / Hofacker","latitude":47.39718,"longitude":8.41609}
+{"source_id":17693,"state_id":1656,"country_code":"CH","name":"Dietikon / Kreuzacker","latitude":47.39919,"longitude":8.40146}
+{"source_id":17694,"state_id":1656,"country_code":"CH","name":"Dietikon / Oberdorf","latitude":47.40065,"longitude":8.39416}
+{"source_id":17695,"state_id":1656,"country_code":"CH","name":"Dietikon / Schönenwerd","latitude":47.39706,"longitude":8.42576}
+{"source_id":17696,"state_id":1656,"country_code":"CH","name":"Dietikon / Vorstadt","latitude":47.40819,"longitude":8.39719}
+{"source_id":17697,"state_id":1656,"country_code":"CH","name":"Dietlikon / Dietlikon (Dorf)","latitude":47.41827,"longitude":8.6188}
+{"source_id":17698,"state_id":1656,"country_code":"CH","name":"Dietlikon / Eichwiesen","latitude":47.4191,"longitude":8.62078}
+{"source_id":17703,"state_id":1656,"country_code":"CH","name":"Dorf","latitude":47.239,"longitude":8.73567}
+{"source_id":17709,"state_id":1656,"country_code":"CH","name":"Dübendorf","latitude":47.39724,"longitude":8.61872}
+{"source_id":17710,"state_id":1656,"country_code":"CH","name":"Dübendorf / Kunklerstrasse","latitude":47.40109,"longitude":8.62724}
+{"source_id":17711,"state_id":1656,"country_code":"CH","name":"Dübendorf / Sonnenberg","latitude":47.39469,"longitude":8.63162}
+{"source_id":17712,"state_id":1656,"country_code":"CH","name":"Dübendorf / Vogelquartier","latitude":47.39502,"longitude":8.61184}
+{"source_id":17713,"state_id":1656,"country_code":"CH","name":"Dübendorf / Wasserfurren","latitude":47.39352,"longitude":8.6085}
+{"source_id":17715,"state_id":1656,"country_code":"CH","name":"Dürnten","latitude":47.27856,"longitude":8.84156}
+{"source_id":17719,"state_id":1656,"country_code":"CH","name":"Ebmatingen","latitude":47.34987,"longitude":8.64013}
+{"source_id":17724,"state_id":1656,"country_code":"CH","name":"Effretikon","latitude":47.42575,"longitude":8.69094}
+{"source_id":17725,"state_id":1656,"country_code":"CH","name":"Effretikon / Rappenhalde-Bannhalde","latitude":47.42388,"longitude":8.69653}
+{"source_id":17726,"state_id":1656,"country_code":"CH","name":"Effretikon / Rikon","latitude":47.43099,"longitude":8.68624}
+{"source_id":17727,"state_id":1656,"country_code":"CH","name":"Effretikon / Watt","latitude":47.42797,"longitude":8.69822}
+{"source_id":167652,"state_id":1656,"country_code":"CH","name":"Egg","latitude":47.29976,"longitude":8.69032}
+{"source_id":17739,"state_id":1656,"country_code":"CH","name":"Elgg","latitude":47.49715,"longitude":8.86523}
+{"source_id":17740,"state_id":1656,"country_code":"CH","name":"Elgg / Städtchen und Umgebung","latitude":47.49265,"longitude":8.8668}
+{"source_id":17741,"state_id":1656,"country_code":"CH","name":"Elsau-Räterschen","latitude":47.50238,"longitude":8.79874}
+{"source_id":17742,"state_id":1656,"country_code":"CH","name":"Elsau-Räterschen / Räterschen","latitude":47.49927,"longitude":8.796}
+{"source_id":167657,"state_id":1656,"country_code":"CH","name":"Embrach","latitude":47.50561,"longitude":8.59406}
+{"source_id":17744,"state_id":1656,"country_code":"CH","name":"Embrach / Embrach (Dorfkern)","latitude":47.504,"longitude":8.59477}
+{"source_id":17745,"state_id":1656,"country_code":"CH","name":"Embrach / Kellersacker","latitude":47.51455,"longitude":8.59146}
+{"source_id":167660,"state_id":1656,"country_code":"CH","name":"Erlenbach","latitude":47.30298,"longitude":8.59743}
+{"source_id":17762,"state_id":1656,"country_code":"CH","name":"Erlenbach / links des Dorfbachs oberhalb Bahnlinie","latitude":47.2995,"longitude":8.60188}
+{"source_id":17763,"state_id":1656,"country_code":"CH","name":"Erlenbach / rechts des Dorfbachs oberhalb Bahnlinie","latitude":47.30658,"longitude":8.60271}
+{"source_id":17773,"state_id":1656,"country_code":"CH","name":"Esslingen","latitude":47.28325,"longitude":8.71038}
+{"source_id":17816,"state_id":1656,"country_code":"CH","name":"Fällanden","latitude":47.37169,"longitude":8.63869}
+{"source_id":17781,"state_id":1656,"country_code":"CH","name":"Fehraltorf","latitude":47.38775,"longitude":8.75149}
+{"source_id":17782,"state_id":1656,"country_code":"CH","name":"Feldmeilen","latitude":47.27873,"longitude":8.62165}
+{"source_id":167663,"state_id":1656,"country_code":"CH","name":"Feuerthalen","latitude":47.69054,"longitude":8.64357}
+{"source_id":17795,"state_id":1656,"country_code":"CH","name":"Flurlingen","latitude":47.6839,"longitude":8.62995}
+{"source_id":17807,"state_id":1656,"country_code":"CH","name":"Freienstein","latitude":47.53307,"longitude":8.58455}
+{"source_id":17823,"state_id":1656,"country_code":"CH","name":"Gattikon","latitude":47.28439,"longitude":8.5483}
+{"source_id":167673,"state_id":1656,"country_code":"CH","name":"Geroldswil","latitude":47.42213,"longitude":8.41085}
+{"source_id":17840,"state_id":1656,"country_code":"CH","name":"Glattbrugg","latitude":47.4313,"longitude":8.56272}
+{"source_id":17841,"state_id":1656,"country_code":"CH","name":"Glattbrugg / Rohr/Platten-Balsberg","latitude":47.43721,"longitude":8.56642}
+{"source_id":17842,"state_id":1656,"country_code":"CH","name":"Glattbrugg / Wydacker/Bettacker/Lättenwiesen","latitude":47.42908,"longitude":8.56657}
+{"source_id":17843,"state_id":1656,"country_code":"CH","name":"Glattfelden","latitude":47.55871,"longitude":8.50167}
+{"source_id":17846,"state_id":1656,"country_code":"CH","name":"Gockhausen","latitude":47.38098,"longitude":8.59978}
+{"source_id":167680,"state_id":1656,"country_code":"CH","name":"Gossau","latitude":47.3051,"longitude":8.75831}
+{"source_id":167683,"state_id":1656,"country_code":"CH","name":"Greifensee","latitude":47.36717,"longitude":8.68115}
+{"source_id":17865,"state_id":1656,"country_code":"CH","name":"Greifensee / Müllerwis / Seilerwis","latitude":47.37042,"longitude":8.68151}
+{"source_id":17866,"state_id":1656,"country_code":"CH","name":"Greifensee / Pfisterhölzli","latitude":47.3643,"longitude":8.68979}
+{"source_id":17873,"state_id":1656,"country_code":"CH","name":"Grossacker/Opfikon","latitude":47.42696,"longitude":8.57886}
+{"source_id":17883,"state_id":1656,"country_code":"CH","name":"Grüt","latitude":47.31151,"longitude":8.78339}
+{"source_id":17888,"state_id":1656,"country_code":"CH","name":"Gutenswil","latitude":47.38387,"longitude":8.71763}
+{"source_id":17891,"state_id":1656,"country_code":"CH","name":"Hadlikon","latitude":47.2875,"longitude":8.85719}
+{"source_id":17896,"state_id":1656,"country_code":"CH","name":"Hausen am Albis / Hausen (Dorf)","latitude":47.24496,"longitude":8.53299}
+{"source_id":17897,"state_id":1656,"country_code":"CH","name":"Hedingen","latitude":47.29794,"longitude":8.44833}
+{"source_id":17898,"state_id":1656,"country_code":"CH","name":"Hegnau","latitude":47.39227,"longitude":8.66988}
+{"source_id":17899,"state_id":1656,"country_code":"CH","name":"Hegnau / Dammboden-Grindel","latitude":47.38713,"longitude":8.66657}
+{"source_id":17900,"state_id":1656,"country_code":"CH","name":"Hegnau / Sunnebüel-Eich","latitude":47.39246,"longitude":8.6791}
+{"source_id":167689,"state_id":1656,"country_code":"CH","name":"Henggart","latitude":47.56272,"longitude":8.68215}
+{"source_id":167690,"state_id":1656,"country_code":"CH","name":"Herrliberg","latitude":47.29064,"longitude":8.61464}
+{"source_id":17911,"state_id":1656,"country_code":"CH","name":"Hettlingen","latitude":47.5461,"longitude":8.70532}
+{"source_id":17916,"state_id":1656,"country_code":"CH","name":"Hinteregg","latitude":47.30736,"longitude":8.68339}
+{"source_id":17918,"state_id":1656,"country_code":"CH","name":"Hinwil","latitude":47.29426,"longitude":8.84393}
+{"source_id":17919,"state_id":1656,"country_code":"CH","name":"Hittnau / Hittnau (Dorf)","latitude":47.36334,"longitude":8.82418}
+{"source_id":167694,"state_id":1656,"country_code":"CH","name":"Hochfelden","latitude":47.52262,"longitude":8.51564}
+{"source_id":17925,"state_id":1656,"country_code":"CH","name":"Hofstetten","latitude":47.47778,"longitude":8.50646}
+{"source_id":167696,"state_id":1656,"country_code":"CH","name":"Hombrechtikon","latitude":47.25298,"longitude":8.77212}
+{"source_id":17929,"state_id":1656,"country_code":"CH","name":"Horgen","latitude":47.25983,"longitude":8.59778}
+{"source_id":17930,"state_id":1656,"country_code":"CH","name":"Horgen / Allmend","latitude":47.24729,"longitude":8.6066}
+{"source_id":17931,"state_id":1656,"country_code":"CH","name":"Horgen / Horgen (Dorfkern)","latitude":47.25604,"longitude":8.60159}
+{"source_id":17932,"state_id":1656,"country_code":"CH","name":"Horgen / Oberdorf","latitude":47.25837,"longitude":8.59013}
+{"source_id":17933,"state_id":1656,"country_code":"CH","name":"Horgen / Scheller-Stockerstrasse","latitude":47.26584,"longitude":8.5876}
+{"source_id":167700,"state_id":1656,"country_code":"CH","name":"Höri","latitude":47.50799,"longitude":8.51203}
+{"source_id":17949,"state_id":1656,"country_code":"CH","name":"Illnau","latitude":47.4113,"longitude":8.72125}
+{"source_id":17950,"state_id":1656,"country_code":"CH","name":"Illnau / Unter-Illnau","latitude":47.40787,"longitude":8.72607}
+{"source_id":17975,"state_id":1656,"country_code":"CH","name":"Kilchberg","latitude":47.32438,"longitude":8.54548}
+{"source_id":17976,"state_id":1656,"country_code":"CH","name":"Kilchberg / Bächler-Stocken","latitude":47.32728,"longitude":8.53957}
+{"source_id":17977,"state_id":1656,"country_code":"CH","name":"Kilchberg / Kilchberg (Dorfkern)","latitude":47.32012,"longitude":8.54306}
+{"source_id":17979,"state_id":1656,"country_code":"CH","name":"Kindhausen / Kindhausen (Dorf)","latitude":47.40644,"longitude":8.68296}
+{"source_id":167708,"state_id":1656,"country_code":"CH","name":"Kleinandelfingen","latitude":47.60058,"longitude":8.68362}
+{"source_id":17987,"state_id":1656,"country_code":"CH","name":"Kloten","latitude":47.45152,"longitude":8.58491}
+{"source_id":17988,"state_id":1656,"country_code":"CH","name":"Kloten / Balsberg","latitude":47.44233,"longitude":8.57496}
+{"source_id":17989,"state_id":1656,"country_code":"CH","name":"Kloten / Freienberg (Chanzler-Chlini Chaseren)","latitude":47.46584,"longitude":8.58145}
+{"source_id":17990,"state_id":1656,"country_code":"CH","name":"Kloten / Geissberg","latitude":47.45424,"longitude":8.59066}
+{"source_id":17991,"state_id":1656,"country_code":"CH","name":"Kloten / Holberg","latitude":47.44642,"longitude":8.57661}
+{"source_id":17992,"state_id":1656,"country_code":"CH","name":"Kloten / Horainli","latitude":47.45399,"longitude":8.58306}
+{"source_id":17993,"state_id":1656,"country_code":"CH","name":"Kloten / Hostrass","latitude":47.45255,"longitude":8.59464}
+{"source_id":17994,"state_id":1656,"country_code":"CH","name":"Kloten / Kloten (Zentrum)","latitude":47.45134,"longitude":8.58683}
+{"source_id":17995,"state_id":1656,"country_code":"CH","name":"Kloten / Rütlen","latitude":47.44726,"longitude":8.58808}
+{"source_id":17996,"state_id":1656,"country_code":"CH","name":"Kloten / Spitz","latitude":47.44455,"longitude":8.58724}
+{"source_id":167709,"state_id":1656,"country_code":"CH","name":"Knonau","latitude":47.2235,"longitude":8.46197}
+{"source_id":18000,"state_id":1656,"country_code":"CH","name":"Kollbrunn","latitude":47.45793,"longitude":8.78295}
+{"source_id":18001,"state_id":1656,"country_code":"CH","name":"Kollbrunn / Kollbrunn (Dorfkern)","latitude":47.45748,"longitude":8.77413}
+{"source_id":18013,"state_id":1656,"country_code":"CH","name":"Küsnacht","latitude":47.31805,"longitude":8.58401}
+{"source_id":18014,"state_id":1656,"country_code":"CH","name":"Küsnacht / Dorf","latitude":47.31783,"longitude":8.58303}
+{"source_id":18015,"state_id":1656,"country_code":"CH","name":"Küsnacht / Goldbach","latitude":47.32729,"longitude":8.58077}
+{"source_id":18016,"state_id":1656,"country_code":"CH","name":"Küsnacht / Heslibach","latitude":47.31307,"longitude":8.58849}
+{"source_id":18017,"state_id":1656,"country_code":"CH","name":"Küsnacht / Itschnach","latitude":47.32714,"longitude":8.60068}
+{"source_id":18018,"state_id":1656,"country_code":"CH","name":"Küsnacht / Schiedhalden","latitude":47.32112,"longitude":8.58881}
+{"source_id":18038,"state_id":1656,"country_code":"CH","name":"Langnau / Langnau (Dorf)","latitude":47.28643,"longitude":8.53627}
+{"source_id":18039,"state_id":1656,"country_code":"CH","name":"Langnau / Vitaquartier","latitude":47.29377,"longitude":8.53758}
+{"source_id":18040,"state_id":1656,"country_code":"CH","name":"Langnau am Albis","latitude":47.28885,"longitude":8.5411}
+{"source_id":18186,"state_id":1656,"country_code":"CH","name":"Männedorf","latitude":47.25686,"longitude":8.69893}
+{"source_id":18187,"state_id":1656,"country_code":"CH","name":"Männedorf / Ausserfeld","latitude":47.24636,"longitude":8.70608}
+{"source_id":18188,"state_id":1656,"country_code":"CH","name":"Männedorf / Dorfkern","latitude":47.25612,"longitude":8.69161}
+{"source_id":167732,"state_id":1656,"country_code":"CH","name":"Marthalen","latitude":47.62913,"longitude":8.65326}
+{"source_id":18130,"state_id":1656,"country_code":"CH","name":"Mattenbach (Kreis 7)","latitude":47.48705,"longitude":8.74681}
+{"source_id":18131,"state_id":1656,"country_code":"CH","name":"Mattenbach (Kreis 7) / Deutweg","latitude":47.49419,"longitude":8.73948}
+{"source_id":18132,"state_id":1656,"country_code":"CH","name":"Mattenbach (Kreis 7) / Endliker","latitude":47.48821,"longitude":8.74938}
+{"source_id":18133,"state_id":1656,"country_code":"CH","name":"Mattenbach (Kreis 7) / Gutschick","latitude":47.49104,"longitude":8.75258}
+{"source_id":18140,"state_id":1656,"country_code":"CH","name":"Meilen","latitude":47.27232,"longitude":8.64617}
+{"source_id":167741,"state_id":1656,"country_code":"CH","name":"Mettmenstetten","latitude":47.24529,"longitude":8.46347}
+{"source_id":18192,"state_id":1656,"country_code":"CH","name":"Mönchaltorf","latitude":47.30958,"longitude":8.72029}
+{"source_id":18193,"state_id":1656,"country_code":"CH","name":"Mönchaltorf / Dorf","latitude":47.30401,"longitude":8.72211}
+{"source_id":18196,"state_id":1656,"country_code":"CH","name":"Mühlehalde","latitude":47.28306,"longitude":8.53386}
+{"source_id":18236,"state_id":1656,"country_code":"CH","name":"Nänikon","latitude":47.36975,"longitude":8.68894}
+{"source_id":18237,"state_id":1656,"country_code":"CH","name":"Nänikon / Nänikon (Dorfkern)","latitude":47.37099,"longitude":8.69254}
+{"source_id":167748,"state_id":1656,"country_code":"CH","name":"Neerach","latitude":47.51096,"longitude":8.47099}
+{"source_id":18210,"state_id":1656,"country_code":"CH","name":"Neftenbach / Dorf Neftenbach","latitude":47.52764,"longitude":8.6649}
+{"source_id":167753,"state_id":1656,"country_code":"CH","name":"Niederglatt","latitude":47.49066,"longitude":8.49987}
+{"source_id":18223,"state_id":1656,"country_code":"CH","name":"Niederglatt / Niederglatt (Dorfkern)","latitude":47.49065,"longitude":8.50048}
+{"source_id":167754,"state_id":1656,"country_code":"CH","name":"Niederhasli","latitude":47.48012,"longitude":8.48576}
+{"source_id":18238,"state_id":1656,"country_code":"CH","name":"Nürensdorf","latitude":47.44814,"longitude":8.64908}
+{"source_id":167759,"state_id":1656,"country_code":"CH","name":"Oberengstringen","latitude":47.40841,"longitude":8.46515}
+{"source_id":18247,"state_id":1656,"country_code":"CH","name":"Oberengstringen / Rauchacher","latitude":47.40919,"longitude":8.45627}
+{"source_id":18248,"state_id":1656,"country_code":"CH","name":"Oberengstringen / Sonnenberg","latitude":47.41211,"longitude":8.46055}
+{"source_id":18249,"state_id":1656,"country_code":"CH","name":"Oberengstringen / Zentrum","latitude":47.40711,"longitude":8.46276}
+{"source_id":167761,"state_id":1656,"country_code":"CH","name":"Oberglatt","latitude":47.47576,"longitude":8.51896}
+{"source_id":18252,"state_id":1656,"country_code":"CH","name":"Oberglatt / Bahnhofquartier","latitude":47.47143,"longitude":8.51289}
+{"source_id":18253,"state_id":1656,"country_code":"CH","name":"Oberglatt / Oberglatt (Dorfkern)","latitude":47.47596,"longitude":8.51929}
+{"source_id":18258,"state_id":1656,"country_code":"CH","name":"Obermeilen","latitude":47.26574,"longitude":8.65567}
+{"source_id":167764,"state_id":1656,"country_code":"CH","name":"Oberrieden","latitude":47.27444,"longitude":8.57838}
+{"source_id":18260,"state_id":1656,"country_code":"CH","name":"Oberrieden / Berg","latitude":47.27628,"longitude":8.57257}
+{"source_id":18261,"state_id":1656,"country_code":"CH","name":"Oberrieden / Mitte","latitude":47.27242,"longitude":8.58021}
+{"source_id":18271,"state_id":1656,"country_code":"CH","name":"Oberwinterthur (Kreis 2)","latitude":47.51692,"longitude":8.76863}
+{"source_id":18272,"state_id":1656,"country_code":"CH","name":"Oberwinterthur (Kreis 2) / Guggenbühl","latitude":47.51339,"longitude":8.75998}
+{"source_id":18273,"state_id":1656,"country_code":"CH","name":"Oberwinterthur (Kreis 2) / Hegi","latitude":47.50716,"longitude":8.77057}
+{"source_id":18274,"state_id":1656,"country_code":"CH","name":"Oberwinterthur (Kreis 2) / Talacker","latitude":47.50596,"longitude":8.7515}
+{"source_id":18275,"state_id":1656,"country_code":"CH","name":"Oberwinterthur (Kreis 2) / Zinzikon","latitude":47.5195,"longitude":8.7564}
+{"source_id":167768,"state_id":1656,"country_code":"CH","name":"Obfelden","latitude":47.26413,"longitude":8.4215}
+{"source_id":18277,"state_id":1656,"country_code":"CH","name":"Obfelden / Oberlunnern","latitude":47.26197,"longitude":8.41588}
+{"source_id":18278,"state_id":1656,"country_code":"CH","name":"Obfelden / Toussen","latitude":47.26574,"longitude":8.43013}
+{"source_id":18280,"state_id":1656,"country_code":"CH","name":"Oetwil","latitude":47.27049,"longitude":8.72023}
+{"source_id":18285,"state_id":1656,"country_code":"CH","name":"Opfikon","latitude":47.43169,"longitude":8.57588}
+{"source_id":167770,"state_id":1656,"country_code":"CH","name":"Otelfingen","latitude":47.46053,"longitude":8.39141}
+{"source_id":167772,"state_id":1656,"country_code":"CH","name":"Ottenbach","latitude":47.28228,"longitude":8.40432}
+{"source_id":18305,"state_id":1656,"country_code":"CH","name":"Pfaffhausen","latitude":47.36476,"longitude":8.62375}
+{"source_id":18311,"state_id":1656,"country_code":"CH","name":"Pfäffikon","latitude":47.36453,"longitude":8.79202}
+{"source_id":18312,"state_id":1656,"country_code":"CH","name":"Pfäffikon / Irgenhausen","latitude":47.3624,"longitude":8.79265}
+{"source_id":18313,"state_id":1656,"country_code":"CH","name":"Pfäffikon / Pfäffikon (Dorfkern)","latitude":47.36943,"longitude":8.78309}
+{"source_id":167777,"state_id":1656,"country_code":"CH","name":"Pfungen","latitude":47.51394,"longitude":8.6423}
+{"source_id":18335,"state_id":1656,"country_code":"CH","name":"Rafz","latitude":47.60438,"longitude":8.54305}
+{"source_id":18344,"state_id":1656,"country_code":"CH","name":"Regensdorf","latitude":47.4341,"longitude":8.46874}
+{"source_id":18345,"state_id":1656,"country_code":"CH","name":"Regensdorf / Feldblumen-Riedthofstrasse","latitude":47.43618,"longitude":8.46659}
+{"source_id":18346,"state_id":1656,"country_code":"CH","name":"Regensdorf / Hofacher-Geeren","latitude":47.43525,"longitude":8.4624}
+{"source_id":18347,"state_id":1656,"country_code":"CH","name":"Regensdorf / Obstgarten","latitude":47.42772,"longitude":8.46566}
+{"source_id":18369,"state_id":1656,"country_code":"CH","name":"Richterswil","latitude":47.20622,"longitude":8.69686}
+{"source_id":18370,"state_id":1656,"country_code":"CH","name":"Richterswil / Burghalde","latitude":47.20973,"longitude":8.69133}
+{"source_id":18371,"state_id":1656,"country_code":"CH","name":"Richterswil / Dorfkern","latitude":47.20715,"longitude":8.70607}
+{"source_id":18372,"state_id":1656,"country_code":"CH","name":"Richterswil / Richterswil (Dorfkern)","latitude":47.20323,"longitude":8.70516}
+{"source_id":167785,"state_id":1656,"country_code":"CH","name":"Rorbas","latitude":47.53092,"longitude":8.57555}
+{"source_id":167790,"state_id":1656,"country_code":"CH","name":"Rümlang","latitude":47.45041,"longitude":8.52993}
+{"source_id":18407,"state_id":1656,"country_code":"CH","name":"Rümlang / Rümlang (Dorfkern)","latitude":47.4494,"longitude":8.53255}
+{"source_id":18409,"state_id":1656,"country_code":"CH","name":"Rüschlikon","latitude":47.30688,"longitude":8.55135}
+{"source_id":167788,"state_id":1656,"country_code":"CH","name":"Russikon","latitude":47.39669,"longitude":8.77515}
+{"source_id":18411,"state_id":1656,"country_code":"CH","name":"Rüti","latitude":47.25603,"longitude":8.85552}
+{"source_id":18412,"state_id":1656,"country_code":"CH","name":"Rüti / Dorfzentrum Südl. Teil","latitude":47.25368,"longitude":8.85654}
+{"source_id":18413,"state_id":1656,"country_code":"CH","name":"Rüti / Oberdorf","latitude":47.25894,"longitude":8.86512}
+{"source_id":18414,"state_id":1656,"country_code":"CH","name":"Rüti / Westlicher Dorfteil","latitude":47.25548,"longitude":8.8449}
+{"source_id":18436,"state_id":1656,"country_code":"CH","name":"Samstagern","latitude":47.19167,"longitude":8.68196}
+{"source_id":18454,"state_id":1656,"country_code":"CH","name":"Schachen","latitude":47.32419,"longitude":8.47251}
+{"source_id":18465,"state_id":1656,"country_code":"CH","name":"Schlieren","latitude":47.39668,"longitude":8.44763}
+{"source_id":18466,"state_id":1656,"country_code":"CH","name":"Schlieren / Boden","latitude":47.39721,"longitude":8.45734}
+{"source_id":18467,"state_id":1656,"country_code":"CH","name":"Schlieren / Engstingerquartier","latitude":47.40338,"longitude":8.44352}
+{"source_id":18468,"state_id":1656,"country_code":"CH","name":"Schlieren / Freiestrasse","latitude":47.39598,"longitude":8.44202}
+{"source_id":18469,"state_id":1656,"country_code":"CH","name":"Schlieren / Kamp","latitude":47.39358,"longitude":8.44453}
+{"source_id":18470,"state_id":1656,"country_code":"CH","name":"Schlieren / Spital","latitude":47.39489,"longitude":8.43027}
+{"source_id":18471,"state_id":1656,"country_code":"CH","name":"Schlieren / Zentrum","latitude":47.39779,"longitude":8.4477}
+{"source_id":167802,"state_id":1656,"country_code":"CH","name":"Schwerzenbach","latitude":47.38213,"longitude":8.65727}
+{"source_id":18479,"state_id":1656,"country_code":"CH","name":"Schwerzenbach / Blatten","latitude":47.38308,"longitude":8.64954}
+{"source_id":18480,"state_id":1656,"country_code":"CH","name":"Schwerzenbach / Chimli","latitude":47.38592,"longitude":8.65888}
+{"source_id":18495,"state_id":1656,"country_code":"CH","name":"Seen (Kreis 3)","latitude":47.47646,"longitude":8.76996}
+{"source_id":18496,"state_id":1656,"country_code":"CH","name":"Seen (Kreis 3) / Büelwiesen","latitude":47.48446,"longitude":8.76517}
+{"source_id":18497,"state_id":1656,"country_code":"CH","name":"Seen (Kreis 3) / Ganzenbühl","latitude":47.481,"longitude":8.76249}
+{"source_id":18498,"state_id":1656,"country_code":"CH","name":"Seen (Kreis 3) / Oberseen","latitude":47.48205,"longitude":8.77289}
+{"source_id":18499,"state_id":1656,"country_code":"CH","name":"Seen (Kreis 3) / Waldegg","latitude":47.48393,"longitude":8.75586}
+{"source_id":18500,"state_id":1656,"country_code":"CH","name":"Seen (Kreis 3) / Waser","latitude":47.48913,"longitude":8.76034}
+{"source_id":18503,"state_id":1656,"country_code":"CH","name":"Seglingen","latitude":47.57244,"longitude":8.52093}
+{"source_id":18504,"state_id":1656,"country_code":"CH","name":"Sellenbüren","latitude":47.34361,"longitude":8.48301}
+{"source_id":18512,"state_id":1656,"country_code":"CH","name":"Seuzach / Seuzach (Dorf)","latitude":47.53545,"longitude":8.73728}
+{"source_id":18513,"state_id":1656,"country_code":"CH","name":"Seuzach Dorf","latitude":47.5356,"longitude":8.73209}
+{"source_id":18514,"state_id":1656,"country_code":"CH","name":"Seuzach Dorf / Breite-Weid","latitude":47.53345,"longitude":8.73415}
+{"source_id":18529,"state_id":1656,"country_code":"CH","name":"Sonnhalde","latitude":47.45329,"longitude":8.46091}
+{"source_id":18537,"state_id":1656,"country_code":"CH","name":"Stadt Winterthur (Kreis 1)","latitude":47.49494,"longitude":8.71954}
+{"source_id":18538,"state_id":1656,"country_code":"CH","name":"Stadt Winterthur (Kreis 1) / Altstadt","latitude":47.49951,"longitude":8.72872}
+{"source_id":18539,"state_id":1656,"country_code":"CH","name":"Stadt Winterthur (Kreis 1) / Brühlberg","latitude":47.49764,"longitude":8.71272}
+{"source_id":18540,"state_id":1656,"country_code":"CH","name":"Stadt Winterthur (Kreis 1) / Heiligberg","latitude":47.49409,"longitude":8.72334}
+{"source_id":18541,"state_id":1656,"country_code":"CH","name":"Stadt Winterthur (Kreis 1) / Lind","latitude":47.50571,"longitude":8.73372}
+{"source_id":18542,"state_id":1656,"country_code":"CH","name":"Stadt Winterthur (Kreis 1) / Neuwiesen","latitude":47.50207,"longitude":8.71625}
+{"source_id":18543,"state_id":1656,"country_code":"CH","name":"Stadt Winterthur (Kreis 1) / Tössfeld","latitude":47.4934,"longitude":8.71512}
+{"source_id":18560,"state_id":1656,"country_code":"CH","name":"Stäfa","latitude":47.24254,"longitude":8.72342}
+{"source_id":167815,"state_id":1656,"country_code":"CH","name":"Steinmaur","latitude":47.4971,"longitude":8.45216}
+{"source_id":18565,"state_id":1656,"country_code":"CH","name":"Sulz","latitude":47.53954,"longitude":8.78887}
+{"source_id":18571,"state_id":1656,"country_code":"CH","name":"Tagelswangen","latitude":47.4307,"longitude":8.67284}
+{"source_id":18574,"state_id":1656,"country_code":"CH","name":"Tann","latitude":47.26898,"longitude":8.85024}
+{"source_id":18575,"state_id":1656,"country_code":"CH","name":"Tann / Tann (Dorfkern)","latitude":47.26494,"longitude":8.85048}
+{"source_id":18582,"state_id":1656,"country_code":"CH","name":"Thalwil","latitude":47.29175,"longitude":8.56351}
+{"source_id":18583,"state_id":1656,"country_code":"CH","name":"Thalwil / Berg","latitude":47.29178,"longitude":8.55602}
+{"source_id":18584,"state_id":1656,"country_code":"CH","name":"Thalwil / Dorfkern","latitude":47.29047,"longitude":8.56633}
+{"source_id":18585,"state_id":1656,"country_code":"CH","name":"Thalwil / Nord","latitude":47.29748,"longitude":8.55634}
+{"source_id":18586,"state_id":1656,"country_code":"CH","name":"Thalwil / See","latitude":47.29409,"longitude":8.56929}
+{"source_id":18587,"state_id":1656,"country_code":"CH","name":"Thalwil / Süd","latitude":47.28495,"longitude":8.56954}
+{"source_id":18618,"state_id":1656,"country_code":"CH","name":"Töss (Kreis 4)","latitude":47.4789,"longitude":8.70215}
+{"source_id":18619,"state_id":1656,"country_code":"CH","name":"Töss (Kreis 4) / Eichliacker","latitude":47.48727,"longitude":8.7074}
+{"source_id":18620,"state_id":1656,"country_code":"CH","name":"Töss (Kreis 4) / Schlosstal","latitude":47.49279,"longitude":8.70223}
+{"source_id":18621,"state_id":1656,"country_code":"CH","name":"Töss (Kreis 4) / Vorder-Dättnau","latitude":47.48135,"longitude":8.69855}
+{"source_id":18613,"state_id":1656,"country_code":"CH","name":"Turbenthal","latitude":47.43633,"longitude":8.84629}
+{"source_id":18624,"state_id":1656,"country_code":"CH","name":"Uerikon","latitude":47.23672,"longitude":8.7573}
+{"source_id":18627,"state_id":1656,"country_code":"CH","name":"Uetikon","latitude":47.26441,"longitude":8.67925}
+{"source_id":18628,"state_id":1656,"country_code":"CH","name":"Uetikon / Grossdorf","latitude":47.26654,"longitude":8.67765}
+{"source_id":18629,"state_id":1656,"country_code":"CH","name":"Uhwiesen","latitude":47.67074,"longitude":8.63542}
+{"source_id":167827,"state_id":1656,"country_code":"CH","name":"Uitikon","latitude":47.36911,"longitude":8.45699}
+{"source_id":167828,"state_id":1656,"country_code":"CH","name":"Unterengstringen","latitude":47.41396,"longitude":8.44761}
+{"source_id":18639,"state_id":1656,"country_code":"CH","name":"Urdorf","latitude":47.38507,"longitude":8.42581}
+{"source_id":18640,"state_id":1656,"country_code":"CH","name":"Urdorf / Bodenfeld","latitude":47.3892,"longitude":8.42265}
+{"source_id":18641,"state_id":1656,"country_code":"CH","name":"Urdorf / Moos","latitude":47.38977,"longitude":8.42886}
+{"source_id":18642,"state_id":1656,"country_code":"CH","name":"Urdorf / Oberurdorf","latitude":47.38072,"longitude":8.42343}
+{"source_id":18645,"state_id":1656,"country_code":"CH","name":"Uster","latitude":47.34713,"longitude":8.72091}
+{"source_id":18646,"state_id":1656,"country_code":"CH","name":"Uster / Gschwader","latitude":47.36016,"longitude":8.7139}
+{"source_id":18647,"state_id":1656,"country_code":"CH","name":"Uster / Kirch-Uster","latitude":47.34579,"longitude":8.71839}
+{"source_id":18648,"state_id":1656,"country_code":"CH","name":"Uster / Nieder-Uster","latitude":47.34743,"longitude":8.70088}
+{"source_id":18649,"state_id":1656,"country_code":"CH","name":"Uster / Nossikon","latitude":47.34088,"longitude":8.72555}
+{"source_id":18650,"state_id":1656,"country_code":"CH","name":"Uster / Ober-Uster","latitude":47.34874,"longitude":8.73319}
+{"source_id":18665,"state_id":1656,"country_code":"CH","name":"Veltheim (Kreis 5)","latitude":47.51419,"longitude":8.717}
+{"source_id":18666,"state_id":1656,"country_code":"CH","name":"Veltheim (Kreis 5) / Blumenau","latitude":47.50618,"longitude":8.71563}
+{"source_id":18667,"state_id":1656,"country_code":"CH","name":"Veltheim (Kreis 5) / Rosenberg","latitude":47.51386,"longitude":8.71583}
+{"source_id":18691,"state_id":1656,"country_code":"CH","name":"Volketswil / Volketswil (Dorf)","latitude":47.39016,"longitude":8.69085}
+{"source_id":18773,"state_id":1656,"country_code":"CH","name":"Wädenswil","latitude":47.22683,"longitude":8.6687}
+{"source_id":18774,"state_id":1656,"country_code":"CH","name":"Wädenswil / Boller-Giessen","latitude":47.22115,"longitude":8.68385}
+{"source_id":18775,"state_id":1656,"country_code":"CH","name":"Wädenswil / Büelen","latitude":47.23395,"longitude":8.66346}
+{"source_id":18776,"state_id":1656,"country_code":"CH","name":"Wädenswil / Dorf (Wädenswil)","latitude":47.22923,"longitude":8.6722}
+{"source_id":18777,"state_id":1656,"country_code":"CH","name":"Wädenswil / Eichweid","latitude":47.21847,"longitude":8.6744}
+{"source_id":18778,"state_id":1656,"country_code":"CH","name":"Wädenswil / Hangenmoos","latitude":47.23367,"longitude":8.65251}
+{"source_id":18779,"state_id":1656,"country_code":"CH","name":"Wädenswil / Leihof-Mühlebach","latitude":47.22364,"longitude":8.67149}
+{"source_id":18780,"state_id":1656,"country_code":"CH","name":"Wädenswil / Untermosen-Fuhr","latitude":47.22772,"longitude":8.66303}
+{"source_id":167839,"state_id":1656,"country_code":"CH","name":"Wald","latitude":47.27595,"longitude":8.91405}
+{"source_id":18715,"state_id":1656,"country_code":"CH","name":"Wallisellen","latitude":47.41499,"longitude":8.59672}
+{"source_id":18716,"state_id":1656,"country_code":"CH","name":"Wallisellen / Rieden","latitude":47.41738,"longitude":8.60028}
+{"source_id":18717,"state_id":1656,"country_code":"CH","name":"Wallisellen / Wallisellen-Ost","latitude":47.41446,"longitude":8.59727}
+{"source_id":18718,"state_id":1656,"country_code":"CH","name":"Wallisellen / Wallisellen-West","latitude":47.41906,"longitude":8.58586}
+{"source_id":18722,"state_id":1656,"country_code":"CH","name":"Wangen","latitude":47.41182,"longitude":8.64516}
+{"source_id":167843,"state_id":1656,"country_code":"CH","name":"Weiningen","latitude":47.42022,"longitude":8.43644}
+{"source_id":167844,"state_id":1656,"country_code":"CH","name":"Weisslingen","latitude":47.43063,"longitude":8.76787}
+{"source_id":18737,"state_id":1656,"country_code":"CH","name":"Wettswil / Ausser-Dorf","latitude":47.33197,"longitude":8.47732}
+{"source_id":18738,"state_id":1656,"country_code":"CH","name":"Wettswil / Wettswil (Dorf)","latitude":47.34152,"longitude":8.47149}
+{"source_id":18739,"state_id":1656,"country_code":"CH","name":"Wetzikon","latitude":47.3264,"longitude":8.79779}
+{"source_id":18740,"state_id":1656,"country_code":"CH","name":"Wetzikon / Kempten","latitude":47.33319,"longitude":8.80982}
+{"source_id":18741,"state_id":1656,"country_code":"CH","name":"Wetzikon / Ober-Wetzikon","latitude":47.32514,"longitude":8.80005}
+{"source_id":18742,"state_id":1656,"country_code":"CH","name":"Wetzikon / Robenhausen","latitude":47.33089,"longitude":8.78762}
+{"source_id":18743,"state_id":1656,"country_code":"CH","name":"Wetzikon / Unter-Wetzikon","latitude":47.31637,"longitude":8.79369}
+{"source_id":18746,"state_id":1656,"country_code":"CH","name":"Wiesendangen / Wiesendangen (Dorf)","latitude":47.5217,"longitude":8.78967}
+{"source_id":167846,"state_id":1656,"country_code":"CH","name":"Wila","latitude":47.41928,"longitude":8.84524}
+{"source_id":18758,"state_id":1656,"country_code":"CH","name":"Winterthur","latitude":47.50564,"longitude":8.72413}
+{"source_id":18764,"state_id":1656,"country_code":"CH","name":"Wolfhausen","latitude":47.25619,"longitude":8.7991}
+{"source_id":18783,"state_id":1656,"country_code":"CH","name":"Wülflingen (Kreis 6)","latitude":47.51036,"longitude":8.68333}
+{"source_id":18784,"state_id":1656,"country_code":"CH","name":"Wülflingen (Kreis 6) / Härti","latitude":47.51262,"longitude":8.684}
+{"source_id":18785,"state_id":1656,"country_code":"CH","name":"Wülflingen (Kreis 6) / Lindenplatz","latitude":47.51098,"longitude":8.6929}
+{"source_id":18786,"state_id":1656,"country_code":"CH","name":"Wülflingen (Kreis 6) / Niederfeld","latitude":47.50904,"longitude":8.67968}
+{"source_id":18787,"state_id":1656,"country_code":"CH","name":"Wülflingen (Kreis 6) / Oberfeld","latitude":47.49873,"longitude":8.69897}
+{"source_id":18797,"state_id":1656,"country_code":"CH","name":"Zollikerberg","latitude":47.3451,"longitude":8.60088}
+{"source_id":18799,"state_id":1656,"country_code":"CH","name":"Zollikon","latitude":47.34019,"longitude":8.57407}
+{"source_id":18802,"state_id":1656,"country_code":"CH","name":"Zumikon","latitude":47.33158,"longitude":8.62271}
+{"source_id":18809,"state_id":1656,"country_code":"CH","name":"Zürich","latitude":47.36667,"longitude":8.55}
+{"source_id":18810,"state_id":1656,"country_code":"CH","name":"Zürich (Kreis 1)","latitude":47.37055,"longitude":8.54177}
+{"source_id":18811,"state_id":1656,"country_code":"CH","name":"Zürich (Kreis 1) / City","latitude":47.37269,"longitude":8.53576}
+{"source_id":18812,"state_id":1656,"country_code":"CH","name":"Zürich (Kreis 1) / Lindenhof","latitude":47.37188,"longitude":8.54036}
+{"source_id":18813,"state_id":1656,"country_code":"CH","name":"Zürich (Kreis 1) / Rathaus","latitude":47.37161,"longitude":8.54501}
+{"source_id":18814,"state_id":1656,"country_code":"CH","name":"Zürich (Kreis 10)","latitude":47.40773,"longitude":8.5005}
+{"source_id":18815,"state_id":1656,"country_code":"CH","name":"Zürich (Kreis 10) / Höngg","latitude":47.40313,"longitude":8.4971}
+{"source_id":18816,"state_id":1656,"country_code":"CH","name":"Zürich (Kreis 10) / Rütihof","latitude":47.41444,"longitude":8.47928}
+{"source_id":18817,"state_id":1656,"country_code":"CH","name":"Zürich (Kreis 10) / Wipkingen","latitude":47.39503,"longitude":8.52529}
+{"source_id":18818,"state_id":1656,"country_code":"CH","name":"Zürich (Kreis 11)","latitude":47.42326,"longitude":8.52166}
+{"source_id":18819,"state_id":1656,"country_code":"CH","name":"Zürich (Kreis 11) / Affoltern","latitude":47.41814,"longitude":8.5122}
+{"source_id":18820,"state_id":1656,"country_code":"CH","name":"Zürich (Kreis 11) / Oerlikon","latitude":47.40823,"longitude":8.54258}
+{"source_id":18821,"state_id":1656,"country_code":"CH","name":"Zürich (Kreis 11) / Schwandenholz","latitude":47.42476,"longitude":8.52125}
+{"source_id":18822,"state_id":1656,"country_code":"CH","name":"Zürich (Kreis 11) / Seebach","latitude":47.42181,"longitude":8.54779}
+{"source_id":18823,"state_id":1656,"country_code":"CH","name":"Zürich (Kreis 12)","latitude":47.40372,"longitude":8.57608}
+{"source_id":18824,"state_id":1656,"country_code":"CH","name":"Zürich (Kreis 12) / Auzelg","latitude":47.41511,"longitude":8.57014}
+{"source_id":18825,"state_id":1656,"country_code":"CH","name":"Zürich (Kreis 12) / Hirzenbach","latitude":47.40187,"longitude":8.58633}
+{"source_id":18826,"state_id":1656,"country_code":"CH","name":"Zürich (Kreis 12) / Saatlen","latitude":47.41127,"longitude":8.5648}
+{"source_id":18827,"state_id":1656,"country_code":"CH","name":"Zürich (Kreis 12) / Schwamendingen-Mitte","latitude":47.4063,"longitude":8.57242}
+{"source_id":18828,"state_id":1656,"country_code":"CH","name":"Zürich (Kreis 2)","latitude":47.33756,"longitude":8.5211}
+{"source_id":18829,"state_id":1656,"country_code":"CH","name":"Zürich (Kreis 2) / Enge","latitude":47.3605,"longitude":8.53127}
+{"source_id":18830,"state_id":1656,"country_code":"CH","name":"Zürich (Kreis 2) / Mittel-Leimbach","latitude":47.32538,"longitude":8.51391}
+{"source_id":18831,"state_id":1656,"country_code":"CH","name":"Zürich (Kreis 2) / Unter-Leimbach","latitude":47.33362,"longitude":8.51433}
+{"source_id":18832,"state_id":1656,"country_code":"CH","name":"Zürich (Kreis 2) / Wollishofen","latitude":47.3401,"longitude":8.53134}
+{"source_id":18833,"state_id":1656,"country_code":"CH","name":"Zürich (Kreis 3)","latitude":47.35785,"longitude":8.50296}
+{"source_id":18834,"state_id":1656,"country_code":"CH","name":"Zürich (Kreis 3) / Alt-Wiedikon","latitude":47.36201,"longitude":8.51497}
+{"source_id":18835,"state_id":1656,"country_code":"CH","name":"Zürich (Kreis 3) / Friesenberg","latitude":47.36372,"longitude":8.50417}
+{"source_id":18836,"state_id":1656,"country_code":"CH","name":"Zürich (Kreis 3) / Sihlfeld","latitude":47.37382,"longitude":8.51164}
+{"source_id":18837,"state_id":1656,"country_code":"CH","name":"Zürich (Kreis 4) / Aussersihl","latitude":47.37752,"longitude":8.52127}
+{"source_id":18838,"state_id":1656,"country_code":"CH","name":"Zürich (Kreis 4) / Hard","latitude":47.38311,"longitude":8.50942}
+{"source_id":18839,"state_id":1656,"country_code":"CH","name":"Zürich (Kreis 4) / Langstrasse","latitude":47.37767,"longitude":8.52854}
+{"source_id":18840,"state_id":1656,"country_code":"CH","name":"Zürich (Kreis 4) / Werd","latitude":47.37178,"longitude":8.52584}
+{"source_id":18841,"state_id":1656,"country_code":"CH","name":"Zürich (Kreis 5)","latitude":47.38767,"longitude":8.52152}
+{"source_id":18842,"state_id":1656,"country_code":"CH","name":"Zürich (Kreis 5) / Escher-Wyss","latitude":47.39052,"longitude":8.51292}
+{"source_id":18843,"state_id":1656,"country_code":"CH","name":"Zürich (Kreis 5) / Gewerbeschule","latitude":47.38481,"longitude":8.53011}
+{"source_id":18844,"state_id":1656,"country_code":"CH","name":"Zürich (Kreis 6)","latitude":47.39223,"longitude":8.54381}
+{"source_id":18845,"state_id":1656,"country_code":"CH","name":"Zürich (Kreis 6) / Oberstrass","latitude":47.38917,"longitude":8.5504}
+{"source_id":18846,"state_id":1656,"country_code":"CH","name":"Zürich (Kreis 6) / Unterstrass","latitude":47.3953,"longitude":8.53721}
+{"source_id":18847,"state_id":1656,"country_code":"CH","name":"Zürich (Kreis 7)","latitude":47.37328,"longitude":8.58038}
+{"source_id":18848,"state_id":1656,"country_code":"CH","name":"Zürich (Kreis 7) / Fluntern","latitude":47.38013,"longitude":8.56133}
+{"source_id":18849,"state_id":1656,"country_code":"CH","name":"Zürich (Kreis 7) / Hirslanden","latitude":47.3624,"longitude":8.56755}
+{"source_id":18850,"state_id":1656,"country_code":"CH","name":"Zürich (Kreis 7) / Hottingen","latitude":47.37011,"longitude":8.56306}
+{"source_id":18851,"state_id":1656,"country_code":"CH","name":"Zürich (Kreis 7) / Witikon","latitude":47.35751,"longitude":8.59105}
+{"source_id":18852,"state_id":1656,"country_code":"CH","name":"Zürich (Kreis 8)","latitude":47.3548,"longitude":8.56097}
+{"source_id":18853,"state_id":1656,"country_code":"CH","name":"Zürich (Kreis 8) / Mühlebach","latitude":47.35727,"longitude":8.55744}
+{"source_id":18854,"state_id":1656,"country_code":"CH","name":"Zürich (Kreis 8) / Seefeld","latitude":47.35462,"longitude":8.55537}
+{"source_id":18855,"state_id":1656,"country_code":"CH","name":"Zürich (Kreis 8) / Weinegg","latitude":47.3525,"longitude":8.57011}
+{"source_id":18856,"state_id":1656,"country_code":"CH","name":"Zürich (Kreis 9)","latitude":47.38245,"longitude":8.47993}
+{"source_id":18857,"state_id":1656,"country_code":"CH","name":"Zürich (Kreis 9) / Albisrieden","latitude":47.37398,"longitude":8.49007}
+{"source_id":18858,"state_id":1656,"country_code":"CH","name":"Zürich (Kreis 9) / Altstetten","latitude":47.38946,"longitude":8.48533}

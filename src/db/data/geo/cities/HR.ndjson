@@ -1,0 +1,680 @@
+{"source_id":54404,"state_id":734,"country_code":"HR","name":"Bjelovar","latitude":45.89861,"longitude":16.84889}
+{"source_id":54418,"state_id":734,"country_code":"HR","name":"Brezovac","latitude":45.8675,"longitude":16.84083}
+{"source_id":55017,"state_id":734,"country_code":"HR","name":"Čazma","latitude":45.74818,"longitude":16.6139}
+{"source_id":54449,"state_id":734,"country_code":"HR","name":"Daruvar","latitude":45.59056,"longitude":17.225}
+{"source_id":54453,"state_id":734,"country_code":"HR","name":"Dežanovac","latitude":45.57056,"longitude":17.08667}
+{"source_id":55025,"state_id":734,"country_code":"HR","name":"Đulovac","latitude":45.66588,"longitude":17.42981}
+{"source_id":54489,"state_id":734,"country_code":"HR","name":"Garešnica","latitude":45.57444,"longitude":16.94139}
+{"source_id":54505,"state_id":734,"country_code":"HR","name":"Grad Bjelovar","latitude":45.90172,"longitude":16.84522}
+{"source_id":54571,"state_id":734,"country_code":"HR","name":"Grad Čazma","latitude":45.75,"longitude":16.61667}
+{"source_id":54508,"state_id":734,"country_code":"HR","name":"Grad Daruvar","latitude":45.6,"longitude":17.23333}
+{"source_id":54515,"state_id":734,"country_code":"HR","name":"Grad Garešnica","latitude":45.56667,"longitude":16.93333}
+{"source_id":54517,"state_id":734,"country_code":"HR","name":"Grad Grubišno Polje","latitude":45.7,"longitude":17.16667}
+{"source_id":54588,"state_id":734,"country_code":"HR","name":"Grubišno Polje","latitude":45.70214,"longitude":17.17268}
+{"source_id":54589,"state_id":734,"country_code":"HR","name":"Gudovac","latitude":45.88028,"longitude":16.78083}
+{"source_id":54593,"state_id":734,"country_code":"HR","name":"Hercegovac","latitude":45.65861,"longitude":17.01361}
+{"source_id":54607,"state_id":734,"country_code":"HR","name":"Ivanska","latitude":45.77889,"longitude":16.81194}
+{"source_id":54630,"state_id":734,"country_code":"HR","name":"Kapela","latitude":45.98543,"longitude":16.85174}
+{"source_id":54658,"state_id":734,"country_code":"HR","name":"Končanica","latitude":45.63611,"longitude":17.16639}
+{"source_id":54831,"state_id":734,"country_code":"HR","name":"Predavac","latitude":45.93583,"longitude":16.78333}
+{"source_id":54869,"state_id":734,"country_code":"HR","name":"Rovišće","latitude":45.94472,"longitude":16.735}
+{"source_id":55028,"state_id":734,"country_code":"HR","name":"Šandrovac","latitude":45.90556,"longitude":17.02111}
+{"source_id":54886,"state_id":734,"country_code":"HR","name":"Severin","latitude":45.84152,"longitude":16.9695}
+{"source_id":54891,"state_id":734,"country_code":"HR","name":"Sirač","latitude":45.52333,"longitude":17.255}
+{"source_id":54960,"state_id":734,"country_code":"HR","name":"Velika Pisanica","latitude":45.8016,"longitude":17.06551}
+{"source_id":54962,"state_id":734,"country_code":"HR","name":"Veliki Grđevac","latitude":45.75028,"longitude":17.0475}
+{"source_id":55038,"state_id":734,"country_code":"HR","name":"Ždralovi","latitude":45.87639,"longitude":16.875}
+{"source_id":55013,"state_id":734,"country_code":"HR","name":"Zrinski Topolovac","latitude":46.0212,"longitude":16.75509}
+{"source_id":54387,"state_id":737,"country_code":"HR","name":"Batrina","latitude":45.18944,"longitude":17.66639}
+{"source_id":54425,"state_id":737,"country_code":"HR","name":"Brodski Varoš","latitude":45.18111,"longitude":17.97861}
+{"source_id":54434,"state_id":737,"country_code":"HR","name":"Bukovlje","latitude":45.18528,"longitude":18.07}
+{"source_id":54441,"state_id":737,"country_code":"HR","name":"Cernik","latitude":45.28861,"longitude":17.38194}
+{"source_id":54450,"state_id":737,"country_code":"HR","name":"Davor","latitude":45.11528,"longitude":17.51639}
+{"source_id":54460,"state_id":737,"country_code":"HR","name":"Donji Andrijevci","latitude":45.18833,"longitude":18.29972}
+{"source_id":54490,"state_id":737,"country_code":"HR","name":"Garčin","latitude":45.18278,"longitude":18.18306}
+{"source_id":54498,"state_id":737,"country_code":"HR","name":"Gornji Bogićevci","latitude":45.25572,"longitude":17.23454}
+{"source_id":54534,"state_id":737,"country_code":"HR","name":"Grad Nova Gradiška","latitude":45.26667,"longitude":17.4}
+{"source_id":54551,"state_id":737,"country_code":"HR","name":"Grad Slavonski Brod","latitude":45.16267,"longitude":18.03062}
+{"source_id":54590,"state_id":737,"country_code":"HR","name":"Gundinci","latitude":45.15833,"longitude":18.49139}
+{"source_id":54661,"state_id":737,"country_code":"HR","name":"Korenica","latitude":45.22472,"longitude":18.16556}
+{"source_id":54672,"state_id":737,"country_code":"HR","name":"Kruševica","latitude":45.0775,"longitude":18.48278}
+{"source_id":54708,"state_id":737,"country_code":"HR","name":"Lužani","latitude":45.16806,"longitude":17.70694}
+{"source_id":54757,"state_id":737,"country_code":"HR","name":"Nova Gradiška","latitude":45.255,"longitude":17.38306}
+{"source_id":54774,"state_id":737,"country_code":"HR","name":"Okučani","latitude":45.26034,"longitude":17.19925}
+{"source_id":54778,"state_id":737,"country_code":"HR","name":"Oprisavci","latitude":45.15111,"longitude":18.22972}
+{"source_id":54790,"state_id":737,"country_code":"HR","name":"Oriovac","latitude":45.16611,"longitude":17.76}
+{"source_id":54819,"state_id":737,"country_code":"HR","name":"Podvinje","latitude":45.19028,"longitude":18.02694}
+{"source_id":54862,"state_id":737,"country_code":"HR","name":"Rešetari","latitude":45.26232,"longitude":17.42346}
+{"source_id":54874,"state_id":737,"country_code":"HR","name":"Ruščica","latitude":45.14667,"longitude":18.07944}
+{"source_id":54887,"state_id":737,"country_code":"HR","name":"Sibinj","latitude":45.19167,"longitude":17.90806}
+{"source_id":54889,"state_id":737,"country_code":"HR","name":"Sikirevci","latitude":45.10889,"longitude":18.46444}
+{"source_id":54897,"state_id":737,"country_code":"HR","name":"Slavonski Brod","latitude":45.16028,"longitude":18.01556}
+{"source_id":54899,"state_id":737,"country_code":"HR","name":"Slobodnica","latitude":45.16222,"longitude":17.93278}
+{"source_id":54910,"state_id":737,"country_code":"HR","name":"Stari Perkovci","latitude":45.2175,"longitude":18.34861}
+{"source_id":54957,"state_id":737,"country_code":"HR","name":"Velika Kopanica","latitude":45.15611,"longitude":18.39306}
+{"source_id":54995,"state_id":737,"country_code":"HR","name":"Vrpolje","latitude":45.21056,"longitude":18.40556}
+{"source_id":54419,"state_id":5834,"country_code":"HR","name":"Brezovica","latitude":45.72919,"longitude":15.91069}
+{"source_id":54438,"state_id":5834,"country_code":"HR","name":"Centar","latitude":45.81313,"longitude":15.97753}
+{"source_id":54579,"state_id":5834,"country_code":"HR","name":"Gradska četvrt Donji grad","latitude":45.80834,"longitude":15.96949}
+{"source_id":54580,"state_id":5834,"country_code":"HR","name":"Gradska četvrt Gornji Grad - Medvescak","latitude":45.8282,"longitude":15.97938}
+{"source_id":54581,"state_id":5834,"country_code":"HR","name":"Gradska četvrt Podsljeme","latitude":45.86097,"longitude":15.97996}
+{"source_id":54596,"state_id":5834,"country_code":"HR","name":"Horvati","latitude":45.7,"longitude":15.81667}
+{"source_id":54615,"state_id":5834,"country_code":"HR","name":"Jankomir","latitude":45.79167,"longitude":15.9}
+{"source_id":54623,"state_id":5834,"country_code":"HR","name":"Ježdovec","latitude":45.78333,"longitude":15.85}
+{"source_id":54636,"state_id":5834,"country_code":"HR","name":"Kašina","latitude":45.91134,"longitude":16.12436}
+{"source_id":54707,"state_id":5834,"country_code":"HR","name":"Lučko","latitude":45.76111,"longitude":15.87028}
+{"source_id":54760,"state_id":5834,"country_code":"HR","name":"Novi Zagreb","latitude":45.78333,"longitude":15.98333}
+{"source_id":54771,"state_id":5834,"country_code":"HR","name":"Odra","latitude":45.72979,"longitude":15.9924}
+{"source_id":54885,"state_id":5834,"country_code":"HR","name":"Sesvete","latitude":45.83333,"longitude":16.13333}
+{"source_id":54912,"state_id":5834,"country_code":"HR","name":"Stenjevec","latitude":45.80846,"longitude":15.88245}
+{"source_id":54917,"state_id":5834,"country_code":"HR","name":"Strmec","latitude":45.70843,"longitude":15.91674}
+{"source_id":55003,"state_id":5834,"country_code":"HR","name":"Zadvorsko","latitude":45.71978,"longitude":15.9088}
+{"source_id":55004,"state_id":5834,"country_code":"HR","name":"Zagreb","latitude":45.81444,"longitude":15.97798}
+{"source_id":164792,"state_id":728,"country_code":"HR","name":"Babino Polje","latitude":42.73538,"longitude":17.55068}
+{"source_id":164794,"state_id":728,"country_code":"HR","name":"Blato","latitude":42.7625,"longitude":17.48222}
+{"source_id":54437,"state_id":728,"country_code":"HR","name":"Cavtat","latitude":42.58111,"longitude":18.21806}
+{"source_id":55022,"state_id":728,"country_code":"HR","name":"Čibača","latitude":42.62889,"longitude":18.17111}
+{"source_id":54471,"state_id":728,"country_code":"HR","name":"Dubrovačko primorje","latitude":42.78988,"longitude":17.8624}
+{"source_id":54513,"state_id":728,"country_code":"HR","name":"Grad Dubrovnik","latitude":42.64861,"longitude":18.09397}
+{"source_id":54525,"state_id":728,"country_code":"HR","name":"Grad Korčula","latitude":42.95693,"longitude":17.13181}
+{"source_id":54544,"state_id":728,"country_code":"HR","name":"Grad Ploče","latitude":43.06667,"longitude":17.43333}
+{"source_id":54653,"state_id":728,"country_code":"HR","name":"Komin","latitude":43.04083,"longitude":17.53694}
+{"source_id":54656,"state_id":728,"country_code":"HR","name":"Konavle","latitude":42.5401,"longitude":18.33944}
+{"source_id":54662,"state_id":728,"country_code":"HR","name":"Korčula","latitude":42.96038,"longitude":17.13525}
+{"source_id":54684,"state_id":728,"country_code":"HR","name":"Lastovo","latitude":42.76757,"longitude":16.89708}
+{"source_id":54704,"state_id":728,"country_code":"HR","name":"Lumbarda","latitude":42.92278,"longitude":17.16722}
+{"source_id":54728,"state_id":728,"country_code":"HR","name":"Metković","latitude":43.05417,"longitude":17.64833}
+{"source_id":164783,"state_id":728,"country_code":"HR","name":"Mlini","latitude":42.62306,"longitude":18.20722}
+{"source_id":164793,"state_id":728,"country_code":"HR","name":"Mlinište","latitude":42.9925,"longitude":17.61583}
+{"source_id":54736,"state_id":728,"country_code":"HR","name":"Mljet","latitude":42.74439,"longitude":17.53645}
+{"source_id":54737,"state_id":728,"country_code":"HR","name":"Mokošica","latitude":42.67556,"longitude":18.09028}
+{"source_id":54785,"state_id":728,"country_code":"HR","name":"Općina Lastovo","latitude":42.75,"longitude":16.9}
+{"source_id":54780,"state_id":728,"country_code":"HR","name":"Opuzen","latitude":43.01528,"longitude":17.56556}
+{"source_id":54787,"state_id":728,"country_code":"HR","name":"Orebić","latitude":42.98556,"longitude":17.17472}
+{"source_id":164785,"state_id":728,"country_code":"HR","name":"Otrić-Seoci","latitude":43.15861,"longitude":17.45083}
+{"source_id":54813,"state_id":728,"country_code":"HR","name":"Podgora","latitude":42.84861,"longitude":17.83639}
+{"source_id":54821,"state_id":728,"country_code":"HR","name":"Pojezerje","latitude":43.15741,"longitude":17.45152}
+{"source_id":164787,"state_id":728,"country_code":"HR","name":"Slano","latitude":42.78611,"longitude":17.89194}
+{"source_id":54898,"state_id":728,"country_code":"HR","name":"Slivno","latitude":42.95864,"longitude":17.54431}
+{"source_id":54900,"state_id":728,"country_code":"HR","name":"Smokvica","latitude":42.93056,"longitude":16.89639}
+{"source_id":164790,"state_id":728,"country_code":"HR","name":"Srebreno","latitude":42.62333,"longitude":18.19611}
+{"source_id":54914,"state_id":728,"country_code":"HR","name":"Ston","latitude":42.83861,"longitude":17.69639}
+{"source_id":54954,"state_id":728,"country_code":"HR","name":"Vela Luka","latitude":42.96333,"longitude":16.7225}
+{"source_id":55007,"state_id":728,"country_code":"HR","name":"Zažablje","latitude":43.01113,"longitude":17.65683}
+{"source_id":55041,"state_id":728,"country_code":"HR","name":"Žrnovo","latitude":42.95111,"longitude":17.11417}
+{"source_id":55042,"state_id":728,"country_code":"HR","name":"Župa dubrovačka","latitude":42.62683,"longitude":18.19475}
+{"source_id":54384,"state_id":743,"country_code":"HR","name":"Bale","latitude":45.04056,"longitude":13.78361}
+{"source_id":54385,"state_id":743,"country_code":"HR","name":"Bale-Valle","latitude":45.04089,"longitude":13.78565}
+{"source_id":54426,"state_id":743,"country_code":"HR","name":"Brtonigla","latitude":45.38139,"longitude":13.62944}
+{"source_id":54427,"state_id":743,"country_code":"HR","name":"Brtonigla-Verteneglio","latitude":45.37918,"longitude":13.62554}
+{"source_id":54432,"state_id":743,"country_code":"HR","name":"Buje","latitude":45.41,"longitude":13.66194}
+{"source_id":54433,"state_id":743,"country_code":"HR","name":"Buje-Buie","latitude":45.4079,"longitude":13.65914}
+{"source_id":54436,"state_id":743,"country_code":"HR","name":"Buzet","latitude":45.40944,"longitude":13.96667}
+{"source_id":54479,"state_id":743,"country_code":"HR","name":"Fažana","latitude":44.9275,"longitude":13.80361}
+{"source_id":54480,"state_id":743,"country_code":"HR","name":"Fažana-Fasana","latitude":44.92822,"longitude":13.80548}
+{"source_id":54483,"state_id":743,"country_code":"HR","name":"Funtana","latitude":45.17472,"longitude":13.605}
+{"source_id":54484,"state_id":743,"country_code":"HR","name":"Funtana-Fontane","latitude":45.17483,"longitude":13.60627}
+{"source_id":54487,"state_id":743,"country_code":"HR","name":"Galižana","latitude":44.93167,"longitude":13.86861}
+{"source_id":54506,"state_id":743,"country_code":"HR","name":"Grad Buzet","latitude":45.41667,"longitude":13.96667}
+{"source_id":54530,"state_id":743,"country_code":"HR","name":"Grad Labin","latitude":45.08333,"longitude":14.13333}
+{"source_id":54542,"state_id":743,"country_code":"HR","name":"Grad Pazin","latitude":45.23333,"longitude":13.93333}
+{"source_id":54585,"state_id":743,"country_code":"HR","name":"Grožnjan","latitude":45.37889,"longitude":13.72389}
+{"source_id":54586,"state_id":743,"country_code":"HR","name":"Grožnjan-Grisignana","latitude":45.37728,"longitude":13.72145}
+{"source_id":54629,"state_id":743,"country_code":"HR","name":"Kanfanar","latitude":45.12194,"longitude":13.83917}
+{"source_id":54634,"state_id":743,"country_code":"HR","name":"Karojba","latitude":45.30083,"longitude":13.82306}
+{"source_id":164791,"state_id":743,"country_code":"HR","name":"Kaštelir","latitude":45.30333,"longitude":13.68528}
+{"source_id":54644,"state_id":743,"country_code":"HR","name":"Kaštelir-Labinci","latitude":45.30277,"longitude":13.68841}
+{"source_id":54681,"state_id":743,"country_code":"HR","name":"Labin","latitude":45.095,"longitude":14.11972}
+{"source_id":54691,"state_id":743,"country_code":"HR","name":"Ližnjan","latitude":44.82833,"longitude":13.95694}
+{"source_id":54692,"state_id":743,"country_code":"HR","name":"Ližnjan-Lisignano","latitude":44.82765,"longitude":13.96028}
+{"source_id":54706,"state_id":743,"country_code":"HR","name":"Lupoglav","latitude":45.35204,"longitude":14.10846}
+{"source_id":54722,"state_id":743,"country_code":"HR","name":"Marčana","latitude":44.95528,"longitude":13.95389}
+{"source_id":54727,"state_id":743,"country_code":"HR","name":"Medulin","latitude":44.8225,"longitude":13.935}
+{"source_id":54739,"state_id":743,"country_code":"HR","name":"Motovun","latitude":45.33667,"longitude":13.82861}
+{"source_id":54740,"state_id":743,"country_code":"HR","name":"Motovun-Montona","latitude":45.33633,"longitude":13.82977}
+{"source_id":54763,"state_id":743,"country_code":"HR","name":"Novigrad","latitude":45.31669,"longitude":13.56155}
+{"source_id":54761,"state_id":743,"country_code":"HR","name":"Novigrad","latitude":45.315,"longitude":13.55806}
+{"source_id":54784,"state_id":743,"country_code":"HR","name":"Općina Lanišće","latitude":45.4352,"longitude":14.08196}
+{"source_id":54779,"state_id":743,"country_code":"HR","name":"Oprtalj-Portole","latitude":45.38226,"longitude":13.82406}
+{"source_id":54800,"state_id":743,"country_code":"HR","name":"Pazin","latitude":45.24028,"longitude":13.93667}
+{"source_id":54826,"state_id":743,"country_code":"HR","name":"Poreč","latitude":45.22567,"longitude":13.59511}
+{"source_id":54827,"state_id":743,"country_code":"HR","name":"Poreč-Parenzo","latitude":45.22717,"longitude":13.59653}
+{"source_id":54844,"state_id":743,"country_code":"HR","name":"Pula","latitude":44.86833,"longitude":13.84806}
+{"source_id":54845,"state_id":743,"country_code":"HR","name":"Pula-Pola","latitude":44.86711,"longitude":13.84882}
+{"source_id":54850,"state_id":743,"country_code":"HR","name":"Rabac","latitude":45.07944,"longitude":14.1575}
+{"source_id":54855,"state_id":743,"country_code":"HR","name":"Raša","latitude":45.08028,"longitude":14.07889}
+{"source_id":54867,"state_id":743,"country_code":"HR","name":"Rovinj","latitude":45.08,"longitude":13.64}
+{"source_id":54868,"state_id":743,"country_code":"HR","name":"Rovinj-Rovigno","latitude":45.0819,"longitude":13.6397}
+{"source_id":54925,"state_id":743,"country_code":"HR","name":"Sveta Nedelja","latitude":45.14932,"longitude":14.09889}
+{"source_id":54931,"state_id":743,"country_code":"HR","name":"Sveti Lovreč","latitude":45.1777,"longitude":13.74317}
+{"source_id":54933,"state_id":743,"country_code":"HR","name":"Tar","latitude":45.30083,"longitude":13.62528}
+{"source_id":54934,"state_id":743,"country_code":"HR","name":"Tar-Vabriga-Torre Abrega","latitude":45.29946,"longitude":13.62489}
+{"source_id":54949,"state_id":743,"country_code":"HR","name":"Umag","latitude":45.43139,"longitude":13.52389}
+{"source_id":54950,"state_id":743,"country_code":"HR","name":"Umag-Umago","latitude":45.43462,"longitude":13.52589}
+{"source_id":54951,"state_id":743,"country_code":"HR","name":"Valbandon","latitude":44.91879,"longitude":13.81344}
+{"source_id":54967,"state_id":743,"country_code":"HR","name":"Vinež","latitude":45.09806,"longitude":14.10694}
+{"source_id":54977,"state_id":743,"country_code":"HR","name":"Višnjan-Visignano","latitude":45.27614,"longitude":13.72128}
+{"source_id":54979,"state_id":743,"country_code":"HR","name":"Vižinada-Visinada","latitude":45.33126,"longitude":13.75943}
+{"source_id":54982,"state_id":743,"country_code":"HR","name":"Vodnjan","latitude":44.95944,"longitude":13.85167}
+{"source_id":54983,"state_id":743,"country_code":"HR","name":"Vodnjan-Dignano","latitude":44.96187,"longitude":13.85041}
+{"source_id":54996,"state_id":743,"country_code":"HR","name":"Vrsar","latitude":45.14917,"longitude":13.60528}
+{"source_id":54997,"state_id":743,"country_code":"HR","name":"Vrsar-Orsera","latitude":45.15074,"longitude":13.60558}
+{"source_id":55039,"state_id":743,"country_code":"HR","name":"Žminj","latitude":45.14278,"longitude":13.90889}
+{"source_id":164778,"state_id":5069,"country_code":"HR","name":"Karlovac","latitude":45.49167,"longitude":15.55}
+{"source_id":54469,"state_id":742,"country_code":"HR","name":"Drnje","latitude":46.20694,"longitude":16.91694}
+{"source_id":55024,"state_id":742,"country_code":"HR","name":"Đelekovec","latitude":46.24989,"longitude":16.87011}
+{"source_id":55027,"state_id":742,"country_code":"HR","name":"Đurđevac","latitude":46.03972,"longitude":17.07168}
+{"source_id":54481,"state_id":742,"country_code":"HR","name":"Ferdinandovac","latitude":46.05,"longitude":17.2}
+{"source_id":54492,"state_id":742,"country_code":"HR","name":"Gola","latitude":46.19583,"longitude":17.05806}
+{"source_id":54496,"state_id":742,"country_code":"HR","name":"Gornja Rijeka","latitude":46.10977,"longitude":16.39079}
+{"source_id":54524,"state_id":742,"country_code":"HR","name":"Grad Koprivnica","latitude":46.16667,"longitude":16.83333}
+{"source_id":54527,"state_id":742,"country_code":"HR","name":"Grad Križevci","latitude":46.03333,"longitude":16.56667}
+{"source_id":54594,"state_id":742,"country_code":"HR","name":"Hlebine","latitude":46.15694,"longitude":16.96278}
+{"source_id":54626,"state_id":742,"country_code":"HR","name":"Kalinovac","latitude":46.02944,"longitude":17.11556}
+{"source_id":54659,"state_id":742,"country_code":"HR","name":"Koprivnica","latitude":46.16278,"longitude":16.8275}
+{"source_id":54660,"state_id":742,"country_code":"HR","name":"Koprivnički Ivanec","latitude":46.19907,"longitude":16.81629}
+{"source_id":54670,"state_id":742,"country_code":"HR","name":"Križevci","latitude":46.02194,"longitude":16.5425}
+{"source_id":54685,"state_id":742,"country_code":"HR","name":"Legrad","latitude":46.2975,"longitude":16.85667}
+{"source_id":54738,"state_id":742,"country_code":"HR","name":"Molve","latitude":46.10917,"longitude":17.03167}
+{"source_id":54765,"state_id":742,"country_code":"HR","name":"Novo Virje","latitude":46.09834,"longitude":17.15215}
+{"source_id":54803,"state_id":742,"country_code":"HR","name":"Peteranec","latitude":46.19222,"longitude":16.89167}
+{"source_id":54854,"state_id":742,"country_code":"HR","name":"Rasinja","latitude":46.18389,"longitude":16.70667}
+{"source_id":54857,"state_id":742,"country_code":"HR","name":"Reka","latitude":46.13028,"longitude":16.76694}
+{"source_id":54888,"state_id":742,"country_code":"HR","name":"Sigetec","latitude":46.18833,"longitude":16.93583}
+{"source_id":54972,"state_id":742,"country_code":"HR","name":"Virje","latitude":46.06722,"longitude":16.99}
+{"source_id":54390,"state_id":729,"country_code":"HR","name":"Bedekovčina","latitude":46.04111,"longitude":15.99639}
+{"source_id":54430,"state_id":729,"country_code":"HR","name":"Budinščina","latitude":46.12785,"longitude":16.20415}
+{"source_id":55026,"state_id":729,"country_code":"HR","name":"Đurmanec","latitude":46.19708,"longitude":15.83786}
+{"source_id":164786,"state_id":729,"country_code":"HR","name":"Gornje Jesenje","latitude":46.20639,"longitude":15.9125}
+{"source_id":54510,"state_id":729,"country_code":"HR","name":"Grad Donja Stubica","latitude":45.97955,"longitude":15.97069}
+{"source_id":54523,"state_id":729,"country_code":"HR","name":"Grad Klanjec","latitude":46.04977,"longitude":15.74615}
+{"source_id":54526,"state_id":729,"country_code":"HR","name":"Grad Krapina","latitude":46.15968,"longitude":15.87258}
+{"source_id":54566,"state_id":729,"country_code":"HR","name":"Grad Zabok","latitude":46.02808,"longitude":15.90855}
+{"source_id":54568,"state_id":729,"country_code":"HR","name":"Grad Zlatar","latitude":46.09198,"longitude":16.07695}
+{"source_id":54622,"state_id":729,"country_code":"HR","name":"Jesenje","latitude":46.20724,"longitude":15.88194}
+{"source_id":54648,"state_id":729,"country_code":"HR","name":"Klanjec","latitude":46.04982,"longitude":15.74418}
+{"source_id":54657,"state_id":729,"country_code":"HR","name":"Konjščina","latitude":46.05435,"longitude":16.17763}
+{"source_id":54667,"state_id":729,"country_code":"HR","name":"Krapina","latitude":46.16083,"longitude":15.87889}
+{"source_id":54674,"state_id":729,"country_code":"HR","name":"Kumrovec","latitude":46.0775,"longitude":15.67556}
+{"source_id":54725,"state_id":729,"country_code":"HR","name":"Mače","latitude":46.09472,"longitude":16.03528}
+{"source_id":54714,"state_id":729,"country_code":"HR","name":"Marija Bistrica","latitude":46.00611,"longitude":16.11111}
+{"source_id":54731,"state_id":729,"country_code":"HR","name":"Mihovljan","latitude":46.13306,"longitude":15.97222}
+{"source_id":54791,"state_id":729,"country_code":"HR","name":"Oroslavje","latitude":45.99672,"longitude":15.91507}
+{"source_id":54832,"state_id":729,"country_code":"HR","name":"Pregrada","latitude":46.16417,"longitude":15.75083}
+{"source_id":54851,"state_id":729,"country_code":"HR","name":"Radoboj","latitude":46.16639,"longitude":15.92361}
+{"source_id":54918,"state_id":729,"country_code":"HR","name":"Stubičke Toplice","latitude":45.97585,"longitude":15.93238}
+{"source_id":54930,"state_id":729,"country_code":"HR","name":"Sveti Križ Začretje","latitude":46.08224,"longitude":15.90704}
+{"source_id":55001,"state_id":729,"country_code":"HR","name":"Zabok","latitude":46.02944,"longitude":15.915}
+{"source_id":55010,"state_id":729,"country_code":"HR","name":"Zlatar","latitude":46.09417,"longitude":16.07083}
+{"source_id":55011,"state_id":729,"country_code":"HR","name":"Zlatar Bistrica","latitude":46.04788,"longitude":16.08527}
+{"source_id":54422,"state_id":731,"country_code":"HR","name":"Brinje","latitude":45.0025,"longitude":15.13389}
+{"source_id":54501,"state_id":731,"country_code":"HR","name":"Gospić","latitude":44.54611,"longitude":15.37472}
+{"source_id":54633,"state_id":731,"country_code":"HR","name":"Karlobag","latitude":44.5275,"longitude":15.07389}
+{"source_id":164780,"state_id":731,"country_code":"HR","name":"Korenica","latitude":44.74389,"longitude":15.70972}
+{"source_id":54690,"state_id":731,"country_code":"HR","name":"Lički Osik","latitude":44.60389,"longitude":15.42472}
+{"source_id":54758,"state_id":731,"country_code":"HR","name":"Novalja","latitude":44.55778,"longitude":14.88667}
+{"source_id":54796,"state_id":731,"country_code":"HR","name":"Otočac","latitude":44.86944,"longitude":15.2375}
+{"source_id":54802,"state_id":731,"country_code":"HR","name":"Perušić","latitude":44.64944,"longitude":15.38333}
+{"source_id":54812,"state_id":731,"country_code":"HR","name":"Plitvička Jezera","latitude":44.88053,"longitude":15.62123}
+{"source_id":54824,"state_id":731,"country_code":"HR","name":"Popovača","latitude":44.63917,"longitude":15.17917}
+{"source_id":54884,"state_id":731,"country_code":"HR","name":"Senj","latitude":44.98944,"longitude":14.90583}
+{"source_id":54392,"state_id":726,"country_code":"HR","name":"Belica","latitude":46.40417,"longitude":16.51833}
+{"source_id":55015,"state_id":726,"country_code":"HR","name":"Čakovec","latitude":46.38444,"longitude":16.43389}
+{"source_id":54451,"state_id":726,"country_code":"HR","name":"Dekanovec","latitude":46.44861,"longitude":16.58472}
+{"source_id":54455,"state_id":726,"country_code":"HR","name":"Domašinec","latitude":46.4325,"longitude":16.6}
+{"source_id":54493,"state_id":726,"country_code":"HR","name":"Goričan","latitude":46.38417,"longitude":16.68083}
+{"source_id":54570,"state_id":726,"country_code":"HR","name":"Grad Čakovec","latitude":46.38583,"longitude":16.43333}
+{"source_id":54595,"state_id":726,"country_code":"HR","name":"Hodošan","latitude":46.39528,"longitude":16.64389}
+{"source_id":54606,"state_id":726,"country_code":"HR","name":"Ivanovec","latitude":46.36833,"longitude":16.47667}
+{"source_id":54663,"state_id":726,"country_code":"HR","name":"Kotoriba","latitude":46.355,"longitude":16.81806}
+{"source_id":54675,"state_id":726,"country_code":"HR","name":"Kuršanec","latitude":46.33028,"longitude":16.40167}
+{"source_id":54697,"state_id":726,"country_code":"HR","name":"Lopatinec","latitude":46.43333,"longitude":16.38333}
+{"source_id":54726,"state_id":726,"country_code":"HR","name":"Mačkovec","latitude":46.42417,"longitude":16.43361}
+{"source_id":54711,"state_id":726,"country_code":"HR","name":"Mala Subotica","latitude":46.37616,"longitude":16.52893}
+{"source_id":54730,"state_id":726,"country_code":"HR","name":"Mihovljan","latitude":46.40861,"longitude":16.44806}
+{"source_id":54744,"state_id":726,"country_code":"HR","name":"Mursko Središće","latitude":46.50944,"longitude":16.44111}
+{"source_id":54749,"state_id":726,"country_code":"HR","name":"Nedelišće","latitude":46.37583,"longitude":16.3875}
+{"source_id":54764,"state_id":726,"country_code":"HR","name":"Novo Selo Rok","latitude":46.42839,"longitude":16.46215}
+{"source_id":54788,"state_id":726,"country_code":"HR","name":"Orehovica","latitude":46.33167,"longitude":16.50694}
+{"source_id":54801,"state_id":726,"country_code":"HR","name":"Peklenica","latitude":46.49528,"longitude":16.47611}
+{"source_id":54818,"state_id":726,"country_code":"HR","name":"Podturen","latitude":46.46472,"longitude":16.54306}
+{"source_id":54834,"state_id":726,"country_code":"HR","name":"Prelog","latitude":46.335,"longitude":16.61556}
+{"source_id":54836,"state_id":726,"country_code":"HR","name":"Pribislavec","latitude":46.3925,"longitude":16.4825}
+{"source_id":55029,"state_id":726,"country_code":"HR","name":"Šenkovec","latitude":46.40889,"longitude":16.42167}
+{"source_id":54915,"state_id":726,"country_code":"HR","name":"Strahoninec","latitude":46.36889,"longitude":16.415}
+{"source_id":54929,"state_id":726,"country_code":"HR","name":"Sveti Juraj na Bregu","latitude":46.42853,"longitude":16.38525}
+{"source_id":54988,"state_id":726,"country_code":"HR","name":"Vratišinec","latitude":46.47806,"longitude":16.45778}
+{"source_id":54381,"state_id":740,"country_code":"HR","name":"Antunovac","latitude":45.49083,"longitude":18.675}
+{"source_id":54391,"state_id":740,"country_code":"HR","name":"Beli Manastir","latitude":45.77,"longitude":18.60361}
+{"source_id":54393,"state_id":740,"country_code":"HR","name":"Belišće","latitude":45.68028,"longitude":18.40583}
+{"source_id":54398,"state_id":740,"country_code":"HR","name":"Bijelo Brdo","latitude":45.51722,"longitude":18.87083}
+{"source_id":54399,"state_id":740,"country_code":"HR","name":"Bilje","latitude":45.60694,"longitude":18.74389}
+{"source_id":54402,"state_id":740,"country_code":"HR","name":"Bistrinci","latitude":45.69167,"longitude":18.39861}
+{"source_id":54403,"state_id":740,"country_code":"HR","name":"Bizovac","latitude":45.59278,"longitude":18.45889}
+{"source_id":54421,"state_id":740,"country_code":"HR","name":"Brijest","latitude":45.52056,"longitude":18.67194}
+{"source_id":54431,"state_id":740,"country_code":"HR","name":"Budrovci","latitude":45.27111,"longitude":18.44861}
+{"source_id":55020,"state_id":740,"country_code":"HR","name":"Čeminac","latitude":45.68639,"longitude":18.6675}
+{"source_id":55021,"state_id":740,"country_code":"HR","name":"Čepin","latitude":45.52361,"longitude":18.56333}
+{"source_id":54447,"state_id":740,"country_code":"HR","name":"Dalj","latitude":45.48438,"longitude":18.9861}
+{"source_id":54448,"state_id":740,"country_code":"HR","name":"Darda","latitude":45.62806,"longitude":18.69972}
+{"source_id":54461,"state_id":740,"country_code":"HR","name":"Donji Miholjac","latitude":45.76083,"longitude":18.16722}
+{"source_id":54464,"state_id":740,"country_code":"HR","name":"Draž","latitude":45.84222,"longitude":18.78861}
+{"source_id":55023,"state_id":740,"country_code":"HR","name":"Đakovo","latitude":45.30833,"longitude":18.41056}
+{"source_id":55014,"state_id":740,"country_code":"HR","name":"Đurđenovac","latitude":45.54333,"longitude":18.04583}
+{"source_id":54476,"state_id":740,"country_code":"HR","name":"Erdut","latitude":45.52639,"longitude":19.06028}
+{"source_id":54477,"state_id":740,"country_code":"HR","name":"Ernestinovo","latitude":45.45194,"longitude":18.65917}
+{"source_id":54482,"state_id":740,"country_code":"HR","name":"Feričanci","latitude":45.52889,"longitude":17.97583}
+{"source_id":54494,"state_id":740,"country_code":"HR","name":"Gorjani","latitude":45.39889,"longitude":18.37222}
+{"source_id":54503,"state_id":740,"country_code":"HR","name":"Grad Beli Manastir","latitude":45.77219,"longitude":18.61084}
+{"source_id":54511,"state_id":740,"country_code":"HR","name":"Grad Donji Miholjac","latitude":45.75,"longitude":18.16667}
+{"source_id":54533,"state_id":740,"country_code":"HR","name":"Grad Našice","latitude":45.5,"longitude":18.1}
+{"source_id":54540,"state_id":740,"country_code":"HR","name":"Grad Osijek","latitude":45.58333,"longitude":18.66667}
+{"source_id":54556,"state_id":740,"country_code":"HR","name":"Grad Valpovo","latitude":45.66667,"longitude":18.41667}
+{"source_id":54610,"state_id":740,"country_code":"HR","name":"Jagodnjak","latitude":45.69917,"longitude":18.57694}
+{"source_id":54619,"state_id":740,"country_code":"HR","name":"Jelisavac","latitude":45.52889,"longitude":18.15611}
+{"source_id":54624,"state_id":740,"country_code":"HR","name":"Josipovac","latitude":45.58278,"longitude":18.58139}
+{"source_id":54632,"state_id":740,"country_code":"HR","name":"Karanac","latitude":45.76056,"longitude":18.68444}
+{"source_id":54651,"state_id":740,"country_code":"HR","name":"Kneževi Vinogradi","latitude":45.75028,"longitude":18.73306}
+{"source_id":54664,"state_id":740,"country_code":"HR","name":"Koška","latitude":45.54528,"longitude":18.28583}
+{"source_id":54680,"state_id":740,"country_code":"HR","name":"Kuševac","latitude":45.34778,"longitude":18.42889}
+{"source_id":54682,"state_id":740,"country_code":"HR","name":"Ladimirevci","latitude":45.62556,"longitude":18.44861}
+{"source_id":54683,"state_id":740,"country_code":"HR","name":"Laslovo","latitude":45.415,"longitude":18.69611}
+{"source_id":54709,"state_id":740,"country_code":"HR","name":"Magadenovac","latitude":45.66159,"longitude":18.18679}
+{"source_id":54715,"state_id":740,"country_code":"HR","name":"Marijanci","latitude":45.66645,"longitude":18.29284}
+{"source_id":54717,"state_id":740,"country_code":"HR","name":"Marjanci","latitude":45.66694,"longitude":18.29222}
+{"source_id":54718,"state_id":740,"country_code":"HR","name":"Markovac Našički","latitude":45.49389,"longitude":18.12556}
+{"source_id":54720,"state_id":740,"country_code":"HR","name":"Martin","latitude":45.49222,"longitude":18.06667}
+{"source_id":54748,"state_id":740,"country_code":"HR","name":"Našice","latitude":45.48861,"longitude":18.08778}
+{"source_id":54792,"state_id":740,"country_code":"HR","name":"Osijek","latitude":45.55111,"longitude":18.69389}
+{"source_id":54804,"state_id":740,"country_code":"HR","name":"Petlovac","latitude":45.75833,"longitude":18.52806}
+{"source_id":54806,"state_id":740,"country_code":"HR","name":"Petrijevci","latitude":45.61278,"longitude":18.53528}
+{"source_id":54810,"state_id":740,"country_code":"HR","name":"Piškorevci","latitude":45.25528,"longitude":18.40417}
+{"source_id":54814,"state_id":740,"country_code":"HR","name":"Podgorač","latitude":45.45861,"longitude":18.22278}
+{"source_id":54816,"state_id":740,"country_code":"HR","name":"Podravska Moslavina","latitude":45.78456,"longitude":17.9841}
+{"source_id":54877,"state_id":740,"country_code":"HR","name":"Sarvaš","latitude":45.52722,"longitude":18.8375}
+{"source_id":54878,"state_id":740,"country_code":"HR","name":"Satnica Đakovačka","latitude":45.35367,"longitude":18.37729}
+{"source_id":54883,"state_id":740,"country_code":"HR","name":"Semeljci","latitude":45.36056,"longitude":18.54361}
+{"source_id":55031,"state_id":740,"country_code":"HR","name":"Široko Polje","latitude":45.40528,"longitude":18.4725}
+{"source_id":55034,"state_id":740,"country_code":"HR","name":"Šodolovci","latitude":45.4,"longitude":18.62028}
+{"source_id":54916,"state_id":740,"country_code":"HR","name":"Strizivojna","latitude":45.22611,"longitude":18.42389}
+{"source_id":54935,"state_id":740,"country_code":"HR","name":"Tenja","latitude":45.49806,"longitude":18.74722}
+{"source_id":54952,"state_id":740,"country_code":"HR","name":"Valpovo","latitude":45.66083,"longitude":18.41861}
+{"source_id":54963,"state_id":740,"country_code":"HR","name":"Velimirovac","latitude":45.52361,"longitude":18.10944}
+{"source_id":54966,"state_id":740,"country_code":"HR","name":"Viljevo","latitude":45.75139,"longitude":18.06306}
+{"source_id":54975,"state_id":740,"country_code":"HR","name":"Viškovci","latitude":45.345,"longitude":18.46222}
+{"source_id":54978,"state_id":740,"country_code":"HR","name":"Višnjevac","latitude":45.56861,"longitude":18.61389}
+{"source_id":54980,"state_id":740,"country_code":"HR","name":"Vladislavci","latitude":45.45944,"longitude":18.57417}
+{"source_id":54999,"state_id":740,"country_code":"HR","name":"Vuka","latitude":45.43389,"longitude":18.505}
+{"source_id":54415,"state_id":724,"country_code":"HR","name":"Brestovac","latitude":45.33056,"longitude":17.59694}
+{"source_id":54541,"state_id":724,"country_code":"HR","name":"Grad Pakrac","latitude":45.43333,"longitude":17.2}
+{"source_id":54545,"state_id":724,"country_code":"HR","name":"Grad Požega","latitude":45.33333,"longitude":17.66667}
+{"source_id":54612,"state_id":724,"country_code":"HR","name":"Jakšić","latitude":45.35765,"longitude":17.76502}
+{"source_id":54631,"state_id":724,"country_code":"HR","name":"Kaptol","latitude":45.43472,"longitude":17.72611}
+{"source_id":54677,"state_id":724,"country_code":"HR","name":"Kutjevo","latitude":45.42611,"longitude":17.8825}
+{"source_id":54688,"state_id":724,"country_code":"HR","name":"Lipik","latitude":45.41139,"longitude":17.15222}
+{"source_id":54799,"state_id":724,"country_code":"HR","name":"Pakrac","latitude":45.43639,"longitude":17.18889}
+{"source_id":54811,"state_id":724,"country_code":"HR","name":"Pleternica","latitude":45.28861,"longitude":17.80639}
+{"source_id":54830,"state_id":724,"country_code":"HR","name":"Požega","latitude":45.34028,"longitude":17.68528}
+{"source_id":54955,"state_id":724,"country_code":"HR","name":"Velika","latitude":45.45444,"longitude":17.66139}
+{"source_id":54964,"state_id":724,"country_code":"HR","name":"Vidovci","latitude":45.3325,"longitude":17.71472}
+{"source_id":54383,"state_id":735,"country_code":"HR","name":"Bakar","latitude":45.30861,"longitude":14.53028}
+{"source_id":54386,"state_id":735,"country_code":"HR","name":"Banjol","latitude":44.75,"longitude":14.78333}
+{"source_id":54388,"state_id":735,"country_code":"HR","name":"Baška","latitude":44.97028,"longitude":14.75333}
+{"source_id":54420,"state_id":735,"country_code":"HR","name":"Bribir","latitude":45.16111,"longitude":14.76472}
+{"source_id":54435,"state_id":735,"country_code":"HR","name":"Buzdohanj","latitude":45.34528,"longitude":14.48833}
+{"source_id":55016,"state_id":735,"country_code":"HR","name":"Čavle","latitude":45.35194,"longitude":14.48389}
+{"source_id":54442,"state_id":735,"country_code":"HR","name":"Cernik","latitude":45.34361,"longitude":14.50222}
+{"source_id":54444,"state_id":735,"country_code":"HR","name":"Cres","latitude":44.96111,"longitude":14.4084}
+{"source_id":54445,"state_id":735,"country_code":"HR","name":"Crikvenica","latitude":45.17722,"longitude":14.69278}
+{"source_id":54452,"state_id":735,"country_code":"HR","name":"Delnice","latitude":45.40083,"longitude":14.79972}
+{"source_id":54465,"state_id":735,"country_code":"HR","name":"Dražice","latitude":45.39083,"longitude":14.47028}
+{"source_id":54466,"state_id":735,"country_code":"HR","name":"Drenova","latitude":45.35,"longitude":14.43028}
+{"source_id":54485,"state_id":735,"country_code":"HR","name":"Fužine","latitude":45.30528,"longitude":14.71556}
+{"source_id":54569,"state_id":735,"country_code":"HR","name":"Grad Čabar","latitude":45.58333,"longitude":14.58333}
+{"source_id":54507,"state_id":735,"country_code":"HR","name":"Grad Crikvenica","latitude":45.16667,"longitude":14.7}
+{"source_id":54509,"state_id":735,"country_code":"HR","name":"Grad Delnice","latitude":45.39806,"longitude":14.80111}
+{"source_id":54528,"state_id":735,"country_code":"HR","name":"Grad Krk","latitude":45.02829,"longitude":14.57233}
+{"source_id":54538,"state_id":735,"country_code":"HR","name":"Grad Opatija","latitude":45.33333,"longitude":14.26667}
+{"source_id":54546,"state_id":735,"country_code":"HR","name":"Grad Rijeka","latitude":45.32693,"longitude":14.43758}
+{"source_id":54563,"state_id":735,"country_code":"HR","name":"Grad Vrbovsko","latitude":45.37542,"longitude":15.07856}
+{"source_id":54598,"state_id":735,"country_code":"HR","name":"Hreljin","latitude":45.2825,"longitude":14.59917}
+{"source_id":54609,"state_id":735,"country_code":"HR","name":"Jadranovo","latitude":45.23111,"longitude":14.61833}
+{"source_id":54628,"state_id":735,"country_code":"HR","name":"Kampor","latitude":44.775,"longitude":14.71861}
+{"source_id":54635,"state_id":735,"country_code":"HR","name":"Kastav","latitude":45.37528,"longitude":14.34861}
+{"source_id":54647,"state_id":735,"country_code":"HR","name":"Klana","latitude":45.44694,"longitude":14.37694}
+{"source_id":54666,"state_id":735,"country_code":"HR","name":"Kraljevica","latitude":45.27395,"longitude":14.5683}
+{"source_id":54668,"state_id":735,"country_code":"HR","name":"Krasica","latitude":45.30972,"longitude":14.55556}
+{"source_id":54671,"state_id":735,"country_code":"HR","name":"Krk","latitude":45.02744,"longitude":14.57542}
+{"source_id":54696,"state_id":735,"country_code":"HR","name":"Lopar","latitude":44.8325,"longitude":14.73028}
+{"source_id":54699,"state_id":735,"country_code":"HR","name":"Lovran","latitude":45.29194,"longitude":14.27417}
+{"source_id":54712,"state_id":735,"country_code":"HR","name":"Mali Lošinj","latitude":44.53056,"longitude":14.46861}
+{"source_id":164784,"state_id":735,"country_code":"HR","name":"Malinska","latitude":45.12417,"longitude":14.52828}
+{"source_id":54713,"state_id":735,"country_code":"HR","name":"Malinska-Dubašnica","latitude":45.12277,"longitude":14.52873}
+{"source_id":54723,"state_id":735,"country_code":"HR","name":"Marčelji","latitude":45.39611,"longitude":14.38944}
+{"source_id":54716,"state_id":735,"country_code":"HR","name":"Marinići","latitude":45.365,"longitude":14.39389}
+{"source_id":54724,"state_id":735,"country_code":"HR","name":"Matulji","latitude":45.36167,"longitude":14.325}
+{"source_id":54729,"state_id":735,"country_code":"HR","name":"Mihotići","latitude":45.36125,"longitude":14.30553}
+{"source_id":54743,"state_id":735,"country_code":"HR","name":"Mrkopalj","latitude":45.31556,"longitude":14.85528}
+{"source_id":54755,"state_id":735,"country_code":"HR","name":"Njivice","latitude":45.15806,"longitude":14.53861}
+{"source_id":54759,"state_id":735,"country_code":"HR","name":"Novi Vinodolski","latitude":45.12806,"longitude":14.78889}
+{"source_id":54776,"state_id":735,"country_code":"HR","name":"Omišalj","latitude":45.21134,"longitude":14.55495}
+{"source_id":54777,"state_id":735,"country_code":"HR","name":"Opatija","latitude":45.33771,"longitude":14.30515}
+{"source_id":54815,"state_id":735,"country_code":"HR","name":"Podhum","latitude":45.38722,"longitude":14.47944}
+{"source_id":54846,"state_id":735,"country_code":"HR","name":"Punat","latitude":45.01472,"longitude":14.62889}
+{"source_id":54849,"state_id":735,"country_code":"HR","name":"Rab","latitude":44.75769,"longitude":14.75906}
+{"source_id":54863,"state_id":735,"country_code":"HR","name":"Rijeka","latitude":45.32673,"longitude":14.44241}
+{"source_id":54870,"state_id":735,"country_code":"HR","name":"Rubeši","latitude":45.36694,"longitude":14.34806}
+{"source_id":54882,"state_id":735,"country_code":"HR","name":"Selce","latitude":45.15639,"longitude":14.72111}
+{"source_id":54893,"state_id":735,"country_code":"HR","name":"Skrad","latitude":45.42778,"longitude":14.91111}
+{"source_id":55033,"state_id":735,"country_code":"HR","name":"Škrljevo","latitude":45.32053,"longitude":14.53268}
+{"source_id":54924,"state_id":735,"country_code":"HR","name":"Supetarska Draga","latitude":44.7975,"longitude":14.72472}
+{"source_id":54970,"state_id":735,"country_code":"HR","name":"Vinodolska općina","latitude":45.22219,"longitude":14.68941}
+{"source_id":54976,"state_id":735,"country_code":"HR","name":"Viškovo","latitude":45.37572,"longitude":14.384}
+{"source_id":54990,"state_id":735,"country_code":"HR","name":"Vrbnik","latitude":45.07583,"longitude":14.6725}
+{"source_id":54992,"state_id":735,"country_code":"HR","name":"Vrbovsko","latitude":45.36861,"longitude":15.07833}
+{"source_id":54424,"state_id":730,"country_code":"HR","name":"Brodarica","latitude":43.68,"longitude":15.91972}
+{"source_id":54468,"state_id":730,"country_code":"HR","name":"Drniš","latitude":43.8625,"longitude":16.15556}
+{"source_id":54512,"state_id":730,"country_code":"HR","name":"Grad Drniš","latitude":43.83333,"longitude":16.16667}
+{"source_id":54572,"state_id":730,"country_code":"HR","name":"Grad Šibenik","latitude":43.73576,"longitude":15.89602}
+{"source_id":54646,"state_id":730,"country_code":"HR","name":"Kistanje","latitude":43.98278,"longitude":15.965}
+{"source_id":54652,"state_id":730,"country_code":"HR","name":"Knin","latitude":44.04063,"longitude":16.19662}
+{"source_id":54745,"state_id":730,"country_code":"HR","name":"Murter","latitude":43.82043,"longitude":15.58988}
+{"source_id":54746,"state_id":730,"country_code":"HR","name":"Murter-Kornati","latitude":43.80959,"longitude":15.60024}
+{"source_id":164789,"state_id":730,"country_code":"HR","name":"Oklaj","latitude":43.96315,"longitude":16.07655}
+{"source_id":54808,"state_id":730,"country_code":"HR","name":"Pirovac","latitude":43.81917,"longitude":15.67278}
+{"source_id":54839,"state_id":730,"country_code":"HR","name":"Primošten","latitude":43.58632,"longitude":15.92302}
+{"source_id":54843,"state_id":730,"country_code":"HR","name":"Promina","latitude":43.95798,"longitude":16.09737}
+{"source_id":54864,"state_id":730,"country_code":"HR","name":"Rogoznica","latitude":43.52472,"longitude":15.97}
+{"source_id":54865,"state_id":730,"country_code":"HR","name":"Rogoznica Općina","latitude":43.5362,"longitude":15.97086}
+{"source_id":55030,"state_id":730,"country_code":"HR","name":"Šibenik","latitude":43.72722,"longitude":15.90583}
+{"source_id":54894,"state_id":730,"country_code":"HR","name":"Skradin","latitude":43.82028,"longitude":15.92361}
+{"source_id":54936,"state_id":730,"country_code":"HR","name":"Tisno","latitude":43.80417,"longitude":15.64333}
+{"source_id":54940,"state_id":730,"country_code":"HR","name":"Tribunj","latitude":43.75547,"longitude":15.74444}
+{"source_id":54981,"state_id":730,"country_code":"HR","name":"Vodice","latitude":43.76083,"longitude":15.78278}
+{"source_id":54429,"state_id":733,"country_code":"HR","name":"Budaševo","latitude":45.47472,"longitude":16.43667}
+{"source_id":54475,"state_id":733,"country_code":"HR","name":"Dvor","latitude":45.07306,"longitude":16.37083}
+{"source_id":54491,"state_id":733,"country_code":"HR","name":"Glina","latitude":45.33806,"longitude":16.08806}
+{"source_id":54516,"state_id":733,"country_code":"HR","name":"Grad Glina","latitude":45.33333,"longitude":16.1}
+{"source_id":54518,"state_id":733,"country_code":"HR","name":"Grad Hrvatska Kostajnica","latitude":45.25,"longitude":16.56667}
+{"source_id":54529,"state_id":733,"country_code":"HR","name":"Grad Kutina","latitude":45.5,"longitude":16.75}
+{"source_id":54536,"state_id":733,"country_code":"HR","name":"Grad Novska","latitude":45.33333,"longitude":17}
+{"source_id":54543,"state_id":733,"country_code":"HR","name":"Grad Petrinja","latitude":45.43333,"longitude":16.26667}
+{"source_id":54549,"state_id":733,"country_code":"HR","name":"Grad Sisak","latitude":45.5,"longitude":16.36667}
+{"source_id":54592,"state_id":733,"country_code":"HR","name":"Gvozd","latitude":45.35305,"longitude":15.86563}
+{"source_id":54600,"state_id":733,"country_code":"HR","name":"Hrvatska Kostajnica","latitude":45.23167,"longitude":16.53917}
+{"source_id":54676,"state_id":733,"country_code":"HR","name":"Kutina","latitude":45.475,"longitude":16.78194}
+{"source_id":54686,"state_id":733,"country_code":"HR","name":"Lekenik","latitude":45.58556,"longitude":16.21139}
+{"source_id":54689,"state_id":733,"country_code":"HR","name":"Lipovljani","latitude":45.39667,"longitude":16.88972}
+{"source_id":54721,"state_id":733,"country_code":"HR","name":"Martinska Ves","latitude":45.5867,"longitude":16.37465}
+{"source_id":54768,"state_id":733,"country_code":"HR","name":"Novska","latitude":45.34056,"longitude":16.97694}
+{"source_id":54782,"state_id":733,"country_code":"HR","name":"Općina Dvor","latitude":45.1,"longitude":16.3}
+{"source_id":54783,"state_id":733,"country_code":"HR","name":"Općina Gvozd","latitude":45.33333,"longitude":15.9}
+{"source_id":54807,"state_id":733,"country_code":"HR","name":"Petrinja","latitude":45.4375,"longitude":16.29}
+{"source_id":54825,"state_id":733,"country_code":"HR","name":"Popovača","latitude":45.56972,"longitude":16.625}
+{"source_id":54859,"state_id":733,"country_code":"HR","name":"Repušnica","latitude":45.49278,"longitude":16.73083}
+{"source_id":54892,"state_id":733,"country_code":"HR","name":"Sisak","latitude":45.46611,"longitude":16.37833}
+{"source_id":54922,"state_id":733,"country_code":"HR","name":"Sunja","latitude":45.3685,"longitude":16.56702}
+{"source_id":54984,"state_id":733,"country_code":"HR","name":"Voloder","latitude":45.54806,"longitude":16.67889}
+{"source_id":54389,"state_id":725,"country_code":"HR","name":"Baška Voda","latitude":43.35694,"longitude":16.95028}
+{"source_id":54407,"state_id":725,"country_code":"HR","name":"Bol","latitude":43.26194,"longitude":16.655}
+{"source_id":54414,"state_id":725,"country_code":"HR","name":"Brela","latitude":43.36889,"longitude":16.93417}
+{"source_id":54423,"state_id":725,"country_code":"HR","name":"Brnaze","latitude":43.68,"longitude":16.64972}
+{"source_id":54454,"state_id":725,"country_code":"HR","name":"Dicmo","latitude":43.63678,"longitude":16.58978}
+{"source_id":164781,"state_id":725,"country_code":"HR","name":"Donji Proložac","latitude":43.46972,"longitude":17.15639}
+{"source_id":54463,"state_id":725,"country_code":"HR","name":"Donji Vinjani","latitude":43.44613,"longitude":17.24064}
+{"source_id":54474,"state_id":725,"country_code":"HR","name":"Duće","latitude":43.44278,"longitude":16.66833}
+{"source_id":54472,"state_id":725,"country_code":"HR","name":"Dugi Rat Općina","latitude":43.44923,"longitude":16.64738}
+{"source_id":54473,"state_id":725,"country_code":"HR","name":"Dugopolje","latitude":43.58056,"longitude":16.60278}
+{"source_id":54486,"state_id":725,"country_code":"HR","name":"Gala","latitude":43.715,"longitude":16.72694}
+{"source_id":54502,"state_id":725,"country_code":"HR","name":"Grabovci","latitude":43.49278,"longitude":17.20111}
+{"source_id":54519,"state_id":725,"country_code":"HR","name":"Grad Hvar","latitude":43.17263,"longitude":16.4455}
+{"source_id":54520,"state_id":725,"country_code":"HR","name":"Grad Imotski","latitude":43.43333,"longitude":17.16667}
+{"source_id":54532,"state_id":725,"country_code":"HR","name":"Grad Makarska","latitude":43.3,"longitude":17.03333}
+{"source_id":54537,"state_id":725,"country_code":"HR","name":"Grad Omiš","latitude":43.46667,"longitude":16.7}
+{"source_id":54548,"state_id":725,"country_code":"HR","name":"Grad Sinj","latitude":43.72285,"longitude":16.65819}
+{"source_id":54552,"state_id":725,"country_code":"HR","name":"Grad Split","latitude":43.5,"longitude":16.5}
+{"source_id":54553,"state_id":725,"country_code":"HR","name":"Grad Supetar","latitude":43.38444,"longitude":16.55528}
+{"source_id":54555,"state_id":725,"country_code":"HR","name":"Grad Trogir","latitude":43.52061,"longitude":16.25144}
+{"source_id":54561,"state_id":725,"country_code":"HR","name":"Grad Vis","latitude":43.05315,"longitude":16.18698}
+{"source_id":54564,"state_id":725,"country_code":"HR","name":"Grad Vrgorac","latitude":43.2,"longitude":17.36667}
+{"source_id":54574,"state_id":725,"country_code":"HR","name":"Gradac","latitude":43.10583,"longitude":17.34167}
+{"source_id":54584,"state_id":725,"country_code":"HR","name":"Greda","latitude":43.61528,"longitude":16.69361}
+{"source_id":164788,"state_id":725,"country_code":"HR","name":"Grohote","latitude":43.39167,"longitude":16.28722}
+{"source_id":54587,"state_id":725,"country_code":"HR","name":"Grubine","latitude":43.42986,"longitude":17.16292}
+{"source_id":54599,"state_id":725,"country_code":"HR","name":"Hrvace","latitude":43.76333,"longitude":16.615}
+{"source_id":54601,"state_id":725,"country_code":"HR","name":"Hvar","latitude":43.1725,"longitude":16.44278}
+{"source_id":54603,"state_id":725,"country_code":"HR","name":"Imotski","latitude":43.44667,"longitude":17.21667}
+{"source_id":54620,"state_id":725,"country_code":"HR","name":"Jelsa","latitude":43.16139,"longitude":16.69306}
+{"source_id":54621,"state_id":725,"country_code":"HR","name":"Jesenice","latitude":43.46158,"longitude":16.60197}
+{"source_id":54627,"state_id":725,"country_code":"HR","name":"Kamen","latitude":43.51417,"longitude":16.51472}
+{"source_id":54637,"state_id":725,"country_code":"HR","name":"Kaštel Gomilica","latitude":43.55,"longitude":16.4}
+{"source_id":54638,"state_id":725,"country_code":"HR","name":"Kaštel Kambelovac","latitude":43.55,"longitude":16.38333}
+{"source_id":54639,"state_id":725,"country_code":"HR","name":"Kaštel Lukšić","latitude":43.55528,"longitude":16.3675}
+{"source_id":54640,"state_id":725,"country_code":"HR","name":"Kaštel Novi","latitude":43.5500451,"longitude":16.3392616}
+{"source_id":54642,"state_id":725,"country_code":"HR","name":"Kaštel Štafilić","latitude":43.545868,"longitude":16.3239417}
+{"source_id":54641,"state_id":725,"country_code":"HR","name":"Kaštel Stari","latitude":43.55,"longitude":16.35}
+{"source_id":54643,"state_id":725,"country_code":"HR","name":"Kaštela","latitude":43.53865,"longitude":16.3074}
+{"source_id":54650,"state_id":725,"country_code":"HR","name":"Klis","latitude":43.55944,"longitude":16.51944}
+{"source_id":54654,"state_id":725,"country_code":"HR","name":"Komiža","latitude":43.04306,"longitude":16.09306}
+{"source_id":54665,"state_id":725,"country_code":"HR","name":"Košute","latitude":43.63083,"longitude":16.695}
+{"source_id":54694,"state_id":725,"country_code":"HR","name":"Lokvičići","latitude":43.46428,"longitude":17.09142}
+{"source_id":54700,"state_id":725,"country_code":"HR","name":"Lovreć","latitude":43.48761,"longitude":16.98632}
+{"source_id":54710,"state_id":725,"country_code":"HR","name":"Makarska","latitude":43.29694,"longitude":17.01778}
+{"source_id":54733,"state_id":725,"country_code":"HR","name":"Milna","latitude":43.32667,"longitude":16.45083}
+{"source_id":54742,"state_id":725,"country_code":"HR","name":"Mravince","latitude":43.53333,"longitude":16.52194}
+{"source_id":54747,"state_id":725,"country_code":"HR","name":"Muć","latitude":43.69328,"longitude":16.47267}
+{"source_id":54752,"state_id":725,"country_code":"HR","name":"Nerežišća","latitude":43.32959,"longitude":16.57743}
+{"source_id":54772,"state_id":725,"country_code":"HR","name":"Okrug","latitude":43.49638,"longitude":16.26732}
+{"source_id":54773,"state_id":725,"country_code":"HR","name":"Okrug Gornji","latitude":43.49473,"longitude":16.26531}
+{"source_id":54775,"state_id":725,"country_code":"HR","name":"Omiš","latitude":43.44472,"longitude":16.68861}
+{"source_id":54795,"state_id":725,"country_code":"HR","name":"Otok","latitude":43.68661,"longitude":16.73488}
+{"source_id":54817,"state_id":725,"country_code":"HR","name":"Podstrana","latitude":43.48668,"longitude":16.55013}
+{"source_id":54829,"state_id":725,"country_code":"HR","name":"Postira","latitude":43.37551,"longitude":16.63091}
+{"source_id":54842,"state_id":725,"country_code":"HR","name":"Proložac","latitude":43.4669,"longitude":17.15507}
+{"source_id":54847,"state_id":725,"country_code":"HR","name":"Pučišća","latitude":43.34778,"longitude":16.73389}
+{"source_id":54872,"state_id":725,"country_code":"HR","name":"Runović","latitude":43.37667,"longitude":17.23667}
+{"source_id":54873,"state_id":725,"country_code":"HR","name":"Runovići","latitude":43.38704,"longitude":17.23892}
+{"source_id":54879,"state_id":725,"country_code":"HR","name":"Seget","latitude":43.54305,"longitude":16.21222}
+{"source_id":54880,"state_id":725,"country_code":"HR","name":"Seget Vranjica","latitude":43.50999,"longitude":16.18704}
+{"source_id":54881,"state_id":725,"country_code":"HR","name":"Selca","latitude":43.29722,"longitude":16.85083}
+{"source_id":54890,"state_id":725,"country_code":"HR","name":"Sinj","latitude":43.70361,"longitude":16.63944}
+{"source_id":54896,"state_id":725,"country_code":"HR","name":"Slatine","latitude":43.49944,"longitude":16.33333}
+{"source_id":54901,"state_id":725,"country_code":"HR","name":"Solin","latitude":43.5432,"longitude":16.49314}
+{"source_id":55035,"state_id":725,"country_code":"HR","name":"Šolta","latitude":43.38714,"longitude":16.28865}
+{"source_id":54904,"state_id":725,"country_code":"HR","name":"Split","latitude":43.50891,"longitude":16.43915}
+{"source_id":54906,"state_id":725,"country_code":"HR","name":"Srinjine","latitude":43.48333,"longitude":16.6}
+{"source_id":54907,"state_id":725,"country_code":"HR","name":"Stari Grad","latitude":43.18472,"longitude":16.59528}
+{"source_id":54913,"state_id":725,"country_code":"HR","name":"Stobreč","latitude":43.5025,"longitude":16.52222}
+{"source_id":54923,"state_id":725,"country_code":"HR","name":"Supetar","latitude":43.38417,"longitude":16.55083}
+{"source_id":54941,"state_id":725,"country_code":"HR","name":"Trilj","latitude":43.61833,"longitude":16.72417}
+{"source_id":54942,"state_id":725,"country_code":"HR","name":"Trogir","latitude":43.5125,"longitude":16.25167}
+{"source_id":54946,"state_id":725,"country_code":"HR","name":"Tučepi","latitude":43.27222,"longitude":17.05444}
+{"source_id":54945,"state_id":725,"country_code":"HR","name":"Turjaci","latitude":43.65,"longitude":16.66917}
+{"source_id":54961,"state_id":725,"country_code":"HR","name":"Veliki Drvenik","latitude":43.45,"longitude":16.15}
+{"source_id":54974,"state_id":725,"country_code":"HR","name":"Vis","latitude":43.06194,"longitude":16.18306}
+{"source_id":54987,"state_id":725,"country_code":"HR","name":"Vranjic","latitude":43.53333,"longitude":16.46667}
+{"source_id":54993,"state_id":725,"country_code":"HR","name":"Vrgorac","latitude":43.20583,"longitude":17.37111}
+{"source_id":54994,"state_id":725,"country_code":"HR","name":"Vrlika","latitude":43.91098,"longitude":16.39933}
+{"source_id":55005,"state_id":725,"country_code":"HR","name":"Zagvozd","latitude":43.3975,"longitude":17.05694}
+{"source_id":55012,"state_id":725,"country_code":"HR","name":"Zmijavci","latitude":43.41083,"longitude":17.20556}
+{"source_id":55040,"state_id":725,"country_code":"HR","name":"Žrnovnica","latitude":43.52111,"longitude":16.55917}
+{"source_id":54395,"state_id":739,"country_code":"HR","name":"Beretinec","latitude":46.25,"longitude":16.3}
+{"source_id":54416,"state_id":739,"country_code":"HR","name":"Breznica","latitude":46.07111,"longitude":16.27111}
+{"source_id":54417,"state_id":739,"country_code":"HR","name":"Breznički Hum","latitude":46.10722,"longitude":16.27667}
+{"source_id":54443,"state_id":739,"country_code":"HR","name":"Cestica","latitude":46.37167,"longitude":16.12528}
+{"source_id":54459,"state_id":739,"country_code":"HR","name":"Donje Ladanje","latitude":46.3,"longitude":16.16667}
+{"source_id":54497,"state_id":739,"country_code":"HR","name":"Gornje Vratno","latitude":46.35917,"longitude":16.15444}
+{"source_id":54500,"state_id":739,"country_code":"HR","name":"Gornji Kneginec","latitude":46.25051,"longitude":16.37555}
+{"source_id":54521,"state_id":739,"country_code":"HR","name":"Grad Ivanec","latitude":46.23333,"longitude":16.13333}
+{"source_id":54531,"state_id":739,"country_code":"HR","name":"Grad Ludbreg","latitude":46.25,"longitude":16.63333}
+{"source_id":54535,"state_id":739,"country_code":"HR","name":"Grad Novi Marof","latitude":46.16667,"longitude":16.33333}
+{"source_id":54557,"state_id":739,"country_code":"HR","name":"Grad Varaždin","latitude":46.30354,"longitude":16.33444}
+{"source_id":54597,"state_id":739,"country_code":"HR","name":"Hrašćica","latitude":46.32494,"longitude":16.29427}
+{"source_id":54604,"state_id":739,"country_code":"HR","name":"Ivanec","latitude":46.22306,"longitude":16.12}
+{"source_id":54613,"state_id":739,"country_code":"HR","name":"Jalkovec","latitude":46.28083,"longitude":16.31972}
+{"source_id":54614,"state_id":739,"country_code":"HR","name":"Jalžabet","latitude":46.26083,"longitude":16.475}
+{"source_id":54649,"state_id":739,"country_code":"HR","name":"Klenovnik","latitude":46.27028,"longitude":16.07}
+{"source_id":54678,"state_id":739,"country_code":"HR","name":"Kućan Marof","latitude":46.28944,"longitude":16.37222}
+{"source_id":54687,"state_id":739,"country_code":"HR","name":"Lepoglava","latitude":46.21056,"longitude":16.03556}
+{"source_id":54693,"state_id":739,"country_code":"HR","name":"Ljubešćica","latitude":46.16667,"longitude":16.38333}
+{"source_id":54701,"state_id":739,"country_code":"HR","name":"Ludbreg","latitude":46.25194,"longitude":16.61472}
+{"source_id":54750,"state_id":739,"country_code":"HR","name":"Nedeljanec","latitude":46.28778,"longitude":16.28333}
+{"source_id":54805,"state_id":739,"country_code":"HR","name":"Petrijanec","latitude":46.34917,"longitude":16.225}
+{"source_id":54858,"state_id":739,"country_code":"HR","name":"Remetinec","latitude":46.18528,"longitude":16.32778}
+{"source_id":54905,"state_id":739,"country_code":"HR","name":"Sračinec","latitude":46.32944,"longitude":16.27889}
+{"source_id":54932,"state_id":739,"country_code":"HR","name":"Sveti Đurđ","latitude":46.28331,"longitude":16.60438}
+{"source_id":54947,"state_id":739,"country_code":"HR","name":"Tužno","latitude":46.25667,"longitude":16.235}
+{"source_id":54953,"state_id":739,"country_code":"HR","name":"Varaždin","latitude":46.30444,"longitude":16.33778}
+{"source_id":54965,"state_id":739,"country_code":"HR","name":"Vidovec","latitude":46.28333,"longitude":16.24111}
+{"source_id":54968,"state_id":739,"country_code":"HR","name":"Vinica","latitude":46.33611,"longitude":16.14944}
+{"source_id":55018,"state_id":732,"country_code":"HR","name":"Čačinci","latitude":45.60389,"longitude":17.87028}
+{"source_id":55019,"state_id":732,"country_code":"HR","name":"Čađavica","latitude":45.74417,"longitude":17.85472}
+{"source_id":54446,"state_id":732,"country_code":"HR","name":"Crnac","latitude":45.69611,"longitude":17.93722}
+{"source_id":54539,"state_id":732,"country_code":"HR","name":"Grad Orahovica","latitude":45.53333,"longitude":17.9}
+{"source_id":54550,"state_id":732,"country_code":"HR","name":"Grad Slatina","latitude":45.7,"longitude":17.7}
+{"source_id":54560,"state_id":732,"country_code":"HR","name":"Grad Virovitica","latitude":45.83167,"longitude":17.38483}
+{"source_id":54576,"state_id":732,"country_code":"HR","name":"Gradina","latitude":45.85423,"longitude":17.51109}
+{"source_id":54732,"state_id":732,"country_code":"HR","name":"Mikleuš","latitude":45.61861,"longitude":17.80389}
+{"source_id":54756,"state_id":732,"country_code":"HR","name":"Nova Bukovica","latitude":45.66472,"longitude":17.76694}
+{"source_id":54786,"state_id":732,"country_code":"HR","name":"Orahovica","latitude":45.54,"longitude":17.88472}
+{"source_id":54809,"state_id":732,"country_code":"HR","name":"Pitomača","latitude":45.95056,"longitude":17.22944}
+{"source_id":54861,"state_id":732,"country_code":"HR","name":"Rezovac","latitude":45.78333,"longitude":17.41667}
+{"source_id":54895,"state_id":732,"country_code":"HR","name":"Slatina","latitude":45.70333,"longitude":17.70278}
+{"source_id":54903,"state_id":732,"country_code":"HR","name":"Sopje","latitude":45.80111,"longitude":17.7425}
+{"source_id":55036,"state_id":732,"country_code":"HR","name":"Špišić Bukovica","latitude":45.8574,"longitude":17.30089}
+{"source_id":54920,"state_id":732,"country_code":"HR","name":"Suhopolje","latitude":45.79972,"longitude":17.49917}
+{"source_id":54973,"state_id":732,"country_code":"HR","name":"Virovitica","latitude":45.83194,"longitude":17.38389}
+{"source_id":54985,"state_id":732,"country_code":"HR","name":"Voćin","latitude":45.61778,"longitude":17.54778}
+{"source_id":55008,"state_id":732,"country_code":"HR","name":"Zdenci","latitude":45.58917,"longitude":17.95028}
+{"source_id":54380,"state_id":741,"country_code":"HR","name":"Andrijaševci","latitude":45.22472,"longitude":18.73806}
+{"source_id":54382,"state_id":741,"country_code":"HR","name":"Babina Greda","latitude":45.11722,"longitude":18.53694}
+{"source_id":54405,"state_id":741,"country_code":"HR","name":"Bobota","latitude":45.42111,"longitude":18.85389}
+{"source_id":54406,"state_id":741,"country_code":"HR","name":"Bogdanovci","latitude":45.34083,"longitude":18.93083}
+{"source_id":54408,"state_id":741,"country_code":"HR","name":"Borovo","latitude":45.37639,"longitude":18.96694}
+{"source_id":54409,"state_id":741,"country_code":"HR","name":"Borovo Selo","latitude":45.40528,"longitude":18.97583}
+{"source_id":54410,"state_id":741,"country_code":"HR","name":"Bošnjaci","latitude":45.05028,"longitude":18.75556}
+{"source_id":54428,"state_id":741,"country_code":"HR","name":"Bršadin","latitude":45.36278,"longitude":18.91111}
+{"source_id":54439,"state_id":741,"country_code":"HR","name":"Cerić","latitude":45.31139,"longitude":18.85611}
+{"source_id":54440,"state_id":741,"country_code":"HR","name":"Cerna","latitude":45.18194,"longitude":18.68944}
+{"source_id":54467,"state_id":741,"country_code":"HR","name":"Drenovci","latitude":44.91944,"longitude":18.90284}
+{"source_id":54559,"state_id":741,"country_code":"HR","name":"Grad Vinkovci","latitude":45.28044,"longitude":18.80482}
+{"source_id":54565,"state_id":741,"country_code":"HR","name":"Grad Vukovar","latitude":45.33333,"longitude":19}
+{"source_id":54573,"state_id":741,"country_code":"HR","name":"Grad Županja","latitude":45.07231,"longitude":18.69513}
+{"source_id":54578,"state_id":741,"country_code":"HR","name":"Gradište","latitude":45.14806,"longitude":18.70667}
+{"source_id":54591,"state_id":741,"country_code":"HR","name":"Gunja","latitude":44.88,"longitude":18.85333}
+{"source_id":54602,"state_id":741,"country_code":"HR","name":"Ilok","latitude":45.22222,"longitude":19.37694}
+{"source_id":54605,"state_id":741,"country_code":"HR","name":"Ivankovo","latitude":45.28861,"longitude":18.68389}
+{"source_id":54616,"state_id":741,"country_code":"HR","name":"Jarmina","latitude":45.31806,"longitude":18.72917}
+{"source_id":54655,"state_id":741,"country_code":"HR","name":"Komletinci","latitude":45.14972,"longitude":18.94917}
+{"source_id":54698,"state_id":741,"country_code":"HR","name":"Lovas","latitude":45.22639,"longitude":19.17111}
+{"source_id":54719,"state_id":741,"country_code":"HR","name":"Markušica","latitude":45.37389,"longitude":18.70583}
+{"source_id":54734,"state_id":741,"country_code":"HR","name":"Mirkovci","latitude":45.26972,"longitude":18.85111}
+{"source_id":54751,"state_id":741,"country_code":"HR","name":"Negoslavci","latitude":45.27944,"longitude":18.99667}
+{"source_id":54753,"state_id":741,"country_code":"HR","name":"Nijemci","latitude":45.14028,"longitude":19.03556}
+{"source_id":54769,"state_id":741,"country_code":"HR","name":"Nuštar","latitude":45.3325,"longitude":18.84139}
+{"source_id":54794,"state_id":741,"country_code":"HR","name":"Otok","latitude":45.14667,"longitude":18.88389}
+{"source_id":54840,"state_id":741,"country_code":"HR","name":"Privlaka","latitude":45.19472,"longitude":18.8375}
+{"source_id":54860,"state_id":741,"country_code":"HR","name":"Retkovci","latitude":45.23333,"longitude":18.65306}
+{"source_id":54866,"state_id":741,"country_code":"HR","name":"Rokovci","latitude":45.23111,"longitude":18.74389}
+{"source_id":54902,"state_id":741,"country_code":"HR","name":"Soljani","latitude":44.95028,"longitude":18.97028}
+{"source_id":54909,"state_id":741,"country_code":"HR","name":"Stari Jankovci","latitude":45.26194,"longitude":18.91444}
+{"source_id":55037,"state_id":741,"country_code":"HR","name":"Štitar","latitude":45.09556,"longitude":18.64028}
+{"source_id":54938,"state_id":741,"country_code":"HR","name":"Tordinci","latitude":45.37028,"longitude":18.795}
+{"source_id":54939,"state_id":741,"country_code":"HR","name":"Tovarnik","latitude":45.165,"longitude":19.15194}
+{"source_id":54943,"state_id":741,"country_code":"HR","name":"Trpinja","latitude":45.41917,"longitude":18.89917}
+{"source_id":54969,"state_id":741,"country_code":"HR","name":"Vinkovci","latitude":45.28833,"longitude":18.80472}
+{"source_id":54986,"state_id":741,"country_code":"HR","name":"Vođinci","latitude":45.27556,"longitude":18.60972}
+{"source_id":54989,"state_id":741,"country_code":"HR","name":"Vrbanja","latitude":44.98079,"longitude":18.92717}
+{"source_id":55000,"state_id":741,"country_code":"HR","name":"Vukovar","latitude":45.35161,"longitude":19.00225}
+{"source_id":55043,"state_id":741,"country_code":"HR","name":"Županja","latitude":45.0775,"longitude":18.6975}
+{"source_id":54394,"state_id":727,"country_code":"HR","name":"Benkovac","latitude":44.03444,"longitude":15.61278}
+{"source_id":54397,"state_id":727,"country_code":"HR","name":"Bibinje","latitude":44.07324,"longitude":15.28288}
+{"source_id":54400,"state_id":727,"country_code":"HR","name":"Biograd na Moru","latitude":43.94333,"longitude":15.45194}
+{"source_id":54488,"state_id":727,"country_code":"HR","name":"Galovac","latitude":44.07139,"longitude":15.39333}
+{"source_id":54499,"state_id":727,"country_code":"HR","name":"Gornji Karin","latitude":44.13598,"longitude":15.63423}
+{"source_id":54582,"state_id":727,"country_code":"HR","name":"Gračac","latitude":44.29916,"longitude":15.84752}
+{"source_id":54504,"state_id":727,"country_code":"HR","name":"Grad Biograd na Moru","latitude":43.93333,"longitude":15.43333}
+{"source_id":54617,"state_id":727,"country_code":"HR","name":"Jasenice","latitude":44.22969,"longitude":15.57514}
+{"source_id":54625,"state_id":727,"country_code":"HR","name":"Kali","latitude":44.06278,"longitude":15.20556}
+{"source_id":54673,"state_id":727,"country_code":"HR","name":"Kruševo","latitude":44.18333,"longitude":15.65}
+{"source_id":54754,"state_id":727,"country_code":"HR","name":"Nin","latitude":44.24139,"longitude":15.17833}
+{"source_id":54762,"state_id":727,"country_code":"HR","name":"Novigrad Općina","latitude":44.19417,"longitude":15.55667}
+{"source_id":54770,"state_id":727,"country_code":"HR","name":"Obrovac","latitude":44.20056,"longitude":15.68222}
+{"source_id":54793,"state_id":727,"country_code":"HR","name":"Osljak","latitude":44.07667,"longitude":15.20722}
+{"source_id":54797,"state_id":727,"country_code":"HR","name":"Pag","latitude":44.445,"longitude":15.0575}
+{"source_id":54798,"state_id":727,"country_code":"HR","name":"Pakoštane","latitude":43.91222,"longitude":15.50889}
+{"source_id":54822,"state_id":727,"country_code":"HR","name":"Polača","latitude":44.01833,"longitude":15.5175}
+{"source_id":54823,"state_id":727,"country_code":"HR","name":"Poličnik","latitude":44.17806,"longitude":15.37556}
+{"source_id":54828,"state_id":727,"country_code":"HR","name":"Posedarje","latitude":44.21361,"longitude":15.47667}
+{"source_id":54833,"state_id":727,"country_code":"HR","name":"Preko","latitude":44.08111,"longitude":15.1875}
+{"source_id":54837,"state_id":727,"country_code":"HR","name":"Pridraga","latitude":44.16667,"longitude":15.56667}
+{"source_id":54841,"state_id":727,"country_code":"HR","name":"Privlaka","latitude":44.26667,"longitude":15.13333}
+{"source_id":54856,"state_id":727,"country_code":"HR","name":"Ražanac","latitude":44.28194,"longitude":15.34806}
+{"source_id":54875,"state_id":727,"country_code":"HR","name":"Sali","latitude":43.93972,"longitude":15.16333}
+{"source_id":55032,"state_id":727,"country_code":"HR","name":"Škabrnja","latitude":44.08949,"longitude":15.45146}
+{"source_id":54908,"state_id":727,"country_code":"HR","name":"Stari Grad","latitude":44.43,"longitude":15.06222}
+{"source_id":54921,"state_id":727,"country_code":"HR","name":"Sukošan","latitude":44.04696,"longitude":15.31391}
+{"source_id":54928,"state_id":727,"country_code":"HR","name":"Sveti Filip i Jakov","latitude":43.96472,"longitude":15.43}
+{"source_id":54937,"state_id":727,"country_code":"HR","name":"Tkon","latitude":43.91996,"longitude":15.41639}
+{"source_id":54944,"state_id":727,"country_code":"HR","name":"Turanj","latitude":43.97111,"longitude":15.41139}
+{"source_id":54948,"state_id":727,"country_code":"HR","name":"Ugljan","latitude":44.13083,"longitude":15.10306}
+{"source_id":54971,"state_id":727,"country_code":"HR","name":"Vir","latitude":44.29995,"longitude":15.08663}
+{"source_id":54998,"state_id":727,"country_code":"HR","name":"Vrsi","latitude":44.26472,"longitude":15.2325}
+{"source_id":55002,"state_id":727,"country_code":"HR","name":"Zadar","latitude":44.11972,"longitude":15.24222}
+{"source_id":54396,"state_id":736,"country_code":"HR","name":"Bestovje","latitude":45.80833,"longitude":15.81667}
+{"source_id":54401,"state_id":736,"country_code":"HR","name":"Bistra","latitude":45.90657,"longitude":15.85087}
+{"source_id":54411,"state_id":736,"country_code":"HR","name":"Brckovljani","latitude":45.83333,"longitude":16.3}
+{"source_id":54412,"state_id":736,"country_code":"HR","name":"Brdovec","latitude":45.86666,"longitude":15.77102}
+{"source_id":54413,"state_id":736,"country_code":"HR","name":"Bregana","latitude":45.84013,"longitude":15.68792}
+{"source_id":54456,"state_id":736,"country_code":"HR","name":"Donja Bistra","latitude":45.90778,"longitude":15.85444}
+{"source_id":54457,"state_id":736,"country_code":"HR","name":"Donja Lomnica","latitude":45.71194,"longitude":16.02694}
+{"source_id":54458,"state_id":736,"country_code":"HR","name":"Donja Zdenčina","latitude":45.66667,"longitude":15.76667}
+{"source_id":54462,"state_id":736,"country_code":"HR","name":"Donji Stupnik","latitude":45.73971,"longitude":15.85975}
+{"source_id":54470,"state_id":736,"country_code":"HR","name":"Dubrava","latitude":45.83361,"longitude":16.06361}
+{"source_id":54478,"state_id":736,"country_code":"HR","name":"Farkaševac","latitude":45.87899,"longitude":16.63467}
+{"source_id":54495,"state_id":736,"country_code":"HR","name":"Gornja Bistra","latitude":45.91667,"longitude":15.9}
+{"source_id":164779,"state_id":736,"country_code":"HR","name":"Gornji Stupnik","latitude":45.75261,"longitude":15.84314}
+{"source_id":54583,"state_id":736,"country_code":"HR","name":"Gračec","latitude":45.83333,"longitude":16.31667}
+{"source_id":54514,"state_id":736,"country_code":"HR","name":"Grad Dugo Selo","latitude":45.809,"longitude":16.24123}
+{"source_id":54522,"state_id":736,"country_code":"HR","name":"Grad Jastrebarsko","latitude":45.66667,"longitude":15.66667}
+{"source_id":54547,"state_id":736,"country_code":"HR","name":"Grad Samobor","latitude":45.8,"longitude":15.7}
+{"source_id":54554,"state_id":736,"country_code":"HR","name":"Grad Sveti Ivan Zelina","latitude":45.96667,"longitude":16.25}
+{"source_id":54558,"state_id":736,"country_code":"HR","name":"Grad Velika Gorica","latitude":45.7,"longitude":16.08333}
+{"source_id":54562,"state_id":736,"country_code":"HR","name":"Grad Vrbovec","latitude":45.86667,"longitude":16.43333}
+{"source_id":54567,"state_id":736,"country_code":"HR","name":"Grad Zaprešić","latitude":45.86667,"longitude":15.8}
+{"source_id":54575,"state_id":736,"country_code":"HR","name":"Gradec","latitude":45.91111,"longitude":16.48278}
+{"source_id":54577,"state_id":736,"country_code":"HR","name":"Gradići","latitude":45.7,"longitude":16.05}
+{"source_id":54608,"state_id":736,"country_code":"HR","name":"Jablanovec","latitude":45.87583,"longitude":15.85361}
+{"source_id":54611,"state_id":736,"country_code":"HR","name":"Jakovlje","latitude":45.93611,"longitude":15.85559}
+{"source_id":54618,"state_id":736,"country_code":"HR","name":"Jastrebarsko","latitude":45.66833,"longitude":15.64861}
+{"source_id":54645,"state_id":736,"country_code":"HR","name":"Kerestinec","latitude":45.7701,"longitude":15.80864}
+{"source_id":54669,"state_id":736,"country_code":"HR","name":"Križ","latitude":45.665,"longitude":16.52333}
+{"source_id":54679,"state_id":736,"country_code":"HR","name":"Kuče","latitude":45.67694,"longitude":16.145}
+{"source_id":54695,"state_id":736,"country_code":"HR","name":"Lonjica","latitude":45.855,"longitude":16.33}
+{"source_id":54702,"state_id":736,"country_code":"HR","name":"Luka","latitude":45.95795,"longitude":15.81954}
+{"source_id":54703,"state_id":736,"country_code":"HR","name":"Lukavec","latitude":45.70444,"longitude":15.99}
+{"source_id":54705,"state_id":736,"country_code":"HR","name":"Lupoglav","latitude":45.79639,"longitude":16.34639}
+{"source_id":54735,"state_id":736,"country_code":"HR","name":"Mičevec","latitude":45.75,"longitude":16.06667}
+{"source_id":54741,"state_id":736,"country_code":"HR","name":"Mraclin","latitude":45.66667,"longitude":16.09556}
+{"source_id":54766,"state_id":736,"country_code":"HR","name":"Novo Čiče","latitude":45.7,"longitude":16.11667}
+{"source_id":54767,"state_id":736,"country_code":"HR","name":"Novoselec","latitude":45.6525,"longitude":16.53639}
+{"source_id":54781,"state_id":736,"country_code":"HR","name":"Općina Dubrava","latitude":45.83759,"longitude":16.53683}
+{"source_id":54789,"state_id":736,"country_code":"HR","name":"Orešje","latitude":45.81618,"longitude":15.80246}
+{"source_id":54820,"state_id":736,"country_code":"HR","name":"Pojatno","latitude":45.905,"longitude":15.80056}
+{"source_id":164782,"state_id":736,"country_code":"HR","name":"Poljanica Bistranska","latitude":45.90076,"longitude":15.87584}
+{"source_id":54835,"state_id":736,"country_code":"HR","name":"Preseka","latitude":45.97456,"longitude":16.38697}
+{"source_id":54838,"state_id":736,"country_code":"HR","name":"Prigorje Brdovečko","latitude":45.87944,"longitude":15.73806}
+{"source_id":54848,"state_id":736,"country_code":"HR","name":"Pušća","latitude":45.91567,"longitude":15.78049}
+{"source_id":54852,"state_id":736,"country_code":"HR","name":"Rakitje","latitude":45.79389,"longitude":15.82222}
+{"source_id":54853,"state_id":736,"country_code":"HR","name":"Rakov Potok","latitude":45.73806,"longitude":15.79722}
+{"source_id":54871,"state_id":736,"country_code":"HR","name":"Rude","latitude":45.76667,"longitude":15.66667}
+{"source_id":54876,"state_id":736,"country_code":"HR","name":"Samobor","latitude":45.80306,"longitude":15.71806}
+{"source_id":54919,"state_id":736,"country_code":"HR","name":"Stupnik","latitude":45.75314,"longitude":15.84078}
+{"source_id":54926,"state_id":736,"country_code":"HR","name":"Sveta Nedelja","latitude":45.79617,"longitude":15.77971}
+{"source_id":54927,"state_id":736,"country_code":"HR","name":"Sveta Nedjelja","latitude":45.79833,"longitude":15.78056}
+{"source_id":54956,"state_id":736,"country_code":"HR","name":"Velika Gorica","latitude":45.7125,"longitude":16.07556}
+{"source_id":54958,"state_id":736,"country_code":"HR","name":"Velika Mlaka","latitude":45.73639,"longitude":16.03111}
+{"source_id":54959,"state_id":736,"country_code":"HR","name":"Velika Ostrna","latitude":45.78752,"longitude":16.28139}
+{"source_id":54991,"state_id":736,"country_code":"HR","name":"Vrbovec","latitude":45.88333,"longitude":16.42167}
+{"source_id":55006,"state_id":736,"country_code":"HR","name":"Zaprešić","latitude":45.85639,"longitude":15.80778}
+{"source_id":55009,"state_id":736,"country_code":"HR","name":"Zdenci Brdovečki","latitude":45.86667,"longitude":15.75}

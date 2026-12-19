@@ -1,0 +1,551 @@
+{"source_id":79962,"state_id":1393,"country_code":"PA","name":"Almirante","latitude":9.30091,"longitude":-82.4018}
+{"source_id":79982,"state_id":1393,"country_code":"PA","name":"Barranco","latitude":9.51984,"longitude":-82.70424}
+{"source_id":79983,"state_id":1393,"country_code":"PA","name":"Barranco Adentro","latitude":9.52757,"longitude":-82.73344}
+{"source_id":79986,"state_id":1393,"country_code":"PA","name":"Bastimentos","latitude":9.34707,"longitude":-82.2088}
+{"source_id":80000,"state_id":1393,"country_code":"PA","name":"Bocas del Toro","latitude":9.34031,"longitude":-82.24204}
+{"source_id":80036,"state_id":1393,"country_code":"PA","name":"Cauchero","latitude":9.15226,"longitude":-82.2645}
+{"source_id":80054,"state_id":1393,"country_code":"PA","name":"Changuinola","latitude":9.43,"longitude":-82.52}
+{"source_id":80063,"state_id":1393,"country_code":"PA","name":"Chiriquí Grande","latitude":8.94557,"longitude":-82.11769}
+{"source_id":80084,"state_id":1393,"country_code":"PA","name":"Distrito Chiriquí Grande","latitude":8.94748,"longitude":-82.12418}
+{"source_id":80092,"state_id":1393,"country_code":"PA","name":"Distrito de Bocas del Toro","latitude":9.36235,"longitude":-82.26288}
+{"source_id":80101,"state_id":1393,"country_code":"PA","name":"Distrito de Changuinola","latitude":9.25,"longitude":-82.63333}
+{"source_id":80170,"state_id":1393,"country_code":"PA","name":"El Empalme","latitude":9.41667,"longitude":-82.51667}
+{"source_id":80202,"state_id":1393,"country_code":"PA","name":"El Silencio","latitude":9.37222,"longitude":-82.52877}
+{"source_id":80217,"state_id":1393,"country_code":"PA","name":"Guabito","latitude":9.48968,"longitude":-82.61279}
+{"source_id":80235,"state_id":1393,"country_code":"PA","name":"Isla Bastimentos","latitude":9.3,"longitude":-82.13333}
+{"source_id":80354,"state_id":1393,"country_code":"PA","name":"Miramar","latitude":8.99482,"longitude":-82.24147}
+{"source_id":80437,"state_id":1393,"country_code":"PA","name":"Punta Laurel","latitude":9.141,"longitude":-82.12717}
+{"source_id":80438,"state_id":1393,"country_code":"PA","name":"Punta Peña","latitude":8.91659,"longitude":-82.18488}
+{"source_id":80439,"state_id":1393,"country_code":"PA","name":"Punta Róbalo","latitude":9.03631,"longitude":-82.24952}
+{"source_id":80537,"state_id":1393,"country_code":"PA","name":"Valle del Risco","latitude":9.23064,"longitude":-82.42748}
+{"source_id":79959,"state_id":1397,"country_code":"PA","name":"Alanje","latitude":8.39791,"longitude":-82.55947}
+{"source_id":79961,"state_id":1397,"country_code":"PA","name":"Algarrobos Arriba","latitude":8.5155,"longitude":-82.42263}
+{"source_id":79963,"state_id":1397,"country_code":"PA","name":"Alto Boquete","latitude":8.73458,"longitude":-82.43213}
+{"source_id":79974,"state_id":1397,"country_code":"PA","name":"Aserrío de Gariché","latitude":8.48257,"longitude":-82.79086}
+{"source_id":80012,"state_id":1397,"country_code":"PA","name":"Bágala","latitude":8.46399,"longitude":-82.52617}
+{"source_id":79979,"state_id":1397,"country_code":"PA","name":"Bajo Boquete","latitude":8.77058,"longitude":-82.43306}
+{"source_id":79985,"state_id":1397,"country_code":"PA","name":"Barrio Guadalupe","latitude":8.86482,"longitude":-82.56523}
+{"source_id":79992,"state_id":1397,"country_code":"PA","name":"Bijagual","latitude":8.51486,"longitude":-82.33361}
+{"source_id":79995,"state_id":1397,"country_code":"PA","name":"Boca Chica","latitude":8.21911,"longitude":-82.21592}
+{"source_id":79999,"state_id":1397,"country_code":"PA","name":"Boca del Monte","latitude":8.35296,"longitude":-82.11379}
+{"source_id":80001,"state_id":1397,"country_code":"PA","name":"Boquerón","latitude":8.5051,"longitude":-82.57025}
+{"source_id":80003,"state_id":1397,"country_code":"PA","name":"Boquete","latitude":8.78024,"longitude":-82.44136}
+{"source_id":80005,"state_id":1397,"country_code":"PA","name":"Breñón","latitude":8.62491,"longitude":-82.81277}
+{"source_id":80010,"state_id":1397,"country_code":"PA","name":"Bugaba","latitude":8.48255,"longitude":-82.61991}
+{"source_id":80011,"state_id":1397,"country_code":"PA","name":"Bugabita Arriba","latitude":8.52143,"longitude":-82.63638}
+{"source_id":80019,"state_id":1397,"country_code":"PA","name":"Caimito","latitude":8.54162,"longitude":-82.419}
+{"source_id":80023,"state_id":1397,"country_code":"PA","name":"Caldera","latitude":8.64907,"longitude":-82.38058}
+{"source_id":80038,"state_id":1397,"country_code":"PA","name":"Cañas Gordas","latitude":8.74309,"longitude":-82.91275}
+{"source_id":80043,"state_id":1397,"country_code":"PA","name":"Celmira","latitude":8.54026,"longitude":-82.80022}
+{"source_id":80051,"state_id":1397,"country_code":"PA","name":"Cerro Punta","latitude":8.84968,"longitude":-82.57261}
+{"source_id":80052,"state_id":1397,"country_code":"PA","name":"Cerro Viejo","latitude":8.25349,"longitude":-81.57658}
+{"source_id":80062,"state_id":1397,"country_code":"PA","name":"Chiriquí","latitude":8.39291,"longitude":-82.31993}
+{"source_id":80070,"state_id":1397,"country_code":"PA","name":"Cochea Abajo","latitude":8.50512,"longitude":-82.35878}
+{"source_id":80075,"state_id":1397,"country_code":"PA","name":"Cordillera","latitude":8.70683,"longitude":-82.60327}
+{"source_id":80082,"state_id":1397,"country_code":"PA","name":"David","latitude":8.42729,"longitude":-82.43085}
+{"source_id":80087,"state_id":1397,"country_code":"PA","name":"Distrito de Alanje","latitude":8.39842,"longitude":-82.64065}
+{"source_id":80091,"state_id":1397,"country_code":"PA","name":"Distrito de Barú","latitude":8.29482,"longitude":-82.92726}
+{"source_id":80093,"state_id":1397,"country_code":"PA","name":"Distrito de Boquerón","latitude":8.61667,"longitude":-82.56667}
+{"source_id":80094,"state_id":1397,"country_code":"PA","name":"Distrito de Boquete","latitude":8.74896,"longitude":-82.36842}
+{"source_id":80095,"state_id":1397,"country_code":"PA","name":"Distrito de Bugaba","latitude":8.68786,"longitude":-82.67937}
+{"source_id":80107,"state_id":1397,"country_code":"PA","name":"Distrito de David","latitude":8.4,"longitude":-82.4}
+{"source_id":80108,"state_id":1397,"country_code":"PA","name":"Distrito de Dolega","latitude":8.61667,"longitude":-82.45}
+{"source_id":80110,"state_id":1397,"country_code":"PA","name":"Distrito de Gualaca","latitude":8.57398,"longitude":-82.22207}
+{"source_id":80132,"state_id":1397,"country_code":"PA","name":"Distrito de Remedios","latitude":8.20253,"longitude":-81.81163}
+{"source_id":80133,"state_id":1397,"country_code":"PA","name":"Distrito de Renacimiento","latitude":8.71667,"longitude":-82.76667}
+{"source_id":80137,"state_id":1397,"country_code":"PA","name":"Distrito de San Félix","latitude":8.27768,"longitude":-81.87377}
+{"source_id":80138,"state_id":1397,"country_code":"PA","name":"Distrito de San Lorenzo","latitude":8.29366,"longitude":-82.08922}
+{"source_id":80145,"state_id":1397,"country_code":"PA","name":"Distrito de Tolé","latitude":8.19015,"longitude":-81.66007}
+{"source_id":80147,"state_id":1397,"country_code":"PA","name":"Divalá","latitude":8.41066,"longitude":-82.71332}
+{"source_id":80148,"state_id":1397,"country_code":"PA","name":"Dolega","latitude":8.56667,"longitude":-82.41407}
+{"source_id":80185,"state_id":1397,"country_code":"PA","name":"El Nancito","latitude":8.23811,"longitude":-81.73218}
+{"source_id":80186,"state_id":1397,"country_code":"PA","name":"El Palmar","latitude":8.30098,"longitude":-82.85344}
+{"source_id":80192,"state_id":1397,"country_code":"PA","name":"El Porvenir","latitude":8.22919,"longitude":-81.83278}
+{"source_id":80203,"state_id":1397,"country_code":"PA","name":"El Tejar","latitude":8.42973,"longitude":-82.57294}
+{"source_id":80210,"state_id":1397,"country_code":"PA","name":"Finca Blanco","latitude":8.37979,"longitude":-82.87385}
+{"source_id":80229,"state_id":1397,"country_code":"PA","name":"Gómez","latitude":8.56085,"longitude":-82.74142}
+{"source_id":80216,"state_id":1397,"country_code":"PA","name":"Guabal","latitude":8.57466,"longitude":-82.5373}
+{"source_id":80218,"state_id":1397,"country_code":"PA","name":"Guaca Arriba","latitude":8.53733,"longitude":-82.49281}
+{"source_id":80220,"state_id":1397,"country_code":"PA","name":"Gualaca","latitude":8.53006,"longitude":-82.29959}
+{"source_id":80225,"state_id":1397,"country_code":"PA","name":"Guayabal","latitude":8.62193,"longitude":-82.57935}
+{"source_id":80233,"state_id":1397,"country_code":"PA","name":"Horconcitos","latitude":8.31142,"longitude":-82.15102}
+{"source_id":80247,"state_id":1397,"country_code":"PA","name":"La Concepción","latitude":8.51212,"longitude":-82.61858}
+{"source_id":80252,"state_id":1397,"country_code":"PA","name":"La Esperanza","latitude":8.40344,"longitude":-82.79197}
+{"source_id":80254,"state_id":1397,"country_code":"PA","name":"La Estrella","latitude":8.51572,"longitude":-82.67212}
+{"source_id":80283,"state_id":1397,"country_code":"PA","name":"Lajas Adentro","latitude":8.24981,"longitude":-81.87779}
+{"source_id":80284,"state_id":1397,"country_code":"PA","name":"Lajas de Tolé","latitude":8.16994,"longitude":-81.69654}
+{"source_id":80294,"state_id":1397,"country_code":"PA","name":"Las Lajas","latitude":8.24184,"longitude":-81.86931}
+{"source_id":80296,"state_id":1397,"country_code":"PA","name":"Las Lomas","latitude":8.42927,"longitude":-82.38743}
+{"source_id":80311,"state_id":1397,"country_code":"PA","name":"Limones","latitude":8.10007,"longitude":-82.86679}
+{"source_id":80328,"state_id":1397,"country_code":"PA","name":"Los Anastacios","latitude":8.53027,"longitude":-82.42295}
+{"source_id":80343,"state_id":1397,"country_code":"PA","name":"Los Ángeles","latitude":8.52271,"longitude":-82.19997}
+{"source_id":80338,"state_id":1397,"country_code":"PA","name":"Los Naranjos","latitude":8.7921,"longitude":-82.44665}
+{"source_id":80347,"state_id":1397,"country_code":"PA","name":"Manaca Civil","latitude":8.32458,"longitude":-82.8157}
+{"source_id":80348,"state_id":1397,"country_code":"PA","name":"Manaca Norte","latitude":8.33419,"longitude":-82.81003}
+{"source_id":80351,"state_id":1397,"country_code":"PA","name":"Mata del Nance","latitude":8.45056,"longitude":-82.40057}
+{"source_id":80360,"state_id":1397,"country_code":"PA","name":"Monte Lirio","latitude":8.78935,"longitude":-82.82865}
+{"source_id":80378,"state_id":1397,"country_code":"PA","name":"Nuevo San Carlitos","latitude":8.45698,"longitude":-82.43712}
+{"source_id":80387,"state_id":1397,"country_code":"PA","name":"Paja de Sombrero","latitude":8.68335,"longitude":-82.31911}
+{"source_id":80390,"state_id":1397,"country_code":"PA","name":"Palmira","latitude":8.73401,"longitude":-82.45887}
+{"source_id":80393,"state_id":1397,"country_code":"PA","name":"Palmira Centro","latitude":8.73956,"longitude":-82.45228}
+{"source_id":80402,"state_id":1397,"country_code":"PA","name":"Paso Canoas Arriba","latitude":8.56516,"longitude":-82.82214}
+{"source_id":80404,"state_id":1397,"country_code":"PA","name":"Pedregal","latitude":8.36586,"longitude":-82.43524}
+{"source_id":80418,"state_id":1397,"country_code":"PA","name":"Plaza de Caisán","latitude":8.73672,"longitude":-82.81968}
+{"source_id":80424,"state_id":1397,"country_code":"PA","name":"Potrerillos Abajo","latitude":8.63978,"longitude":-82.4856}
+{"source_id":80425,"state_id":1397,"country_code":"PA","name":"Potrerillos Arriba","latitude":8.68547,"longitude":-82.4909}
+{"source_id":80428,"state_id":1397,"country_code":"PA","name":"Progreso","latitude":8.44669,"longitude":-82.83859}
+{"source_id":80430,"state_id":1397,"country_code":"PA","name":"Pueblo Viejo","latitude":8.25081,"longitude":-81.66259}
+{"source_id":80431,"state_id":1397,"country_code":"PA","name":"Puerto Armuelles","latitude":8.27775,"longitude":-82.86206}
+{"source_id":80440,"state_id":1397,"country_code":"PA","name":"Punta de Burica","latitude":8.03333,"longitude":-82.86667}
+{"source_id":80447,"state_id":1397,"country_code":"PA","name":"Quebrada de Piedra","latitude":8.09418,"longitude":-81.67915}
+{"source_id":80449,"state_id":1397,"country_code":"PA","name":"Querévalo","latitude":8.37174,"longitude":-82.5267}
+{"source_id":80450,"state_id":1397,"country_code":"PA","name":"Quinteño","latitude":8.47102,"longitude":-82.39352}
+{"source_id":80451,"state_id":1397,"country_code":"PA","name":"Remedios","latitude":8.22436,"longitude":-81.82747}
+{"source_id":80452,"state_id":1397,"country_code":"PA","name":"Rincón","latitude":8.46374,"longitude":-82.27951}
+{"source_id":80465,"state_id":1397,"country_code":"PA","name":"Río Sereno","latitude":8.81741,"longitude":-82.85731}
+{"source_id":80455,"state_id":1397,"country_code":"PA","name":"Rovira Arriba","latitude":8.63822,"longitude":-82.49965}
+{"source_id":80471,"state_id":1397,"country_code":"PA","name":"San Andrés","latitude":8.6026,"longitude":-82.72588}
+{"source_id":80478,"state_id":1397,"country_code":"PA","name":"San Félix","latitude":8.29063,"longitude":-81.86702}
+{"source_id":80480,"state_id":1397,"country_code":"PA","name":"San Isidro","latitude":8.53032,"longitude":-82.8272}
+{"source_id":80487,"state_id":1397,"country_code":"PA","name":"San Lorenzo","latitude":8.30561,"longitude":-82.10114}
+{"source_id":80491,"state_id":1397,"country_code":"PA","name":"San Pablo Nuevo Abajo","latitude":8.42558,"longitude":-82.50173}
+{"source_id":80492,"state_id":1397,"country_code":"PA","name":"San Pablo Viejo Abajo","latitude":8.45339,"longitude":-82.50179}
+{"source_id":80499,"state_id":1397,"country_code":"PA","name":"Santa Cruz","latitude":8.23219,"longitude":-81.91323}
+{"source_id":80503,"state_id":1397,"country_code":"PA","name":"Santa Marta","latitude":8.51406,"longitude":-82.6987}
+{"source_id":80507,"state_id":1397,"country_code":"PA","name":"Santa Rosa","latitude":8.59958,"longitude":-82.68489}
+{"source_id":80509,"state_id":1397,"country_code":"PA","name":"Santo Domingo","latitude":8.50803,"longitude":-82.71295}
+{"source_id":80511,"state_id":1397,"country_code":"PA","name":"Santo Tomás","latitude":8.38959,"longitude":-82.65058}
+{"source_id":80513,"state_id":1397,"country_code":"PA","name":"Sioguí Abajo","latitude":8.48678,"longitude":-82.66539}
+{"source_id":80514,"state_id":1397,"country_code":"PA","name":"Sioguí Arriba","latitude":8.53865,"longitude":-82.68619}
+{"source_id":80517,"state_id":1397,"country_code":"PA","name":"Sortova","latitude":8.54642,"longitude":-82.6517}
+{"source_id":80520,"state_id":1397,"country_code":"PA","name":"Tijeras","latitude":8.47514,"longitude":-82.56058}
+{"source_id":80521,"state_id":1397,"country_code":"PA","name":"Tinajas","latitude":8.55281,"longitude":-82.45963}
+{"source_id":80525,"state_id":1397,"country_code":"PA","name":"Tolé","latitude":8.23989,"longitude":-81.67168}
+{"source_id":80539,"state_id":1397,"country_code":"PA","name":"Veladero","latitude":8.23136,"longitude":-81.65417}
+{"source_id":80550,"state_id":1397,"country_code":"PA","name":"Volcán","latitude":8.77291,"longitude":-82.63823}
+{"source_id":79956,"state_id":1387,"country_code":"PA","name":"Aguadulce","latitude":8.24183,"longitude":-80.54609}
+{"source_id":79957,"state_id":1387,"country_code":"PA","name":"Aguas Blancas","latitude":8.50351,"longitude":-80.31169}
+{"source_id":79965,"state_id":1387,"country_code":"PA","name":"Alto de La Estancia","latitude":8.58792,"longitude":-80.18443}
+{"source_id":79969,"state_id":1387,"country_code":"PA","name":"Antón","latitude":8.39733,"longitude":-80.26063}
+{"source_id":79984,"state_id":1387,"country_code":"PA","name":"Barranco Colorado","latitude":8.38937,"longitude":-80.63546}
+{"source_id":80013,"state_id":1387,"country_code":"PA","name":"Caballero","latitude":8.54343,"longitude":-80.19769}
+{"source_id":80015,"state_id":1387,"country_code":"PA","name":"Cabuya","latitude":8.54703,"longitude":-80.16756}
+{"source_id":80039,"state_id":1387,"country_code":"PA","name":"Cañaveral","latitude":8.517,"longitude":-80.42916}
+{"source_id":80032,"state_id":1387,"country_code":"PA","name":"Capellanía","latitude":8.29858,"longitude":-80.5548}
+{"source_id":80058,"state_id":1387,"country_code":"PA","name":"Chigoré","latitude":8.53035,"longitude":-80.35117}
+{"source_id":80059,"state_id":1387,"country_code":"PA","name":"Chiguirí Arriba","latitude":8.67187,"longitude":-80.18975}
+{"source_id":80067,"state_id":1387,"country_code":"PA","name":"Churuquita Chiquita","latitude":8.57555,"longitude":-80.27161}
+{"source_id":80068,"state_id":1387,"country_code":"PA","name":"Churuquita Grande","latitude":8.59449,"longitude":-80.27182}
+{"source_id":80071,"state_id":1387,"country_code":"PA","name":"Coclé","latitude":8.45601,"longitude":-80.42899}
+{"source_id":80086,"state_id":1387,"country_code":"PA","name":"Distrito de Aguadulce","latitude":8.2127,"longitude":-80.61441}
+{"source_id":80088,"state_id":1387,"country_code":"PA","name":"Distrito de Antón","latitude":8.45394,"longitude":-80.18361}
+{"source_id":80114,"state_id":1387,"country_code":"PA","name":"Distrito de La Pintada","latitude":8.71801,"longitude":-80.53946}
+{"source_id":80122,"state_id":1387,"country_code":"PA","name":"Distrito de Natá","latitude":8.34416,"longitude":-80.60934}
+{"source_id":80124,"state_id":1387,"country_code":"PA","name":"Distrito de Olá","latitude":8.48053,"longitude":-80.65324}
+{"source_id":80085,"state_id":1387,"country_code":"PA","name":"Distrito Penonomé","latitude":8.63,"longitude":-80.28333}
+{"source_id":80157,"state_id":1387,"country_code":"PA","name":"El Caño","latitude":8.40195,"longitude":-80.51791}
+{"source_id":80159,"state_id":1387,"country_code":"PA","name":"El Chirú","latitude":8.39876,"longitude":-80.18721}
+{"source_id":80165,"state_id":1387,"country_code":"PA","name":"El Copé","latitude":8.62036,"longitude":-80.58433}
+{"source_id":80166,"state_id":1387,"country_code":"PA","name":"El Cortezo","latitude":8.34556,"longitude":-80.58721}
+{"source_id":80168,"state_id":1387,"country_code":"PA","name":"El Cristo","latitude":8.25071,"longitude":-80.62093}
+{"source_id":80198,"state_id":1387,"country_code":"PA","name":"El Retiro","latitude":8.48014,"longitude":-80.15426}
+{"source_id":80201,"state_id":1387,"country_code":"PA","name":"El Roble","latitude":8.1685,"longitude":-80.65897}
+{"source_id":80207,"state_id":1387,"country_code":"PA","name":"Entradero","latitude":8.5688,"longitude":-80.20743}
+{"source_id":80209,"state_id":1387,"country_code":"PA","name":"Farallón","latitude":8.35658,"longitude":-80.13723}
+{"source_id":80228,"state_id":1387,"country_code":"PA","name":"Guzman","latitude":8.51969,"longitude":-80.58405}
+{"source_id":80275,"state_id":1387,"country_code":"PA","name":"La Pintada","latitude":8.59299,"longitude":-80.44349}
+{"source_id":80293,"state_id":1387,"country_code":"PA","name":"Las Huacas del Quije","latitude":8.46702,"longitude":-80.75089}
+{"source_id":80299,"state_id":1387,"country_code":"PA","name":"Las Marias","latitude":8.88809,"longitude":-80.21893}
+{"source_id":80300,"state_id":1387,"country_code":"PA","name":"Las Minas","latitude":8.64118,"longitude":-80.39432}
+{"source_id":80305,"state_id":1387,"country_code":"PA","name":"Las Sabanas","latitude":8.58141,"longitude":-80.67978}
+{"source_id":80315,"state_id":1387,"country_code":"PA","name":"Llano Grande","latitude":8.63817,"longitude":-80.43848}
+{"source_id":80320,"state_id":1387,"country_code":"PA","name":"Llano Marín","latitude":8.47696,"longitude":-80.32499}
+{"source_id":80340,"state_id":1387,"country_code":"PA","name":"Los Pollos","latitude":8.39898,"longitude":-80.15731}
+{"source_id":80366,"state_id":1387,"country_code":"PA","name":"Natá","latitude":8.33209,"longitude":-80.51969}
+{"source_id":80370,"state_id":1387,"country_code":"PA","name":"Nuestro Amo","latitude":8.44485,"longitude":-80.58934}
+{"source_id":80383,"state_id":1387,"country_code":"PA","name":"Olá","latitude":8.41807,"longitude":-80.65123}
+{"source_id":80406,"state_id":1387,"country_code":"PA","name":"Penonomé","latitude":8.51889,"longitude":-80.35727}
+{"source_id":80419,"state_id":1387,"country_code":"PA","name":"Pocrí","latitude":8.25814,"longitude":-80.55}
+{"source_id":80462,"state_id":1387,"country_code":"PA","name":"Río Hato","latitude":8.3794,"longitude":-80.16621}
+{"source_id":80486,"state_id":1387,"country_code":"PA","name":"San Juan de Dios","latitude":8.55119,"longitude":-80.22623}
+{"source_id":80522,"state_id":1387,"country_code":"PA","name":"Toabré","latitude":8.65131,"longitude":-80.32017}
+{"source_id":80528,"state_id":1387,"country_code":"PA","name":"Toza","latitude":8.34542,"longitude":-80.64012}
+{"source_id":80007,"state_id":1386,"country_code":"PA","name":"Buena Vista","latitude":9.27356,"longitude":-79.69551}
+{"source_id":80035,"state_id":1386,"country_code":"PA","name":"Cativá","latitude":9.36218,"longitude":-79.83232}
+{"source_id":80072,"state_id":1386,"country_code":"PA","name":"Coclé del Norte","latitude":9.0754,"longitude":-80.57177}
+{"source_id":80073,"state_id":1386,"country_code":"PA","name":"Colón","latitude":9.35451,"longitude":-79.90011}
+{"source_id":80078,"state_id":1386,"country_code":"PA","name":"Cristóbal","latitude":9.35222,"longitude":-79.90444}
+{"source_id":80099,"state_id":1386,"country_code":"PA","name":"Distrito de Chagres","latitude":9.123,"longitude":-80.11841}
+{"source_id":80106,"state_id":1386,"country_code":"PA","name":"Distrito de Colón","latitude":9.24313,"longitude":-79.79463}
+{"source_id":80109,"state_id":1386,"country_code":"PA","name":"Distrito de Donoso","latitude":9.01999,"longitude":-80.42967}
+{"source_id":80131,"state_id":1386,"country_code":"PA","name":"Distrito de Portobelo","latitude":9.49748,"longitude":-79.6073}
+{"source_id":80140,"state_id":1386,"country_code":"PA","name":"Distrito de Santa Isabel","latitude":9.48333,"longitude":-79.31667}
+{"source_id":80174,"state_id":1386,"country_code":"PA","name":"El Giral","latitude":9.24509,"longitude":-79.69266}
+{"source_id":80175,"state_id":1386,"country_code":"PA","name":"El Guabo","latitude":9.07842,"longitude":-80.08316}
+{"source_id":80206,"state_id":1386,"country_code":"PA","name":"El Valle de la Unión","latitude":9.2363,"longitude":-79.65986}
+{"source_id":80208,"state_id":1386,"country_code":"PA","name":"Escobal","latitude":9.14373,"longitude":-79.96439}
+{"source_id":80214,"state_id":1386,"country_code":"PA","name":"Gatún","latitude":9.28922,"longitude":-79.77204}
+{"source_id":80213,"state_id":1386,"country_code":"PA","name":"Gatuncillo","latitude":9.24346,"longitude":-79.64856}
+{"source_id":80297,"state_id":1386,"country_code":"PA","name":"Las Margaritas","latitude":9.32603,"longitude":-79.89028}
+{"source_id":80350,"state_id":1386,"country_code":"PA","name":"María Chiquita","latitude":9.43991,"longitude":-79.75455}
+{"source_id":80368,"state_id":1386,"country_code":"PA","name":"Nombre de Dios","latitude":9.57937,"longitude":-79.47109}
+{"source_id":80376,"state_id":1386,"country_code":"PA","name":"Nuevo Chagres","latitude":9.23979,"longitude":-80.08267}
+{"source_id":80379,"state_id":1386,"country_code":"PA","name":"Nuevo San Juan","latitude":9.22205,"longitude":-79.66602}
+{"source_id":80380,"state_id":1386,"country_code":"PA","name":"Nuevo Vigía","latitude":9.24263,"longitude":-79.60756}
+{"source_id":80388,"state_id":1386,"country_code":"PA","name":"Palenque","latitude":9.5697,"longitude":-79.36341}
+{"source_id":80389,"state_id":1386,"country_code":"PA","name":"Palmas Bellas","latitude":9.22838,"longitude":-80.08503}
+{"source_id":80415,"state_id":1386,"country_code":"PA","name":"Playa Chiquita","latitude":9.5662,"longitude":-79.29185}
+{"source_id":80423,"state_id":1386,"country_code":"PA","name":"Portobelo","latitude":9.55303,"longitude":-79.65693}
+{"source_id":80433,"state_id":1386,"country_code":"PA","name":"Puerto Escondido","latitude":9.19333,"longitude":-80.08833}
+{"source_id":80435,"state_id":1386,"country_code":"PA","name":"Puerto Pilón","latitude":9.36316,"longitude":-79.79333}
+{"source_id":80443,"state_id":1386,"country_code":"PA","name":"Quebrada Bonita Adentro","latitude":9.29662,"longitude":-79.70606}
+{"source_id":80457,"state_id":1386,"country_code":"PA","name":"Río Alejandro","latitude":9.37149,"longitude":-79.78809}
+{"source_id":80459,"state_id":1386,"country_code":"PA","name":"Río Duque","latitude":9.25688,"longitude":-79.67937}
+{"source_id":80464,"state_id":1386,"country_code":"PA","name":"Río Rita","latitude":9.30296,"longitude":-79.79234}
+{"source_id":80469,"state_id":1386,"country_code":"PA","name":"Sabanitas","latitude":9.34269,"longitude":-79.80961}
+{"source_id":80502,"state_id":1386,"country_code":"PA","name":"Santa Isabel","latitude":9.53922,"longitude":-79.1957}
+{"source_id":80506,"state_id":1386,"country_code":"PA","name":"Santa Rita Arriba","latitude":9.33032,"longitude":-79.79363}
+{"source_id":80541,"state_id":1386,"country_code":"PA","name":"Viento Frío","latitude":9.58263,"longitude":-79.4069}
+{"source_id":79997,"state_id":1385,"country_code":"PA","name":"Boca de Cupé","latitude":8.03003,"longitude":-77.58978}
+{"source_id":80030,"state_id":1385,"country_code":"PA","name":"Camogantí","latitude":8.04171,"longitude":-77.88682}
+{"source_id":80079,"state_id":1385,"country_code":"PA","name":"Cucunatí","latitude":8.57508,"longitude":-78.25671}
+{"source_id":80102,"state_id":1385,"country_code":"PA","name":"Distrito de Chepigana","latitude":7.84374,"longitude":-77.8383}
+{"source_id":80129,"state_id":1385,"country_code":"PA","name":"Distrito de Pinogana","latitude":7.89343,"longitude":-77.52562}
+{"source_id":80212,"state_id":1385,"country_code":"PA","name":"Garachiné","latitude":8.06684,"longitude":-78.36436}
+{"source_id":80236,"state_id":1385,"country_code":"PA","name":"Jaqué","latitude":7.51826,"longitude":-78.16343}
+{"source_id":80353,"state_id":1385,"country_code":"PA","name":"Metetí","latitude":8.49909,"longitude":-77.97897}
+{"source_id":80362,"state_id":1385,"country_code":"PA","name":"Mortí","latitude":8.84246,"longitude":-77.97539}
+{"source_id":80442,"state_id":1385,"country_code":"PA","name":"Púcuro","latitude":7.97876,"longitude":-77.48758}
+{"source_id":80552,"state_id":1385,"country_code":"PA","name":"Yaviza","latitude":8.15835,"longitude":-77.69276}
+{"source_id":79987,"state_id":1396,"country_code":"PA","name":"Bayamón","latitude":7.96817,"longitude":-78.21648}
+{"source_id":80081,"state_id":1396,"country_code":"PA","name":"Cémaco","latitude":8.08285,"longitude":-77.5421}
+{"source_id":80470,"state_id":1396,"country_code":"PA","name":"Sambú","latitude":7.82013,"longitude":-78.11005}
+{"source_id":80531,"state_id":1396,"country_code":"PA","name":"Unión Chocó","latitude":8.08404,"longitude":-77.53507}
+{"source_id":80551,"state_id":1396,"country_code":"PA","name":"Yape","latitude":8.09839,"longitude":-77.59817}
+{"source_id":79954,"state_id":1388,"country_code":"PA","name":"Achutupo","latitude":9.19827,"longitude":-77.98729}
+{"source_id":79958,"state_id":1388,"country_code":"PA","name":"Ailigandí","latitude":9.2281,"longitude":-78.02778}
+{"source_id":80034,"state_id":1388,"country_code":"PA","name":"Cartí Sugdup","latitude":9.4646,"longitude":-78.95931}
+{"source_id":80363,"state_id":1388,"country_code":"PA","name":"Mulatupo","latitude":8.94672,"longitude":-77.7508}
+{"source_id":80365,"state_id":1388,"country_code":"PA","name":"Narganá","latitude":9.44394,"longitude":-78.58666}
+{"source_id":80417,"state_id":1388,"country_code":"PA","name":"Playón Chico","latitude":9.31128,"longitude":-78.2327}
+{"source_id":80434,"state_id":1388,"country_code":"PA","name":"Puerto Obaldía","latitude":8.66632,"longitude":-77.41922}
+{"source_id":80479,"state_id":1388,"country_code":"PA","name":"San Ignacio de Tupile","latitude":9.28905,"longitude":-78.15206}
+{"source_id":80530,"state_id":1388,"country_code":"PA","name":"Tubualá","latitude":9.51667,"longitude":-79.03333}
+{"source_id":80534,"state_id":1388,"country_code":"PA","name":"Ustupo","latitude":9.13112,"longitude":-77.9262}
+{"source_id":79998,"state_id":1389,"country_code":"PA","name":"Boca de Parita","latitude":8.00796,"longitude":-80.4532}
+{"source_id":80049,"state_id":1389,"country_code":"PA","name":"Cerro Largo","latitude":7.83377,"longitude":-80.83168}
+{"source_id":80064,"state_id":1389,"country_code":"PA","name":"Chitré","latitude":7.96082,"longitude":-80.42944}
+{"source_id":80065,"state_id":1389,"country_code":"PA","name":"Chumical","latitude":7.84482,"longitude":-80.72627}
+{"source_id":80066,"state_id":1389,"country_code":"PA","name":"Chupampa","latitude":8.0762,"longitude":-80.77656}
+{"source_id":80105,"state_id":1389,"country_code":"PA","name":"Distrito de Chitré","latitude":7.98333,"longitude":-80.43333}
+{"source_id":80115,"state_id":1389,"country_code":"PA","name":"Distrito de Las Minas","latitude":7.76525,"longitude":-80.82249}
+{"source_id":80118,"state_id":1389,"country_code":"PA","name":"Distrito de Los Pozos","latitude":7.70944,"longitude":-80.64311}
+{"source_id":80123,"state_id":1389,"country_code":"PA","name":"Distrito de Ocú","latitude":7.90641,"longitude":-80.79752}
+{"source_id":80126,"state_id":1389,"country_code":"PA","name":"Distrito de Parita","latitude":8.0624,"longitude":-80.56373}
+{"source_id":80128,"state_id":1389,"country_code":"PA","name":"Distrito de Pesé","latitude":7.88194,"longitude":-80.63261}
+{"source_id":80141,"state_id":1389,"country_code":"PA","name":"Distrito de Santa María","latitude":8.11667,"longitude":-80.68333}
+{"source_id":80153,"state_id":1389,"country_code":"PA","name":"El Calabacito","latitude":7.71843,"longitude":-80.59757}
+{"source_id":80154,"state_id":1389,"country_code":"PA","name":"El Capurí","latitude":7.72571,"longitude":-80.64349}
+{"source_id":80158,"state_id":1389,"country_code":"PA","name":"El Cedro","latitude":7.68565,"longitude":-80.65927}
+{"source_id":80204,"state_id":1389,"country_code":"PA","name":"El Toro","latitude":7.7511,"longitude":-80.86943}
+{"source_id":80241,"state_id":1389,"country_code":"PA","name":"La Arena","latitude":7.96766,"longitude":-80.46523}
+{"source_id":80279,"state_id":1389,"country_code":"PA","name":"La Trinidad","latitude":7.91457,"longitude":-80.70332}
+{"source_id":80312,"state_id":1389,"country_code":"PA","name":"Limón de Tijeras","latitude":7.81756,"longitude":-80.91335}
+{"source_id":80314,"state_id":1389,"country_code":"PA","name":"Llano Bonito","latitude":7.97637,"longitude":-80.41646}
+{"source_id":80321,"state_id":1389,"country_code":"PA","name":"Llano de La Cruz","latitude":7.95178,"longitude":-80.64239}
+{"source_id":80330,"state_id":1389,"country_code":"PA","name":"Los Canelos","latitude":8.11722,"longitude":-80.70769}
+{"source_id":80333,"state_id":1389,"country_code":"PA","name":"Los Cerritos","latitude":7.79746,"longitude":-80.61071}
+{"source_id":80334,"state_id":1389,"country_code":"PA","name":"Los Cerros de Paja","latitude":7.71821,"longitude":-80.67273}
+{"source_id":80341,"state_id":1389,"country_code":"PA","name":"Los Pozos","latitude":7.783,"longitude":-80.64524}
+{"source_id":80358,"state_id":1389,"country_code":"PA","name":"Monagrillo","latitude":7.98179,"longitude":-80.43764}
+{"source_id":80382,"state_id":1389,"country_code":"PA","name":"Ocú","latitude":7.94052,"longitude":-80.77936}
+{"source_id":80401,"state_id":1389,"country_code":"PA","name":"París","latitude":8.05053,"longitude":-80.55409}
+{"source_id":80398,"state_id":1389,"country_code":"PA","name":"Parita","latitude":7.99393,"longitude":-80.52097}
+{"source_id":80410,"state_id":1389,"country_code":"PA","name":"Peñas Chatas","latitude":8.01502,"longitude":-80.80366}
+{"source_id":80408,"state_id":1389,"country_code":"PA","name":"Pesé","latitude":7.90863,"longitude":-80.61433}
+{"source_id":80413,"state_id":1389,"country_code":"PA","name":"Pitaloza Arriba","latitude":7.64216,"longitude":-80.66788}
+{"source_id":80422,"state_id":1389,"country_code":"PA","name":"Portobelillo","latitude":8.01738,"longitude":-80.59538}
+{"source_id":80427,"state_id":1389,"country_code":"PA","name":"Potuga","latitude":8.06317,"longitude":-80.62271}
+{"source_id":80448,"state_id":1389,"country_code":"PA","name":"Quebrada del Rosario","latitude":7.71238,"longitude":-80.74222}
+{"source_id":80453,"state_id":1389,"country_code":"PA","name":"Rincón Hondo","latitude":7.84436,"longitude":-80.60397}
+{"source_id":80485,"state_id":1389,"country_code":"PA","name":"San Juan Bautista","latitude":7.96099,"longitude":-80.41283}
+{"source_id":80504,"state_id":1389,"country_code":"PA","name":"Santa María","latitude":8.11143,"longitude":-80.66582}
+{"source_id":79955,"state_id":1390,"country_code":"PA","name":"Agua Buena","latitude":7.83465,"longitude":-80.39405}
+{"source_id":79976,"state_id":1390,"country_code":"PA","name":"Ave María","latitude":7.32481,"longitude":-80.45361}
+{"source_id":79978,"state_id":1390,"country_code":"PA","name":"Bahía Honda","latitude":7.70517,"longitude":-80.45342}
+{"source_id":79980,"state_id":1390,"country_code":"PA","name":"Bajo Corral","latitude":7.60463,"longitude":-80.26016}
+{"source_id":79988,"state_id":1390,"country_code":"PA","name":"Bayano","latitude":7.63014,"longitude":-80.38201}
+{"source_id":79990,"state_id":1390,"country_code":"PA","name":"Bella Vista","latitude":7.75,"longitude":-80.23333}
+{"source_id":80029,"state_id":1390,"country_code":"PA","name":"Cambutal","latitude":7.26534,"longitude":-80.49105}
+{"source_id":80037,"state_id":1390,"country_code":"PA","name":"Cañas","latitude":7.44713,"longitude":-80.2648}
+{"source_id":80042,"state_id":1390,"country_code":"PA","name":"Cedro Arriba","latitude":7.78097,"longitude":-80.53057}
+{"source_id":80111,"state_id":1390,"country_code":"PA","name":"Distrito de Guararé","latitude":7.77021,"longitude":-80.37515}
+{"source_id":80117,"state_id":1390,"country_code":"PA","name":"Distrito de Las Tablas","latitude":7.64843,"longitude":-80.29933}
+{"source_id":80119,"state_id":1390,"country_code":"PA","name":"Distrito de Los Santos","latitude":7.88333,"longitude":-80.45}
+{"source_id":80120,"state_id":1390,"country_code":"PA","name":"Distrito de Macaracas","latitude":7.65817,"longitude":-80.53526}
+{"source_id":80127,"state_id":1390,"country_code":"PA","name":"Distrito de Pedasí","latitude":7.48528,"longitude":-80.12747}
+{"source_id":80130,"state_id":1390,"country_code":"PA","name":"Distrito de Pocrí","latitude":7.63721,"longitude":-80.1647}
+{"source_id":80146,"state_id":1390,"country_code":"PA","name":"Distrito de Tonosí","latitude":7.43597,"longitude":-80.45828}
+{"source_id":80156,"state_id":1390,"country_code":"PA","name":"El Cañafístulo","latitude":7.61768,"longitude":-80.23322}
+{"source_id":80155,"state_id":1390,"country_code":"PA","name":"El Carate","latitude":7.73124,"longitude":-80.29691}
+{"source_id":80161,"state_id":1390,"country_code":"PA","name":"El Cocal","latitude":7.73697,"longitude":-80.2798}
+{"source_id":80169,"state_id":1390,"country_code":"PA","name":"El Ejido","latitude":7.91634,"longitude":-80.38686}
+{"source_id":80176,"state_id":1390,"country_code":"PA","name":"El Guásimo","latitude":7.8064,"longitude":-80.52991}
+{"source_id":80177,"state_id":1390,"country_code":"PA","name":"El Hato","latitude":7.79316,"longitude":-80.38267}
+{"source_id":80180,"state_id":1390,"country_code":"PA","name":"El Macano","latitude":7.68489,"longitude":-80.40309}
+{"source_id":80181,"state_id":1390,"country_code":"PA","name":"El Manantial","latitude":7.78245,"longitude":-80.24713}
+{"source_id":80184,"state_id":1390,"country_code":"PA","name":"El Muñoz","latitude":7.67582,"longitude":-80.3213}
+{"source_id":80188,"state_id":1390,"country_code":"PA","name":"El Pedregoso","latitude":7.69173,"longitude":-80.32793}
+{"source_id":80211,"state_id":1390,"country_code":"PA","name":"Flores","latitude":7.48157,"longitude":-80.40695}
+{"source_id":80221,"state_id":1390,"country_code":"PA","name":"Guararé","latitude":7.81531,"longitude":-80.28345}
+{"source_id":80222,"state_id":1390,"country_code":"PA","name":"Guararé Arriba","latitude":7.80023,"longitude":-80.35983}
+{"source_id":80244,"state_id":1390,"country_code":"PA","name":"La Colorada","latitude":7.82362,"longitude":-80.55552}
+{"source_id":80248,"state_id":1390,"country_code":"PA","name":"La Enea","latitude":7.83333,"longitude":-80.27417}
+{"source_id":80253,"state_id":1390,"country_code":"PA","name":"La Espigadilla","latitude":7.88389,"longitude":-80.39039}
+{"source_id":80260,"state_id":1390,"country_code":"PA","name":"La Laja","latitude":7.73102,"longitude":-80.25298}
+{"source_id":80263,"state_id":1390,"country_code":"PA","name":"La Mesa","latitude":7.6567,"longitude":-80.61794}
+{"source_id":80267,"state_id":1390,"country_code":"PA","name":"La Miel","latitude":7.56022,"longitude":-80.32736}
+{"source_id":80270,"state_id":1390,"country_code":"PA","name":"La Palma","latitude":7.71667,"longitude":-80.38333}
+{"source_id":80272,"state_id":1390,"country_code":"PA","name":"La Pasera","latitude":7.79757,"longitude":-80.30342}
+{"source_id":80278,"state_id":1390,"country_code":"PA","name":"La Tiza","latitude":7.7511,"longitude":-80.29216}
+{"source_id":80280,"state_id":1390,"country_code":"PA","name":"La Tronosa","latitude":7.43609,"longitude":-80.58698}
+{"source_id":80282,"state_id":1390,"country_code":"PA","name":"Lajamina","latitude":7.58587,"longitude":-80.13212}
+{"source_id":80287,"state_id":1390,"country_code":"PA","name":"Las Cruces","latitude":7.82285,"longitude":-80.43003}
+{"source_id":80289,"state_id":1390,"country_code":"PA","name":"Las Guabas","latitude":7.81469,"longitude":-80.50155}
+{"source_id":80302,"state_id":1390,"country_code":"PA","name":"Las Palmas","latitude":7.68314,"longitude":-80.49728}
+{"source_id":80304,"state_id":1390,"country_code":"PA","name":"Las Palmitas","latitude":7.76523,"longitude":-80.2935}
+{"source_id":80306,"state_id":1390,"country_code":"PA","name":"Las Tablas","latitude":7.76472,"longitude":-80.27483}
+{"source_id":80307,"state_id":1390,"country_code":"PA","name":"Las Trancas","latitude":7.734,"longitude":-80.37384}
+{"source_id":80313,"state_id":1390,"country_code":"PA","name":"Llano Abajo","latitude":7.78598,"longitude":-80.4106}
+{"source_id":80322,"state_id":1390,"country_code":"PA","name":"Llano de Piedra","latitude":7.65972,"longitude":-80.56347}
+{"source_id":80318,"state_id":1390,"country_code":"PA","name":"Llano Largo","latitude":7.90607,"longitude":-80.42561}
+{"source_id":80329,"state_id":1390,"country_code":"PA","name":"Los Asientos","latitude":7.51656,"longitude":-80.13521}
+{"source_id":80339,"state_id":1390,"country_code":"PA","name":"Los Olivos","latitude":7.91589,"longitude":-80.48884}
+{"source_id":80342,"state_id":1390,"country_code":"PA","name":"Los Santos","latitude":7.93333,"longitude":-80.41667}
+{"source_id":80346,"state_id":1390,"country_code":"PA","name":"Macaracas","latitude":7.73168,"longitude":-80.55364}
+{"source_id":80357,"state_id":1390,"country_code":"PA","name":"Mogollón","latitude":7.64261,"longitude":-80.4595}
+{"source_id":80369,"state_id":1390,"country_code":"PA","name":"Nuario","latitude":7.53047,"longitude":-80.32692}
+{"source_id":80385,"state_id":1390,"country_code":"PA","name":"Oria Arriba","latitude":7.50505,"longitude":-80.20567}
+{"source_id":80395,"state_id":1390,"country_code":"PA","name":"Paraíso","latitude":7.6851,"longitude":-80.16082}
+{"source_id":80399,"state_id":1390,"country_code":"PA","name":"Paritilla","latitude":7.62848,"longitude":-80.1724}
+{"source_id":80403,"state_id":1390,"country_code":"PA","name":"Pedasí","latitude":7.53034,"longitude":-80.02699}
+{"source_id":80409,"state_id":1390,"country_code":"PA","name":"Peña Blanca","latitude":7.71931,"longitude":-80.28366}
+{"source_id":80407,"state_id":1390,"country_code":"PA","name":"Perales","latitude":7.77461,"longitude":-80.32494}
+{"source_id":80463,"state_id":1390,"country_code":"PA","name":"Río Hondo","latitude":7.71192,"longitude":-80.35904}
+{"source_id":80467,"state_id":1390,"country_code":"PA","name":"Sabana Grande","latitude":7.83543,"longitude":-80.3649}
+{"source_id":80496,"state_id":1390,"country_code":"PA","name":"Santa Ana Arriba","latitude":7.933,"longitude":-80.36369}
+{"source_id":80512,"state_id":1390,"country_code":"PA","name":"Sesteadero","latitude":7.73885,"longitude":-80.24854}
+{"source_id":80526,"state_id":1390,"country_code":"PA","name":"Tonosí","latitude":7.40684,"longitude":-80.44217}
+{"source_id":80529,"state_id":1390,"country_code":"PA","name":"Tres Quebradas","latitude":7.84018,"longitude":-80.4074}
+{"source_id":80536,"state_id":1390,"country_code":"PA","name":"Valle Rico","latitude":7.62011,"longitude":-80.35076}
+{"source_id":80538,"state_id":1390,"country_code":"PA","name":"Vallerriquito","latitude":7.62163,"longitude":-80.31975}
+{"source_id":80544,"state_id":1390,"country_code":"PA","name":"Villa Lourdes","latitude":7.81141,"longitude":-80.47029}
+{"source_id":160100,"state_id":5686,"country_code":"PA","name":"Bonyik","latitude":9.35,"longitude":-82.6}
+{"source_id":160099,"state_id":5686,"country_code":"PA","name":"San San Drui","latitude":9.3,"longitude":-82.7}
+{"source_id":160097,"state_id":5686,"country_code":"PA","name":"Sieyic","latitude":9.3833333,"longitude":-82.6522222}
+{"source_id":160098,"state_id":5686,"country_code":"PA","name":"Teribe","latitude":9.3833333,"longitude":-82.5833333}
+{"source_id":79977,"state_id":1391,"country_code":"PA","name":"Bahía Azul","latitude":9.14176,"longitude":-81.89425}
+{"source_id":79991,"state_id":1391,"country_code":"PA","name":"Besiko","latitude":8.54863,"longitude":-82.0898}
+{"source_id":79993,"state_id":1391,"country_code":"PA","name":"Bisira","latitude":8.89553,"longitude":-81.85352}
+{"source_id":79996,"state_id":1391,"country_code":"PA","name":"Boca de Balsa","latitude":8.52995,"longitude":-82.03132}
+{"source_id":80008,"state_id":1391,"country_code":"PA","name":"Buenos Aires","latitude":8.41384,"longitude":-81.4844}
+{"source_id":80028,"state_id":1391,"country_code":"PA","name":"Camarón Arriba","latitude":8.38324,"longitude":-81.99345}
+{"source_id":80046,"state_id":1391,"country_code":"PA","name":"Cerro Banco","latitude":8.45797,"longitude":-82.03081}
+{"source_id":80048,"state_id":1391,"country_code":"PA","name":"Cerro Caña","latitude":8.35174,"longitude":-81.6105}
+{"source_id":80050,"state_id":1391,"country_code":"PA","name":"Cerro Plata","latitude":8.47733,"longitude":-81.54585}
+{"source_id":80057,"state_id":1391,"country_code":"PA","name":"Chichica","latitude":8.35885,"longitude":-81.66582}
+{"source_id":80230,"state_id":1391,"country_code":"PA","name":"Hato Chami","latitude":8.44281,"longitude":-81.77196}
+{"source_id":80231,"state_id":1391,"country_code":"PA","name":"Hato Corotú","latitude":8.33516,"longitude":-81.9703}
+{"source_id":80239,"state_id":1391,"country_code":"PA","name":"Kankintú","latitude":8.89503,"longitude":-81.8575}
+{"source_id":80240,"state_id":1391,"country_code":"PA","name":"Kusapín","latitude":9.17119,"longitude":-81.89621}
+{"source_id":80285,"state_id":1391,"country_code":"PA","name":"Lajero Arriba","latitude":8.2906,"longitude":-81.77047}
+{"source_id":80323,"state_id":1391,"country_code":"PA","name":"Llano Ñopo","latitude":8.41996,"longitude":-81.61865}
+{"source_id":80325,"state_id":1391,"country_code":"PA","name":"Loma Yuca","latitude":8.71817,"longitude":-81.40492}
+{"source_id":80356,"state_id":1391,"country_code":"PA","name":"Mirono","latitude":8.40469,"longitude":-81.83064}
+{"source_id":80364,"state_id":1391,"country_code":"PA","name":"Müna","latitude":8.35035,"longitude":-81.67219}
+{"source_id":80367,"state_id":1391,"country_code":"PA","name":"Nole Düima","latitude":8.32682,"longitude":-81.81531}
+{"source_id":80381,"state_id":1391,"country_code":"PA","name":"Nurun","latitude":8.47815,"longitude":-81.47015}
+{"source_id":80384,"state_id":1391,"country_code":"PA","name":"Oma","latitude":8.35019,"longitude":-81.80177}
+{"source_id":80397,"state_id":1391,"country_code":"PA","name":"Paredón Arriba","latitude":8.45977,"longitude":-81.19592}
+{"source_id":80414,"state_id":1391,"country_code":"PA","name":"Plan de Chorcha","latitude":8.46168,"longitude":-82.15924}
+{"source_id":80429,"state_id":1391,"country_code":"PA","name":"Pueblo Nuevo","latitude":8.8807,"longitude":-82.22411}
+{"source_id":80444,"state_id":1391,"country_code":"PA","name":"Quebrada Canoa","latitude":8.43333,"longitude":-81.78333}
+{"source_id":80445,"state_id":1391,"country_code":"PA","name":"Quebrada Tula","latitude":8.84037,"longitude":-81.99645}
+{"source_id":80515,"state_id":1391,"country_code":"PA","name":"Sitio Prado","latitude":8.37233,"longitude":-81.58141}
+{"source_id":80523,"state_id":1391,"country_code":"PA","name":"Tobobe","latitude":9.12111,"longitude":-81.82471}
+{"source_id":79960,"state_id":1395,"country_code":"PA","name":"Alcalde Díaz","latitude":9.12016,"longitude":-79.55641}
+{"source_id":79968,"state_id":1395,"country_code":"PA","name":"Ancón","latitude":8.96015,"longitude":-79.5514}
+{"source_id":80006,"state_id":1395,"country_code":"PA","name":"Brujas","latitude":8.58536,"longitude":-78.53008}
+{"source_id":80014,"state_id":1395,"country_code":"PA","name":"Cabra Número Uno","latitude":9.10863,"longitude":-79.33694}
+{"source_id":80018,"state_id":1395,"country_code":"PA","name":"Caimitillo","latitude":9.15559,"longitude":-79.53974}
+{"source_id":80027,"state_id":1395,"country_code":"PA","name":"Calzada Larga","latitude":9.17272,"longitude":-79.56212}
+{"source_id":80041,"state_id":1395,"country_code":"PA","name":"Cañita","latitude":9.22236,"longitude":-78.89509}
+{"source_id":80045,"state_id":1395,"country_code":"PA","name":"Cerro Azul","latitude":9.15735,"longitude":-79.42097}
+{"source_id":80055,"state_id":1395,"country_code":"PA","name":"Chepillo","latitude":8.95396,"longitude":-79.12856}
+{"source_id":80056,"state_id":1395,"country_code":"PA","name":"Chepo","latitude":9.17019,"longitude":-79.10083}
+{"source_id":80060,"state_id":1395,"country_code":"PA","name":"Chilibre","latitude":9.15093,"longitude":-79.62098}
+{"source_id":80061,"state_id":1395,"country_code":"PA","name":"Chimán","latitude":8.69125,"longitude":-78.6357}
+{"source_id":80074,"state_id":1395,"country_code":"PA","name":"Contadora","latitude":8.62483,"longitude":-79.03748}
+{"source_id":80080,"state_id":1395,"country_code":"PA","name":"Curundú","latitude":8.97092,"longitude":-79.54612}
+{"source_id":80090,"state_id":1395,"country_code":"PA","name":"Distrito de Balboa","latitude":8.46667,"longitude":-79}
+{"source_id":80103,"state_id":1395,"country_code":"PA","name":"Distrito de Chepo","latitude":9.17391,"longitude":-78.70374}
+{"source_id":80104,"state_id":1395,"country_code":"PA","name":"Distrito de Chimán","latitude":8.76043,"longitude":-78.5647}
+{"source_id":80125,"state_id":1395,"country_code":"PA","name":"Distrito de Panamá","latitude":9.30612,"longitude":-79.45246}
+{"source_id":80144,"state_id":1395,"country_code":"PA","name":"Distrito de Taboga","latitude":8.78333,"longitude":-79.55833}
+{"source_id":80160,"state_id":1395,"country_code":"PA","name":"El Chorrillo","latitude":8.94964,"longitude":-79.54715}
+{"source_id":80196,"state_id":1395,"country_code":"PA","name":"El Progreso","latitude":9.26667,"longitude":-79.11667}
+{"source_id":80215,"state_id":1395,"country_code":"PA","name":"Gonzalillo","latitude":9.09183,"longitude":-79.51928}
+{"source_id":80234,"state_id":1395,"country_code":"PA","name":"Howard","latitude":8.93942,"longitude":-79.59097}
+{"source_id":80237,"state_id":1395,"country_code":"PA","name":"Juan Díaz","latitude":9.05,"longitude":-79.45}
+{"source_id":80242,"state_id":1395,"country_code":"PA","name":"La Cabima","latitude":9.11865,"longitude":-79.5366}
+{"source_id":80249,"state_id":1395,"country_code":"PA","name":"La Ensenada","latitude":8.36618,"longitude":-78.84606}
+{"source_id":80251,"state_id":1395,"country_code":"PA","name":"La Esmeralda","latitude":8.26817,"longitude":-78.9246}
+{"source_id":80256,"state_id":1395,"country_code":"PA","name":"La Guinea","latitude":8.3425,"longitude":-78.9343}
+{"source_id":80288,"state_id":1395,"country_code":"PA","name":"Las Cumbres","latitude":9.08916,"longitude":-79.52809}
+{"source_id":80337,"state_id":1395,"country_code":"PA","name":"Los Lotes","latitude":9.12425,"longitude":-79.28929}
+{"source_id":80372,"state_id":1395,"country_code":"PA","name":"Nueva Esperanza","latitude":9.1021,"longitude":-79.33414}
+{"source_id":80375,"state_id":1395,"country_code":"PA","name":"Nuevo Belén","latitude":9.07939,"longitude":-79.39556}
+{"source_id":80386,"state_id":1395,"country_code":"PA","name":"Pacora","latitude":9.07937,"longitude":-79.28997}
+{"source_id":80394,"state_id":1395,"country_code":"PA","name":"Panama City","latitude":8.9936,"longitude":-79.51973}
+{"source_id":80400,"state_id":1395,"country_code":"PA","name":"Parque Lefevre","latitude":9.01667,"longitude":-79.48333}
+{"source_id":80441,"state_id":1395,"country_code":"PA","name":"Pásiga","latitude":8.93647,"longitude":-78.90917}
+{"source_id":80456,"state_id":1395,"country_code":"PA","name":"Río Abajo","latitude":9.01667,"longitude":-79.5}
+{"source_id":80472,"state_id":1395,"country_code":"PA","name":"San Antonio","latitude":9.1729,"longitude":-79.54743}
+{"source_id":80476,"state_id":1395,"country_code":"PA","name":"San Felipe","latitude":8.95118,"longitude":-79.53726}
+{"source_id":80489,"state_id":1395,"country_code":"PA","name":"San Miguel","latitude":8.45685,"longitude":-78.93695}
+{"source_id":80490,"state_id":1395,"country_code":"PA","name":"San Miguelito","latitude":9.05032,"longitude":-79.47068}
+{"source_id":80494,"state_id":1395,"country_code":"PA","name":"San Vicente","latitude":9.11445,"longitude":-79.59755}
+{"source_id":80524,"state_id":1395,"country_code":"PA","name":"Tocumen","latitude":9.08939,"longitude":-79.3831}
+{"source_id":80527,"state_id":1395,"country_code":"PA","name":"Tortí","latitude":8.92132,"longitude":-78.40546}
+{"source_id":80533,"state_id":1395,"country_code":"PA","name":"Unión de Azuero","latitude":9.15256,"longitude":-79.17005}
+{"source_id":80532,"state_id":1395,"country_code":"PA","name":"Unión Santeña","latitude":8.83525,"longitude":-78.65104}
+{"source_id":80546,"state_id":1395,"country_code":"PA","name":"Villa Unida","latitude":9.18908,"longitude":-79.62452}
+{"source_id":80548,"state_id":1395,"country_code":"PA","name":"Vista Hermosa","latitude":9.11178,"longitude":-79.36113}
+{"source_id":79966,"state_id":1394,"country_code":"PA","name":"Alto del Espino","latitude":8.84213,"longitude":-79.84551}
+{"source_id":79967,"state_id":1394,"country_code":"PA","name":"Altos de San Francisco","latitude":8.86167,"longitude":-79.79}
+{"source_id":79971,"state_id":1394,"country_code":"PA","name":"Arenosa","latitude":9.03978,"longitude":-79.95128}
+{"source_id":79972,"state_id":1394,"country_code":"PA","name":"Arosemena","latitude":8.97091,"longitude":-79.96641}
+{"source_id":79973,"state_id":1394,"country_code":"PA","name":"Arraiján","latitude":8.95187,"longitude":-79.66011}
+{"source_id":79989,"state_id":1394,"country_code":"PA","name":"Bejuco","latitude":8.60037,"longitude":-79.88988}
+{"source_id":80033,"state_id":1394,"country_code":"PA","name":"Capira","latitude":8.75636,"longitude":-79.87996}
+{"source_id":80044,"state_id":1394,"country_code":"PA","name":"Cermeño","latitude":8.74082,"longitude":-79.85299}
+{"source_id":80047,"state_id":1394,"country_code":"PA","name":"Cerro Cama","latitude":9.02802,"longitude":-79.90744}
+{"source_id":80053,"state_id":1394,"country_code":"PA","name":"Chame","latitude":8.57753,"longitude":-79.88595}
+{"source_id":80069,"state_id":1394,"country_code":"PA","name":"Cirí de Los Sotos","latitude":8.97206,"longitude":-80.09209}
+{"source_id":80083,"state_id":1394,"country_code":"PA","name":"Distrito Arraiján","latitude":8.95,"longitude":-79.7}
+{"source_id":80097,"state_id":1394,"country_code":"PA","name":"Distrito de Capira","latitude":8.76228,"longitude":-79.88275}
+{"source_id":80100,"state_id":1394,"country_code":"PA","name":"Distrito de Chame","latitude":8.6,"longitude":-79.91667}
+{"source_id":80112,"state_id":1394,"country_code":"PA","name":"Distrito de La Chorrera","latitude":8.95,"longitude":-79.85}
+{"source_id":80135,"state_id":1394,"country_code":"PA","name":"Distrito de San Carlos","latitude":8.53196,"longitude":-80.06906}
+{"source_id":80151,"state_id":1394,"country_code":"PA","name":"El Cacao","latitude":8.76134,"longitude":-80.01294}
+{"source_id":80163,"state_id":1394,"country_code":"PA","name":"El Coco","latitude":8.87009,"longitude":-79.80415}
+{"source_id":80171,"state_id":1394,"country_code":"PA","name":"El Espavé","latitude":8.66161,"longitude":-79.87584}
+{"source_id":80172,"state_id":1394,"country_code":"PA","name":"El Espino","latitude":8.83795,"longitude":-79.84925}
+{"source_id":80178,"state_id":1394,"country_code":"PA","name":"El Higo","latitude":8.44731,"longitude":-80.03603}
+{"source_id":80179,"state_id":1394,"country_code":"PA","name":"El Líbano","latitude":8.61685,"longitude":-79.83483}
+{"source_id":80219,"state_id":1394,"country_code":"PA","name":"Guadalupe","latitude":8.85452,"longitude":-79.81408}
+{"source_id":80226,"state_id":1394,"country_code":"PA","name":"Guayabito","latitude":8.54828,"longitude":-80.0135}
+{"source_id":80232,"state_id":1394,"country_code":"PA","name":"Hato Montaña","latitude":8.91938,"longitude":-79.73915}
+{"source_id":80243,"state_id":1394,"country_code":"PA","name":"La Chorrera","latitude":8.88028,"longitude":-79.78333}
+{"source_id":80250,"state_id":1394,"country_code":"PA","name":"La Ermita","latitude":8.45622,"longitude":-80.06835}
+{"source_id":80257,"state_id":1394,"country_code":"PA","name":"La Herradura","latitude":8.84848,"longitude":-79.80404}
+{"source_id":80268,"state_id":1394,"country_code":"PA","name":"La Mitra","latitude":8.84091,"longitude":-79.78648}
+{"source_id":80273,"state_id":1394,"country_code":"PA","name":"La Pesa","latitude":8.85073,"longitude":-79.82374}
+{"source_id":80286,"state_id":1394,"country_code":"PA","name":"Las Colinas","latitude":8.55,"longitude":-80.08333}
+{"source_id":80308,"state_id":1394,"country_code":"PA","name":"Las Uvas","latitude":8.45937,"longitude":-80.00075}
+{"source_id":80345,"state_id":1394,"country_code":"PA","name":"Lídice","latitude":8.74869,"longitude":-79.90974}
+{"source_id":80336,"state_id":1394,"country_code":"PA","name":"Los Llanitos","latitude":8.59787,"longitude":-80.09503}
+{"source_id":80352,"state_id":1394,"country_code":"PA","name":"Mendoza","latitude":9.01471,"longitude":-79.85073}
+{"source_id":80371,"state_id":1394,"country_code":"PA","name":"Nueva Arenosa","latitude":8.86944,"longitude":-79.99472}
+{"source_id":80373,"state_id":1394,"country_code":"PA","name":"Nueva Gorgona","latitude":8.55,"longitude":-79.87547}
+{"source_id":80374,"state_id":1394,"country_code":"PA","name":"Nuevo Arraiján","latitude":8.92453,"longitude":-79.72004}
+{"source_id":80377,"state_id":1394,"country_code":"PA","name":"Nuevo Emperador","latitude":9.00273,"longitude":-79.73141}
+{"source_id":80416,"state_id":1394,"country_code":"PA","name":"Playa Leona","latitude":8.78389,"longitude":-79.77547}
+{"source_id":80426,"state_id":1394,"country_code":"PA","name":"Potrero Grande","latitude":8.88051,"longitude":-79.82795}
+{"source_id":80432,"state_id":1394,"country_code":"PA","name":"Puerto Caimito","latitude":8.87022,"longitude":-79.71423}
+{"source_id":80458,"state_id":1394,"country_code":"PA","name":"Río Congo","latitude":8.96666,"longitude":-79.76105}
+{"source_id":80474,"state_id":1394,"country_code":"PA","name":"San Carlos","latitude":8.47323,"longitude":-79.96104}
+{"source_id":80481,"state_id":1394,"country_code":"PA","name":"San José","latitude":8.93333,"longitude":-79.73333}
+{"source_id":80495,"state_id":1394,"country_code":"PA","name":"San Vicente de Bique","latitude":8.91143,"longitude":-79.6736}
+{"source_id":80497,"state_id":1394,"country_code":"PA","name":"Santa Clara","latitude":9.02875,"longitude":-79.75443}
+{"source_id":80505,"state_id":1394,"country_code":"PA","name":"Santa Rita","latitude":8.85681,"longitude":-79.87954}
+{"source_id":80518,"state_id":1394,"country_code":"PA","name":"Sorá","latitude":8.63191,"longitude":-80.00888}
+{"source_id":80540,"state_id":1394,"country_code":"PA","name":"Veracruz","latitude":8.88988,"longitude":-79.62603}
+{"source_id":80543,"state_id":1394,"country_code":"PA","name":"Villa Carmen","latitude":8.79832,"longitude":-79.86929}
+{"source_id":80545,"state_id":1394,"country_code":"PA","name":"Villa Rosario","latitude":8.77379,"longitude":-79.87547}
+{"source_id":80547,"state_id":1394,"country_code":"PA","name":"Vista Alegre","latitude":8.92772,"longitude":-79.7028}
+{"source_id":79964,"state_id":1392,"country_code":"PA","name":"Alto de Jesús","latitude":8.26152,"longitude":-81.48412}
+{"source_id":79970,"state_id":1392,"country_code":"PA","name":"Arenas","latitude":7.36865,"longitude":-80.86268}
+{"source_id":79975,"state_id":1392,"country_code":"PA","name":"Atalaya","latitude":8.04213,"longitude":-80.92528}
+{"source_id":79981,"state_id":1392,"country_code":"PA","name":"Barnizal","latitude":8.4046,"longitude":-80.77765}
+{"source_id":79994,"state_id":1392,"country_code":"PA","name":"Bisvalles","latitude":8.18298,"longitude":-81.22092}
+{"source_id":80004,"state_id":1392,"country_code":"PA","name":"Boró","latitude":8.16933,"longitude":-81.30071}
+{"source_id":80022,"state_id":1392,"country_code":"PA","name":"Calabacito","latitude":8.24817,"longitude":-81.08187}
+{"source_id":80024,"state_id":1392,"country_code":"PA","name":"Calidonia","latitude":7.95756,"longitude":-81.38633}
+{"source_id":80025,"state_id":1392,"country_code":"PA","name":"Calobre","latitude":8.31886,"longitude":-80.84067}
+{"source_id":80026,"state_id":1392,"country_code":"PA","name":"Calovébora","latitude":8.78703,"longitude":-81.21056}
+{"source_id":80040,"state_id":1392,"country_code":"PA","name":"Cañazas","latitude":8.32004,"longitude":-81.21152}
+{"source_id":80031,"state_id":1392,"country_code":"PA","name":"Canto del Llano","latitude":8.12472,"longitude":-80.96374}
+{"source_id":80076,"state_id":1392,"country_code":"PA","name":"Corozal","latitude":8.07712,"longitude":-81.4399}
+{"source_id":80089,"state_id":1392,"country_code":"PA","name":"Distrito de Atalaya","latitude":8.02899,"longitude":-80.91739}
+{"source_id":80096,"state_id":1392,"country_code":"PA","name":"Distrito de Calobre","latitude":8.39684,"longitude":-80.85124}
+{"source_id":80098,"state_id":1392,"country_code":"PA","name":"Distrito de Cañazas","latitude":8.35596,"longitude":-81.28633}
+{"source_id":80113,"state_id":1392,"country_code":"PA","name":"Distrito de La Mesa","latitude":8.10976,"longitude":-81.17767}
+{"source_id":80116,"state_id":1392,"country_code":"PA","name":"Distrito de Las Palmas","latitude":8.14532,"longitude":-81.42849}
+{"source_id":80121,"state_id":1392,"country_code":"PA","name":"Distrito de Montijo","latitude":7.95316,"longitude":-81.05301}
+{"source_id":80134,"state_id":1392,"country_code":"PA","name":"Distrito de Río de Jesús","latitude":7.91438,"longitude":-81.16133}
+{"source_id":80136,"state_id":1392,"country_code":"PA","name":"Distrito de San Francisco","latitude":8.26965,"longitude":-81.00108}
+{"source_id":80139,"state_id":1392,"country_code":"PA","name":"Distrito de Santa Fé","latitude":8.72063,"longitude":-80.95858}
+{"source_id":80142,"state_id":1392,"country_code":"PA","name":"Distrito de Santiago","latitude":8.12425,"longitude":-80.87827}
+{"source_id":80143,"state_id":1392,"country_code":"PA","name":"Distrito de Soná","latitude":7.84378,"longitude":-81.36612}
+{"source_id":80149,"state_id":1392,"country_code":"PA","name":"El Alto","latitude":8.51191,"longitude":-81.03646}
+{"source_id":80150,"state_id":1392,"country_code":"PA","name":"El Barrito","latitude":7.96059,"longitude":-80.94801}
+{"source_id":80162,"state_id":1392,"country_code":"PA","name":"El Coclá","latitude":8.32143,"longitude":-80.92069}
+{"source_id":80173,"state_id":1392,"country_code":"PA","name":"El Espino de Santa Rosa","latitude":8.09286,"longitude":-80.8238}
+{"source_id":80182,"state_id":1392,"country_code":"PA","name":"El Marañón","latitude":8.03582,"longitude":-81.21489}
+{"source_id":80183,"state_id":1392,"country_code":"PA","name":"El María","latitude":8.02905,"longitude":-81.44384}
+{"source_id":80197,"state_id":1392,"country_code":"PA","name":"El Pájaro","latitude":7.95342,"longitude":-81.12154}
+{"source_id":80187,"state_id":1392,"country_code":"PA","name":"El Pantano","latitude":8.53755,"longitude":-81.06941}
+{"source_id":80190,"state_id":1392,"country_code":"PA","name":"El Peñón","latitude":8.35,"longitude":-80.9762}
+{"source_id":80191,"state_id":1392,"country_code":"PA","name":"El Picador","latitude":8.37803,"longitude":-81.25621}
+{"source_id":80194,"state_id":1392,"country_code":"PA","name":"El Potrero","latitude":8.37692,"longitude":-80.79434}
+{"source_id":80199,"state_id":1392,"country_code":"PA","name":"El Rincón","latitude":8.18422,"longitude":-81.43333}
+{"source_id":80205,"state_id":1392,"country_code":"PA","name":"El Uvito","latitude":8.11648,"longitude":-80.98461}
+{"source_id":80223,"state_id":1392,"country_code":"PA","name":"Guarumal","latitude":7.79404,"longitude":-81.25904}
+{"source_id":80255,"state_id":1392,"country_code":"PA","name":"La Garceana","latitude":7.93708,"longitude":-81.01643}
+{"source_id":80258,"state_id":1392,"country_code":"PA","name":"La Laguna","latitude":8.33882,"longitude":-80.72949}
+{"source_id":80261,"state_id":1392,"country_code":"PA","name":"La Loma","latitude":7.43708,"longitude":-80.89118}
+{"source_id":80269,"state_id":1392,"country_code":"PA","name":"La Montañuela","latitude":8.02487,"longitude":-80.86325}
+{"source_id":80274,"state_id":1392,"country_code":"PA","name":"La Peña","latitude":8.12784,"longitude":-81.02693}
+{"source_id":80276,"state_id":1392,"country_code":"PA","name":"La Raya de Calobre","latitude":8.2163,"longitude":-80.82729}
+{"source_id":80277,"state_id":1392,"country_code":"PA","name":"La Raya de Santa María","latitude":8.16429,"longitude":-80.82143}
+{"source_id":80281,"state_id":1392,"country_code":"PA","name":"La Yeguada","latitude":8.4306,"longitude":-80.85752}
+{"source_id":80291,"state_id":1392,"country_code":"PA","name":"Las Guías Abajo","latitude":8.19451,"longitude":-80.75494}
+{"source_id":80292,"state_id":1392,"country_code":"PA","name":"Las Huacas","latitude":7.90167,"longitude":-81.14056}
+{"source_id":80309,"state_id":1392,"country_code":"PA","name":"Leones Arriba","latitude":7.75415,"longitude":-81.11556}
+{"source_id":80324,"state_id":1392,"country_code":"PA","name":"Lolá","latitude":8.09326,"longitude":-81.47163}
+{"source_id":80326,"state_id":1392,"country_code":"PA","name":"Los Algarrobos","latitude":8.10898,"longitude":-81.01355}
+{"source_id":80331,"state_id":1392,"country_code":"PA","name":"Los Castillos","latitude":8.02326,"longitude":-81.11941}
+{"source_id":80335,"state_id":1392,"country_code":"PA","name":"Los Higos","latitude":8.20553,"longitude":-80.86022}
+{"source_id":80349,"state_id":1392,"country_code":"PA","name":"Mariato","latitude":7.6781,"longitude":-81.00409}
+{"source_id":80359,"state_id":1392,"country_code":"PA","name":"Monjarás","latitude":8.36942,"longitude":-80.86667}
+{"source_id":80361,"state_id":1392,"country_code":"PA","name":"Montijo","latitude":7.98858,"longitude":-81.05643}
+{"source_id":80411,"state_id":1392,"country_code":"PA","name":"Piedras Gordas","latitude":8.52419,"longitude":-80.91152}
+{"source_id":80421,"state_id":1392,"country_code":"PA","name":"Ponuga","latitude":7.88245,"longitude":-80.9788}
+{"source_id":80436,"state_id":1392,"country_code":"PA","name":"Puerto Vidal","latitude":8.04834,"longitude":-81.60499}
+{"source_id":80446,"state_id":1392,"country_code":"PA","name":"Quebrada de Oro","latitude":8.03548,"longitude":-81.38692}
+{"source_id":80466,"state_id":1392,"country_code":"PA","name":"Río de Jesús","latitude":7.97882,"longitude":-81.16162}
+{"source_id":80460,"state_id":1392,"country_code":"PA","name":"Río Grande","latitude":7.71907,"longitude":-81.33423}
+{"source_id":80454,"state_id":1392,"country_code":"PA","name":"Rodeo Viejo","latitude":8.11205,"longitude":-81.31684}
+{"source_id":80473,"state_id":1392,"country_code":"PA","name":"San Bartolo","latitude":8.21063,"longitude":-81.27572}
+{"source_id":80477,"state_id":1392,"country_code":"PA","name":"San Francisco","latitude":8.06667,"longitude":-81.36667}
+{"source_id":80484,"state_id":1392,"country_code":"PA","name":"San Juan","latitude":8.30311,"longitude":-81.01575}
+{"source_id":80488,"state_id":1392,"country_code":"PA","name":"San Marcelo","latitude":8.27252,"longitude":-81.15988}
+{"source_id":80493,"state_id":1392,"country_code":"PA","name":"San Pedro del Espino","latitude":8.14011,"longitude":-81.08663}
+{"source_id":80500,"state_id":1392,"country_code":"PA","name":"Santa Fe","latitude":8.51063,"longitude":-81.07802}
+{"source_id":80508,"state_id":1392,"country_code":"PA","name":"Santiago de Veraguas","latitude":8.1,"longitude":-80.98333}
+{"source_id":80516,"state_id":1392,"country_code":"PA","name":"Soná","latitude":8.01223,"longitude":-81.32163}
+{"source_id":80519,"state_id":1392,"country_code":"PA","name":"Tebario","latitude":7.71369,"longitude":-80.97825}
+{"source_id":80535,"state_id":1392,"country_code":"PA","name":"Utirá","latitude":7.97208,"longitude":-81.21777}
+{"source_id":80542,"state_id":1392,"country_code":"PA","name":"Viguí","latitude":8.33921,"longitude":-81.49823}
+{"source_id":80553,"state_id":1392,"country_code":"PA","name":"Zapotillo","latitude":8.00532,"longitude":-81.50653}

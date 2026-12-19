@@ -1,0 +1,479 @@
+{"source_id":65965,"state_id":3757,"country_code":"LC","name":"Anse La Raye","latitude":13.94619,"longitude":-61.03879}
+{"source_id":65969,"state_id":3757,"country_code":"LC","name":"Au Tabor","latitude":13.9454,"longitude":-61.04112}
+{"source_id":65970,"state_id":3757,"country_code":"LC","name":"Au Tabor Hill","latitude":13.94457,"longitude":-61.03559}
+{"source_id":66019,"state_id":3757,"country_code":"LC","name":"Bois D'Inde","latitude":13.94148,"longitude":-61.00966}
+{"source_id":66037,"state_id":3757,"country_code":"LC","name":"Caico/Millet","latitude":13.91948,"longitude":-60.99264}
+{"source_id":66040,"state_id":3757,"country_code":"LC","name":"Canaries","latitude":13.90224,"longitude":-61.06459}
+{"source_id":66064,"state_id":3757,"country_code":"LC","name":"Champen Estate","latitude":13.93575,"longitude":-61.02991}
+{"source_id":66112,"state_id":3757,"country_code":"LC","name":"Derriere Lagoon","latitude":13.94168,"longitude":-61.01891}
+{"source_id":66128,"state_id":3757,"country_code":"LC","name":"Durandeau","latitude":13.92277,"longitude":-60.99512}
+{"source_id":66132,"state_id":3757,"country_code":"LC","name":"Enbar Pwin","latitude":13.91175,"longitude":-60.99266}
+{"source_id":66198,"state_id":3757,"country_code":"LC","name":"Jacmel","latitude":13.94796,"longitude":-61.01297}
+{"source_id":66200,"state_id":3757,"country_code":"LC","name":"Jean Baptiste","latitude":13.94704,"longitude":-61.01578}
+{"source_id":66231,"state_id":3757,"country_code":"LC","name":"La Trielle","latitude":13.94014,"longitude":-60.99729}
+{"source_id":66260,"state_id":3757,"country_code":"LC","name":"Massacre","latitude":13.94872,"longitude":-61.03544}
+{"source_id":66266,"state_id":3757,"country_code":"LC","name":"Millet","latitude":13.90985,"longitude":-60.98884}
+{"source_id":66294,"state_id":3757,"country_code":"LC","name":"Morne Ciseaux","latitude":13.93597,"longitude":-61.0033}
+{"source_id":66296,"state_id":3757,"country_code":"LC","name":"Morne D'Or","latitude":13.94931,"longitude":-61.00601}
+{"source_id":66365,"state_id":3757,"country_code":"LC","name":"Roseau Valley","latitude":13.95317,"longitude":-61.02676}
+{"source_id":66381,"state_id":3757,"country_code":"LC","name":"St Lawrence","latitude":13.93852,"longitude":-61.02503}
+{"source_id":66382,"state_id":3757,"country_code":"LC","name":"St Lawrence Estate","latitude":13.94236,"longitude":-61.04248}
+{"source_id":66392,"state_id":3757,"country_code":"LC","name":"Tete Chemin","latitude":13.89092,"longitude":-60.99785}
+{"source_id":66416,"state_id":3757,"country_code":"LC","name":"Vanard","latitude":13.93558,"longitude":-60.99363}
+{"source_id":66417,"state_id":3757,"country_code":"LC","name":"Venus","latitude":13.91558,"longitude":-61.01676}
+{"source_id":66427,"state_id":3757,"country_code":"LC","name":"Village","latitude":13.93939,"longitude":-61.0415}
+{"source_id":66429,"state_id":3757,"country_code":"LC","name":"Village/Petite Bourgh","latitude":13.93801,"longitude":-61.04184}
+{"source_id":65962,"state_id":3761,"country_code":"LC","name":"Anse Cochon","latitude":13.92261,"longitude":-61.0525}
+{"source_id":65963,"state_id":3761,"country_code":"LC","name":"Anse Galet","latitude":13.93221,"longitude":-61.0429}
+{"source_id":65966,"state_id":3761,"country_code":"LC","name":"Anse La Verdue","latitude":13.90964,"longitude":-61.04755}
+{"source_id":66006,"state_id":3761,"country_code":"LC","name":"Belvedere","latitude":13.89122,"longitude":-61.0555}
+{"source_id":66063,"state_id":3761,"country_code":"LC","name":"Chalon","latitude":13.92018,"longitude":-61.04412}
+{"source_id":66359,"state_id":3761,"country_code":"LC","name":"Riverside Road","latitude":13.89408,"longitude":-61.04989}
+{"source_id":66397,"state_id":3761,"country_code":"LC","name":"Theodrine","latitude":13.92878,"longitude":-61.04972}
+{"source_id":66428,"state_id":3761,"country_code":"LC","name":"Village","latitude":13.90526,"longitude":-61.06108}
+{"source_id":65956,"state_id":3758,"country_code":"LC","name":"Active Hill","latitude":14.0194,"longitude":-60.97767}
+{"source_id":65957,"state_id":3758,"country_code":"LC","name":"Agard Lands/Morne Dudon","latitude":14.00768,"longitude":-60.96462}
+{"source_id":65958,"state_id":3758,"country_code":"LC","name":"Almondale","latitude":14.01848,"longitude":-60.96162}
+{"source_id":65972,"state_id":3758,"country_code":"LC","name":"Aurendel Hill","latitude":14.00069,"longitude":-60.9867}
+{"source_id":65973,"state_id":3758,"country_code":"LC","name":"Babonneau Proper","latitude":14.00535,"longitude":-60.9464}
+{"source_id":65974,"state_id":3758,"country_code":"LC","name":"Bagatelle","latitude":13.99797,"longitude":-60.98156}
+{"source_id":65975,"state_id":3758,"country_code":"LC","name":"Balata","latitude":14.01471,"longitude":-60.95167}
+{"source_id":65979,"state_id":3758,"country_code":"LC","name":"Banannes Bay","latitude":14.01087,"longitude":-61.00135}
+{"source_id":65983,"state_id":3758,"country_code":"LC","name":"Barnard Hill","latitude":14.01423,"longitude":-60.98924}
+{"source_id":65985,"state_id":3758,"country_code":"LC","name":"Barre Denis","latitude":13.96809,"longitude":-60.99073}
+{"source_id":65986,"state_id":3758,"country_code":"LC","name":"Barre Duchaussee","latitude":13.9619,"longitude":-60.99678}
+{"source_id":65987,"state_id":3758,"country_code":"LC","name":"Barre St.Joseph","latitude":13.97247,"longitude":-61.01829}
+{"source_id":65996,"state_id":3758,"country_code":"LC","name":"Belair","latitude":13.95283,"longitude":-60.99747}
+{"source_id":65998,"state_id":3758,"country_code":"LC","name":"Bella Rosa","latitude":14.00777,"longitude":-60.99628}
+{"source_id":66008,"state_id":3758,"country_code":"LC","name":"Bexon","latitude":13.96077,"longitude":-60.97497}
+{"source_id":66009,"state_id":3758,"country_code":"LC","name":"Bisee","latitude":14.02429,"longitude":-60.97445}
+{"source_id":66010,"state_id":3758,"country_code":"LC","name":"Bishop'S Gap","latitude":14.00019,"longitude":-60.98498}
+{"source_id":66011,"state_id":3758,"country_code":"LC","name":"Bissee","latitude":14.02255,"longitude":-60.97489}
+{"source_id":66013,"state_id":3758,"country_code":"LC","name":"Black Mallet","latitude":14.00457,"longitude":-60.98811}
+{"source_id":66015,"state_id":3758,"country_code":"LC","name":"Bocage","latitude":14.00199,"longitude":-60.96954}
+{"source_id":66018,"state_id":3758,"country_code":"LC","name":"Bois Catchet","latitude":14.00399,"longitude":-60.99437}
+{"source_id":66025,"state_id":3758,"country_code":"LC","name":"Bois Patat","latitude":14.00892,"longitude":-60.98214}
+{"source_id":66033,"state_id":3758,"country_code":"LC","name":"Cabiche/Babonneau","latitude":14.00583,"longitude":-60.95432}
+{"source_id":66035,"state_id":3758,"country_code":"LC","name":"Cacoa/Babonneau","latitude":13.98875,"longitude":-60.95113}
+{"source_id":66038,"state_id":3758,"country_code":"LC","name":"Calvary","latitude":14.01391,"longitude":-60.98664}
+{"source_id":66052,"state_id":3758,"country_code":"LC","name":"Capital Hill","latitude":13.99307,"longitude":-60.99097}
+{"source_id":66053,"state_id":3758,"country_code":"LC","name":"Carellie","latitude":14.01889,"longitude":-60.96851}
+{"source_id":66056,"state_id":3758,"country_code":"LC","name":"Castries","latitude":13.9957,"longitude":-61.00614}
+{"source_id":66060,"state_id":3758,"country_code":"LC","name":"Cedars","latitude":14.00601,"longitude":-60.98232}
+{"source_id":66065,"state_id":3758,"country_code":"LC","name":"Chase Gardens","latitude":14.01481,"longitude":-60.97395}
+{"source_id":66066,"state_id":3758,"country_code":"LC","name":"Chassin/Babonneau","latitude":13.991,"longitude":-60.92187}
+{"source_id":66070,"state_id":3758,"country_code":"LC","name":"Choppin Ridge/Sarot","latitude":13.95597,"longitude":-60.98624}
+{"source_id":66072,"state_id":3758,"country_code":"LC","name":"Ciceron","latitude":13.99296,"longitude":-61.00878}
+{"source_id":66073,"state_id":3758,"country_code":"LC","name":"City","latitude":14.00946,"longitude":-60.99027}
+{"source_id":66074,"state_id":3758,"country_code":"LC","name":"City Gate/La Clery","latitude":14.02124,"longitude":-60.98149}
+{"source_id":66078,"state_id":3758,"country_code":"LC","name":"Conway/Waterfront","latitude":14.01389,"longitude":-60.99055}
+{"source_id":66080,"state_id":3758,"country_code":"LC","name":"Coolie Town","latitude":13.95684,"longitude":-61.01437}
+{"source_id":66085,"state_id":3758,"country_code":"LC","name":"Coubaril","latitude":14.00223,"longitude":-61.00919}
+{"source_id":66087,"state_id":3758,"country_code":"LC","name":"Crownlands/Marc","latitude":13.95174,"longitude":-60.9715}
+{"source_id":66088,"state_id":3758,"country_code":"LC","name":"Cul De Sac","latitude":13.98084,"longitude":-61.00645}
+{"source_id":66091,"state_id":3758,"country_code":"LC","name":"Darling Road","latitude":14.01355,"longitude":-60.98779}
+{"source_id":66095,"state_id":3758,"country_code":"LC","name":"Deglos","latitude":13.97727,"longitude":-60.97329}
+{"source_id":66106,"state_id":3758,"country_code":"LC","name":"Derierre Fort/Old Victoria Road","latitude":13.99474,"longitude":-60.98513}
+{"source_id":66124,"state_id":3758,"country_code":"LC","name":"Dubrassay","latitude":13.98382,"longitude":-60.97154}
+{"source_id":66131,"state_id":3758,"country_code":"LC","name":"En Pois Doux/Babonneau","latitude":13.98853,"longitude":-60.94099}
+{"source_id":66133,"state_id":3758,"country_code":"LC","name":"Entrepot","latitude":13.99978,"longitude":-60.97953}
+{"source_id":66139,"state_id":3758,"country_code":"LC","name":"Faux A Chaud","latitude":14.00878,"longitude":-60.99558}
+{"source_id":66140,"state_id":3758,"country_code":"LC","name":"Ferrand","latitude":13.98684,"longitude":-60.98494}
+{"source_id":66141,"state_id":3758,"country_code":"LC","name":"Floissac/Marc","latitude":13.96283,"longitude":-60.9588}
+{"source_id":66142,"state_id":3758,"country_code":"LC","name":"Fond Assau/Babonneau","latitude":13.99491,"longitude":-60.93626}
+{"source_id":66146,"state_id":3758,"country_code":"LC","name":"Fond Canie","latitude":13.99195,"longitude":-60.95954}
+{"source_id":66154,"state_id":3758,"country_code":"LC","name":"Forestiere","latitude":13.97775,"longitude":-60.95766}
+{"source_id":66160,"state_id":3758,"country_code":"LC","name":"George Charles Boulevard","latitude":14.00499,"longitude":-60.98673}
+{"source_id":66162,"state_id":3758,"country_code":"LC","name":"Girard","latitude":14.00004,"longitude":-60.9596}
+{"source_id":66164,"state_id":3758,"country_code":"LC","name":"Goergeville","latitude":14.01311,"longitude":-60.98446}
+{"source_id":66166,"state_id":3758,"country_code":"LC","name":"Goodlands","latitude":13.99121,"longitude":-60.9984}
+{"source_id":66182,"state_id":3758,"country_code":"LC","name":"Grass Street","latitude":14.00706,"longitude":-60.98763}
+{"source_id":66183,"state_id":3758,"country_code":"LC","name":"Green Gold","latitude":13.99603,"longitude":-60.95284}
+{"source_id":66187,"state_id":3758,"country_code":"LC","name":"Guesneau","latitude":13.99084,"longitude":-60.96486}
+{"source_id":66190,"state_id":3758,"country_code":"LC","name":"Hill 20/Babonneau","latitude":13.99941,"longitude":-60.94988}
+{"source_id":66191,"state_id":3758,"country_code":"LC","name":"Hillcrest Gardens","latitude":14.01115,"longitude":-60.97083}
+{"source_id":66194,"state_id":3758,"country_code":"LC","name":"Hospital Road","latitude":14.00914,"longitude":-60.99906}
+{"source_id":66195,"state_id":3758,"country_code":"LC","name":"Independence City","latitude":14.00199,"longitude":-60.97879}
+{"source_id":66201,"state_id":3758,"country_code":"LC","name":"John Compton Highway","latitude":14.01909,"longitude":-60.9911}
+{"source_id":66204,"state_id":3758,"country_code":"LC","name":"L'Anse Road","latitude":14.01875,"longitude":-60.98799}
+{"source_id":66207,"state_id":3758,"country_code":"LC","name":"La Carierre","latitude":14.01806,"longitude":-60.98723}
+{"source_id":66209,"state_id":3758,"country_code":"LC","name":"La Clery","latitude":14.01846,"longitude":-60.98422}
+{"source_id":66212,"state_id":3758,"country_code":"LC","name":"La Croix Maingot","latitude":13.96569,"longitude":-61.00582}
+{"source_id":66218,"state_id":3758,"country_code":"LC","name":"La Pansee","latitude":14.01368,"longitude":-60.98187}
+{"source_id":66229,"state_id":3758,"country_code":"LC","name":"La Toc","latitude":14.00824,"longitude":-61.00404}
+{"source_id":66232,"state_id":3758,"country_code":"LC","name":"Labayee","latitude":13.94044,"longitude":-60.97316}
+{"source_id":66235,"state_id":3758,"country_code":"LC","name":"Lastic Hill","latitude":14.00755,"longitude":-60.98321}
+{"source_id":66238,"state_id":3758,"country_code":"LC","name":"Leslie Land","latitude":14.00752,"longitude":-60.98674}
+{"source_id":66250,"state_id":3758,"country_code":"LC","name":"Marc","latitude":13.95688,"longitude":-60.95724}
+{"source_id":66251,"state_id":3758,"country_code":"LC","name":"Marchand","latitude":14.00415,"longitude":-60.98532}
+{"source_id":66252,"state_id":3758,"country_code":"LC","name":"Marigot","latitude":13.96212,"longitude":-61.02205}
+{"source_id":66262,"state_id":3758,"country_code":"LC","name":"Maynard Hill","latitude":14.00314,"longitude":-60.98966}
+{"source_id":66263,"state_id":3758,"country_code":"LC","name":"Miami/Bexon","latitude":13.92295,"longitude":-60.96945}
+{"source_id":66288,"state_id":3758,"country_code":"LC","name":"Monkey Town Ciceron","latitude":13.98885,"longitude":-61.00615}
+{"source_id":66291,"state_id":3758,"country_code":"LC","name":"Morne Assau/Babonneau","latitude":13.99079,"longitude":-60.93241}
+{"source_id":66297,"state_id":3758,"country_code":"LC","name":"Morne Dudon","latitude":14.01194,"longitude":-60.96378}
+{"source_id":66304,"state_id":3758,"country_code":"LC","name":"Morne Road","latitude":14.00544,"longitude":-60.99693}
+{"source_id":66305,"state_id":3758,"country_code":"LC","name":"Morne Rouge/Marc","latitude":13.95838,"longitude":-60.96972}
+{"source_id":66311,"state_id":3758,"country_code":"LC","name":"Mount Pleasant","latitude":14.01494,"longitude":-60.98576}
+{"source_id":66316,"state_id":3758,"country_code":"LC","name":"New Village","latitude":14.01104,"longitude":-60.98456}
+{"source_id":66318,"state_id":3758,"country_code":"LC","name":"Odsan","latitude":13.97479,"longitude":-60.98319}
+{"source_id":66325,"state_id":3758,"country_code":"LC","name":"Parker'S Hill","latitude":14.00378,"longitude":-60.99049}
+{"source_id":66327,"state_id":3758,"country_code":"LC","name":"Patterson'S Gap","latitude":14.00655,"longitude":-60.98473}
+{"source_id":66328,"state_id":3758,"country_code":"LC","name":"Pavee","latitude":14.00282,"longitude":-60.99191}
+{"source_id":66329,"state_id":3758,"country_code":"LC","name":"Peart'S Gap","latitude":14.01035,"longitude":-60.98598}
+{"source_id":66330,"state_id":3758,"country_code":"LC","name":"Perou","latitude":13.9596,"longitude":-61.00726}
+{"source_id":66338,"state_id":3758,"country_code":"LC","name":"Pointe Seraphine","latitude":14.01575,"longitude":-60.99305}
+{"source_id":66342,"state_id":3758,"country_code":"LC","name":"Quarte Chemins","latitude":13.99136,"longitude":-60.9763}
+{"source_id":66346,"state_id":3758,"country_code":"LC","name":"Ravine Chabot","latitude":14.00051,"longitude":-60.97617}
+{"source_id":66348,"state_id":3758,"country_code":"LC","name":"Ravine Poisson","latitude":13.93156,"longitude":-60.96849}
+{"source_id":66349,"state_id":3758,"country_code":"LC","name":"Ravine Touterelle","latitude":14.00325,"longitude":-60.98806}
+{"source_id":66353,"state_id":3758,"country_code":"LC","name":"Resinard/Babonneau","latitude":14.00289,"longitude":-60.942}
+{"source_id":66361,"state_id":3758,"country_code":"LC","name":"Rock Hall","latitude":14.00009,"longitude":-60.98928}
+{"source_id":66364,"state_id":3758,"country_code":"LC","name":"Rose Hill","latitude":14.00816,"longitude":-60.9856}
+{"source_id":66369,"state_id":3758,"country_code":"LC","name":"San Soucis","latitude":14.01695,"longitude":-60.98985}
+{"source_id":66370,"state_id":3758,"country_code":"LC","name":"Sand De Feu","latitude":13.92781,"longitude":-60.98026}
+{"source_id":66372,"state_id":3758,"country_code":"LC","name":"Sarot","latitude":13.94212,"longitude":-60.98489}
+{"source_id":66387,"state_id":3758,"country_code":"LC","name":"Summersdale","latitude":14.02582,"longitude":-60.97644}
+{"source_id":66388,"state_id":3758,"country_code":"LC","name":"Sunbilt","latitude":14.00561,"longitude":-60.97922}
+{"source_id":66389,"state_id":3758,"country_code":"LC","name":"Sunny Acres","latitude":14.0281,"longitude":-60.97361}
+{"source_id":66390,"state_id":3758,"country_code":"LC","name":"Talvern","latitude":13.99578,"longitude":-60.9441}
+{"source_id":66391,"state_id":3758,"country_code":"LC","name":"Tapion","latitude":14.01383,"longitude":-61.00489}
+{"source_id":66396,"state_id":3758,"country_code":"LC","name":"The Morne","latitude":13.99778,"longitude":-60.9962}
+{"source_id":66399,"state_id":3758,"country_code":"LC","name":"Ti Colon","latitude":13.97071,"longitude":-61.00229}
+{"source_id":66402,"state_id":3758,"country_code":"LC","name":"Ti Rocher","latitude":13.9949,"longitude":-60.9711}
+{"source_id":66407,"state_id":3758,"country_code":"LC","name":"Trois Piton","latitude":13.9889,"longitude":-60.97259}
+{"source_id":66408,"state_id":3758,"country_code":"LC","name":"Trou Cochan/Marc","latitude":13.9422,"longitude":-60.96199}
+{"source_id":66409,"state_id":3758,"country_code":"LC","name":"Trou Florent/Marc","latitude":13.94525,"longitude":-60.95382}
+{"source_id":66410,"state_id":3758,"country_code":"LC","name":"Trou Rouge","latitude":14.00602,"longitude":-60.9895}
+{"source_id":66419,"state_id":3758,"country_code":"LC","name":"Vide Bouteille","latitude":14.02439,"longitude":-60.98066}
+{"source_id":66423,"state_id":3758,"country_code":"LC","name":"Vigie","latitude":14.02053,"longitude":-60.99611}
+{"source_id":66432,"state_id":3758,"country_code":"LC","name":"Waterworks","latitude":14.00498,"longitude":-60.97635}
+{"source_id":66434,"state_id":3758,"country_code":"LC","name":"Wilton'S Yard/Grave Yard","latitude":14.00968,"longitude":-60.98639}
+{"source_id":66435,"state_id":3758,"country_code":"LC","name":"Yorke Hill","latitude":14.01694,"longitude":-60.97919}
+{"source_id":66000,"state_id":3760,"country_code":"LC","name":"Belle Vue","latitude":13.8051,"longitude":-61.03615}
+{"source_id":66023,"state_id":3760,"country_code":"LC","name":"Bois Dinde","latitude":13.80463,"longitude":-61.04952}
+{"source_id":66036,"state_id":3760,"country_code":"LC","name":"Caffiere","latitude":13.78409,"longitude":-61.03554}
+{"source_id":66061,"state_id":3760,"country_code":"LC","name":"Cedars/Chu Tigre","latitude":13.76995,"longitude":-61.04716}
+{"source_id":66069,"state_id":3760,"country_code":"LC","name":"Choiseul","latitude":13.77273,"longitude":-61.04931}
+{"source_id":66071,"state_id":3760,"country_code":"LC","name":"Christian Hill","latitude":13.77354,"longitude":-61.04694}
+{"source_id":66090,"state_id":3760,"country_code":"LC","name":"Dacretin","latitude":13.79617,"longitude":-61.03574}
+{"source_id":66094,"state_id":3760,"country_code":"LC","name":"Debreuil","latitude":13.79033,"longitude":-61.02585}
+{"source_id":66097,"state_id":3760,"country_code":"LC","name":"Delcer","latitude":13.80121,"longitude":-61.05892}
+{"source_id":66113,"state_id":3760,"country_code":"LC","name":"Derriere Morne","latitude":13.80916,"longitude":-61.05101}
+{"source_id":66125,"state_id":3760,"country_code":"LC","name":"Dugard","latitude":13.80386,"longitude":-61.02831}
+{"source_id":66127,"state_id":3760,"country_code":"LC","name":"Dupre","latitude":13.79435,"longitude":-61.02947}
+{"source_id":66136,"state_id":3760,"country_code":"LC","name":"Esperance","latitude":13.80775,"longitude":-61.05331}
+{"source_id":66155,"state_id":3760,"country_code":"LC","name":"Franciou","latitude":13.804,"longitude":-61.05448}
+{"source_id":66197,"state_id":3760,"country_code":"LC","name":"Industry","latitude":13.79127,"longitude":-61.05992}
+{"source_id":66213,"state_id":3760,"country_code":"LC","name":"La Fargue","latitude":13.77197,"longitude":-61.04124}
+{"source_id":66223,"state_id":3760,"country_code":"LC","name":"La Pointe","latitude":13.79443,"longitude":-61.06497}
+{"source_id":66234,"state_id":3760,"country_code":"LC","name":"Lamaze","latitude":13.80649,"longitude":-61.01906}
+{"source_id":66236,"state_id":3760,"country_code":"LC","name":"Le Riche","latitude":13.78365,"longitude":-61.04815}
+{"source_id":66246,"state_id":3760,"country_code":"LC","name":"Mailly Motete","latitude":13.81788,"longitude":-61.02772}
+{"source_id":66259,"state_id":3760,"country_code":"LC","name":"Martin","latitude":13.78941,"longitude":-61.04542}
+{"source_id":66286,"state_id":3760,"country_code":"LC","name":"Mongouge","latitude":13.80301,"longitude":-61.04524}
+{"source_id":66289,"state_id":3760,"country_code":"LC","name":"Monzie","latitude":13.80669,"longitude":-61.02297}
+{"source_id":66299,"state_id":3760,"country_code":"LC","name":"Morne Jacques","latitude":13.81162,"longitude":-61.03165}
+{"source_id":66306,"state_id":3760,"country_code":"LC","name":"Morne Sion","latitude":13.79246,"longitude":-61.05467}
+{"source_id":66309,"state_id":3760,"country_code":"LC","name":"Motete","latitude":13.81325,"longitude":-61.0232}
+{"source_id":66314,"state_id":3760,"country_code":"LC","name":"New Field/Fiette","latitude":13.78815,"longitude":-61.05216}
+{"source_id":66340,"state_id":3760,"country_code":"LC","name":"Ponyon","latitude":13.79639,"longitude":-61.0436}
+{"source_id":66345,"state_id":3760,"country_code":"LC","name":"Raveneau","latitude":13.81018,"longitude":-61.04642}
+{"source_id":66354,"state_id":3760,"country_code":"LC","name":"Reunion","latitude":13.77861,"longitude":-61.04531}
+{"source_id":66358,"state_id":3760,"country_code":"LC","name":"River Doree","latitude":13.76769,"longitude":-61.03646}
+{"source_id":66360,"state_id":3760,"country_code":"LC","name":"Roblot","latitude":13.80323,"longitude":-61.02297}
+{"source_id":66374,"state_id":3760,"country_code":"LC","name":"Sauzay","latitude":13.77743,"longitude":-61.03368}
+{"source_id":66376,"state_id":3760,"country_code":"LC","name":"Savannesgeorge/Constitution","latitude":13.77855,"longitude":-61.05139}
+{"source_id":66418,"state_id":3760,"country_code":"LC","name":"Victoria","latitude":13.81116,"longitude":-61.03963}
+{"source_id":66424,"state_id":3760,"country_code":"LC","name":"Village","latitude":13.77464,"longitude":-61.0502}
+{"source_id":65960,"state_id":3756,"country_code":"LC","name":"Anse Canot","latitude":13.90871,"longitude":-60.9044}
+{"source_id":65967,"state_id":3756,"country_code":"LC","name":"Athens","latitude":13.90574,"longitude":-60.89184}
+{"source_id":65968,"state_id":3756,"country_code":"LC","name":"Au Leon","latitude":13.95245,"longitude":-60.90456}
+{"source_id":65982,"state_id":3756,"country_code":"LC","name":"Bara Bara","latitude":13.95911,"longitude":-60.93414}
+{"source_id":65988,"state_id":3756,"country_code":"LC","name":"Bazile","latitude":13.91082,"longitude":-60.9243}
+{"source_id":66005,"state_id":3756,"country_code":"LC","name":"Belmont","latitude":13.95044,"longitude":-60.93276}
+{"source_id":66024,"state_id":3756,"country_code":"LC","name":"Bois Joli","latitude":13.9202,"longitude":-60.91409}
+{"source_id":66029,"state_id":3756,"country_code":"LC","name":"Bordelais","latitude":13.89552,"longitude":-60.90092}
+{"source_id":66030,"state_id":3756,"country_code":"LC","name":"Bosquet D'Or","latitude":13.92886,"longitude":-60.91127}
+{"source_id":66096,"state_id":3756,"country_code":"LC","name":"Delaide","latitude":13.92993,"longitude":-60.90584}
+{"source_id":66099,"state_id":3756,"country_code":"LC","name":"Dennery","latitude":13.91409,"longitude":-60.89132}
+{"source_id":66100,"state_id":3756,"country_code":"LC","name":"Dennery By Pass","latitude":13.91164,"longitude":-60.89454}
+{"source_id":66101,"state_id":3756,"country_code":"LC","name":"Dennery By Pass/Green Mountain","latitude":13.91094,"longitude":-60.8981}
+{"source_id":66102,"state_id":3756,"country_code":"LC","name":"Dennery By Pass/Rocky Lane","latitude":13.91443,"longitude":-60.90017}
+{"source_id":66103,"state_id":3756,"country_code":"LC","name":"Dennery By Pass/White Rock Gardens","latitude":13.91424,"longitude":-60.89333}
+{"source_id":66108,"state_id":3756,"country_code":"LC","name":"Derniere Riviere","latitude":13.95679,"longitude":-60.92578}
+{"source_id":66109,"state_id":3756,"country_code":"LC","name":"Derniere Riviere/Fond Maricient","latitude":13.9513,"longitude":-60.92218}
+{"source_id":66110,"state_id":3756,"country_code":"LC","name":"Derniere Riviere/Mardi Gras/Morne Caca Cochon","latitude":13.96288,"longitude":-60.92029}
+{"source_id":66111,"state_id":3756,"country_code":"LC","name":"Derniere Riviere/Morne Panache","latitude":13.95252,"longitude":-60.92919}
+{"source_id":66117,"state_id":3756,"country_code":"LC","name":"Despinoze","latitude":13.94971,"longitude":-60.91182}
+{"source_id":66123,"state_id":3756,"country_code":"LC","name":"Dubonnaire","latitude":13.92808,"longitude":-60.92336}
+{"source_id":66156,"state_id":3756,"country_code":"LC","name":"Gadette","latitude":13.95937,"longitude":-60.91029}
+{"source_id":66170,"state_id":3756,"country_code":"LC","name":"Grande Ravine","latitude":13.94263,"longitude":-60.93404}
+{"source_id":66171,"state_id":3756,"country_code":"LC","name":"Grande Riviere","latitude":13.93306,"longitude":-60.93239}
+{"source_id":66173,"state_id":3756,"country_code":"LC","name":"Grande Riviere/Des Branch","latitude":13.93383,"longitude":-60.93499}
+{"source_id":66174,"state_id":3756,"country_code":"LC","name":"Grande Riviere/En Leur Morne/Discompere","latitude":13.93223,"longitude":-60.93461}
+{"source_id":66175,"state_id":3756,"country_code":"LC","name":"Grande Riviere/Funier","latitude":13.9324,"longitude":-60.93305}
+{"source_id":66177,"state_id":3756,"country_code":"LC","name":"Grande Riviere/Morne Caca Cochon","latitude":13.9296,"longitude":-60.93794}
+{"source_id":66208,"state_id":3756,"country_code":"LC","name":"La Caye","latitude":13.9329,"longitude":-60.90434}
+{"source_id":66220,"state_id":3756,"country_code":"LC","name":"La Pelle","latitude":13.94096,"longitude":-60.90569}
+{"source_id":66224,"state_id":3756,"country_code":"LC","name":"La Pointe","latitude":13.91525,"longitude":-60.8883}
+{"source_id":66226,"state_id":3756,"country_code":"LC","name":"La Ressource","latitude":13.94293,"longitude":-60.91585}
+{"source_id":66242,"state_id":3756,"country_code":"LC","name":"Lumiere","latitude":13.93928,"longitude":-60.88889}
+{"source_id":66303,"state_id":3756,"country_code":"LC","name":"Morne Panache","latitude":13.92167,"longitude":-60.93654}
+{"source_id":66355,"state_id":3756,"country_code":"LC","name":"Riche Fond","latitude":13.93644,"longitude":-60.92026}
+{"source_id":66356,"state_id":3756,"country_code":"LC","name":"Riche Fond/La Belle Vie","latitude":13.93782,"longitude":-60.92908}
+{"source_id":66357,"state_id":3756,"country_code":"LC","name":"Riche Fond/New Village","latitude":13.93648,"longitude":-60.92394}
+{"source_id":66384,"state_id":3756,"country_code":"LC","name":"St. Joseph Estate","latitude":13.90066,"longitude":-60.91444}
+{"source_id":66395,"state_id":3756,"country_code":"LC","name":"Thamazo","latitude":13.93245,"longitude":-60.94786}
+{"source_id":65993,"state_id":3766,"country_code":"LC","name":"Beausejour","latitude":14.07647,"longitude":-60.9378}
+{"source_id":65994,"state_id":3766,"country_code":"LC","name":"Beausejour/Fostin'S Development","latitude":14.07445,"longitude":-60.92929}
+{"source_id":65995,"state_id":3766,"country_code":"LC","name":"Beausejour/Ndc","latitude":14.07733,"longitude":-60.92683}
+{"source_id":65997,"state_id":3766,"country_code":"LC","name":"Bella Rosa","latitude":14.07711,"longitude":-60.94568}
+{"source_id":66001,"state_id":3766,"country_code":"LC","name":"Belle Vue","latitude":14.0847,"longitude":-60.94342}
+{"source_id":66003,"state_id":3766,"country_code":"LC","name":"Belle Vue Estate","latitude":14.0884,"longitude":-60.94613}
+{"source_id":66016,"state_id":3766,"country_code":"LC","name":"Boguis","latitude":14.01548,"longitude":-60.92089}
+{"source_id":66017,"state_id":3766,"country_code":"LC","name":"Boguis/Desa Blond","latitude":14.01057,"longitude":-60.92565}
+{"source_id":66021,"state_id":3766,"country_code":"LC","name":"Bois D'Orange","latitude":14.05803,"longitude":-60.95992}
+{"source_id":66022,"state_id":3766,"country_code":"LC","name":"Bois D'Ornange/Trouya","latitude":14.06198,"longitude":-60.96914}
+{"source_id":66027,"state_id":3766,"country_code":"LC","name":"Bonneterre","latitude":14.06994,"longitude":-60.94146}
+{"source_id":66028,"state_id":3766,"country_code":"LC","name":"Bonneterre Gardens","latitude":14.06737,"longitude":-60.93393}
+{"source_id":66043,"state_id":3766,"country_code":"LC","name":"Cap Estate","latitude":14.0941,"longitude":-60.93592}
+{"source_id":66044,"state_id":3766,"country_code":"LC","name":"Cap Estate/Becune Point","latitude":14.0927,"longitude":-60.95161}
+{"source_id":66045,"state_id":3766,"country_code":"LC","name":"Cap Estate/Caribbean Park","latitude":14.10019,"longitude":-60.92446}
+{"source_id":66046,"state_id":3766,"country_code":"LC","name":"Cap Estate/Golf Park","latitude":14.09998,"longitude":-60.93705}
+{"source_id":66047,"state_id":3766,"country_code":"LC","name":"Cap Estate/Lower Saline Point","latitude":14.10515,"longitude":-60.9431}
+{"source_id":66048,"state_id":3766,"country_code":"LC","name":"Cap Estate/Mon Du Cap","latitude":14.10554,"longitude":-60.93758}
+{"source_id":66049,"state_id":3766,"country_code":"LC","name":"Cap Estate/Ranch Site","latitude":14.10437,"longitude":-60.9336}
+{"source_id":66050,"state_id":3766,"country_code":"LC","name":"Cap Estate/Saddlec Back","latitude":14.10023,"longitude":-60.94246}
+{"source_id":66051,"state_id":3766,"country_code":"LC","name":"Cap Estate/Upper Saline Point","latitude":14.1074,"longitude":-60.94487}
+{"source_id":66055,"state_id":3766,"country_code":"LC","name":"Cas En Bas","latitude":14.08328,"longitude":-60.93209}
+{"source_id":66058,"state_id":3766,"country_code":"LC","name":"Caye Manje'","latitude":14.06629,"longitude":-60.9356}
+{"source_id":66082,"state_id":3766,"country_code":"LC","name":"Corinth","latitude":14.0471,"longitude":-60.96046}
+{"source_id":66083,"state_id":3766,"country_code":"LC","name":"Corinth Estate","latitude":14.04336,"longitude":-60.95388}
+{"source_id":66084,"state_id":3766,"country_code":"LC","name":"Corinth/La Bel Lair","latitude":14.04469,"longitude":-60.94484}
+{"source_id":66092,"state_id":3766,"country_code":"LC","name":"Dauphin","latitude":14.05647,"longitude":-60.90188}
+{"source_id":66114,"state_id":3766,"country_code":"LC","name":"Des Barras","latitude":13.99949,"longitude":-60.90166}
+{"source_id":66115,"state_id":3766,"country_code":"LC","name":"Des Barras/Cacolie","latitude":14.01687,"longitude":-60.90097}
+{"source_id":66118,"state_id":3766,"country_code":"LC","name":"Desrameaux","latitude":14.03681,"longitude":-60.92697}
+{"source_id":66157,"state_id":3766,"country_code":"LC","name":"Garrand","latitude":14.00424,"longitude":-60.9327}
+{"source_id":66169,"state_id":3766,"country_code":"LC","name":"Grand Riviere","latitude":14.03546,"longitude":-60.95152}
+{"source_id":66172,"state_id":3766,"country_code":"LC","name":"Grande Riviere/Assou Canal","latitude":14.03975,"longitude":-60.95121}
+{"source_id":66176,"state_id":3766,"country_code":"LC","name":"Grande Riviere/Ingle Woods","latitude":14.03091,"longitude":-60.95592}
+{"source_id":66178,"state_id":3766,"country_code":"LC","name":"Grande Riviere/Morne Serpent","latitude":14.03509,"longitude":-60.9606}
+{"source_id":66179,"state_id":3766,"country_code":"LC","name":"Grande Riviere/Norbert","latitude":14.04317,"longitude":-60.94933}
+{"source_id":66180,"state_id":3766,"country_code":"LC","name":"Grande Riviere/Piat","latitude":14.03926,"longitude":-60.94361}
+{"source_id":66181,"state_id":3766,"country_code":"LC","name":"Grande Riviere/White Rock","latitude":14.03618,"longitude":-60.95556}
+{"source_id":66184,"state_id":3766,"country_code":"LC","name":"Gros Islet","latitude":14.06667,"longitude":-60.95}
+{"source_id":66186,"state_id":3766,"country_code":"LC","name":"Gros Islet/Edge Water","latitude":14.07912,"longitude":-60.94973}
+{"source_id":66206,"state_id":3766,"country_code":"LC","name":"L'Hermitage","latitude":14.06521,"longitude":-60.93967}
+{"source_id":66211,"state_id":3766,"country_code":"LC","name":"La Croix Chabourgh","latitude":14.01147,"longitude":-60.94025}
+{"source_id":66214,"state_id":3766,"country_code":"LC","name":"La Guerre","latitude":14.02191,"longitude":-60.92491}
+{"source_id":66215,"state_id":3766,"country_code":"LC","name":"La Guerre/Chicken Back Street","latitude":14.02387,"longitude":-60.93108}
+{"source_id":66253,"state_id":3766,"country_code":"LC","name":"Marisule","latitude":14.04621,"longitude":-60.97063}
+{"source_id":66254,"state_id":3766,"country_code":"LC","name":"Marisule/Bon Air","latitude":14.05062,"longitude":-60.97124}
+{"source_id":66255,"state_id":3766,"country_code":"LC","name":"Marisule/East Winds","latitude":14.05407,"longitude":-60.96849}
+{"source_id":66256,"state_id":3766,"country_code":"LC","name":"Marisule/La Brellotte","latitude":14.0571,"longitude":-60.97183}
+{"source_id":66257,"state_id":3766,"country_code":"LC","name":"Marisule/Top Of The World","latitude":14.04385,"longitude":-60.96885}
+{"source_id":66258,"state_id":3766,"country_code":"LC","name":"Marquis Estate","latitude":14.0296,"longitude":-60.90732}
+{"source_id":66261,"state_id":3766,"country_code":"LC","name":"Massade","latitude":14.08292,"longitude":-60.94946}
+{"source_id":66269,"state_id":3766,"country_code":"LC","name":"Monchy","latitude":14.05502,"longitude":-60.92623}
+{"source_id":66270,"state_id":3766,"country_code":"LC","name":"Monchy/Careffe","latitude":14.0593,"longitude":-60.95069}
+{"source_id":66271,"state_id":3766,"country_code":"LC","name":"Monchy/Cletus Village","latitude":14.05137,"longitude":-60.9238}
+{"source_id":66272,"state_id":3766,"country_code":"LC","name":"Monchy/La Borne","latitude":14.04628,"longitude":-60.91961}
+{"source_id":66273,"state_id":3766,"country_code":"LC","name":"Monchy/La Borne/Sans Souci","latitude":14.04504,"longitude":-60.89961}
+{"source_id":66274,"state_id":3766,"country_code":"LC","name":"Monchy/La Retraite","latitude":14.06421,"longitude":-60.94564}
+{"source_id":66275,"state_id":3766,"country_code":"LC","name":"Monchy/Lafeuillee","latitude":14.0595,"longitude":-60.94086}
+{"source_id":66276,"state_id":3766,"country_code":"LC","name":"Monchy/Lawi Fwen","latitude":14.05802,"longitude":-60.92906}
+{"source_id":66277,"state_id":3766,"country_code":"LC","name":"Monchy/Malgretoute","latitude":14.04108,"longitude":-60.91912}
+{"source_id":66278,"state_id":3766,"country_code":"LC","name":"Monchy/Moulin A Vent","latitude":14.06283,"longitude":-60.95025}
+{"source_id":66279,"state_id":3766,"country_code":"LC","name":"Monchy/Ravine Macock","latitude":14.04789,"longitude":-60.92511}
+{"source_id":66280,"state_id":3766,"country_code":"LC","name":"Monchy/Riviere Mitan","latitude":14.04987,"longitude":-60.94029}
+{"source_id":66281,"state_id":3766,"country_code":"LC","name":"Monchy/Ti Dauphin","latitude":14.04081,"longitude":-60.93225}
+{"source_id":66282,"state_id":3766,"country_code":"LC","name":"Monchy/Vieux Sucreic","latitude":14.04996,"longitude":-60.94992}
+{"source_id":66283,"state_id":3766,"country_code":"LC","name":"Monchy/Vieux Sucreic/Bois D'Inde","latitude":14.05613,"longitude":-60.95151}
+{"source_id":66284,"state_id":3766,"country_code":"LC","name":"Monchy/Vieux Sucreic/Careffe","latitude":14.05652,"longitude":-60.94948}
+{"source_id":66285,"state_id":3766,"country_code":"LC","name":"Mongiraud","latitude":14.06287,"longitude":-60.95722}
+{"source_id":66287,"state_id":3766,"country_code":"LC","name":"Monier","latitude":14.02951,"longitude":-60.94098}
+{"source_id":66295,"state_id":3766,"country_code":"LC","name":"Morne Citon","latitude":14.03004,"longitude":-60.92813}
+{"source_id":66320,"state_id":3766,"country_code":"LC","name":"Paix Bouche","latitude":14.01755,"longitude":-60.93852}
+{"source_id":66333,"state_id":3766,"country_code":"LC","name":"Pigeon Island","latitude":14.08965,"longitude":-60.95724}
+{"source_id":66336,"state_id":3766,"country_code":"LC","name":"Plateau","latitude":14.02612,"longitude":-60.93474}
+{"source_id":66350,"state_id":3766,"country_code":"LC","name":"Reduit","latitude":14.06829,"longitude":-60.96145}
+{"source_id":66351,"state_id":3766,"country_code":"LC","name":"Reduit Orchard","latitude":14.06594,"longitude":-60.9534}
+{"source_id":66352,"state_id":3766,"country_code":"LC","name":"Reduit Park","latitude":14.06622,"longitude":-60.9556}
+{"source_id":66362,"state_id":3766,"country_code":"LC","name":"Rodney Bay","latitude":14.07292,"longitude":-60.95443}
+{"source_id":66363,"state_id":3766,"country_code":"LC","name":"Rodney Heights","latitude":14.06731,"longitude":-60.94906}
+{"source_id":66412,"state_id":3766,"country_code":"LC","name":"Union","latitude":14.02907,"longitude":-60.9648}
+{"source_id":66413,"state_id":3766,"country_code":"LC","name":"Union Terrace","latitude":14.02654,"longitude":-60.9571}
+{"source_id":66415,"state_id":3766,"country_code":"LC","name":"Union/Ti Morne","latitude":14.02283,"longitude":-60.95272}
+{"source_id":65959,"state_id":3759,"country_code":"LC","name":"Annus","latitude":13.77449,"longitude":-61.00511}
+{"source_id":65976,"state_id":3759,"country_code":"LC","name":"Balca","latitude":13.77117,"longitude":-61.02389}
+{"source_id":65977,"state_id":3759,"country_code":"LC","name":"Balca/En Leur Ba","latitude":13.77638,"longitude":-61.01931}
+{"source_id":65978,"state_id":3759,"country_code":"LC","name":"Balembouche","latitude":13.75992,"longitude":-61.0284}
+{"source_id":65980,"state_id":3759,"country_code":"LC","name":"Banse","latitude":13.79211,"longitude":-60.99282}
+{"source_id":65981,"state_id":3759,"country_code":"LC","name":"Banse La Grace","latitude":13.7815,"longitude":-60.9984}
+{"source_id":66026,"state_id":3759,"country_code":"LC","name":"Bongalo","latitude":13.76666,"longitude":-61.02991}
+{"source_id":66089,"state_id":3759,"country_code":"LC","name":"Daban","latitude":13.8049,"longitude":-61.00435}
+{"source_id":66143,"state_id":3759,"country_code":"LC","name":"Fond Berange","latitude":13.78238,"longitude":-61.00346}
+{"source_id":66158,"state_id":3759,"country_code":"LC","name":"Gayabois","latitude":13.78643,"longitude":-61.01835}
+{"source_id":66159,"state_id":3759,"country_code":"LC","name":"Gentil","latitude":13.76816,"longitude":-60.98877}
+{"source_id":66161,"state_id":3759,"country_code":"LC","name":"Getrine","latitude":13.78192,"longitude":-61.00741}
+{"source_id":66163,"state_id":3759,"country_code":"LC","name":"Giraud","latitude":13.79254,"longitude":-61.00843}
+{"source_id":66188,"state_id":3759,"country_code":"LC","name":"H'Erelle","latitude":13.75599,"longitude":-60.98698}
+{"source_id":66203,"state_id":3759,"country_code":"LC","name":"Kennedy Highway/Laborie Bypass","latitude":13.7538,"longitude":-60.99594}
+{"source_id":66216,"state_id":3759,"country_code":"LC","name":"La Haut","latitude":13.79207,"longitude":-61.00014}
+{"source_id":66221,"state_id":3759,"country_code":"LC","name":"La Perle","latitude":13.76483,"longitude":-61.02088}
+{"source_id":66233,"state_id":3759,"country_code":"LC","name":"Laborie","latitude":13.75,"longitude":-60.98333}
+{"source_id":66241,"state_id":3759,"country_code":"LC","name":"Londonderry","latitude":13.77623,"longitude":-61.01362}
+{"source_id":66243,"state_id":3759,"country_code":"LC","name":"Macdomel","latitude":13.77497,"longitude":-60.98508}
+{"source_id":66298,"state_id":3759,"country_code":"LC","name":"Morne Gomier","latitude":13.76552,"longitude":-60.99524}
+{"source_id":66302,"state_id":3759,"country_code":"LC","name":"Morne Le Blanc","latitude":13.75868,"longitude":-60.99913}
+{"source_id":66319,"state_id":3759,"country_code":"LC","name":"Olibo","latitude":13.77628,"longitude":-60.99931}
+{"source_id":66324,"state_id":3759,"country_code":"LC","name":"Parc Estate","latitude":13.79639,"longitude":-61.01613}
+{"source_id":66331,"state_id":3759,"country_code":"LC","name":"Piaye","latitude":13.75628,"longitude":-61.02279}
+{"source_id":66368,"state_id":3759,"country_code":"LC","name":"Saltibus","latitude":13.81211,"longitude":-61.00982}
+{"source_id":66371,"state_id":3759,"country_code":"LC","name":"Saphire","latitude":13.7567,"longitude":-61.01209}
+{"source_id":66393,"state_id":3759,"country_code":"LC","name":"Tete Morne","latitude":13.7616,"longitude":-61.03397}
+{"source_id":66426,"state_id":3759,"country_code":"LC","name":"Village","latitude":13.74927,"longitude":-60.99375}
+{"source_id":66431,"state_id":3759,"country_code":"LC","name":"Warwick/Daban","latitude":13.81084,"longitude":-61.00047}
+{"source_id":65964,"state_id":3762,"country_code":"LC","name":"Anse Ger","latitude":13.79567,"longitude":-60.91567}
+{"source_id":65991,"state_id":3762,"country_code":"LC","name":"Beauchamp","latitude":13.81778,"longitude":-60.91528}
+{"source_id":66014,"state_id":3762,"country_code":"LC","name":"Blanchard","latitude":13.80616,"longitude":-60.9463}
+{"source_id":66041,"state_id":3762,"country_code":"LC","name":"Canelles","latitude":13.78515,"longitude":-60.91789}
+{"source_id":66059,"state_id":3762,"country_code":"LC","name":"Cazuca","latitude":13.80002,"longitude":-60.90481}
+{"source_id":66068,"state_id":3762,"country_code":"LC","name":"Chique/Blanchard","latitude":13.8012,"longitude":-60.9497}
+{"source_id":66079,"state_id":3762,"country_code":"LC","name":"Coolie Town","latitude":13.85429,"longitude":-60.9138}
+{"source_id":66098,"state_id":3762,"country_code":"LC","name":"Delomel","latitude":13.80338,"longitude":-60.92927}
+{"source_id":66116,"state_id":3762,"country_code":"LC","name":"Des Blanchard","latitude":13.81155,"longitude":-60.93423}
+{"source_id":66119,"state_id":3762,"country_code":"LC","name":"Desruisseaux","latitude":13.7964,"longitude":-60.9354}
+{"source_id":66126,"state_id":3762,"country_code":"LC","name":"Dugard","latitude":13.8109,"longitude":-60.91415}
+{"source_id":66134,"state_id":3762,"country_code":"LC","name":"Escap","latitude":13.83031,"longitude":-60.89673}
+{"source_id":66148,"state_id":3762,"country_code":"LC","name":"Fond D'Lor/Dugard","latitude":13.81069,"longitude":-60.92119}
+{"source_id":66150,"state_id":3762,"country_code":"LC","name":"Fond Estate","latitude":13.84243,"longitude":-60.91862}
+{"source_id":66153,"state_id":3762,"country_code":"LC","name":"Fond/Desruisseaux","latitude":13.79421,"longitude":-60.94128}
+{"source_id":66165,"state_id":3762,"country_code":"LC","name":"Gomier","latitude":13.81485,"longitude":-60.95252}
+{"source_id":66167,"state_id":3762,"country_code":"LC","name":"Gouette","latitude":13.8065,"longitude":-60.93964}
+{"source_id":66192,"state_id":3762,"country_code":"LC","name":"Honeymoon Beach","latitude":13.77746,"longitude":-60.90493}
+{"source_id":66205,"state_id":3762,"country_code":"LC","name":"L'Eau Mineau","latitude":13.80672,"longitude":-60.92103}
+{"source_id":66210,"state_id":3762,"country_code":"LC","name":"La Courville","latitude":13.81056,"longitude":-60.92766}
+{"source_id":66222,"state_id":3762,"country_code":"LC","name":"La Pointe","latitude":13.84593,"longitude":-60.89332}
+{"source_id":66228,"state_id":3762,"country_code":"LC","name":"La Tille","latitude":13.82744,"longitude":-60.91716}
+{"source_id":66239,"state_id":3762,"country_code":"LC","name":"Lezy","latitude":13.80372,"longitude":-60.93906}
+{"source_id":66240,"state_id":3762,"country_code":"LC","name":"Lombard","latitude":13.85772,"longitude":-60.9151}
+{"source_id":66245,"state_id":3762,"country_code":"LC","name":"Mahaut","latitude":13.84391,"longitude":-60.95397}
+{"source_id":66247,"state_id":3762,"country_code":"LC","name":"Malgretoute","latitude":13.84199,"longitude":-60.90411}
+{"source_id":66249,"state_id":3762,"country_code":"LC","name":"Mamiku","latitude":13.86744,"longitude":-60.90184}
+{"source_id":66264,"state_id":3762,"country_code":"LC","name":"Micoud","latitude":13.81667,"longitude":-60.9}
+{"source_id":66268,"state_id":3762,"country_code":"LC","name":"Mon Repos","latitude":13.85865,"longitude":-60.89591}
+{"source_id":66290,"state_id":3762,"country_code":"LC","name":"Moreau","latitude":13.82676,"longitude":-60.94238}
+{"source_id":66308,"state_id":3762,"country_code":"LC","name":"Morne Vient","latitude":13.80646,"longitude":-60.95241}
+{"source_id":66312,"state_id":3762,"country_code":"LC","name":"Myette Gardens","latitude":13.81862,"longitude":-60.9044}
+{"source_id":66315,"state_id":3762,"country_code":"LC","name":"New Village","latitude":13.82446,"longitude":-60.89864}
+{"source_id":66321,"state_id":3762,"country_code":"LC","name":"Paix Bouche","latitude":13.81556,"longitude":-60.94073}
+{"source_id":66323,"state_id":3762,"country_code":"LC","name":"Palmiste Estate","latitude":13.85377,"longitude":-60.96007}
+{"source_id":66326,"state_id":3762,"country_code":"LC","name":"Patience","latitude":13.85,"longitude":-60.90874}
+{"source_id":66334,"state_id":3762,"country_code":"LC","name":"Planard","latitude":13.80521,"longitude":-60.9154}
+{"source_id":66341,"state_id":3762,"country_code":"LC","name":"Praslin","latitude":13.87545,"longitude":-60.89717}
+{"source_id":66344,"state_id":3762,"country_code":"LC","name":"Rameau","latitude":13.83055,"longitude":-60.92375}
+{"source_id":66367,"state_id":3762,"country_code":"LC","name":"Saint Marie Road","latitude":13.85444,"longitude":-60.91803}
+{"source_id":66373,"state_id":3762,"country_code":"LC","name":"Saut","latitude":13.81272,"longitude":-60.94375}
+{"source_id":66375,"state_id":3762,"country_code":"LC","name":"Savannes","latitude":13.77098,"longitude":-60.92017}
+{"source_id":66379,"state_id":3762,"country_code":"LC","name":"St Helen Estate","latitude":13.78735,"longitude":-60.90726}
+{"source_id":66401,"state_id":3762,"country_code":"LC","name":"Ti Riviere","latitude":13.83006,"longitude":-60.93774}
+{"source_id":66403,"state_id":3762,"country_code":"LC","name":"Ti Rocher","latitude":13.81734,"longitude":-60.92858}
+{"source_id":66411,"state_id":3762,"country_code":"LC","name":"Troumassee","latitude":13.80892,"longitude":-60.90341}
+{"source_id":66425,"state_id":3762,"country_code":"LC","name":"Village","latitude":13.81904,"longitude":-60.89692}
+{"source_id":66430,"state_id":3762,"country_code":"LC","name":"Volet","latitude":13.82626,"longitude":-60.90789}
+{"source_id":65961,"state_id":3764,"country_code":"LC","name":"Anse Chastanet","latitude":13.86426,"longitude":-61.07016}
+{"source_id":65984,"state_id":3764,"country_code":"LC","name":"Barons Drive/Coin De L'Anse","latitude":13.85138,"longitude":-61.05939}
+{"source_id":65990,"state_id":3764,"country_code":"LC","name":"Beasejour/Myers Bridge","latitude":13.82147,"longitude":-61.03396}
+{"source_id":65999,"state_id":3764,"country_code":"LC","name":"Belle Plaine","latitude":13.827,"longitude":-61.03127}
+{"source_id":66004,"state_id":3764,"country_code":"LC","name":"Bellefond","latitude":13.82753,"longitude":-61.04269}
+{"source_id":66007,"state_id":3764,"country_code":"LC","name":"Belvedere","latitude":13.8344,"longitude":-61.01771}
+{"source_id":66020,"state_id":3764,"country_code":"LC","name":"Bois D'Inde","latitude":13.8365,"longitude":-61.03491}
+{"source_id":66031,"state_id":3764,"country_code":"LC","name":"Bouton","latitude":13.87936,"longitude":-61.06449}
+{"source_id":66039,"state_id":3764,"country_code":"LC","name":"Calvary/Calvaire","latitude":13.85035,"longitude":-61.0562}
+{"source_id":66062,"state_id":3764,"country_code":"LC","name":"Cenac","latitude":13.87207,"longitude":-61.04243}
+{"source_id":66067,"state_id":3764,"country_code":"LC","name":"Chateau Belair","latitude":13.8183,"longitude":-61.0535}
+{"source_id":66076,"state_id":3764,"country_code":"LC","name":"Colombette","latitude":13.86861,"longitude":-61.0499}
+{"source_id":66077,"state_id":3764,"country_code":"LC","name":"Compar","latitude":13.83586,"longitude":-61.05934}
+{"source_id":66086,"state_id":3764,"country_code":"LC","name":"Cresslands","latitude":13.85999,"longitude":-61.04032}
+{"source_id":66120,"state_id":3764,"country_code":"LC","name":"Deville","latitude":13.81372,"longitude":-61.05049}
+{"source_id":66121,"state_id":3764,"country_code":"LC","name":"Diamond/Diamond Estate","latitude":13.85168,"longitude":-61.04352}
+{"source_id":66137,"state_id":3764,"country_code":"LC","name":"Esperance","latitude":13.84562,"longitude":-61.03713}
+{"source_id":66138,"state_id":3764,"country_code":"LC","name":"Etangs","latitude":13.81902,"longitude":-61.04056}
+{"source_id":66144,"state_id":3764,"country_code":"LC","name":"Fond Bernier","latitude":13.85845,"longitude":-61.05949}
+{"source_id":66145,"state_id":3764,"country_code":"LC","name":"Fond Cacoa","latitude":13.85442,"longitude":-61.05077}
+{"source_id":66149,"state_id":3764,"country_code":"LC","name":"Fond Doux","latitude":13.82096,"longitude":-61.04952}
+{"source_id":66151,"state_id":3764,"country_code":"LC","name":"Fond Gens Libre","latitude":13.80791,"longitude":-61.06259}
+{"source_id":66199,"state_id":3764,"country_code":"LC","name":"Jalousie","latitude":13.82811,"longitude":-61.05891}
+{"source_id":66217,"state_id":3764,"country_code":"LC","name":"La Haut","latitude":13.86276,"longitude":-61.05584}
+{"source_id":66219,"state_id":3764,"country_code":"LC","name":"La Pearle","latitude":13.8574,"longitude":-61.0476}
+{"source_id":66237,"state_id":3764,"country_code":"LC","name":"Lenny Hill","latitude":13.85059,"longitude":-61.05906}
+{"source_id":66248,"state_id":3764,"country_code":"LC","name":"Malgretoute","latitude":13.84233,"longitude":-61.05998}
+{"source_id":66265,"state_id":3764,"country_code":"LC","name":"Migny","latitude":13.84166,"longitude":-61.01808}
+{"source_id":66267,"state_id":3764,"country_code":"LC","name":"Mocha","latitude":13.83117,"longitude":-61.02503}
+{"source_id":66292,"state_id":3764,"country_code":"LC","name":"Morne Bonin","latitude":13.83174,"longitude":-61.03285}
+{"source_id":66300,"state_id":3764,"country_code":"LC","name":"Morne La Croix","latitude":13.81762,"longitude":-61.06146}
+{"source_id":66301,"state_id":3764,"country_code":"LC","name":"Morne Lastic/Desruisseaux","latitude":13.86628,"longitude":-61.05894}
+{"source_id":66313,"state_id":3764,"country_code":"LC","name":"New Development","latitude":13.86176,"longitude":-61.04791}
+{"source_id":66322,"state_id":3764,"country_code":"LC","name":"Palmiste","latitude":13.85843,"longitude":-61.05575}
+{"source_id":66335,"state_id":3764,"country_code":"LC","name":"Plat Pays","latitude":13.84085,"longitude":-61.05571}
+{"source_id":66343,"state_id":3764,"country_code":"LC","name":"Rabot","latitude":13.8338,"longitude":-61.0454}
+{"source_id":66347,"state_id":3764,"country_code":"LC","name":"Ravine Claire","latitude":13.85262,"longitude":-61.02892}
+{"source_id":66366,"state_id":3764,"country_code":"LC","name":"Ruby Estate","latitude":13.85812,"longitude":-61.04983}
+{"source_id":66378,"state_id":3764,"country_code":"LC","name":"Soufrière","latitude":13.85616,"longitude":-61.0566}
+{"source_id":66377,"state_id":3764,"country_code":"LC","name":"Soufriere Estate","latitude":13.85174,"longitude":-61.0542}
+{"source_id":66383,"state_id":3764,"country_code":"LC","name":"St Phillip","latitude":13.84432,"longitude":-61.02766}
+{"source_id":66385,"state_id":3764,"country_code":"LC","name":"Stonefield","latitude":13.84513,"longitude":-61.0599}
+{"source_id":66386,"state_id":3764,"country_code":"LC","name":"Sulphur Springs","latitude":13.84002,"longitude":-61.04512}
+{"source_id":66398,"state_id":3764,"country_code":"LC","name":"Ti Boug","latitude":13.83744,"longitude":-61.0246}
+{"source_id":66400,"state_id":3764,"country_code":"LC","name":"Ti Delcer","latitude":13.83386,"longitude":-61.0641}
+{"source_id":66404,"state_id":3764,"country_code":"LC","name":"Toraille","latitude":13.85704,"longitude":-61.03296}
+{"source_id":66405,"state_id":3764,"country_code":"LC","name":"Town","latitude":13.85491,"longitude":-61.05764}
+{"source_id":66414,"state_id":3764,"country_code":"LC","name":"Union Vale","latitude":13.81103,"longitude":-61.05686}
+{"source_id":66436,"state_id":3764,"country_code":"LC","name":"Zenon","latitude":13.85953,"longitude":-61.03394}
+{"source_id":65971,"state_id":3763,"country_code":"LC","name":"Augier","latitude":13.76669,"longitude":-60.98063}
+{"source_id":65989,"state_id":3763,"country_code":"LC","name":"Beane Field","latitude":13.73976,"longitude":-60.94741}
+{"source_id":65992,"state_id":3763,"country_code":"LC","name":"Beausejour","latitude":13.75229,"longitude":-60.95519}
+{"source_id":66002,"state_id":3763,"country_code":"LC","name":"Belle Vue","latitude":13.79218,"longitude":-60.95379}
+{"source_id":66012,"state_id":3763,"country_code":"LC","name":"Black Bay","latitude":13.7433,"longitude":-60.98272}
+{"source_id":66032,"state_id":3763,"country_code":"LC","name":"Bruceville/Shanty Town","latitude":13.72558,"longitude":-60.94907}
+{"source_id":66034,"state_id":3763,"country_code":"LC","name":"Cacoa","latitude":13.77889,"longitude":-60.93862}
+{"source_id":66042,"state_id":3763,"country_code":"LC","name":"Cantonement","latitude":13.75665,"longitude":-60.97662}
+{"source_id":66054,"state_id":3763,"country_code":"LC","name":"Carierre","latitude":13.78514,"longitude":-60.96721}
+{"source_id":66057,"state_id":3763,"country_code":"LC","name":"Catin","latitude":13.77694,"longitude":-60.97973}
+{"source_id":66075,"state_id":3763,"country_code":"LC","name":"Cocoa Dan","latitude":13.73087,"longitude":-60.97195}
+{"source_id":66081,"state_id":3763,"country_code":"LC","name":"Coolie Town","latitude":13.76911,"longitude":-60.9668}
+{"source_id":66093,"state_id":3763,"country_code":"LC","name":"De Mailly","latitude":13.79649,"longitude":-60.94938}
+{"source_id":66105,"state_id":3763,"country_code":"LC","name":"Derierre Bois","latitude":13.76807,"longitude":-60.97725}
+{"source_id":66107,"state_id":3763,"country_code":"LC","name":"Derierre Morne","latitude":13.74126,"longitude":-60.96057}
+{"source_id":66122,"state_id":3763,"country_code":"LC","name":"Docamel/La Resource","latitude":13.74202,"longitude":-60.95604}
+{"source_id":66129,"state_id":3763,"country_code":"LC","name":"Eau Piquant/St Urbain","latitude":13.76025,"longitude":-60.94012}
+{"source_id":66130,"state_id":3763,"country_code":"LC","name":"En Bamboo","latitude":13.78155,"longitude":-60.94763}
+{"source_id":66135,"state_id":3763,"country_code":"LC","name":"Esperance","latitude":13.78854,"longitude":-60.96108}
+{"source_id":66147,"state_id":3763,"country_code":"LC","name":"Fond Capeche","latitude":13.77449,"longitude":-60.94835}
+{"source_id":66152,"state_id":3763,"country_code":"LC","name":"Fond Sabot","latitude":13.77659,"longitude":-60.95546}
+{"source_id":66168,"state_id":3763,"country_code":"LC","name":"Grace","latitude":13.77678,"longitude":-60.96637}
+{"source_id":66189,"state_id":3763,"country_code":"LC","name":"Hewanorra Orchard","latitude":13.74486,"longitude":-60.97284}
+{"source_id":66193,"state_id":3763,"country_code":"LC","name":"Hope Estate","latitude":13.76477,"longitude":-60.95831}
+{"source_id":66196,"state_id":3763,"country_code":"LC","name":"Industrial Estate","latitude":13.74096,"longitude":-60.97393}
+{"source_id":66202,"state_id":3763,"country_code":"LC","name":"Joyeux","latitude":13.78313,"longitude":-60.96068}
+{"source_id":66225,"state_id":3763,"country_code":"LC","name":"La Resource","latitude":13.74799,"longitude":-60.96237}
+{"source_id":66227,"state_id":3763,"country_code":"LC","name":"La Retraite","latitude":13.75944,"longitude":-60.96632}
+{"source_id":66230,"state_id":3763,"country_code":"LC","name":"La Tourney/Cedar Heights","latitude":13.74114,"longitude":-60.96517}
+{"source_id":66244,"state_id":3763,"country_code":"LC","name":"Maganier","latitude":13.7945,"longitude":-60.98513}
+{"source_id":66293,"state_id":3763,"country_code":"LC","name":"Morne Cayenne","latitude":13.78349,"longitude":-60.95506}
+{"source_id":66307,"state_id":3763,"country_code":"LC","name":"Morne Vert","latitude":13.77899,"longitude":-60.97617}
+{"source_id":66310,"state_id":3763,"country_code":"LC","name":"Moule A Chique","latitude":13.71458,"longitude":-60.94835}
+{"source_id":66317,"state_id":3763,"country_code":"LC","name":"Obrier","latitude":13.76831,"longitude":-60.97313}
+{"source_id":66332,"state_id":3763,"country_code":"LC","name":"Pierrot","latitude":13.76857,"longitude":-60.94381}
+{"source_id":66337,"state_id":3763,"country_code":"LC","name":"Plut","latitude":13.77417,"longitude":-60.96076}
+{"source_id":66339,"state_id":3763,"country_code":"LC","name":"Pomme","latitude":13.75792,"longitude":-60.98147}
+{"source_id":66380,"state_id":3763,"country_code":"LC","name":"St Jude'S Highway","latitude":13.75867,"longitude":-60.9736}
+{"source_id":66394,"state_id":3763,"country_code":"LC","name":"Tete Morne/Morne Andrew","latitude":13.77114,"longitude":-60.95194}
+{"source_id":66406,"state_id":3763,"country_code":"LC","name":"Town","latitude":13.72835,"longitude":-60.95408}
+{"source_id":66420,"state_id":3763,"country_code":"LC","name":"Vieux Fort","latitude":13.71667,"longitude":-60.95}
+{"source_id":66421,"state_id":3763,"country_code":"LC","name":"Vieux Fort/Laborie Highway","latitude":13.73197,"longitude":-60.95477}
+{"source_id":66422,"state_id":3763,"country_code":"LC","name":"Vige'","latitude":13.78692,"longitude":-60.9355}
+{"source_id":66433,"state_id":3763,"country_code":"LC","name":"Westall Group/The Mangue","latitude":13.72707,"longitude":-60.95312}

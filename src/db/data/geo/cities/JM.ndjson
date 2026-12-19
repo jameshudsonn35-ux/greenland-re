@@ -1,0 +1,835 @@
+{"source_id":62295,"state_id":3753,"country_code":"JM","name":"Aenon Town","latitude":18.21027,"longitude":-77.39851}
+{"source_id":62302,"state_id":3753,"country_code":"JM","name":"Alley","latitude":17.79036,"longitude":-77.27085}
+{"source_id":62307,"state_id":3753,"country_code":"JM","name":"Alston","latitude":18.17639,"longitude":-77.43468}
+{"source_id":62319,"state_id":3753,"country_code":"JM","name":"Ashley","latitude":18.0144,"longitude":-77.34019}
+{"source_id":62331,"state_id":3753,"country_code":"JM","name":"Banks","latitude":17.83222,"longitude":-77.30731}
+{"source_id":62344,"state_id":3753,"country_code":"JM","name":"Beckford Kraal","latitude":18.08545,"longitude":-77.32399}
+{"source_id":62387,"state_id":3753,"country_code":"JM","name":"Brandon Hill","latitude":18.1511,"longitude":-77.23663}
+{"source_id":62391,"state_id":3753,"country_code":"JM","name":"Brixton Hill","latitude":18.02039,"longitude":-77.31744}
+{"source_id":62397,"state_id":3753,"country_code":"JM","name":"Bucknor","latitude":18.00619,"longitude":-77.23749}
+{"source_id":62398,"state_id":3753,"country_code":"JM","name":"Bucks Common","latitude":17.98228,"longitude":-77.23846}
+{"source_id":62406,"state_id":3753,"country_code":"JM","name":"Bushy Park","latitude":17.98243,"longitude":-77.25135}
+{"source_id":62446,"state_id":3753,"country_code":"JM","name":"Chapelton","latitude":18.08333,"longitude":-77.26667}
+{"source_id":62449,"state_id":3753,"country_code":"JM","name":"Chateau","latitude":17.98972,"longitude":-77.18737}
+{"source_id":62462,"state_id":3753,"country_code":"JM","name":"Cockpit","latitude":17.88872,"longitude":-77.15835}
+{"source_id":62463,"state_id":3753,"country_code":"JM","name":"Coffee Piece","latitude":18.13835,"longitude":-77.40648}
+{"source_id":62466,"state_id":3753,"country_code":"JM","name":"Colonels Ridge","latitude":18.13525,"longitude":-77.2555}
+{"source_id":62485,"state_id":3753,"country_code":"JM","name":"Coxswain","latitude":18.10272,"longitude":-77.23444}
+{"source_id":62489,"state_id":3753,"country_code":"JM","name":"Crofts Hill","latitude":18.13268,"longitude":-77.20507}
+{"source_id":62491,"state_id":3753,"country_code":"JM","name":"Crooked River","latitude":18.14289,"longitude":-77.3}
+{"source_id":62496,"state_id":3753,"country_code":"JM","name":"Cumberland","latitude":18.10522,"longitude":-77.41617}
+{"source_id":62497,"state_id":3753,"country_code":"JM","name":"Curatoe Hill","latitude":17.93982,"longitude":-77.24836}
+{"source_id":62504,"state_id":3753,"country_code":"JM","name":"Dawkins","latitude":18.0554,"longitude":-77.33303}
+{"source_id":62533,"state_id":3753,"country_code":"JM","name":"Effortville","latitude":17.9927,"longitude":-77.2186}
+{"source_id":62565,"state_id":3753,"country_code":"JM","name":"Four Paths","latitude":17.97089,"longitude":-77.29599}
+{"source_id":62566,"state_id":3753,"country_code":"JM","name":"Frankfield","latitude":18.14971,"longitude":-77.36498}
+{"source_id":62570,"state_id":3753,"country_code":"JM","name":"Freetown","latitude":17.92192,"longitude":-77.14781}
+{"source_id":62585,"state_id":3753,"country_code":"JM","name":"Gimme-me-bit","latitude":17.88946,"longitude":-77.28469}
+{"source_id":62590,"state_id":3753,"country_code":"JM","name":"Glenmuir","latitude":17.96801,"longitude":-77.25394}
+{"source_id":62602,"state_id":3753,"country_code":"JM","name":"Grantham","latitude":18.15839,"longitude":-77.39643}
+{"source_id":62606,"state_id":3753,"country_code":"JM","name":"Gravel Hill","latitude":17.90968,"longitude":-77.33354}
+{"source_id":62638,"state_id":3753,"country_code":"JM","name":"Hayes","latitude":17.87569,"longitude":-77.23711}
+{"source_id":62640,"state_id":3753,"country_code":"JM","name":"Hazard","latitude":17.95382,"longitude":-77.23147}
+{"source_id":62661,"state_id":3753,"country_code":"JM","name":"Inverness","latitude":17.91195,"longitude":-77.19032}
+{"source_id":62670,"state_id":3753,"country_code":"JM","name":"James Hill","latitude":18.1875,"longitude":-77.337}
+{"source_id":62676,"state_id":3753,"country_code":"JM","name":"Johns Hall","latitude":18.18876,"longitude":-77.38063}
+{"source_id":62683,"state_id":3753,"country_code":"JM","name":"Kellits","latitude":18.16184,"longitude":-77.27049}
+{"source_id":62712,"state_id":3753,"country_code":"JM","name":"Limit","latitude":18.15287,"longitude":-77.47121}
+{"source_id":62715,"state_id":3753,"country_code":"JM","name":"Lionel Town","latitude":17.81007,"longitude":-77.24061}
+{"source_id":62727,"state_id":3753,"country_code":"JM","name":"Longville Park","latitude":17.91188,"longitude":-77.15983}
+{"source_id":62728,"state_id":3753,"country_code":"JM","name":"Longwood","latitude":17.80754,"longitude":-77.28728}
+{"source_id":62764,"state_id":3753,"country_code":"JM","name":"May Pen","latitude":17.96454,"longitude":-77.24515}
+{"source_id":62765,"state_id":3753,"country_code":"JM","name":"May Pen Proper","latitude":17.97034,"longitude":-77.23911}
+{"source_id":62776,"state_id":3753,"country_code":"JM","name":"Milk River","latitude":17.8756,"longitude":-77.35139}
+{"source_id":62777,"state_id":3753,"country_code":"JM","name":"Mineral Heights","latitude":17.94183,"longitude":-77.23276}
+{"source_id":62778,"state_id":3753,"country_code":"JM","name":"Mitchell Town","latitude":17.81281,"longitude":-77.20531}
+{"source_id":62788,"state_id":3753,"country_code":"JM","name":"Moores","latitude":18.02926,"longitude":-77.1854}
+{"source_id":62790,"state_id":3753,"country_code":"JM","name":"Morgans Forest","latitude":18.19088,"longitude":-77.41021}
+{"source_id":62791,"state_id":3753,"country_code":"JM","name":"Morgans Pass","latitude":18.12123,"longitude":-77.27493}
+{"source_id":62793,"state_id":3753,"country_code":"JM","name":"Mount Airy","latitude":18.01843,"longitude":-77.36357}
+{"source_id":62812,"state_id":3753,"country_code":"JM","name":"New Denbigh","latitude":17.98563,"longitude":-77.27104}
+{"source_id":62817,"state_id":3753,"country_code":"JM","name":"New Longsville","latitude":18.03072,"longitude":-77.23048}
+{"source_id":62836,"state_id":3753,"country_code":"JM","name":"Old Denbigh","latitude":17.96116,"longitude":-77.26701}
+{"source_id":62846,"state_id":3753,"country_code":"JM","name":"Orange Hill","latitude":18.11788,"longitude":-77.35942}
+{"source_id":62847,"state_id":3753,"country_code":"JM","name":"Osbourne Store","latitude":17.95892,"longitude":-77.32827}
+{"source_id":62848,"state_id":3753,"country_code":"JM","name":"Paisley","latitude":17.96293,"longitude":-77.22368}
+{"source_id":62849,"state_id":3753,"country_code":"JM","name":"Palmers Cross","latitude":17.95,"longitude":-77.20338}
+{"source_id":62858,"state_id":3753,"country_code":"JM","name":"Part of Banana Ground","latitude":18.08022,"longitude":-77.40971}
+{"source_id":62859,"state_id":3753,"country_code":"JM","name":"Part of Douglas Castle","latitude":18.18703,"longitude":-77.27538}
+{"source_id":62861,"state_id":3753,"country_code":"JM","name":"Part of Kellits","latitude":18.17159,"longitude":-77.2512}
+{"source_id":62871,"state_id":3753,"country_code":"JM","name":"Peckham","latitude":18.17147,"longitude":-77.39766}
+{"source_id":62875,"state_id":3753,"country_code":"JM","name":"Pennants","latitude":18.11025,"longitude":-77.31306}
+{"source_id":62886,"state_id":3753,"country_code":"JM","name":"Pleasant Valley","latitude":18.01101,"longitude":-77.29027}
+{"source_id":62897,"state_id":3753,"country_code":"JM","name":"Portland Cottage","latitude":17.7462,"longitude":-77.18772}
+{"source_id":62910,"state_id":3753,"country_code":"JM","name":"Race Course","latitude":17.84019,"longitude":-77.28223}
+{"source_id":62930,"state_id":3753,"country_code":"JM","name":"Richmond Park","latitude":18.05172,"longitude":-77.37642}
+{"source_id":62934,"state_id":3753,"country_code":"JM","name":"Ritchies","latitude":18.13904,"longitude":-77.42893}
+{"source_id":62942,"state_id":3753,"country_code":"JM","name":"Rock","latitude":17.99122,"longitude":-77.33702}
+{"source_id":62944,"state_id":3753,"country_code":"JM","name":"Rock River","latitude":18.06548,"longitude":-77.19707}
+{"source_id":62946,"state_id":3753,"country_code":"JM","name":"Rocky Point","latitude":17.77695,"longitude":-77.24816}
+{"source_id":62964,"state_id":3753,"country_code":"JM","name":"Salt River","latitude":17.84143,"longitude":-77.17413}
+{"source_id":62969,"state_id":3753,"country_code":"JM","name":"Sandy Bay","latitude":17.95105,"longitude":-77.16225}
+{"source_id":62970,"state_id":3753,"country_code":"JM","name":"Sanguinetti","latitude":18.15585,"longitude":-77.42938}
+{"source_id":62984,"state_id":3753,"country_code":"JM","name":"Sedgepond","latitude":17.84753,"longitude":-77.32638}
+{"source_id":62992,"state_id":3753,"country_code":"JM","name":"Silent Hill","latitude":18.19152,"longitude":-77.45918}
+{"source_id":62998,"state_id":3753,"country_code":"JM","name":"Smithville","latitude":18.11977,"longitude":-77.38561}
+{"source_id":63006,"state_id":3753,"country_code":"JM","name":"Spaldings","latitude":18.16875,"longitude":-77.45798}
+{"source_id":63040,"state_id":3753,"country_code":"JM","name":"Summerfield","latitude":18.09433,"longitude":-77.28429}
+{"source_id":63048,"state_id":3753,"country_code":"JM","name":"Thompson Town","latitude":18.08968,"longitude":-77.37186}
+{"source_id":63053,"state_id":3753,"country_code":"JM","name":"Tollgate","latitude":17.97195,"longitude":-77.36566}
+{"source_id":63061,"state_id":3753,"country_code":"JM","name":"Treadlight","latitude":17.99264,"longitude":-77.25531}
+{"source_id":63067,"state_id":3753,"country_code":"JM","name":"Trout Hall","latitude":18.13779,"longitude":-77.33299}
+{"source_id":63071,"state_id":3753,"country_code":"JM","name":"Turners","latitude":18.06647,"longitude":-77.23523}
+{"source_id":63087,"state_id":3753,"country_code":"JM","name":"Water Lane","latitude":17.82452,"longitude":-77.25946}
+{"source_id":63119,"state_id":3753,"country_code":"JM","name":"Woodhall","latitude":18.04757,"longitude":-77.27575}
+{"source_id":63127,"state_id":3753,"country_code":"JM","name":"York Town","latitude":17.92515,"longitude":-77.30002}
+{"source_id":62322,"state_id":3749,"country_code":"JM","name":"Askenish","latitude":18.38492,"longitude":-78.1491}
+{"source_id":62409,"state_id":3749,"country_code":"JM","name":"Cacoon","latitude":18.41642,"longitude":-78.2073}
+{"source_id":62410,"state_id":3749,"country_code":"JM","name":"Cacoon Castle","latitude":18.40247,"longitude":-78.01336}
+{"source_id":62422,"state_id":3749,"country_code":"JM","name":"Cascade","latitude":18.39747,"longitude":-78.10337}
+{"source_id":62425,"state_id":3749,"country_code":"JM","name":"Cash Hill","latitude":18.3692,"longitude":-78.10938}
+{"source_id":62432,"state_id":3749,"country_code":"JM","name":"Cauldwell","latitude":18.38583,"longitude":-78.2411}
+{"source_id":62443,"state_id":3749,"country_code":"JM","name":"Chambers Pen","latitude":18.4052,"longitude":-78.15975}
+{"source_id":62452,"state_id":3749,"country_code":"JM","name":"Chester Castle","latitude":18.33822,"longitude":-77.94722}
+{"source_id":62479,"state_id":3749,"country_code":"JM","name":"Copse","latitude":18.39466,"longitude":-77.97678}
+{"source_id":62484,"state_id":3749,"country_code":"JM","name":"Cousins Cove","latitude":18.42425,"longitude":-78.23752}
+{"source_id":62512,"state_id":3749,"country_code":"JM","name":"Dias","latitude":18.39379,"longitude":-78.18562}
+{"source_id":62608,"state_id":3749,"country_code":"JM","name":"Great Valley","latitude":18.41169,"longitude":-78.05023}
+{"source_id":62610,"state_id":3749,"country_code":"JM","name":"Green Island","latitude":18.38399,"longitude":-78.27015}
+{"source_id":62620,"state_id":3749,"country_code":"JM","name":"Haddington","latitude":18.42043,"longitude":-78.00383}
+{"source_id":62657,"state_id":3749,"country_code":"JM","name":"Hopewell","latitude":18.44321,"longitude":-78.02636}
+{"source_id":62672,"state_id":3749,"country_code":"JM","name":"Jericho","latitude":18.43744,"longitude":-78.13028}
+{"source_id":62685,"state_id":3749,"country_code":"JM","name":"Kendal","latitude":18.36287,"longitude":-78.2272}
+{"source_id":62693,"state_id":3749,"country_code":"JM","name":"Kingsvale","latitude":18.38087,"longitude":-78.20523}
+{"source_id":62702,"state_id":3749,"country_code":"JM","name":"Lances Bay","latitude":18.43819,"longitude":-78.21442}
+{"source_id":62723,"state_id":3749,"country_code":"JM","name":"Logwood","latitude":18.34878,"longitude":-78.2962}
+{"source_id":62731,"state_id":3749,"country_code":"JM","name":"Lucea","latitude":18.45095,"longitude":-78.17356}
+{"source_id":62732,"state_id":3749,"country_code":"JM","name":"Lucea East","latitude":18.42198,"longitude":-78.16675}
+{"source_id":62733,"state_id":3749,"country_code":"JM","name":"Lucea West","latitude":18.44238,"longitude":-78.18663}
+{"source_id":62752,"state_id":3749,"country_code":"JM","name":"March Town","latitude":18.32951,"longitude":-78.27656}
+{"source_id":62758,"state_id":3749,"country_code":"JM","name":"Maryland","latitude":18.38679,"longitude":-78.12825}
+{"source_id":62799,"state_id":3749,"country_code":"JM","name":"Mount Peto","latitude":18.35747,"longitude":-78.02289}
+{"source_id":62844,"state_id":3749,"country_code":"JM","name":"Orange Bay","latitude":18.34266,"longitude":-78.32005}
+{"source_id":62873,"state_id":3749,"country_code":"JM","name":"Pell River","latitude":18.37886,"longitude":-78.21904}
+{"source_id":62890,"state_id":3749,"country_code":"JM","name":"Pondside","latitude":18.40222,"longitude":-78.07344}
+{"source_id":62913,"state_id":3749,"country_code":"JM","name":"Ramble","latitude":18.34674,"longitude":-77.98802}
+{"source_id":62945,"state_id":3749,"country_code":"JM","name":"Rock Spring","latitude":18.34797,"longitude":-78.24392}
+{"source_id":62968,"state_id":3749,"country_code":"JM","name":"Sandy Bay","latitude":18.4375,"longitude":-78.08383}
+{"source_id":62972,"state_id":3749,"country_code":"JM","name":"Santoy","latitude":18.35875,"longitude":-78.28386}
+{"source_id":63038,"state_id":3749,"country_code":"JM","name":"Success","latitude":18.37729,"longitude":-78.05105}
+{"source_id":63120,"state_id":3749,"country_code":"JM","name":"Woodlands","latitude":18.44555,"longitude":-77.99963}
+{"source_id":63123,"state_id":3749,"country_code":"JM","name":"Woodsville","latitude":18.3695,"longitude":-78.07217}
+{"source_id":62305,"state_id":3748,"country_code":"JM","name":"Allman Town","latitude":17.98297,"longitude":-76.78685}
+{"source_id":62380,"state_id":3748,"country_code":"JM","name":"Bournemouth Gardens","latitude":17.97009,"longitude":-76.76266}
+{"source_id":62416,"state_id":3748,"country_code":"JM","name":"Campbell Town","latitude":17.97914,"longitude":-76.78134}
+{"source_id":62439,"state_id":3748,"country_code":"JM","name":"Central Down Town","latitude":17.96958,"longitude":-76.79264}
+{"source_id":62498,"state_id":3748,"country_code":"JM","name":"D'Aguilar Town/ Rennock Lodge","latitude":17.97001,"longitude":-76.73701}
+{"source_id":62509,"state_id":3748,"country_code":"JM","name":"Denham Town","latitude":17.97812,"longitude":-76.79984}
+{"source_id":62530,"state_id":3748,"country_code":"JM","name":"East Down Town","latitude":17.97197,"longitude":-76.78471}
+{"source_id":62558,"state_id":3748,"country_code":"JM","name":"Fletchers Land","latitude":17.97968,"longitude":-76.791}
+{"source_id":62567,"state_id":3748,"country_code":"JM","name":"Franklyn Town","latitude":17.97787,"longitude":-76.77339}
+{"source_id":62629,"state_id":3748,"country_code":"JM","name":"Hannah Town/ Craig Town","latitude":17.97998,"longitude":-76.7943}
+{"source_id":62679,"state_id":3748,"country_code":"JM","name":"Johnson Town","latitude":17.97771,"longitude":-76.75593}
+{"source_id":62691,"state_id":3748,"country_code":"JM","name":"Kingston","latitude":17.99702,"longitude":-76.79358}
+{"source_id":62692,"state_id":3748,"country_code":"JM","name":"Kingston Gardens","latitude":17.97836,"longitude":-76.78681}
+{"source_id":62748,"state_id":3748,"country_code":"JM","name":"Manley Meadows","latitude":17.96907,"longitude":-76.77116}
+{"source_id":62825,"state_id":3748,"country_code":"JM","name":"Newport East","latitude":17.97421,"longitude":-76.80663}
+{"source_id":62827,"state_id":3748,"country_code":"JM","name":"Newton Square","latitude":17.97352,"longitude":-76.77207}
+{"source_id":62831,"state_id":3748,"country_code":"JM","name":"Norman Gardens","latitude":17.97803,"longitude":-76.7594}
+{"source_id":62866,"state_id":3748,"country_code":"JM","name":"Passmore Town","latitude":17.97301,"longitude":-76.7765}
+{"source_id":62895,"state_id":3748,"country_code":"JM","name":"Port Royal","latitude":17.93738,"longitude":-76.84062}
+{"source_id":62911,"state_id":3748,"country_code":"JM","name":"Rae Town","latitude":17.96773,"longitude":-76.77965}
+{"source_id":62949,"state_id":3748,"country_code":"JM","name":"Rollington Town","latitude":17.97687,"longitude":-76.76523}
+{"source_id":63005,"state_id":3748,"country_code":"JM","name":"Southside","latitude":17.96569,"longitude":-76.78624}
+{"source_id":63016,"state_id":3748,"country_code":"JM","name":"Springfield","latitude":17.97117,"longitude":-76.75607}
+{"source_id":63052,"state_id":3748,"country_code":"JM","name":"Tivoli Gardens","latitude":17.97326,"longitude":-76.8009}
+{"source_id":63096,"state_id":3748,"country_code":"JM","name":"West Down Town","latitude":17.97294,"longitude":-76.79704}
+{"source_id":62303,"state_id":3754,"country_code":"JM","name":"Alligator Pond","latitude":17.86932,"longitude":-77.56769}
+{"source_id":62321,"state_id":3754,"country_code":"JM","name":"Asia/Pratville","latitude":17.91584,"longitude":-77.41563}
+{"source_id":62323,"state_id":3754,"country_code":"JM","name":"Auchtembeddie","latitude":18.22543,"longitude":-77.60361}
+{"source_id":62349,"state_id":3754,"country_code":"JM","name":"Bellefield","latitude":18.09266,"longitude":-77.44004}
+{"source_id":62354,"state_id":3754,"country_code":"JM","name":"Bethany","latitude":18.15373,"longitude":-77.55032}
+{"source_id":62366,"state_id":3754,"country_code":"JM","name":"Blue Mountain","latitude":18.07095,"longitude":-77.4284}
+{"source_id":62374,"state_id":3754,"country_code":"JM","name":"Bombay","latitude":18.1178,"longitude":-77.4494}
+{"source_id":62407,"state_id":3754,"country_code":"JM","name":"Butt-Up","latitude":17.97313,"longitude":-77.57777}
+{"source_id":62437,"state_id":3754,"country_code":"JM","name":"Cedar Grove","latitude":18.01225,"longitude":-77.4963}
+{"source_id":62444,"state_id":3754,"country_code":"JM","name":"Chantilly","latitude":18.10447,"longitude":-77.46625}
+{"source_id":62453,"state_id":3754,"country_code":"JM","name":"Christiana","latitude":18.18015,"longitude":-77.49045}
+{"source_id":62454,"state_id":3754,"country_code":"JM","name":"Chudleigh","latitude":18.15148,"longitude":-77.50707}
+{"source_id":62460,"state_id":3754,"country_code":"JM","name":"Cobbla","latitude":18.1406,"longitude":-77.46998}
+{"source_id":62465,"state_id":3754,"country_code":"JM","name":"Coleyville","latitude":18.19993,"longitude":-77.51924}
+{"source_id":62467,"state_id":3754,"country_code":"JM","name":"Comfort","latitude":18.0539,"longitude":-77.42477}
+{"source_id":62470,"state_id":3754,"country_code":"JM","name":"Comfort Hall","latitude":18.18789,"longitude":-77.61041}
+{"source_id":62474,"state_id":3754,"country_code":"JM","name":"Content","latitude":18.07444,"longitude":-77.45116}
+{"source_id":62486,"state_id":3754,"country_code":"JM","name":"Craig Head","latitude":18.23658,"longitude":-77.56295}
+{"source_id":62492,"state_id":3754,"country_code":"JM","name":"Cross Keys","latitude":17.90727,"longitude":-77.50111}
+{"source_id":62510,"state_id":3754,"country_code":"JM","name":"Devon","latitude":18.16595,"longitude":-77.52507}
+{"source_id":62517,"state_id":3754,"country_code":"JM","name":"Downs","latitude":17.95004,"longitude":-77.57313}
+{"source_id":62536,"state_id":3754,"country_code":"JM","name":"Ellen Street","latitude":17.96796,"longitude":-77.43931}
+{"source_id":62543,"state_id":3754,"country_code":"JM","name":"Evergreen","latitude":18.15096,"longitude":-77.59965}
+{"source_id":62547,"state_id":3754,"country_code":"JM","name":"Fairfield","latitude":18.03117,"longitude":-77.57535}
+{"source_id":62571,"state_id":3754,"country_code":"JM","name":"French Park","latitude":17.95572,"longitude":-77.54471}
+{"source_id":62581,"state_id":3754,"country_code":"JM","name":"George's Valley","latitude":18.03172,"longitude":-77.48081}
+{"source_id":62595,"state_id":3754,"country_code":"JM","name":"Good Intent","latitude":18.20806,"longitude":-77.57086}
+{"source_id":62613,"state_id":3754,"country_code":"JM","name":"Greenvale","latitude":18.03928,"longitude":-77.53239}
+{"source_id":62617,"state_id":3754,"country_code":"JM","name":"Grove Place","latitude":18.10467,"longitude":-77.52923}
+{"source_id":62618,"state_id":3754,"country_code":"JM","name":"Grove Town","latitude":17.88606,"longitude":-77.45882}
+{"source_id":62633,"state_id":3754,"country_code":"JM","name":"Harmons","latitude":17.98171,"longitude":-77.41208}
+{"source_id":62635,"state_id":3754,"country_code":"JM","name":"Harry Watch","latitude":18.17314,"longitude":-77.57611}
+{"source_id":62636,"state_id":3754,"country_code":"JM","name":"Hatfield","latitude":18.01557,"longitude":-77.54009}
+{"source_id":62641,"state_id":3754,"country_code":"JM","name":"Heartease","latitude":18.04878,"longitude":-77.48238}
+{"source_id":62646,"state_id":3754,"country_code":"JM","name":"Hibernia","latitude":18.17575,"longitude":-77.5483}
+{"source_id":62659,"state_id":3754,"country_code":"JM","name":"Huntley","latitude":18.06647,"longitude":-77.58171}
+{"source_id":62686,"state_id":3754,"country_code":"JM","name":"Kendal","latitude":18.08318,"longitude":-77.5032}
+{"source_id":62697,"state_id":3754,"country_code":"JM","name":"Knockpatrick","latitude":17.99027,"longitude":-77.4927}
+{"source_id":62701,"state_id":3754,"country_code":"JM","name":"Lancaster","latitude":17.93603,"longitude":-77.46134}
+{"source_id":62716,"state_id":3754,"country_code":"JM","name":"Litchfield","latitude":18.13502,"longitude":-77.52448}
+{"source_id":62740,"state_id":3754,"country_code":"JM","name":"Maidstone","latitude":18.10165,"longitude":-77.57284}
+{"source_id":62745,"state_id":3754,"country_code":"JM","name":"Mandeville","latitude":18.04168,"longitude":-77.50714}
+{"source_id":62746,"state_id":3754,"country_code":"JM","name":"Mandeville Proper","latitude":18.04453,"longitude":-77.50574}
+{"source_id":62753,"state_id":3754,"country_code":"JM","name":"Marlie Hill","latitude":17.86692,"longitude":-77.50835}
+{"source_id":62763,"state_id":3754,"country_code":"JM","name":"May Day","latitude":18.00951,"longitude":-77.47606}
+{"source_id":62769,"state_id":3754,"country_code":"JM","name":"Medina","latitude":18.12236,"longitude":-77.59643}
+{"source_id":62773,"state_id":3754,"country_code":"JM","name":"Mike Town","latitude":18.04253,"longitude":-77.5549}
+{"source_id":62775,"state_id":3754,"country_code":"JM","name":"Mile Gully","latitude":18.13395,"longitude":-77.56556}
+{"source_id":62813,"state_id":3754,"country_code":"JM","name":"New Forest","latitude":17.9201,"longitude":-77.55867}
+{"source_id":62814,"state_id":3754,"country_code":"JM","name":"New Green","latitude":18.07663,"longitude":-77.52569}
+{"source_id":62824,"state_id":3754,"country_code":"JM","name":"Newport","latitude":17.96293,"longitude":-77.50486}
+{"source_id":62837,"state_id":3754,"country_code":"JM","name":"Old England","latitude":17.98503,"longitude":-77.46017}
+{"source_id":62856,"state_id":3754,"country_code":"JM","name":"Part Of Banana Ground","latitude":18.07912,"longitude":-77.42134}
+{"source_id":62857,"state_id":3754,"country_code":"JM","name":"Part Of Gutters","latitude":18.00642,"longitude":-77.57903}
+{"source_id":62864,"state_id":3754,"country_code":"JM","name":"Part of Spaldings","latitude":18.15819,"longitude":-77.46627}
+{"source_id":62882,"state_id":3754,"country_code":"JM","name":"Pike","latitude":18.23229,"longitude":-77.5379}
+{"source_id":62887,"state_id":3754,"country_code":"JM","name":"Plowden","latitude":17.89178,"longitude":-77.53846}
+{"source_id":62900,"state_id":3754,"country_code":"JM","name":"Porus","latitude":18.03535,"longitude":-77.41166}
+{"source_id":62905,"state_id":3754,"country_code":"JM","name":"Prospect","latitude":17.98244,"longitude":-77.56775}
+{"source_id":62929,"state_id":3754,"country_code":"JM","name":"Richmond","latitude":18.0256,"longitude":-77.46337}
+{"source_id":62941,"state_id":3754,"country_code":"JM","name":"Robins Hall","latitude":18.20405,"longitude":-77.55007}
+{"source_id":62953,"state_id":3754,"country_code":"JM","name":"Rose Hill","latitude":17.92471,"longitude":-77.5234}
+{"source_id":62958,"state_id":3754,"country_code":"JM","name":"Royal Flat","latitude":18.04965,"longitude":-77.4683}
+{"source_id":62978,"state_id":3754,"country_code":"JM","name":"Scotts Pass","latitude":17.9992,"longitude":-77.3982}
+{"source_id":63000,"state_id":3754,"country_code":"JM","name":"Snowdon","latitude":17.94198,"longitude":-77.49137}
+{"source_id":63002,"state_id":3754,"country_code":"JM","name":"Somerset","latitude":18.08036,"longitude":-77.54306}
+{"source_id":63014,"state_id":3754,"country_code":"JM","name":"Spring Ground","latitude":18.16233,"longitude":-77.47977}
+{"source_id":63018,"state_id":3754,"country_code":"JM","name":"Spur Tree","latitude":18.0065,"longitude":-77.55664}
+{"source_id":63025,"state_id":3754,"country_code":"JM","name":"St. Paul's","latitude":18.13144,"longitude":-77.612}
+{"source_id":63043,"state_id":3754,"country_code":"JM","name":"Swaby's Hope","latitude":17.98608,"longitude":-77.53326}
+{"source_id":63055,"state_id":3754,"country_code":"JM","name":"Top Hill","latitude":18.11622,"longitude":-77.50344}
+{"source_id":63076,"state_id":3754,"country_code":"JM","name":"Victoria Town","latitude":17.90472,"longitude":-77.37795}
+{"source_id":63080,"state_id":3754,"country_code":"JM","name":"Walderston","latitude":18.11637,"longitude":-77.48614}
+{"source_id":63092,"state_id":3754,"country_code":"JM","name":"Watham","latitude":18.00675,"longitude":-77.51873}
+{"source_id":63107,"state_id":3754,"country_code":"JM","name":"Williamsfield","latitude":18.06664,"longitude":-77.46582}
+{"source_id":62327,"state_id":3752,"country_code":"JM","name":"Balcarres","latitude":18.16735,"longitude":-76.72061}
+{"source_id":62330,"state_id":3752,"country_code":"JM","name":"Bangor Ridge","latitude":18.13637,"longitude":-76.68903}
+{"source_id":62351,"state_id":3752,"country_code":"JM","name":"Belvedere","latitude":18.20772,"longitude":-76.69671}
+{"source_id":62362,"state_id":3752,"country_code":"JM","name":"Black Hill","latitude":18.21786,"longitude":-76.59758}
+{"source_id":62378,"state_id":3752,"country_code":"JM","name":"Boundbrook","latitude":18.17573,"longitude":-76.47079}
+{"source_id":62388,"state_id":3752,"country_code":"JM","name":"Breastworks","latitude":18.16,"longitude":-76.46612}
+{"source_id":62399,"state_id":3752,"country_code":"JM","name":"Buff Bay","latitude":18.23287,"longitude":-76.66118}
+{"source_id":62408,"state_id":3752,"country_code":"JM","name":"Bybrook","latitude":18.14641,"longitude":-76.65726}
+{"source_id":62423,"state_id":3752,"country_code":"JM","name":"Cascade","latitude":18.09377,"longitude":-76.71223}
+{"source_id":62427,"state_id":3752,"country_code":"JM","name":"Castle Comfort","latitude":18.14217,"longitude":-76.34634}
+{"source_id":62440,"state_id":3752,"country_code":"JM","name":"Central Port Antonio","latitude":18.18763,"longitude":-76.45343}
+{"source_id":62447,"state_id":3752,"country_code":"JM","name":"Charles Town","latitude":18.20526,"longitude":-76.6639}
+{"source_id":62458,"state_id":3752,"country_code":"JM","name":"Claverty Cottage","latitude":18.14876,"longitude":-76.63923}
+{"source_id":62468,"state_id":3752,"country_code":"JM","name":"Comfort Castle","latitude":18.04833,"longitude":-76.41614}
+{"source_id":62518,"state_id":3752,"country_code":"JM","name":"Drapers","latitude":18.17121,"longitude":-76.40612}
+{"source_id":62528,"state_id":3752,"country_code":"JM","name":"Durham","latitude":18.08566,"longitude":-76.51562}
+{"source_id":62548,"state_id":3752,"country_code":"JM","name":"Fairy Hill","latitude":18.16508,"longitude":-76.36595}
+{"source_id":62552,"state_id":3752,"country_code":"JM","name":"Fellowship","latitude":18.12783,"longitude":-76.47202}
+{"source_id":62575,"state_id":3752,"country_code":"JM","name":"Fruitfulvale","latitude":18.10891,"longitude":-76.58617}
+{"source_id":62642,"state_id":3752,"country_code":"JM","name":"Hectors River","latitude":18.00089,"longitude":-76.27055}
+{"source_id":62652,"state_id":3752,"country_code":"JM","name":"Hope Bay","latitude":18.18754,"longitude":-76.57579}
+{"source_id":62687,"state_id":3752,"country_code":"JM","name":"Kensington","latitude":18.06765,"longitude":-76.30053}
+{"source_id":62724,"state_id":3752,"country_code":"JM","name":"Long Bay","latitude":18.08581,"longitude":-76.32515}
+{"source_id":62726,"state_id":3752,"country_code":"JM","name":"Long Road","latitude":18.00864,"longitude":-76.29482}
+{"source_id":62744,"state_id":3752,"country_code":"JM","name":"Manchioneal","latitude":18.04444,"longitude":-76.27735}
+{"source_id":62787,"state_id":3752,"country_code":"JM","name":"Moore Town","latitude":18.07767,"longitude":-76.42577}
+{"source_id":62800,"state_id":3752,"country_code":"JM","name":"Mount Pleasant","latitude":18.16325,"longitude":-76.50472}
+{"source_id":62829,"state_id":3752,"country_code":"JM","name":"Nonsuch","latitude":18.13819,"longitude":-76.40467}
+{"source_id":62832,"state_id":3752,"country_code":"JM","name":"Norwich","latitude":18.18819,"longitude":-76.47705}
+{"source_id":62843,"state_id":3752,"country_code":"JM","name":"Orange Bay","latitude":18.20306,"longitude":-76.6225}
+{"source_id":62892,"state_id":3752,"country_code":"JM","name":"Port Antonio","latitude":18.17615,"longitude":-76.4509}
+{"source_id":62904,"state_id":3752,"country_code":"JM","name":"Prospect","latitude":18.17481,"longitude":-76.4355}
+{"source_id":62943,"state_id":3752,"country_code":"JM","name":"Rock Hall","latitude":18.1617,"longitude":-76.5305}
+{"source_id":62989,"state_id":3752,"country_code":"JM","name":"Sherwood Forest","latitude":18.15428,"longitude":-76.37821}
+{"source_id":62990,"state_id":3752,"country_code":"JM","name":"Shirley Castle","latitude":18.15657,"longitude":-76.61112}
+{"source_id":62994,"state_id":3752,"country_code":"JM","name":"Skibo","latitude":18.17318,"longitude":-76.62752}
+{"source_id":62999,"state_id":3752,"country_code":"JM","name":"Snow Hill","latitude":18.19474,"longitude":-76.4935}
+{"source_id":63015,"state_id":3752,"country_code":"JM","name":"Spring Hill","latitude":18.12591,"longitude":-76.72909}
+{"source_id":63024,"state_id":3752,"country_code":"JM","name":"St. Margaret's Bay","latitude":18.19084,"longitude":-76.52888}
+{"source_id":63045,"state_id":3752,"country_code":"JM","name":"Swift River","latitude":18.1577,"longitude":-76.57869}
+{"source_id":63060,"state_id":3752,"country_code":"JM","name":"Tranquility","latitude":18.18028,"longitude":-76.6815}
+{"source_id":63113,"state_id":3752,"country_code":"JM","name":"Windsor","latitude":18.10673,"longitude":-76.44631}
+{"source_id":63114,"state_id":3752,"country_code":"JM","name":"Windsor Castle","latitude":18.24888,"longitude":-76.69029}
+{"source_id":63115,"state_id":3752,"country_code":"JM","name":"Windsor Forest","latitude":18.12057,"longitude":-76.33876}
+{"source_id":62316,"state_id":3751,"country_code":"JM","name":"Arcadia","latitude":18.03737,"longitude":-76.78201}
+{"source_id":62317,"state_id":3751,"country_code":"JM","name":"Arlene Gardens","latitude":18.03713,"longitude":-76.81791}
+{"source_id":62318,"state_id":3751,"country_code":"JM","name":"Arnett Gardens","latitude":17.9915,"longitude":-76.79829}
+{"source_id":62324,"state_id":3751,"country_code":"JM","name":"August Town","latitude":17.99556,"longitude":-76.73673}
+{"source_id":62334,"state_id":3751,"country_code":"JM","name":"Barbican","latitude":18.03549,"longitude":-76.76987}
+{"source_id":62357,"state_id":3751,"country_code":"JM","name":"Beverley Hills","latitude":18.00833,"longitude":-76.76208}
+{"source_id":62361,"state_id":3751,"country_code":"JM","name":"Bito","latitude":17.97363,"longitude":-76.66625}
+{"source_id":62365,"state_id":3751,"country_code":"JM","name":"Bloxborough","latitude":17.99581,"longitude":-76.64767}
+{"source_id":62377,"state_id":3751,"country_code":"JM","name":"Boucher Park","latitude":18.00344,"longitude":-76.81257}
+{"source_id":62385,"state_id":3751,"country_code":"JM","name":"Brandon Hill","latitude":18.14822,"longitude":-76.80513}
+{"source_id":62400,"state_id":3751,"country_code":"JM","name":"Bull Bay/ Seven Mile","latitude":17.95247,"longitude":-76.68404}
+{"source_id":62417,"state_id":3751,"country_code":"JM","name":"Cane River","latitude":17.98098,"longitude":-76.68624}
+{"source_id":62426,"state_id":3751,"country_code":"JM","name":"Cassia Park","latitude":18.02047,"longitude":-76.80665}
+{"source_id":62433,"state_id":3751,"country_code":"JM","name":"Cavaliers","latitude":18.09677,"longitude":-76.84321}
+{"source_id":62450,"state_id":3751,"country_code":"JM","name":"Cherry Gardens","latitude":18.04963,"longitude":-76.77867}
+{"source_id":62461,"state_id":3751,"country_code":"JM","name":"Cockburn Gardens","latitude":18.00357,"longitude":-76.82435}
+{"source_id":62471,"state_id":3751,"country_code":"JM","name":"Constant Spring","latitude":18.05078,"longitude":-76.79372}
+{"source_id":62472,"state_id":3751,"country_code":"JM","name":"Constant Spring Gardens","latitude":18.02942,"longitude":-76.79956}
+{"source_id":62473,"state_id":3751,"country_code":"JM","name":"Constitution Hill","latitude":18.01488,"longitude":-76.70515}
+{"source_id":62476,"state_id":3751,"country_code":"JM","name":"Content Gap","latitude":18.04082,"longitude":-76.6907}
+{"source_id":62478,"state_id":3751,"country_code":"JM","name":"Cooreville Gardens","latitude":18.02244,"longitude":-76.84852}
+{"source_id":62493,"state_id":3751,"country_code":"JM","name":"Cross Roads","latitude":17.99454,"longitude":-76.7881}
+{"source_id":62499,"state_id":3751,"country_code":"JM","name":"Dallas","latitude":17.98463,"longitude":-76.71256}
+{"source_id":62506,"state_id":3751,"country_code":"JM","name":"Delacree Park/ Union Gardens","latitude":17.9921,"longitude":-76.8224}
+{"source_id":62507,"state_id":3751,"country_code":"JM","name":"Delacree Pen","latitude":17.99579,"longitude":-76.81709}
+{"source_id":62519,"state_id":3751,"country_code":"JM","name":"Drewsland","latitude":18.02381,"longitude":-76.82626}
+{"source_id":62520,"state_id":3751,"country_code":"JM","name":"Drumblair","latitude":18.02354,"longitude":-76.78759}
+{"source_id":62523,"state_id":3751,"country_code":"JM","name":"Duhaney Park","latitude":18.03086,"longitude":-76.84617}
+{"source_id":62531,"state_id":3751,"country_code":"JM","name":"Eastwood Park Gardens","latitude":18.01891,"longitude":-76.80072}
+{"source_id":62537,"state_id":3751,"country_code":"JM","name":"Elleston Flats/ Mona Commons","latitude":18.00945,"longitude":-76.74034}
+{"source_id":62554,"state_id":3751,"country_code":"JM","name":"Ferry","latitude":18.02771,"longitude":-76.8672}
+{"source_id":62562,"state_id":3751,"country_code":"JM","name":"Forest Hills Gardens","latitude":18.03848,"longitude":-76.82868}
+{"source_id":62563,"state_id":3751,"country_code":"JM","name":"Forest Hills/ Plantation Height","latitude":18.043,"longitude":-76.8514}
+{"source_id":62594,"state_id":3751,"country_code":"JM","name":"Golden Spring","latitude":18.09446,"longitude":-76.79727}
+{"source_id":62598,"state_id":3751,"country_code":"JM","name":"Gordon Town","latitude":18.03762,"longitude":-76.72353}
+{"source_id":62603,"state_id":3751,"country_code":"JM","name":"Grants Pen","latitude":18.03258,"longitude":-76.78887}
+{"source_id":62614,"state_id":3751,"country_code":"JM","name":"Greenwich Town/ Newport West","latitude":17.98438,"longitude":-76.82559}
+{"source_id":62623,"state_id":3751,"country_code":"JM","name":"Half Way Tree","latitude":18.01248,"longitude":-76.79928}
+{"source_id":62630,"state_id":3751,"country_code":"JM","name":"Harbour View","latitude":17.95146,"longitude":-76.71662}
+{"source_id":62637,"state_id":3751,"country_code":"JM","name":"Havendale","latitude":18.05429,"longitude":-76.8087}
+{"source_id":62644,"state_id":3751,"country_code":"JM","name":"Hermitage","latitude":17.98351,"longitude":-76.74102}
+{"source_id":62653,"state_id":3751,"country_code":"JM","name":"Hope Pastures/ UTECH","latitude":18.02306,"longitude":-76.74987}
+{"source_id":62654,"state_id":3751,"country_code":"JM","name":"Hope Tavern","latitude":18.01233,"longitude":-76.73202}
+{"source_id":62658,"state_id":3751,"country_code":"JM","name":"Hughenden","latitude":18.03037,"longitude":-76.81728}
+{"source_id":62663,"state_id":3751,"country_code":"JM","name":"Irish Town","latitude":18.06234,"longitude":-76.70262}
+{"source_id":62667,"state_id":3751,"country_code":"JM","name":"Jacks Hill","latitude":18.03872,"longitude":-76.74892}
+{"source_id":62681,"state_id":3751,"country_code":"JM","name":"Jones Town","latitude":17.98422,"longitude":-76.79691}
+{"source_id":62684,"state_id":3751,"country_code":"JM","name":"Kencot","latitude":18.00041,"longitude":-76.79835}
+{"source_id":62695,"state_id":3751,"country_code":"JM","name":"Kintyre","latitude":18.02133,"longitude":-76.72688}
+{"source_id":62703,"state_id":3751,"country_code":"JM","name":"Lawrence Tavern","latitude":18.13742,"longitude":-76.84736}
+{"source_id":62708,"state_id":3751,"country_code":"JM","name":"Liguanea","latitude":18.02097,"longitude":-76.76827}
+{"source_id":62741,"state_id":3751,"country_code":"JM","name":"Majestic Gardens","latitude":18.00023,"longitude":-76.83295}
+{"source_id":62749,"state_id":3751,"country_code":"JM","name":"Mannings Hill","latitude":18.07052,"longitude":-76.81288}
+{"source_id":62750,"state_id":3751,"country_code":"JM","name":"Mannings Hill (Rural)","latitude":18.08169,"longitude":-76.82328}
+{"source_id":62757,"state_id":3751,"country_code":"JM","name":"Marverley","latitude":18.02676,"longitude":-76.82652}
+{"source_id":62759,"state_id":3751,"country_code":"JM","name":"Maryland","latitude":18.05166,"longitude":-76.7432}
+{"source_id":62761,"state_id":3751,"country_code":"JM","name":"Mavis Bank","latitude":18.03333,"longitude":-76.66667}
+{"source_id":62762,"state_id":3751,"country_code":"JM","name":"Maxfield Park","latitude":17.99937,"longitude":-76.808}
+{"source_id":62766,"state_id":3751,"country_code":"JM","name":"Meadowbrook","latitude":18.04708,"longitude":-76.81553}
+{"source_id":62767,"state_id":3751,"country_code":"JM","name":"Meadowbrook Estate","latitude":18.03738,"longitude":-76.82964}
+{"source_id":62780,"state_id":3751,"country_code":"JM","name":"Molynes Four Roads","latitude":18.01035,"longitude":-76.81112}
+{"source_id":62781,"state_id":3751,"country_code":"JM","name":"Molynes Gardens","latitude":18.0198,"longitude":-76.81621}
+{"source_id":62782,"state_id":3751,"country_code":"JM","name":"Mona Heights","latitude":18.01331,"longitude":-76.75086}
+{"source_id":62796,"state_id":3751,"country_code":"JM","name":"Mount James","latitude":18.12069,"longitude":-76.77394}
+{"source_id":62804,"state_id":3751,"country_code":"JM","name":"Mountain View Gardens","latitude":17.99186,"longitude":-76.7607}
+{"source_id":62810,"state_id":3751,"country_code":"JM","name":"Nannyville","latitude":17.99677,"longitude":-76.76949}
+{"source_id":62815,"state_id":3751,"country_code":"JM","name":"New Haven","latitude":18.02953,"longitude":-76.85425}
+{"source_id":62816,"state_id":3751,"country_code":"JM","name":"New Kingston","latitude":18.00747,"longitude":-76.78319}
+{"source_id":62830,"state_id":3751,"country_code":"JM","name":"Norbrook","latitude":18.05483,"longitude":-76.78498}
+{"source_id":62834,"state_id":3751,"country_code":"JM","name":"Oaklands","latitude":18.03558,"longitude":-76.79563}
+{"source_id":62851,"state_id":3751,"country_code":"JM","name":"Papine","latitude":18.01536,"longitude":-76.73868}
+{"source_id":62853,"state_id":3751,"country_code":"JM","name":"Parks Road","latitude":18.09802,"longitude":-76.85941}
+{"source_id":62867,"state_id":3751,"country_code":"JM","name":"Patrick City","latitude":18.03185,"longitude":-76.83774}
+{"source_id":62874,"state_id":3751,"country_code":"JM","name":"Pembroke Hall","latitude":18.03113,"longitude":-76.83003}
+{"source_id":62876,"state_id":3751,"country_code":"JM","name":"Penwood","latitude":18.01952,"longitude":-76.83094}
+{"source_id":62908,"state_id":3751,"country_code":"JM","name":"Queensborough/ Tunbridge","latitude":18.04289,"longitude":-76.82119}
+{"source_id":62917,"state_id":3751,"country_code":"JM","name":"Red Hills (Rural)","latitude":18.06777,"longitude":-76.86093}
+{"source_id":62918,"state_id":3751,"country_code":"JM","name":"Red Hills Gardens","latitude":18.03,"longitude":-76.80994}
+{"source_id":62919,"state_id":3751,"country_code":"JM","name":"Red Hills/ Sterling Castle","latitude":18.05946,"longitude":-76.84028}
+{"source_id":62931,"state_id":3751,"country_code":"JM","name":"Richmond Park","latitude":18.0056,"longitude":-76.80464}
+{"source_id":62938,"state_id":3751,"country_code":"JM","name":"Riverton City","latitude":18.01443,"longitude":-76.84897}
+{"source_id":62947,"state_id":3751,"country_code":"JM","name":"Roehampton","latitude":18.0432,"longitude":-76.80841}
+{"source_id":62955,"state_id":3751,"country_code":"JM","name":"Rose Town","latitude":17.98697,"longitude":-76.80726}
+{"source_id":62982,"state_id":3751,"country_code":"JM","name":"Seaview Gardens","latitude":18.00619,"longitude":-76.84106}
+{"source_id":62983,"state_id":3751,"country_code":"JM","name":"Seaward Pen","latitude":18.019,"longitude":-76.82368}
+{"source_id":62986,"state_id":3751,"country_code":"JM","name":"Seymour Lands","latitude":18.01291,"longitude":-76.77706}
+{"source_id":63026,"state_id":3751,"country_code":"JM","name":"St. Peter's","latitude":18.07881,"longitude":-76.67202}
+{"source_id":63028,"state_id":3751,"country_code":"JM","name":"Stadium Gardens","latitude":17.99501,"longitude":-76.77644}
+{"source_id":63033,"state_id":3751,"country_code":"JM","name":"Stony Hill","latitude":18.07916,"longitude":-76.78473}
+{"source_id":63044,"state_id":3751,"country_code":"JM","name":"Swallowfield","latitude":18.00486,"longitude":-76.77439}
+{"source_id":63047,"state_id":3751,"country_code":"JM","name":"Temple Hall","latitude":18.10471,"longitude":-76.81818}
+{"source_id":63051,"state_id":3751,"country_code":"JM","name":"Three Oaks/ Glendale","latitude":18.03128,"longitude":-76.82447}
+{"source_id":63056,"state_id":3751,"country_code":"JM","name":"Tower Hill","latitude":18.01183,"longitude":-76.82807}
+{"source_id":63059,"state_id":3751,"country_code":"JM","name":"Trafalgar Park","latitude":18.0128,"longitude":-76.78465}
+{"source_id":63063,"state_id":3751,"country_code":"JM","name":"Trench Town","latitude":17.98743,"longitude":-76.80118}
+{"source_id":63074,"state_id":3751,"country_code":"JM","name":"University","latitude":18.00094,"longitude":-76.74769}
+{"source_id":63077,"state_id":3751,"country_code":"JM","name":"Vineyard Town","latitude":17.9869,"longitude":-76.77059}
+{"source_id":63082,"state_id":3751,"country_code":"JM","name":"Waltham Gardens","latitude":18.01085,"longitude":-76.82049}
+{"source_id":63085,"state_id":3751,"country_code":"JM","name":"Washington Gardens","latitude":18.02174,"longitude":-76.8402}
+{"source_id":63090,"state_id":3751,"country_code":"JM","name":"Waterhouse","latitude":18.01231,"longitude":-76.83505}
+{"source_id":63102,"state_id":3751,"country_code":"JM","name":"Whitehall","latitude":18.03838,"longitude":-76.80583}
+{"source_id":63104,"state_id":3751,"country_code":"JM","name":"Whitfield Town","latitude":17.99212,"longitude":-76.8091}
+{"source_id":63111,"state_id":3751,"country_code":"JM","name":"Wilton Gardens/ Rema","latitude":17.98287,"longitude":-76.80422}
+{"source_id":63117,"state_id":3751,"country_code":"JM","name":"Woodford","latitude":18.07362,"longitude":-76.74632}
+{"source_id":63118,"state_id":3751,"country_code":"JM","name":"Woodford Park","latitude":17.98712,"longitude":-76.78117}
+{"source_id":63128,"state_id":3751,"country_code":"JM","name":"Zaidie Gardens","latitude":18.02566,"longitude":-76.80978}
+{"source_id":62291,"state_id":3744,"country_code":"JM","name":"Aboukir","latitude":18.2509,"longitude":-77.34327}
+{"source_id":62300,"state_id":3744,"country_code":"JM","name":"Alderton","latitude":18.28706,"longitude":-77.20832}
+{"source_id":62301,"state_id":3744,"country_code":"JM","name":"Alexandria","latitude":18.30411,"longitude":-77.35311}
+{"source_id":62308,"state_id":3744,"country_code":"JM","name":"Alva","latitude":18.29679,"longitude":-77.31717}
+{"source_id":62329,"state_id":3744,"country_code":"JM","name":"Bamboo","latitude":18.39216,"longitude":-77.26429}
+{"source_id":62345,"state_id":3744,"country_code":"JM","name":"Beecher Town","latitude":18.38465,"longitude":-77.11617}
+{"source_id":62352,"state_id":3744,"country_code":"JM","name":"Bensonton","latitude":18.22315,"longitude":-77.20861}
+{"source_id":62364,"state_id":3744,"country_code":"JM","name":"Blackstonedge","latitude":18.27357,"longitude":-77.04254}
+{"source_id":62373,"state_id":3744,"country_code":"JM","name":"Bohemia","latitude":18.21239,"longitude":-77.46954}
+{"source_id":62376,"state_id":3744,"country_code":"JM","name":"Borobridge","latitude":18.19779,"longitude":-77.42755}
+{"source_id":62396,"state_id":3744,"country_code":"JM","name":"Browns Town","latitude":18.38464,"longitude":-77.35286}
+{"source_id":62412,"state_id":3744,"country_code":"JM","name":"Calderwood","latitude":18.25641,"longitude":-77.27144}
+{"source_id":62424,"state_id":3744,"country_code":"JM","name":"Cascade","latitude":18.23209,"longitude":-77.46255}
+{"source_id":62435,"state_id":3744,"country_code":"JM","name":"Cave Valley","latitude":18.23268,"longitude":-77.36337}
+{"source_id":62442,"state_id":3744,"country_code":"JM","name":"Chalky Hill","latitude":18.37964,"longitude":-77.1752}
+{"source_id":62451,"state_id":3744,"country_code":"JM","name":"Chester","latitude":18.44786,"longitude":-77.26503}
+{"source_id":62456,"state_id":3744,"country_code":"JM","name":"Claremont","latitude":18.32556,"longitude":-77.20643}
+{"source_id":62464,"state_id":3744,"country_code":"JM","name":"Cole Gate","latitude":18.37967,"longitude":-77.08518}
+{"source_id":62477,"state_id":3744,"country_code":"JM","name":"Content Garden","latitude":18.40977,"longitude":-77.0754}
+{"source_id":62494,"state_id":3744,"country_code":"JM","name":"Cuffie Ridge","latitude":18.22793,"longitude":-77.42054}
+{"source_id":62514,"state_id":3744,"country_code":"JM","name":"Discovery Bay","latitude":18.43725,"longitude":-77.41815}
+{"source_id":62542,"state_id":3744,"country_code":"JM","name":"Epworth","latitude":18.36083,"longitude":-77.13342}
+{"source_id":62545,"state_id":3744,"country_code":"JM","name":"Exchange","latitude":18.37265,"longitude":-77.06572}
+{"source_id":62549,"state_id":3744,"country_code":"JM","name":"Faith's Pen","latitude":18.22963,"longitude":-77.08804}
+{"source_id":62583,"state_id":3744,"country_code":"JM","name":"Gibraltar","latitude":18.35079,"longitude":-77.42142}
+{"source_id":62593,"state_id":3744,"country_code":"JM","name":"Golden Grove","latitude":18.32956,"longitude":-77.12256}
+{"source_id":62607,"state_id":3744,"country_code":"JM","name":"Great Pond","latitude":18.40227,"longitude":-77.08511}
+{"source_id":62647,"state_id":3744,"country_code":"JM","name":"Higgin Land","latitude":18.34119,"longitude":-77.27072}
+{"source_id":62650,"state_id":3744,"country_code":"JM","name":"Hinds Town","latitude":18.35425,"longitude":-77.09812}
+{"source_id":62662,"state_id":3744,"country_code":"JM","name":"Inverness","latitude":18.27531,"longitude":-77.36862}
+{"source_id":62710,"state_id":3744,"country_code":"JM","name":"Lime Hall","latitude":18.39742,"longitude":-77.21051}
+{"source_id":62711,"state_id":3744,"country_code":"JM","name":"Lime Tree Gardens","latitude":18.34545,"longitude":-77.38645}
+{"source_id":62714,"state_id":3744,"country_code":"JM","name":"Linton Park","latitude":18.26081,"longitude":-77.42221}
+{"source_id":62737,"state_id":3744,"country_code":"JM","name":"Macknie","latitude":18.21191,"longitude":-77.28016}
+{"source_id":62738,"state_id":3744,"country_code":"JM","name":"Madras","latitude":18.29112,"longitude":-77.44875}
+{"source_id":62751,"state_id":3744,"country_code":"JM","name":"Mansfield","latitude":18.40265,"longitude":-77.09488}
+{"source_id":62783,"state_id":3744,"country_code":"JM","name":"Moneague","latitude":18.28307,"longitude":-77.13855}
+{"source_id":62798,"state_id":3744,"country_code":"JM","name":"Mount Moriah","latitude":18.20617,"longitude":-77.44094}
+{"source_id":62803,"state_id":3744,"country_code":"JM","name":"Mount Zion","latitude":18.43377,"longitude":-77.28028}
+{"source_id":62835,"state_id":3744,"country_code":"JM","name":"Ocho Rios","latitude":18.4076,"longitude":-77.10312}
+{"source_id":62855,"state_id":3744,"country_code":"JM","name":"Parry Town","latitude":18.38359,"longitude":-77.10345}
+{"source_id":62881,"state_id":3744,"country_code":"JM","name":"Philadelphia","latitude":18.40005,"longitude":-77.32735}
+{"source_id":62883,"state_id":3744,"country_code":"JM","name":"Pimento Walk","latitude":18.39578,"longitude":-77.11383}
+{"source_id":62903,"state_id":3744,"country_code":"JM","name":"Priory","latitude":18.4366,"longitude":-77.24551}
+{"source_id":62935,"state_id":3744,"country_code":"JM","name":"River Head","latitude":18.2603,"longitude":-77.07782}
+{"source_id":62959,"state_id":3744,"country_code":"JM","name":"Runaway Bay","latitude":18.45962,"longitude":-77.3357}
+{"source_id":62962,"state_id":3744,"country_code":"JM","name":"Saint Ann’s Bay","latitude":18.43581,"longitude":-77.20098}
+{"source_id":63019,"state_id":3744,"country_code":"JM","name":"St. Ann's Bay","latitude":18.42989,"longitude":-77.20775}
+{"source_id":63020,"state_id":3744,"country_code":"JM","name":"St. D'Acre","latitude":18.333,"longitude":-77.36297}
+{"source_id":63029,"state_id":3744,"country_code":"JM","name":"Steer Town","latitude":18.42852,"longitude":-77.17101}
+{"source_id":63037,"state_id":3744,"country_code":"JM","name":"Sturge Town","latitude":18.41631,"longitude":-77.31988}
+{"source_id":63081,"state_id":3744,"country_code":"JM","name":"Walkers Wood","latitude":18.31939,"longitude":-77.07082}
+{"source_id":63093,"state_id":3744,"country_code":"JM","name":"Watt Town","latitude":18.29427,"longitude":-77.41466}
+{"source_id":63126,"state_id":3744,"country_code":"JM","name":"York Castle","latitude":18.27515,"longitude":-77.22923}
+{"source_id":62292,"state_id":3746,"country_code":"JM","name":"Above Rocks","latitude":18.11432,"longitude":-76.8759}
+{"source_id":62338,"state_id":3746,"country_code":"JM","name":"Bartons","latitude":18.02895,"longitude":-77.13322}
+{"source_id":62348,"state_id":3746,"country_code":"JM","name":"Bellas Gate","latitude":18.04715,"longitude":-77.14906}
+{"source_id":62369,"state_id":3746,"country_code":"JM","name":"Bog Walk","latitude":18.10205,"longitude":-77.00541}
+{"source_id":62382,"state_id":3746,"country_code":"JM","name":"Braeton","latitude":17.94174,"longitude":-76.88635}
+{"source_id":62389,"state_id":3746,"country_code":"JM","name":"Bridgeport","latitude":17.96264,"longitude":-76.87809}
+{"source_id":62395,"state_id":3746,"country_code":"JM","name":"Browns Hill","latitude":18.05358,"longitude":-77.11855}
+{"source_id":62436,"state_id":3746,"country_code":"JM","name":"Caymanas","latitude":18.03824,"longitude":-76.89833}
+{"source_id":62441,"state_id":3746,"country_code":"JM","name":"Central Village","latitude":17.99992,"longitude":-76.92393}
+{"source_id":62488,"state_id":3746,"country_code":"JM","name":"Crescent","latitude":18.03621,"longitude":-76.97626}
+{"source_id":62490,"state_id":3746,"country_code":"JM","name":"Cromarty","latitude":17.9584,"longitude":-76.98457}
+{"source_id":62495,"state_id":3746,"country_code":"JM","name":"Cumberland","latitude":17.9765,"longitude":-76.88208}
+{"source_id":62532,"state_id":3746,"country_code":"JM","name":"Edgewater","latitude":17.96448,"longitude":-76.86547}
+{"source_id":62540,"state_id":3746,"country_code":"JM","name":"Ensom","latitude":18.01778,"longitude":-76.96221}
+{"source_id":62544,"state_id":3746,"country_code":"JM","name":"Ewarton","latitude":18.18333,"longitude":-77.08536}
+{"source_id":62587,"state_id":3746,"country_code":"JM","name":"Ginger Ridge","latitude":18.07688,"longitude":-77.16865}
+{"source_id":62589,"state_id":3746,"country_code":"JM","name":"Glengoffe","latitude":18.15214,"longitude":-76.89057}
+{"source_id":62591,"state_id":3746,"country_code":"JM","name":"Golden Acres","latitude":18.0195,"longitude":-76.9804}
+{"source_id":62609,"state_id":3746,"country_code":"JM","name":"Greater Portmore","latitude":17.95228,"longitude":-76.91133}
+{"source_id":62612,"state_id":3746,"country_code":"JM","name":"Greendale","latitude":18.01251,"longitude":-76.94831}
+{"source_id":62616,"state_id":3746,"country_code":"JM","name":"Gregory Park","latitude":17.9949,"longitude":-76.88302}
+{"source_id":62628,"state_id":3746,"country_code":"JM","name":"Hampton Green","latitude":18.00544,"longitude":-76.96818}
+{"source_id":62631,"state_id":3746,"country_code":"JM","name":"Harewood","latitude":18.17277,"longitude":-76.94395}
+{"source_id":62632,"state_id":3746,"country_code":"JM","name":"Harkers Hall","latitude":18.13149,"longitude":-76.9135}
+{"source_id":62643,"state_id":3746,"country_code":"JM","name":"Hellshire","latitude":17.89669,"longitude":-76.96187}
+{"source_id":62660,"state_id":3746,"country_code":"JM","name":"Independence City","latitude":17.97783,"longitude":-76.87498}
+{"source_id":62689,"state_id":3746,"country_code":"JM","name":"Keystone","latitude":18.01652,"longitude":-76.93525}
+{"source_id":62696,"state_id":3746,"country_code":"JM","name":"Kitson Town","latitude":18.03487,"longitude":-77.04028}
+{"source_id":62713,"state_id":3746,"country_code":"JM","name":"Linstead","latitude":18.13683,"longitude":-77.03171}
+{"source_id":62722,"state_id":3746,"country_code":"JM","name":"Lluidas Vale","latitude":18.14977,"longitude":-77.16853}
+{"source_id":62808,"state_id":3746,"country_code":"JM","name":"Naggo Head","latitude":17.96415,"longitude":-76.8882}
+{"source_id":62838,"state_id":3746,"country_code":"JM","name":"Old Harbour","latitude":17.94144,"longitude":-77.10898}
+{"source_id":62839,"state_id":3746,"country_code":"JM","name":"Old Harbour Bay","latitude":17.90918,"longitude":-77.09718}
+{"source_id":62840,"state_id":3746,"country_code":"JM","name":"Old Harbour Road","latitude":17.95797,"longitude":-77.0273}
+{"source_id":62860,"state_id":3746,"country_code":"JM","name":"Part of Guys Hill","latitude":18.24525,"longitude":-76.99081}
+{"source_id":62862,"state_id":3746,"country_code":"JM","name":"Part of Keystone","latitude":18.03965,"longitude":-76.95113}
+{"source_id":62863,"state_id":3746,"country_code":"JM","name":"Part of Rock Hall","latitude":18.09119,"longitude":-76.88804}
+{"source_id":62865,"state_id":3746,"country_code":"JM","name":"Passage Fort","latitude":17.97788,"longitude":-76.86793}
+{"source_id":62870,"state_id":3746,"country_code":"JM","name":"Pear Tree Grove","latitude":18.22515,"longitude":-76.95293}
+{"source_id":62888,"state_id":3746,"country_code":"JM","name":"Point Hill","latitude":18.09361,"longitude":-77.1048}
+{"source_id":62898,"state_id":3746,"country_code":"JM","name":"Portmore","latitude":17.95032,"longitude":-76.88215}
+{"source_id":62920,"state_id":3746,"country_code":"JM","name":"Redwood","latitude":18.21026,"longitude":-76.98536}
+{"source_id":62937,"state_id":3746,"country_code":"JM","name":"Riversdale","latitude":18.17802,"longitude":-76.96636}
+{"source_id":62995,"state_id":3746,"country_code":"JM","name":"Sligoville","latitude":18.08203,"longitude":-76.93991}
+{"source_id":63007,"state_id":3746,"country_code":"JM","name":"Spanish Town","latitude":17.99107,"longitude":-76.95742}
+{"source_id":63008,"state_id":3746,"country_code":"JM","name":"Spanish Town Central","latitude":17.98014,"longitude":-76.92294}
+{"source_id":63021,"state_id":3746,"country_code":"JM","name":"St. John's East","latitude":18.0009,"longitude":-76.97466}
+{"source_id":63022,"state_id":3746,"country_code":"JM","name":"St. John's West","latitude":18.00539,"longitude":-77.00755}
+{"source_id":63066,"state_id":3746,"country_code":"JM","name":"Troja","latitude":18.20485,"longitude":-76.93196}
+{"source_id":63089,"state_id":3746,"country_code":"JM","name":"Waterford","latitude":17.9934,"longitude":-76.8609}
+{"source_id":63091,"state_id":3746,"country_code":"JM","name":"Watermount","latitude":18.06686,"longitude":-77.09112}
+{"source_id":63095,"state_id":3746,"country_code":"JM","name":"West Cumberland","latitude":17.9789,"longitude":-76.88662}
+{"source_id":63108,"state_id":3746,"country_code":"JM","name":"Willowdene","latitude":17.99189,"longitude":-76.98199}
+{"source_id":62290,"state_id":3743,"country_code":"JM","name":"Aberdeen","latitude":18.20508,"longitude":-77.67932}
+{"source_id":62293,"state_id":3743,"country_code":"JM","name":"Accompong","latitude":18.22985,"longitude":-77.74816}
+{"source_id":62326,"state_id":3743,"country_code":"JM","name":"Balaclava","latitude":18.17228,"longitude":-77.64375}
+{"source_id":62328,"state_id":3743,"country_code":"JM","name":"Ballards Valley","latitude":17.87949,"longitude":-77.63086}
+{"source_id":62333,"state_id":3743,"country_code":"JM","name":"Barbary Hall","latitude":17.968,"longitude":-77.77961}
+{"source_id":62360,"state_id":3743,"country_code":"JM","name":"Bigwoods","latitude":17.93338,"longitude":-77.71897}
+{"source_id":62363,"state_id":3743,"country_code":"JM","name":"Black River","latitude":18.02636,"longitude":-77.84873}
+{"source_id":62371,"state_id":3743,"country_code":"JM","name":"Bogue","latitude":18.13619,"longitude":-77.6697}
+{"source_id":62381,"state_id":3743,"country_code":"JM","name":"Braes River","latitude":18.09351,"longitude":-77.66487}
+{"source_id":62390,"state_id":3743,"country_code":"JM","name":"Brighton","latitude":18.14836,"longitude":-77.85604}
+{"source_id":62393,"state_id":3743,"country_code":"JM","name":"Brompton","latitude":18.06795,"longitude":-77.88821}
+{"source_id":62401,"state_id":3743,"country_code":"JM","name":"Bull Savanna","latitude":17.88678,"longitude":-77.59022}
+{"source_id":62402,"state_id":3743,"country_code":"JM","name":"Bull Savannah","latitude":17.88056,"longitude":-77.59}
+{"source_id":62405,"state_id":3743,"country_code":"JM","name":"Burnt Savannah","latitude":18.03177,"longitude":-77.74936}
+{"source_id":62419,"state_id":3743,"country_code":"JM","name":"Carisbrook","latitude":18.14742,"longitude":-77.77367}
+{"source_id":62483,"state_id":3743,"country_code":"JM","name":"Cotterwood","latitude":18.09492,"longitude":-77.91553}
+{"source_id":62487,"state_id":3743,"country_code":"JM","name":"Crawford","latitude":18.0506,"longitude":-77.91596}
+{"source_id":62534,"state_id":3743,"country_code":"JM","name":"Elderslie","latitude":18.22416,"longitude":-77.79381}
+{"source_id":62577,"state_id":3743,"country_code":"JM","name":"Fullerswood","latitude":18.01527,"longitude":-77.77572}
+{"source_id":62584,"state_id":3743,"country_code":"JM","name":"Giddy Hall","latitude":18.09702,"longitude":-77.86764}
+{"source_id":62586,"state_id":3743,"country_code":"JM","name":"Ginger Hill","latitude":18.1918,"longitude":-77.84867}
+{"source_id":62599,"state_id":3743,"country_code":"JM","name":"Goshen","latitude":18.04964,"longitude":-77.64136}
+{"source_id":62651,"state_id":3743,"country_code":"JM","name":"Holland","latitude":18.10358,"longitude":-77.80164}
+{"source_id":62655,"state_id":3743,"country_code":"JM","name":"Hopeton","latitude":17.95626,"longitude":-77.66239}
+{"source_id":62682,"state_id":3743,"country_code":"JM","name":"Junction","latitude":17.91467,"longitude":-77.59894}
+{"source_id":62699,"state_id":3743,"country_code":"JM","name":"Lacovia","latitude":18.08844,"longitude":-77.7535}
+{"source_id":62705,"state_id":3743,"country_code":"JM","name":"Leeds","latitude":18.01399,"longitude":-77.68374}
+{"source_id":62717,"state_id":3743,"country_code":"JM","name":"Lititz","latitude":17.94033,"longitude":-77.59511}
+{"source_id":62739,"state_id":3743,"country_code":"JM","name":"Maggotty","latitude":18.17343,"longitude":-77.76681}
+{"source_id":62743,"state_id":3743,"country_code":"JM","name":"Malvern","latitude":17.96667,"longitude":-77.7}
+{"source_id":62770,"state_id":3743,"country_code":"JM","name":"Merrywood","latitude":18.21793,"longitude":-77.83773}
+{"source_id":62771,"state_id":3743,"country_code":"JM","name":"Middle Quarters","latitude":18.11455,"longitude":-77.83808}
+{"source_id":62805,"state_id":3743,"country_code":"JM","name":"Mountainside","latitude":17.98077,"longitude":-77.74786}
+{"source_id":62806,"state_id":3743,"country_code":"JM","name":"Mulgrave","latitude":18.21164,"longitude":-77.82018}
+{"source_id":62807,"state_id":3743,"country_code":"JM","name":"Myersville","latitude":17.99699,"longitude":-77.62425}
+{"source_id":62809,"state_id":3743,"country_code":"JM","name":"Nain","latitude":17.96526,"longitude":-77.60528}
+{"source_id":62818,"state_id":3743,"country_code":"JM","name":"New Market","latitude":18.15362,"longitude":-77.90962}
+{"source_id":62823,"state_id":3743,"country_code":"JM","name":"Newell","latitude":17.92103,"longitude":-77.74653}
+{"source_id":62826,"state_id":3743,"country_code":"JM","name":"Newton","latitude":18.11095,"longitude":-77.72352}
+{"source_id":62854,"state_id":3743,"country_code":"JM","name":"Parottee","latitude":17.96174,"longitude":-77.81774}
+{"source_id":62872,"state_id":3743,"country_code":"JM","name":"Pedro Plains","latitude":17.88569,"longitude":-77.71337}
+{"source_id":62877,"state_id":3743,"country_code":"JM","name":"Pepper","latitude":18.02105,"longitude":-77.61284}
+{"source_id":62884,"state_id":3743,"country_code":"JM","name":"Pisgah","latitude":18.19605,"longitude":-77.88671}
+{"source_id":62889,"state_id":3743,"country_code":"JM","name":"Pondside","latitude":17.98153,"longitude":-77.7945}
+{"source_id":62902,"state_id":3743,"country_code":"JM","name":"Potsdam","latitude":17.91872,"longitude":-77.66869}
+{"source_id":62909,"state_id":3743,"country_code":"JM","name":"Quick Step","latitude":18.23281,"longitude":-77.67831}
+{"source_id":62915,"state_id":3743,"country_code":"JM","name":"Red Bank","latitude":17.93776,"longitude":-77.62585}
+{"source_id":62923,"state_id":3743,"country_code":"JM","name":"Retirement","latitude":18.2074,"longitude":-77.76698}
+{"source_id":62951,"state_id":3743,"country_code":"JM","name":"Rose Hall","latitude":17.92654,"longitude":-77.64153}
+{"source_id":62960,"state_id":3743,"country_code":"JM","name":"Russels","latitude":17.98638,"longitude":-77.65065}
+{"source_id":62971,"state_id":3743,"country_code":"JM","name":"Santa Cruz","latitude":18.05336,"longitude":-77.69836}
+{"source_id":62976,"state_id":3743,"country_code":"JM","name":"Scholefield","latitude":18.02375,"longitude":-77.71884}
+{"source_id":62993,"state_id":3743,"country_code":"JM","name":"Siloah","latitude":18.16334,"longitude":-77.71061}
+{"source_id":62996,"state_id":3743,"country_code":"JM","name":"Slipe","latitude":18.0574,"longitude":-77.79687}
+{"source_id":63004,"state_id":3743,"country_code":"JM","name":"Southfield","latitude":17.88212,"longitude":-77.66988}
+{"source_id":63017,"state_id":3743,"country_code":"JM","name":"Springfield","latitude":18.17662,"longitude":-77.87392}
+{"source_id":63049,"state_id":3743,"country_code":"JM","name":"Thornton","latitude":18.19564,"longitude":-77.72246}
+{"source_id":63054,"state_id":3743,"country_code":"JM","name":"Top Hill","latitude":17.89317,"longitude":-77.63793}
+{"source_id":63062,"state_id":3743,"country_code":"JM","name":"Treasure Beach","latitude":17.8955,"longitude":-77.76051}
+{"source_id":63083,"state_id":3743,"country_code":"JM","name":"Warminister","latitude":17.96238,"longitude":-77.63956}
+{"source_id":63086,"state_id":3743,"country_code":"JM","name":"Watchwell","latitude":17.93876,"longitude":-77.7725}
+{"source_id":63100,"state_id":3743,"country_code":"JM","name":"White Hill","latitude":18.15646,"longitude":-77.81067}
+{"source_id":62294,"state_id":3745,"country_code":"JM","name":"Adelphi","latitude":18.4506,"longitude":-77.7859}
+{"source_id":62298,"state_id":3745,"country_code":"JM","name":"Albion","latitude":18.48471,"longitude":-77.91408}
+{"source_id":62312,"state_id":3745,"country_code":"JM","name":"Anchovy","latitude":18.4103,"longitude":-77.93166}
+{"source_id":62315,"state_id":3745,"country_code":"JM","name":"Arcadia","latitude":18.24993,"longitude":-77.79228}
+{"source_id":62337,"state_id":3745,"country_code":"JM","name":"Barrett Town","latitude":18.50871,"longitude":-77.79625}
+{"source_id":62358,"state_id":3745,"country_code":"JM","name":"Bickersteth","latitude":18.36335,"longitude":-77.93651}
+{"source_id":62370,"state_id":3745,"country_code":"JM","name":"Bogue","latitude":18.43722,"longitude":-77.92022}
+{"source_id":62386,"state_id":3745,"country_code":"JM","name":"Brandon Hill","latitude":18.47767,"longitude":-77.91117}
+{"source_id":62415,"state_id":3745,"country_code":"JM","name":"Cambridge","latitude":18.31308,"longitude":-77.89546}
+{"source_id":62418,"state_id":3745,"country_code":"JM","name":"Canterbury","latitude":18.47919,"longitude":-77.91655}
+{"source_id":62429,"state_id":3745,"country_code":"JM","name":"Catadupa","latitude":18.28052,"longitude":-77.86579}
+{"source_id":62430,"state_id":3745,"country_code":"JM","name":"Catherine Hall","latitude":18.46258,"longitude":-77.92286}
+{"source_id":62431,"state_id":3745,"country_code":"JM","name":"Catherine Mount","latitude":18.45672,"longitude":-77.89691}
+{"source_id":62469,"state_id":3745,"country_code":"JM","name":"Comfort Hall","latitude":18.4127,"longitude":-77.91814}
+{"source_id":62480,"state_id":3745,"country_code":"JM","name":"Coral Gardens","latitude":18.50791,"longitude":-77.88034}
+{"source_id":62481,"state_id":3745,"country_code":"JM","name":"Cornwall","latitude":18.4893,"longitude":-77.81016}
+{"source_id":62516,"state_id":3745,"country_code":"JM","name":"Down Town Montego Bay","latitude":18.47726,"longitude":-77.92031}
+{"source_id":62525,"state_id":3745,"country_code":"JM","name":"Dumfries","latitude":18.42973,"longitude":-77.75593}
+{"source_id":62546,"state_id":3745,"country_code":"JM","name":"Fairfield","latitude":18.45079,"longitude":-77.91235}
+{"source_id":62551,"state_id":3745,"country_code":"JM","name":"Farm Heights","latitude":18.46869,"longitude":-77.8776}
+{"source_id":62555,"state_id":3745,"country_code":"JM","name":"Flagstaff","latitude":18.35412,"longitude":-77.77132}
+{"source_id":62556,"state_id":3745,"country_code":"JM","name":"Flamstead","latitude":18.31409,"longitude":-77.81316}
+{"source_id":62557,"state_id":3745,"country_code":"JM","name":"Flankers","latitude":18.50265,"longitude":-77.90831}
+{"source_id":62560,"state_id":3745,"country_code":"JM","name":"Flower Hill","latitude":18.48426,"longitude":-77.83913}
+{"source_id":62572,"state_id":3745,"country_code":"JM","name":"Friendship","latitude":18.4459,"longitude":-77.86242}
+{"source_id":62579,"state_id":3745,"country_code":"JM","name":"Garlands","latitude":18.27811,"longitude":-77.78908}
+{"source_id":62588,"state_id":3745,"country_code":"JM","name":"Glendevon","latitude":18.48488,"longitude":-77.8971}
+{"source_id":62597,"state_id":3745,"country_code":"JM","name":"Goodwill","latitude":18.4695,"longitude":-77.75646}
+{"source_id":62604,"state_id":3745,"country_code":"JM","name":"Granville","latitude":18.44191,"longitude":-77.89402}
+{"source_id":62611,"state_id":3745,"country_code":"JM","name":"Green Pond","latitude":18.47361,"longitude":-77.87779}
+{"source_id":62615,"state_id":3745,"country_code":"JM","name":"Greenwood","latitude":18.49768,"longitude":-77.75243}
+{"source_id":62656,"state_id":3745,"country_code":"JM","name":"Hopeton","latitude":18.39858,"longitude":-77.86826}
+{"source_id":62664,"state_id":3745,"country_code":"JM","name":"Ironshore","latitude":18.51323,"longitude":-77.85108}
+{"source_id":62665,"state_id":3745,"country_code":"JM","name":"Irwin","latitude":18.44949,"longitude":-77.87722}
+{"source_id":62675,"state_id":3745,"country_code":"JM","name":"John's Hall","latitude":18.42849,"longitude":-77.8501}
+{"source_id":62709,"state_id":3745,"country_code":"JM","name":"Lilliput","latitude":18.50591,"longitude":-77.77686}
+{"source_id":62730,"state_id":3745,"country_code":"JM","name":"Lottery","latitude":18.41499,"longitude":-77.80696}
+{"source_id":62742,"state_id":3745,"country_code":"JM","name":"Maldon","latitude":18.33831,"longitude":-77.80998}
+{"source_id":62754,"state_id":3745,"country_code":"JM","name":"Maroon Town","latitude":18.34464,"longitude":-77.79544}
+{"source_id":62779,"state_id":3745,"country_code":"JM","name":"Mocho","latitude":18.29135,"longitude":-77.8258}
+{"source_id":62784,"state_id":3745,"country_code":"JM","name":"Montego Bay","latitude":18.47116,"longitude":-77.91883}
+{"source_id":62785,"state_id":3745,"country_code":"JM","name":"Montego Hill","latitude":18.48038,"longitude":-77.8815}
+{"source_id":62786,"state_id":3745,"country_code":"JM","name":"Montpelier","latitude":18.37612,"longitude":-77.91357}
+{"source_id":62794,"state_id":3745,"country_code":"JM","name":"Mount Carey","latitude":18.38888,"longitude":-77.94374}
+{"source_id":62795,"state_id":3745,"country_code":"JM","name":"Mount Horeb","latitude":18.33322,"longitude":-77.86675}
+{"source_id":62801,"state_id":3745,"country_code":"JM","name":"Mount Salem","latitude":18.46601,"longitude":-77.90793}
+{"source_id":62828,"state_id":3745,"country_code":"JM","name":"Niagara","latitude":18.26534,"longitude":-77.81879}
+{"source_id":62833,"state_id":3745,"country_code":"JM","name":"Norwood","latitude":18.49217,"longitude":-77.88634}
+{"source_id":62842,"state_id":3745,"country_code":"JM","name":"Orange","latitude":18.45395,"longitude":-77.82779}
+{"source_id":62852,"state_id":3745,"country_code":"JM","name":"Paradise","latitude":18.49401,"longitude":-77.90982}
+{"source_id":62885,"state_id":3745,"country_code":"JM","name":"Pitfour","latitude":18.43206,"longitude":-77.89007}
+{"source_id":62899,"state_id":3745,"country_code":"JM","name":"Porto Bello","latitude":18.46607,"longitude":-77.86989}
+{"source_id":62914,"state_id":3745,"country_code":"JM","name":"Reading","latitude":18.43723,"longitude":-77.9473}
+{"source_id":62922,"state_id":3745,"country_code":"JM","name":"Retirement","latitude":18.43742,"longitude":-77.88004}
+{"source_id":62926,"state_id":3745,"country_code":"JM","name":"Retrieve","latitude":18.28901,"longitude":-77.90081}
+{"source_id":62948,"state_id":3745,"country_code":"JM","name":"Roehampton","latitude":18.39897,"longitude":-77.89926}
+{"source_id":62950,"state_id":3745,"country_code":"JM","name":"Rose Hall","latitude":18.51228,"longitude":-77.81833}
+{"source_id":62952,"state_id":3745,"country_code":"JM","name":"Rose Heights","latitude":18.46945,"longitude":-77.89533}
+{"source_id":62954,"state_id":3745,"country_code":"JM","name":"Rose Mount Garden","latitude":18.46394,"longitude":-77.89397}
+{"source_id":62956,"state_id":3745,"country_code":"JM","name":"Rosemount","latitude":18.47484,"longitude":-77.89216}
+{"source_id":62965,"state_id":3745,"country_code":"JM","name":"Salt Spring","latitude":18.48687,"longitude":-77.86554}
+{"source_id":62985,"state_id":3745,"country_code":"JM","name":"Seven Rivers","latitude":18.34702,"longitude":-77.91378}
+{"source_id":63003,"state_id":3745,"country_code":"JM","name":"Somerton","latitude":18.40496,"longitude":-77.77071}
+{"source_id":63010,"state_id":3745,"country_code":"JM","name":"Spot Valley","latitude":18.47869,"longitude":-77.79106}
+{"source_id":63032,"state_id":3745,"country_code":"JM","name":"Stonehenge","latitude":18.24231,"longitude":-77.85042}
+{"source_id":63039,"state_id":3745,"country_code":"JM","name":"Summer Hill","latitude":18.3736,"longitude":-77.7935}
+{"source_id":63041,"state_id":3745,"country_code":"JM","name":"Sunderland","latitude":18.39794,"longitude":-77.82734}
+{"source_id":63046,"state_id":3745,"country_code":"JM","name":"Tangle River","latitude":18.34337,"longitude":-77.83621}
+{"source_id":63057,"state_id":3745,"country_code":"JM","name":"Tower Hill/Moy Hall","latitude":18.44044,"longitude":-77.96022}
+{"source_id":63070,"state_id":3745,"country_code":"JM","name":"Tucker","latitude":18.449,"longitude":-77.89438}
+{"source_id":63073,"state_id":3745,"country_code":"JM","name":"Unity Hall","latitude":18.43304,"longitude":-77.97684}
+{"source_id":63075,"state_id":3745,"country_code":"JM","name":"Vaughnsfield","latitude":18.32135,"longitude":-77.78051}
+{"source_id":63094,"state_id":3745,"country_code":"JM","name":"Welcome Hall","latitude":18.36898,"longitude":-77.83673}
+{"source_id":63097,"state_id":3745,"country_code":"JM","name":"West Green","latitude":18.46244,"longitude":-77.91757}
+{"source_id":62309,"state_id":3747,"country_code":"JM","name":"Amiel Town","latitude":18.34027,"longitude":-76.97612}
+{"source_id":62313,"state_id":3747,"country_code":"JM","name":"Annotto Bay","latitude":18.2717,"longitude":-76.76523}
+{"source_id":62325,"state_id":3747,"country_code":"JM","name":"Baileys Vale","latitude":18.34527,"longitude":-76.92593}
+{"source_id":62342,"state_id":3747,"country_code":"JM","name":"Baxter Mountain","latitude":18.20405,"longitude":-76.77198}
+{"source_id":62347,"state_id":3747,"country_code":"JM","name":"Belfield","latitude":18.27347,"longitude":-76.83574}
+{"source_id":62375,"state_id":3747,"country_code":"JM","name":"Bonnygate","latitude":18.32869,"longitude":-76.94606}
+{"source_id":62383,"state_id":3747,"country_code":"JM","name":"Brainerd","latitude":18.16988,"longitude":-76.8689}
+{"source_id":62392,"state_id":3747,"country_code":"JM","name":"Broadgate","latitude":18.22847,"longitude":-76.80788}
+{"source_id":62414,"state_id":3747,"country_code":"JM","name":"Camberwell","latitude":18.2393,"longitude":-76.78088}
+{"source_id":62421,"state_id":3747,"country_code":"JM","name":"Carron Hall","latitude":18.27797,"longitude":-76.95246}
+{"source_id":62428,"state_id":3747,"country_code":"JM","name":"Castleton","latitude":18.17618,"longitude":-76.7834}
+{"source_id":62448,"state_id":3747,"country_code":"JM","name":"Charles Town","latitude":18.38918,"longitude":-77.03978}
+{"source_id":62459,"state_id":3747,"country_code":"JM","name":"Clonmel","latitude":18.24281,"longitude":-76.83137}
+{"source_id":62511,"state_id":3747,"country_code":"JM","name":"Devon Pen","latitude":18.21561,"longitude":-76.8244}
+{"source_id":62515,"state_id":3747,"country_code":"JM","name":"Dover","latitude":18.25534,"longitude":-76.70811}
+{"source_id":62539,"state_id":3747,"country_code":"JM","name":"Enfield","latitude":18.22036,"longitude":-76.73745}
+{"source_id":62541,"state_id":3747,"country_code":"JM","name":"Epson","latitude":18.2522,"longitude":-76.72641}
+{"source_id":62559,"state_id":3747,"country_code":"JM","name":"Flint River","latitude":18.2379,"longitude":-76.92173}
+{"source_id":62568,"state_id":3747,"country_code":"JM","name":"Free Hill","latitude":18.35439,"longitude":-76.94317}
+{"source_id":62573,"state_id":3747,"country_code":"JM","name":"Friendship Gap","latitude":18.19719,"longitude":-76.8196}
+{"source_id":62578,"state_id":3747,"country_code":"JM","name":"Galina","latitude":18.40265,"longitude":-76.90041}
+{"source_id":62580,"state_id":3747,"country_code":"JM","name":"Gayle","latitude":18.34278,"longitude":-77.00211}
+{"source_id":62619,"state_id":3747,"country_code":"JM","name":"Guys Hill","latitude":18.26243,"longitude":-76.99561}
+{"source_id":62626,"state_id":3747,"country_code":"JM","name":"Hampstead","latitude":18.32051,"longitude":-76.90477}
+{"source_id":62648,"state_id":3747,"country_code":"JM","name":"Highgate","latitude":18.27739,"longitude":-76.89554}
+{"source_id":62666,"state_id":3747,"country_code":"JM","name":"Islington","latitude":18.3216,"longitude":-76.84102}
+{"source_id":62668,"state_id":3747,"country_code":"JM","name":"Jacks River","latitude":18.3722,"longitude":-76.94101}
+{"source_id":62671,"state_id":3747,"country_code":"JM","name":"Jeffery Town","latitude":18.28956,"longitude":-77.00343}
+{"source_id":62698,"state_id":3747,"country_code":"JM","name":"Labyrinth","latitude":18.34419,"longitude":-77.03227}
+{"source_id":62725,"state_id":3747,"country_code":"JM","name":"Long Road","latitude":18.21337,"longitude":-76.75009}
+{"source_id":62734,"state_id":3747,"country_code":"JM","name":"Lucky Hill","latitude":18.30252,"longitude":-77.01678}
+{"source_id":62747,"state_id":3747,"country_code":"JM","name":"Mango Valley","latitude":18.37481,"longitude":-76.97694}
+{"source_id":62756,"state_id":3747,"country_code":"JM","name":"Martin","latitude":18.30118,"longitude":-76.87257}
+{"source_id":62760,"state_id":3747,"country_code":"JM","name":"Mason Hall","latitude":18.39662,"longitude":-76.92063}
+{"source_id":62774,"state_id":3747,"country_code":"JM","name":"Mile Gully","latitude":18.31801,"longitude":-76.96051}
+{"source_id":62841,"state_id":3747,"country_code":"JM","name":"Oracabessa","latitude":18.40319,"longitude":-76.94641}
+{"source_id":62893,"state_id":3747,"country_code":"JM","name":"Port Maria","latitude":18.36849,"longitude":-76.88946}
+{"source_id":62906,"state_id":3747,"country_code":"JM","name":"Prospect","latitude":18.41273,"longitude":-77.04119}
+{"source_id":62924,"state_id":3747,"country_code":"JM","name":"Retreat","latitude":18.37865,"longitude":-77.0159}
+{"source_id":62928,"state_id":3747,"country_code":"JM","name":"Richmond","latitude":18.21113,"longitude":-76.88301}
+{"source_id":62940,"state_id":3747,"country_code":"JM","name":"Robins Bay","latitude":18.31236,"longitude":-76.81783}
+{"source_id":62967,"state_id":3747,"country_code":"JM","name":"Sandside","latitude":18.33888,"longitude":-76.89551}
+{"source_id":62977,"state_id":3747,"country_code":"JM","name":"Scotts Hall","latitude":18.19083,"longitude":-76.83942}
+{"source_id":63121,"state_id":3747,"country_code":"JM","name":"Woodpark","latitude":18.29734,"longitude":-76.98114}
+{"source_id":63122,"state_id":3747,"country_code":"JM","name":"Woodside","latitude":18.25258,"longitude":-76.92679}
+{"source_id":62296,"state_id":3750,"country_code":"JM","name":"Airy Castle","latitude":17.92506,"longitude":-76.34216}
+{"source_id":62299,"state_id":3750,"country_code":"JM","name":"Albion","latitude":17.90119,"longitude":-76.60761}
+{"source_id":62311,"state_id":3750,"country_code":"JM","name":"Amity Hall","latitude":17.96759,"longitude":-76.25698}
+{"source_id":62314,"state_id":3750,"country_code":"JM","name":"Arcadia","latitude":17.9223,"longitude":-76.3003}
+{"source_id":62332,"state_id":3750,"country_code":"JM","name":"Baptist","latitude":17.87666,"longitude":-76.57837}
+{"source_id":62335,"state_id":3750,"country_code":"JM","name":"Barking Lodge","latitude":17.89279,"longitude":-76.28922}
+{"source_id":62339,"state_id":3750,"country_code":"JM","name":"Bath","latitude":17.9482,"longitude":-76.34916}
+{"source_id":62355,"state_id":3750,"country_code":"JM","name":"Bethel","latitude":17.98527,"longitude":-76.5805}
+{"source_id":62438,"state_id":3750,"country_code":"JM","name":"Cedar Valley","latitude":18.02815,"longitude":-76.59556}
+{"source_id":62455,"state_id":3750,"country_code":"JM","name":"Church Corner","latitude":17.88718,"longitude":-76.41898}
+{"source_id":62500,"state_id":3750,"country_code":"JM","name":"Dalvey","latitude":17.90241,"longitude":-76.25001}
+{"source_id":62502,"state_id":3750,"country_code":"JM","name":"Danvers Pen","latitude":17.9288,"longitude":-76.47586}
+{"source_id":62522,"state_id":3750,"country_code":"JM","name":"Duckenfield","latitude":17.92205,"longitude":-76.22657}
+{"source_id":62524,"state_id":3750,"country_code":"JM","name":"Duhaney Pen","latitude":17.89402,"longitude":-76.43193}
+{"source_id":62529,"state_id":3750,"country_code":"JM","name":"Easington","latitude":17.92397,"longitude":-76.58824}
+{"source_id":62535,"state_id":3750,"country_code":"JM","name":"Eleven Miles","latitude":17.93745,"longitude":-76.64337}
+{"source_id":62561,"state_id":3750,"country_code":"JM","name":"Font Hill","latitude":17.94055,"longitude":-76.51169}
+{"source_id":62592,"state_id":3750,"country_code":"JM","name":"Golden Grove","latitude":17.93361,"longitude":-76.27254}
+{"source_id":62622,"state_id":3750,"country_code":"JM","name":"Hagley Gap","latitude":18.04845,"longitude":-76.62777}
+{"source_id":62627,"state_id":3750,"country_code":"JM","name":"Hampton Court","latitude":17.91782,"longitude":-76.26131}
+{"source_id":62639,"state_id":3750,"country_code":"JM","name":"Hayfield","latitude":17.98199,"longitude":-76.36841}
+{"source_id":62649,"state_id":3750,"country_code":"JM","name":"Hillside","latitude":17.99619,"longitude":-76.49082}
+{"source_id":62677,"state_id":3750,"country_code":"JM","name":"Johns Town","latitude":17.89659,"longitude":-76.36136}
+{"source_id":62678,"state_id":3750,"country_code":"JM","name":"Johnson Mountain","latitude":17.98091,"longitude":-76.31986}
+{"source_id":62680,"state_id":3750,"country_code":"JM","name":"Jones Pen","latitude":17.95068,"longitude":-76.54775}
+{"source_id":62706,"state_id":3750,"country_code":"JM","name":"Leith Hall","latitude":17.87973,"longitude":-76.34331}
+{"source_id":62719,"state_id":3750,"country_code":"JM","name":"Llandewey","latitude":17.94477,"longitude":-76.62245}
+{"source_id":62721,"state_id":3750,"country_code":"JM","name":"Lloyds","latitude":17.91504,"longitude":-76.54085}
+{"source_id":62735,"state_id":3750,"country_code":"JM","name":"Lyssons","latitude":17.88708,"longitude":-76.37961}
+{"source_id":62772,"state_id":3750,"country_code":"JM","name":"Middleton","latitude":17.93971,"longitude":-76.43558}
+{"source_id":62789,"state_id":3750,"country_code":"JM","name":"Morant Bay","latitude":17.88145,"longitude":-76.40927}
+{"source_id":62797,"state_id":3750,"country_code":"JM","name":"Mount Lebanus","latitude":17.97544,"longitude":-76.53891}
+{"source_id":62820,"state_id":3750,"country_code":"JM","name":"New Monkland","latitude":17.99158,"longitude":-76.57333}
+{"source_id":62850,"state_id":3750,"country_code":"JM","name":"Pamphret","latitude":17.8757,"longitude":-76.51736}
+{"source_id":62869,"state_id":3750,"country_code":"JM","name":"Pear Tree","latitude":17.91162,"longitude":-76.31676}
+{"source_id":62891,"state_id":3750,"country_code":"JM","name":"Poormans Corner","latitude":17.89152,"longitude":-76.58351}
+{"source_id":62894,"state_id":3750,"country_code":"JM","name":"Port Morant","latitude":17.89947,"longitude":-76.34286}
+{"source_id":62907,"state_id":3750,"country_code":"JM","name":"Prospect","latitude":17.87404,"longitude":-76.34956}
+{"source_id":62912,"state_id":3750,"country_code":"JM","name":"Ramble","latitude":17.96791,"longitude":-76.6263}
+{"source_id":62925,"state_id":3750,"country_code":"JM","name":"Retreat","latitude":17.8776,"longitude":-76.36795}
+{"source_id":62932,"state_id":3750,"country_code":"JM","name":"Richmond Vale","latitude":17.97435,"longitude":-76.59044}
+{"source_id":62936,"state_id":3750,"country_code":"JM","name":"River Head","latitude":17.99237,"longitude":-76.61082}
+{"source_id":62957,"state_id":3750,"country_code":"JM","name":"Rowlandsfield","latitude":17.97355,"longitude":-76.28781}
+{"source_id":62980,"state_id":3750,"country_code":"JM","name":"Seaforth","latitude":17.94421,"longitude":-76.45661}
+{"source_id":63001,"state_id":3750,"country_code":"JM","name":"Somerset","latitude":18.00976,"longitude":-76.54595}
+{"source_id":63011,"state_id":3750,"country_code":"JM","name":"Spring Bank","latitude":17.95995,"longitude":-76.32596}
+{"source_id":63012,"state_id":3750,"country_code":"JM","name":"Spring Garden","latitude":17.91749,"longitude":-76.42978}
+{"source_id":63042,"state_id":3750,"country_code":"JM","name":"Sunning Hill","latitude":17.95612,"longitude":-76.40931}
+{"source_id":63064,"state_id":3750,"country_code":"JM","name":"Trinity Ville","latitude":17.96076,"longitude":-76.51427}
+{"source_id":63098,"state_id":3750,"country_code":"JM","name":"Wheelerfield","latitude":17.95874,"longitude":-76.29623}
+{"source_id":63099,"state_id":3750,"country_code":"JM","name":"White Hall","latitude":17.99805,"longitude":-76.43105}
+{"source_id":63101,"state_id":3750,"country_code":"JM","name":"White Horses","latitude":17.8962,"longitude":-76.47076}
+{"source_id":63109,"state_id":3750,"country_code":"JM","name":"Wilmington","latitude":17.92856,"longitude":-76.38962}
+{"source_id":63112,"state_id":3750,"country_code":"JM","name":"Winchester","latitude":17.94177,"longitude":-76.29823}
+{"source_id":63124,"state_id":3750,"country_code":"JM","name":"Yallahs","latitude":17.8748,"longitude":-76.56245}
+{"source_id":63125,"state_id":3750,"country_code":"JM","name":"York","latitude":17.92849,"longitude":-76.43983}
+{"source_id":62297,"state_id":3755,"country_code":"JM","name":"Albert Town","latitude":18.29434,"longitude":-77.54239}
+{"source_id":62306,"state_id":3755,"country_code":"JM","name":"Alps","latitude":18.35498,"longitude":-77.50897}
+{"source_id":62379,"state_id":3755,"country_code":"JM","name":"Bounty Hall","latitude":18.45801,"longitude":-77.71663}
+{"source_id":62384,"state_id":3755,"country_code":"JM","name":"Brampton","latitude":18.44262,"longitude":-77.46424}
+{"source_id":62403,"state_id":3755,"country_code":"JM","name":"Bunkers Hill","latitude":18.36198,"longitude":-77.68612}
+{"source_id":62457,"state_id":3755,"country_code":"JM","name":"Clarks Town","latitude":18.42244,"longitude":-77.53328}
+{"source_id":62501,"state_id":3755,"country_code":"JM","name":"Daniel Town","latitude":18.46395,"longitude":-77.61592}
+{"source_id":62505,"state_id":3755,"country_code":"JM","name":"Deeside","latitude":18.35976,"longitude":-77.73721}
+{"source_id":62521,"state_id":3755,"country_code":"JM","name":"Duanvale","latitude":18.40267,"longitude":-77.59615}
+{"source_id":62526,"state_id":3755,"country_code":"JM","name":"Duncans","latitude":18.468,"longitude":-77.53633}
+{"source_id":62550,"state_id":3755,"country_code":"JM","name":"Falmouth","latitude":18.49358,"longitude":-77.65587}
+{"source_id":62569,"state_id":3755,"country_code":"JM","name":"Freemans Hall","latitude":18.28384,"longitude":-77.5018}
+{"source_id":62605,"state_id":3755,"country_code":"JM","name":"Granville","latitude":18.45053,"longitude":-77.68847}
+{"source_id":62625,"state_id":3755,"country_code":"JM","name":"Hampden","latitude":18.44217,"longitude":-77.73203}
+{"source_id":62669,"state_id":3755,"country_code":"JM","name":"Jackson Town","latitude":18.41781,"longitude":-77.48458}
+{"source_id":62674,"state_id":3755,"country_code":"JM","name":"Joe Hut","latitude":18.26742,"longitude":-77.49616}
+{"source_id":62694,"state_id":3755,"country_code":"JM","name":"Kinloss","latitude":18.39641,"longitude":-77.56968}
+{"source_id":62729,"state_id":3755,"country_code":"JM","name":"Lorrimers","latitude":18.23026,"longitude":-77.49207}
+{"source_id":62755,"state_id":3755,"country_code":"JM","name":"Martha Brae","latitude":18.4696,"longitude":-77.65909}
+{"source_id":62878,"state_id":3755,"country_code":"JM","name":"Perth Town","latitude":18.43106,"longitude":-77.62583}
+{"source_id":62921,"state_id":3755,"country_code":"JM","name":"Refuge","latitude":18.45101,"longitude":-77.57751}
+{"source_id":62933,"state_id":3755,"country_code":"JM","name":"Rio Bueno","latitude":18.46406,"longitude":-77.48042}
+{"source_id":62963,"state_id":3755,"country_code":"JM","name":"Salt Marsh","latitude":18.48423,"longitude":-77.71184}
+{"source_id":62966,"state_id":3755,"country_code":"JM","name":"Samuels Prospect","latitude":18.45103,"longitude":-77.5144}
+{"source_id":62975,"state_id":3755,"country_code":"JM","name":"Sawyers","latitude":18.3788,"longitude":-77.49689}
+{"source_id":62988,"state_id":3755,"country_code":"JM","name":"Sherwood Content","latitude":18.38227,"longitude":-77.63643}
+{"source_id":63009,"state_id":3755,"country_code":"JM","name":"Spicy Hill","latitude":18.45763,"longitude":-77.54751}
+{"source_id":63013,"state_id":3755,"country_code":"JM","name":"Spring Garden","latitude":18.29368,"longitude":-77.56698}
+{"source_id":63027,"state_id":3755,"country_code":"JM","name":"St. Vincent","latitude":18.33424,"longitude":-77.5479}
+{"source_id":63030,"state_id":3755,"country_code":"JM","name":"Stettin","latitude":18.28224,"longitude":-77.54095}
+{"source_id":63031,"state_id":3755,"country_code":"JM","name":"Stewart Town","latitude":18.39887,"longitude":-77.45187}
+{"source_id":63068,"state_id":3755,"country_code":"JM","name":"Troy","latitude":18.24924,"longitude":-77.60978}
+{"source_id":63072,"state_id":3755,"country_code":"JM","name":"Ulster Spring","latitude":18.32113,"longitude":-77.49681}
+{"source_id":63078,"state_id":3755,"country_code":"JM","name":"Wait-A-Bit","latitude":18.25332,"longitude":-77.50837}
+{"source_id":63079,"state_id":3755,"country_code":"JM","name":"Wakefield","latitude":18.4146,"longitude":-77.70908}
+{"source_id":63084,"state_id":3755,"country_code":"JM","name":"Warsop","latitude":18.26178,"longitude":-77.56774}
+{"source_id":63110,"state_id":3755,"country_code":"JM","name":"Wilson's Run","latitude":18.28468,"longitude":-77.69323}
+{"source_id":63116,"state_id":3755,"country_code":"JM","name":"Wirefence","latitude":18.2531,"longitude":-77.53276}
+{"source_id":62289,"state_id":3742,"country_code":"JM","name":"12th Street","latitude":18.21097,"longitude":-78.13603}
+{"source_id":62310,"state_id":3742,"country_code":"JM","name":"Amity","latitude":18.27361,"longitude":-77.89805}
+{"source_id":62320,"state_id":3742,"country_code":"JM","name":"Ashton","latitude":18.23139,"longitude":-77.92074}
+{"source_id":62336,"state_id":3742,"country_code":"JM","name":"Barneyside","latitude":18.2767,"longitude":-77.96964}
+{"source_id":62340,"state_id":3742,"country_code":"JM","name":"Bath","latitude":18.25734,"longitude":-78.11751}
+{"source_id":62341,"state_id":3742,"country_code":"JM","name":"Bath Mountain","latitude":18.34428,"longitude":-78.09928}
+{"source_id":62343,"state_id":3742,"country_code":"JM","name":"Beaufort","latitude":18.23417,"longitude":-77.95007}
+{"source_id":62346,"state_id":3742,"country_code":"JM","name":"Beeston Spring","latitude":18.16012,"longitude":-77.97545}
+{"source_id":62350,"state_id":3742,"country_code":"JM","name":"Belvedere","latitude":18.25219,"longitude":-77.93208}
+{"source_id":62353,"state_id":3742,"country_code":"JM","name":"Berkshire","latitude":18.21293,"longitude":-77.90373}
+{"source_id":62356,"state_id":3742,"country_code":"JM","name":"Bethel Town","latitude":18.29503,"longitude":-77.95112}
+{"source_id":62359,"state_id":3742,"country_code":"JM","name":"Big Bridge","latitude":18.23318,"longitude":-78.16717}
+{"source_id":62367,"state_id":3742,"country_code":"JM","name":"Bluefields","latitude":18.16602,"longitude":-78.02702}
+{"source_id":62368,"state_id":3742,"country_code":"JM","name":"Bog","latitude":18.15631,"longitude":-77.94364}
+{"source_id":62394,"state_id":3742,"country_code":"JM","name":"Broughton","latitude":18.21747,"longitude":-78.22894}
+{"source_id":62404,"state_id":3742,"country_code":"JM","name":"Burnt Savannah","latitude":18.31676,"longitude":-78.12628}
+{"source_id":62411,"state_id":3742,"country_code":"JM","name":"Cairn Curran","latitude":18.2284,"longitude":-78.0113}
+{"source_id":62413,"state_id":3742,"country_code":"JM","name":"Caledonia","latitude":18.25866,"longitude":-78.01173}
+{"source_id":62420,"state_id":3742,"country_code":"JM","name":"Carmel","latitude":18.17326,"longitude":-77.93929}
+{"source_id":62434,"state_id":3742,"country_code":"JM","name":"Cave","latitude":18.21019,"longitude":-78.0407}
+{"source_id":62445,"state_id":3742,"country_code":"JM","name":"Chantilly","latitude":18.23059,"longitude":-78.12462}
+{"source_id":62475,"state_id":3742,"country_code":"JM","name":"Content","latitude":18.18288,"longitude":-77.99915}
+{"source_id":62482,"state_id":3742,"country_code":"JM","name":"Cornwall Mountian","latitude":18.28722,"longitude":-77.98674}
+{"source_id":62503,"state_id":3742,"country_code":"JM","name":"Darliston","latitude":18.23731,"longitude":-77.97626}
+{"source_id":62508,"state_id":3742,"country_code":"JM","name":"Delveland","latitude":18.29709,"longitude":-78.23962}
+{"source_id":62513,"state_id":3742,"country_code":"JM","name":"Dillion Bigwoods","latitude":18.20944,"longitude":-77.99078}
+{"source_id":62527,"state_id":3742,"country_code":"JM","name":"Dundee","latitude":18.23679,"longitude":-77.88698}
+{"source_id":62538,"state_id":3742,"country_code":"JM","name":"Enfield","latitude":18.21404,"longitude":-77.9527}
+{"source_id":62553,"state_id":3742,"country_code":"JM","name":"Ferris","latitude":18.22265,"longitude":-78.05588}
+{"source_id":62564,"state_id":3742,"country_code":"JM","name":"Fort Williams","latitude":18.29834,"longitude":-78.06331}
+{"source_id":62574,"state_id":3742,"country_code":"JM","name":"Frome","latitude":18.27974,"longitude":-78.14903}
+{"source_id":62576,"state_id":3742,"country_code":"JM","name":"Fullersfield","latitude":18.2989,"longitude":-78.19976}
+{"source_id":62582,"state_id":3742,"country_code":"JM","name":"Georges Plain","latitude":18.2765,"longitude":-78.13118}
+{"source_id":62596,"state_id":3742,"country_code":"JM","name":"Gooden's River","latitude":18.24223,"longitude":-78.1284}
+{"source_id":62600,"state_id":3742,"country_code":"JM","name":"Grange","latitude":18.33161,"longitude":-78.08036}
+{"source_id":62601,"state_id":3742,"country_code":"JM","name":"Grange Hill","latitude":18.33083,"longitude":-78.18398}
+{"source_id":62621,"state_id":3742,"country_code":"JM","name":"Haddo","latitude":18.28606,"longitude":-78.01893}
+{"source_id":62634,"state_id":3742,"country_code":"JM","name":"Harmony Town","latitude":18.21987,"longitude":-78.13687}
+{"source_id":62645,"state_id":3742,"country_code":"JM","name":"Hertford","latitude":18.27181,"longitude":-78.09078}
+{"source_id":62673,"state_id":3742,"country_code":"JM","name":"Jerusalem","latitude":18.32458,"longitude":-78.21563}
+{"source_id":62688,"state_id":3742,"country_code":"JM","name":"Kentucky","latitude":18.19931,"longitude":-78.01767}
+{"source_id":62690,"state_id":3742,"country_code":"JM","name":"Kilmarnoch","latitude":18.12407,"longitude":-77.92774}
+{"source_id":62700,"state_id":3742,"country_code":"JM","name":"Lambs River","latitude":18.26823,"longitude":-77.91414}
+{"source_id":62704,"state_id":3742,"country_code":"JM","name":"Leamington","latitude":18.21352,"longitude":-77.92743}
+{"source_id":62707,"state_id":3742,"country_code":"JM","name":"Lenox Bigwoods","latitude":18.21392,"longitude":-77.97214}
+{"source_id":62718,"state_id":3742,"country_code":"JM","name":"Little London","latitude":18.24523,"longitude":-78.22653}
+{"source_id":62720,"state_id":3742,"country_code":"JM","name":"Llandilo","latitude":18.23439,"longitude":-78.13895}
+{"source_id":62736,"state_id":3742,"country_code":"JM","name":"Mackfield","latitude":18.31163,"longitude":-78.02471}
+{"source_id":62768,"state_id":3742,"country_code":"JM","name":"Mearnsville","latitude":18.18856,"longitude":-78.0287}
+{"source_id":62792,"state_id":3742,"country_code":"JM","name":"Mount Airy","latitude":18.24738,"longitude":-78.32279}
+{"source_id":62802,"state_id":3742,"country_code":"JM","name":"Mount Stewart","latitude":18.30411,"longitude":-77.99274}
+{"source_id":62811,"state_id":3742,"country_code":"JM","name":"Negril","latitude":18.26844,"longitude":-78.3481}
+{"source_id":62819,"state_id":3742,"country_code":"JM","name":"New Market Oval","latitude":18.2137,"longitude":-78.13813}
+{"source_id":62821,"state_id":3742,"country_code":"JM","name":"New Roads","latitude":18.19124,"longitude":-77.93608}
+{"source_id":62822,"state_id":3742,"country_code":"JM","name":"New Works","latitude":18.17248,"longitude":-77.96645}
+{"source_id":62845,"state_id":3742,"country_code":"JM","name":"Orange Hill","latitude":18.23418,"longitude":-78.30277}
+{"source_id":62868,"state_id":3742,"country_code":"JM","name":"Paul Island","latitude":18.272,"longitude":-78.18614}
+{"source_id":62879,"state_id":3742,"country_code":"JM","name":"Petersfield","latitude":18.26588,"longitude":-78.05755}
+{"source_id":62880,"state_id":3742,"country_code":"JM","name":"Petersville","latitude":18.137,"longitude":-77.95046}
+{"source_id":62896,"state_id":3742,"country_code":"JM","name":"Porters Mountain","latitude":18.32909,"longitude":-78.0491}
+{"source_id":62916,"state_id":3742,"country_code":"JM","name":"Red Hills","latitude":18.3055,"longitude":-78.1128}
+{"source_id":62927,"state_id":3742,"country_code":"JM","name":"Revival","latitude":18.24255,"longitude":-78.28437}
+{"source_id":62939,"state_id":3742,"country_code":"JM","name":"Roaring River","latitude":18.30118,"longitude":-78.04324}
+{"source_id":62961,"state_id":3742,"country_code":"JM","name":"Russia","latitude":18.21649,"longitude":-78.12361}
+{"source_id":62973,"state_id":3742,"country_code":"JM","name":"Savanna-la-Mar","latitude":18.21895,"longitude":-78.1332}
+{"source_id":62974,"state_id":3742,"country_code":"JM","name":"Savannah-la-mar Business Dist.","latitude":18.21962,"longitude":-78.13034}
+{"source_id":62979,"state_id":3742,"country_code":"JM","name":"Seaford Town","latitude":18.24339,"longitude":-77.90504}
+{"source_id":62981,"state_id":3742,"country_code":"JM","name":"Seaton Crescent","latitude":18.21675,"longitude":-78.13603}
+{"source_id":62987,"state_id":3742,"country_code":"JM","name":"Shefield","latitude":18.28412,"longitude":-78.29169}
+{"source_id":62991,"state_id":3742,"country_code":"JM","name":"Shoalin Grotto","latitude":18.22059,"longitude":-78.14019}
+{"source_id":62997,"state_id":3742,"country_code":"JM","name":"Smithfield","latitude":18.22275,"longitude":-78.08785}
+{"source_id":63023,"state_id":3742,"country_code":"JM","name":"St. Leonards","latitude":18.25533,"longitude":-77.88889}
+{"source_id":63034,"state_id":3742,"country_code":"JM","name":"Strathbogie","latitude":18.23855,"longitude":-78.11714}
+{"source_id":63035,"state_id":3742,"country_code":"JM","name":"Strawberry","latitude":18.30676,"longitude":-78.08945}
+{"source_id":63036,"state_id":3742,"country_code":"JM","name":"Struie","latitude":18.25317,"longitude":-77.95656}
+{"source_id":63050,"state_id":3742,"country_code":"JM","name":"Three Mile River","latitude":18.25706,"longitude":-78.14275}
+{"source_id":63058,"state_id":3742,"country_code":"JM","name":"Town Head","latitude":18.33898,"longitude":-78.13569}
+{"source_id":63069,"state_id":3742,"country_code":"JM","name":"Truro","latitude":18.31301,"longitude":-78.15489}
+{"source_id":63088,"state_id":3742,"country_code":"JM","name":"Water Works","latitude":18.23319,"longitude":-78.04296}
+{"source_id":63103,"state_id":3742,"country_code":"JM","name":"Whitehouse","latitude":18.10275,"longitude":-77.95697}
+{"source_id":63105,"state_id":3742,"country_code":"JM","name":"Whithorn","latitude":18.27111,"longitude":-78.03811}
+{"source_id":63106,"state_id":3742,"country_code":"JM","name":"Williamsfield","latitude":18.33393,"longitude":-78.06957}

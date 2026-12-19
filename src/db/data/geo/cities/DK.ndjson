@@ -1,0 +1,431 @@
+{"source_id":30990,"state_id":1530,"country_code":"DK","name":"Åkirkeby","latitude":55.0708,"longitude":14.91978}
+{"source_id":30577,"state_id":1530,"country_code":"DK","name":"Albertslund","latitude":55.65691,"longitude":12.36381}
+{"source_id":30578,"state_id":1530,"country_code":"DK","name":"Albertslund Kommune","latitude":55.68022,"longitude":12.34797}
+{"source_id":30579,"state_id":1530,"country_code":"DK","name":"Allerød Kommune","latitude":55.85856,"longitude":12.32558}
+{"source_id":30589,"state_id":1530,"country_code":"DK","name":"Ballerup","latitude":55.73165,"longitude":12.36328}
+{"source_id":30590,"state_id":1530,"country_code":"DK","name":"Ballerup Kommune","latitude":55.73248,"longitude":12.35793}
+{"source_id":30595,"state_id":1530,"country_code":"DK","name":"Birkerød","latitude":55.84759,"longitude":12.42791}
+{"source_id":30598,"state_id":1530,"country_code":"DK","name":"Blovstrød","latitude":55.87038,"longitude":12.3864}
+{"source_id":30601,"state_id":1530,"country_code":"DK","name":"Bornholm Kommune","latitude":55.12386,"longitude":14.91115}
+{"source_id":30610,"state_id":1530,"country_code":"DK","name":"Brøndby Kommune","latitude":55.6429,"longitude":12.41101}
+{"source_id":30616,"state_id":1530,"country_code":"DK","name":"Charlottenlund","latitude":55.75238,"longitude":12.5745}
+{"source_id":30618,"state_id":1530,"country_code":"DK","name":"Christianshavn","latitude":55.67383,"longitude":12.59541}
+{"source_id":30619,"state_id":1530,"country_code":"DK","name":"Christiansø","latitude":55.31982,"longitude":15.18783}
+{"source_id":30620,"state_id":1530,"country_code":"DK","name":"Copenhagen","latitude":55.676098,"longitude":12.568337}
+{"source_id":30622,"state_id":1530,"country_code":"DK","name":"Dragør","latitude":55.5928,"longitude":12.67221}
+{"source_id":30623,"state_id":1530,"country_code":"DK","name":"Dragør Kommune","latitude":55.58233,"longitude":12.62756}
+{"source_id":30627,"state_id":1530,"country_code":"DK","name":"Egedal Kommune","latitude":55.75556,"longitude":12.22778}
+{"source_id":30633,"state_id":1530,"country_code":"DK","name":"Espergærde","latitude":55.99464,"longitude":12.54733}
+{"source_id":30638,"state_id":1530,"country_code":"DK","name":"Farum","latitude":55.80858,"longitude":12.36066}
+{"source_id":30645,"state_id":1530,"country_code":"DK","name":"Fløng","latitude":55.66212,"longitude":12.18698}
+{"source_id":30648,"state_id":1530,"country_code":"DK","name":"Fredensborg","latitude":55.97558,"longitude":12.40314}
+{"source_id":30649,"state_id":1530,"country_code":"DK","name":"Fredensborg Kommune","latitude":55.95,"longitude":12.45}
+{"source_id":30652,"state_id":1530,"country_code":"DK","name":"Frederiksberg","latitude":55.67938,"longitude":12.53463}
+{"source_id":30654,"state_id":1530,"country_code":"DK","name":"Frederiksberg Kommune","latitude":55.67856,"longitude":12.52216}
+{"source_id":30657,"state_id":1530,"country_code":"DK","name":"Frederikssund","latitude":55.83956,"longitude":12.06896}
+{"source_id":30658,"state_id":1530,"country_code":"DK","name":"Frederikssund Kommune","latitude":55.80957,"longitude":12.04038}
+{"source_id":30659,"state_id":1530,"country_code":"DK","name":"Frederiksværk","latitude":55.97073,"longitude":12.0225}
+{"source_id":30662,"state_id":1530,"country_code":"DK","name":"Furesø Kommune","latitude":55.78333,"longitude":12.34167}
+{"source_id":30664,"state_id":1530,"country_code":"DK","name":"Ganløse","latitude":55.79124,"longitude":12.26421}
+{"source_id":30665,"state_id":1530,"country_code":"DK","name":"Gentofte Kommune","latitude":55.75,"longitude":12.55}
+{"source_id":30666,"state_id":1530,"country_code":"DK","name":"Gilleleje","latitude":56.12196,"longitude":12.31056}
+{"source_id":30670,"state_id":1530,"country_code":"DK","name":"Gladsaxe","latitude":55.76667,"longitude":12.43333}
+{"source_id":30672,"state_id":1530,"country_code":"DK","name":"Glostrup","latitude":55.6666,"longitude":12.40377}
+{"source_id":30673,"state_id":1530,"country_code":"DK","name":"Glostrup Kommune","latitude":55.68188,"longitude":12.41018}
+{"source_id":30681,"state_id":1530,"country_code":"DK","name":"Græsted","latitude":56.06558,"longitude":12.28512}
+{"source_id":30678,"state_id":1530,"country_code":"DK","name":"Gribskov Kommune","latitude":56.05833,"longitude":12.24167}
+{"source_id":30691,"state_id":1530,"country_code":"DK","name":"Halsnæs Kommune","latitude":55.96765,"longitude":11.94214}
+{"source_id":153629,"state_id":1530,"country_code":"DK","name":"Hedehusene","latitude":55.6480127,"longitude":12.1968926}
+{"source_id":30700,"state_id":1530,"country_code":"DK","name":"Hellebæk","latitude":56.06823,"longitude":12.55782}
+{"source_id":30701,"state_id":1530,"country_code":"DK","name":"Helsinge","latitude":56.02283,"longitude":12.19752}
+{"source_id":30702,"state_id":1530,"country_code":"DK","name":"Helsingør","latitude":56.03606,"longitude":12.6136}
+{"source_id":30703,"state_id":1530,"country_code":"DK","name":"Helsingør Kommune","latitude":56.05,"longitude":12.5}
+{"source_id":30704,"state_id":1530,"country_code":"DK","name":"Herlev Kommune","latitude":55.73317,"longitude":12.43106}
+{"source_id":30707,"state_id":1530,"country_code":"DK","name":"Hillerød","latitude":55.92791,"longitude":12.30081}
+{"source_id":30708,"state_id":1530,"country_code":"DK","name":"Hillerød Kommune","latitude":55.92319,"longitude":12.23794}
+{"source_id":30722,"state_id":1530,"country_code":"DK","name":"Hornbæk","latitude":56.09027,"longitude":12.45693}
+{"source_id":30736,"state_id":1530,"country_code":"DK","name":"Høje-Taastrup Kommune","latitude":55.65643,"longitude":12.24854}
+{"source_id":30739,"state_id":1530,"country_code":"DK","name":"Hørsholm","latitude":55.88098,"longitude":12.50111}
+{"source_id":30740,"state_id":1530,"country_code":"DK","name":"Hørsholm Kommune","latitude":55.88759,"longitude":12.48566}
+{"source_id":30727,"state_id":1530,"country_code":"DK","name":"Humlebæk","latitude":55.9618,"longitude":12.5341}
+{"source_id":30728,"state_id":1530,"country_code":"DK","name":"Hundested","latitude":55.96397,"longitude":11.85044}
+{"source_id":30731,"state_id":1530,"country_code":"DK","name":"Hvidovre","latitude":55.65719,"longitude":12.47364}
+{"source_id":30732,"state_id":1530,"country_code":"DK","name":"Hvidovre Kommune","latitude":55.63166,"longitude":12.46615}
+{"source_id":30745,"state_id":1530,"country_code":"DK","name":"Ishøj","latitude":55.61543,"longitude":12.35182}
+{"source_id":30746,"state_id":1530,"country_code":"DK","name":"Ishøj Kommune","latitude":55.62299,"longitude":12.30567}
+{"source_id":30752,"state_id":1530,"country_code":"DK","name":"Jægerspris","latitude":55.85248,"longitude":11.98565}
+{"source_id":30762,"state_id":1530,"country_code":"DK","name":"Kokkedal","latitude":55.91179,"longitude":12.49952}
+{"source_id":30766,"state_id":1530,"country_code":"DK","name":"Kongens Lyngby","latitude":55.77044,"longitude":12.50378}
+{"source_id":30770,"state_id":1530,"country_code":"DK","name":"København","latitude":55.6711,"longitude":12.56529}
+{"source_id":30780,"state_id":1530,"country_code":"DK","name":"Lillerød","latitude":55.87496,"longitude":12.34579}
+{"source_id":30782,"state_id":1530,"country_code":"DK","name":"Liseleje","latitude":56.01295,"longitude":11.96544}
+{"source_id":30785,"state_id":1530,"country_code":"DK","name":"Lyngby-Tårbæk Kommune","latitude":55.78456,"longitude":12.50508}
+{"source_id":30786,"state_id":1530,"country_code":"DK","name":"Lynge","latitude":55.83941,"longitude":12.27725}
+{"source_id":30803,"state_id":1530,"country_code":"DK","name":"Måløv","latitude":55.75528,"longitude":12.32327}
+{"source_id":30808,"state_id":1530,"country_code":"DK","name":"Nexø","latitude":55.06067,"longitude":15.13058}
+{"source_id":30810,"state_id":1530,"country_code":"DK","name":"Nivå","latitude":55.93405,"longitude":12.50485}
+{"source_id":30823,"state_id":1530,"country_code":"DK","name":"Nødebo","latitude":55.97877,"longitude":12.34685}
+{"source_id":31000,"state_id":1530,"country_code":"DK","name":"Ølstykke","latitude":55.79567,"longitude":12.15509}
+{"source_id":30857,"state_id":1530,"country_code":"DK","name":"Rødovre","latitude":55.68062,"longitude":12.45373}
+{"source_id":30858,"state_id":1530,"country_code":"DK","name":"Rødovre Kommune","latitude":55.68852,"longitude":12.44834}
+{"source_id":30861,"state_id":1530,"country_code":"DK","name":"Rønne","latitude":55.10091,"longitude":14.70664}
+{"source_id":30849,"state_id":1530,"country_code":"DK","name":"Rudersdal Kommune","latitude":55.825,"longitude":12.49167}
+{"source_id":30880,"state_id":1530,"country_code":"DK","name":"Skævinge","latitude":55.90785,"longitude":12.15036}
+{"source_id":30874,"state_id":1530,"country_code":"DK","name":"Skibby","latitude":55.75122,"longitude":11.96083}
+{"source_id":30884,"state_id":1530,"country_code":"DK","name":"Slangerup","latitude":55.85,"longitude":12.18333}
+{"source_id":30885,"state_id":1530,"country_code":"DK","name":"Smørumnedre","latitude":55.74232,"longitude":12.30276}
+{"source_id":30896,"state_id":1530,"country_code":"DK","name":"Stavnsholt","latitude":55.81479,"longitude":12.40545}
+{"source_id":30900,"state_id":1530,"country_code":"DK","name":"Stenløse","latitude":55.76828,"longitude":12.19723}
+{"source_id":30930,"state_id":1530,"country_code":"DK","name":"Taastrup","latitude":55.65006,"longitude":12.3016}
+{"source_id":30946,"state_id":1530,"country_code":"DK","name":"Tårnby","latitude":55.6303,"longitude":12.60035}
+{"source_id":30947,"state_id":1530,"country_code":"DK","name":"Tårnby Kommune","latitude":55.60391,"longitude":12.59599}
+{"source_id":30944,"state_id":1530,"country_code":"DK","name":"Trørød","latitude":55.83946,"longitude":12.54432}
+{"source_id":30958,"state_id":1530,"country_code":"DK","name":"Vallensbæk Kommune","latitude":55.63128,"longitude":12.37369}
+{"source_id":30957,"state_id":1530,"country_code":"DK","name":"Vallensbæk Strand","latitude":55.62199,"longitude":12.38511}
+{"source_id":30960,"state_id":1530,"country_code":"DK","name":"Vanløse","latitude":55.68361,"longitude":12.48713}
+{"source_id":30988,"state_id":1530,"country_code":"DK","name":"Værløse","latitude":55.78251,"longitude":12.36856}
+{"source_id":30967,"state_id":1530,"country_code":"DK","name":"Veksø","latitude":55.75473,"longitude":12.23837}
+{"source_id":30993,"state_id":1531,"country_code":"DK","name":"Aarhus","latitude":56.15674,"longitude":10.21076}
+{"source_id":30994,"state_id":1531,"country_code":"DK","name":"Aarhus Kommune","latitude":56.16317,"longitude":10.16897}
+{"source_id":30580,"state_id":1531,"country_code":"DK","name":"Allingåbro","latitude":56.46432,"longitude":10.31957}
+{"source_id":30585,"state_id":1531,"country_code":"DK","name":"Assentoft","latitude":56.4421,"longitude":10.1517}
+{"source_id":30587,"state_id":1531,"country_code":"DK","name":"Auning","latitude":56.43079,"longitude":10.37818}
+{"source_id":30588,"state_id":1531,"country_code":"DK","name":"Avlum","latitude":56.26539,"longitude":8.79256}
+{"source_id":30591,"state_id":1531,"country_code":"DK","name":"Beder","latitude":56.06025,"longitude":10.21179}
+{"source_id":30596,"state_id":1531,"country_code":"DK","name":"Bjerringbro","latitude":56.37797,"longitude":9.66065}
+{"source_id":30600,"state_id":1531,"country_code":"DK","name":"Bording Kirkeby","latitude":56.16871,"longitude":9.24384}
+{"source_id":30604,"state_id":1531,"country_code":"DK","name":"Brande","latitude":55.94316,"longitude":9.12798}
+{"source_id":30609,"state_id":1531,"country_code":"DK","name":"Brædstrup","latitude":55.97153,"longitude":9.61129}
+{"source_id":30626,"state_id":1531,"country_code":"DK","name":"Ebeltoft","latitude":56.19442,"longitude":10.6821}
+{"source_id":30639,"state_id":1531,"country_code":"DK","name":"Favrskov Kommune","latitude":56.31667,"longitude":9.94}
+{"source_id":30647,"state_id":1531,"country_code":"DK","name":"Framlev","latitude":56.15664,"longitude":10.01318}
+{"source_id":30663,"state_id":1531,"country_code":"DK","name":"Galten","latitude":56.15902,"longitude":9.91691}
+{"source_id":30669,"state_id":1531,"country_code":"DK","name":"Gjellerup","latitude":56.14616,"longitude":9.05467}
+{"source_id":30675,"state_id":1531,"country_code":"DK","name":"Grenaa","latitude":56.41578,"longitude":10.87825}
+{"source_id":30688,"state_id":1531,"country_code":"DK","name":"Hadsten","latitude":56.32819,"longitude":10.04931}
+{"source_id":30692,"state_id":1531,"country_code":"DK","name":"Hammel","latitude":56.25762,"longitude":9.86316}
+{"source_id":30693,"state_id":1531,"country_code":"DK","name":"Hammerum","latitude":56.13361,"longitude":9.06121}
+{"source_id":30695,"state_id":1531,"country_code":"DK","name":"Harboøre","latitude":56.61752,"longitude":8.18069}
+{"source_id":30698,"state_id":1531,"country_code":"DK","name":"Hedensted","latitude":55.77043,"longitude":9.7011}
+{"source_id":30699,"state_id":1531,"country_code":"DK","name":"Hedensted Kommune","latitude":55.7968,"longitude":9.744}
+{"source_id":30705,"state_id":1531,"country_code":"DK","name":"Herning","latitude":56.13615,"longitude":8.97662}
+{"source_id":30706,"state_id":1531,"country_code":"DK","name":"Herning Kommune","latitude":56.14997,"longitude":8.89712}
+{"source_id":30709,"state_id":1531,"country_code":"DK","name":"Hinnerup","latitude":56.26608,"longitude":10.06299}
+{"source_id":30712,"state_id":1531,"country_code":"DK","name":"Hjortshøj","latitude":56.24811,"longitude":10.26533}
+{"source_id":30719,"state_id":1531,"country_code":"DK","name":"Holstebro","latitude":56.36009,"longitude":8.61607}
+{"source_id":30720,"state_id":1531,"country_code":"DK","name":"Holstebro Kommune","latitude":56.35916,"longitude":8.59631}
+{"source_id":30723,"state_id":1531,"country_code":"DK","name":"Hornslet","latitude":56.3155,"longitude":10.32041}
+{"source_id":30724,"state_id":1531,"country_code":"DK","name":"Hornsyld","latitude":55.75621,"longitude":9.85643}
+{"source_id":30725,"state_id":1531,"country_code":"DK","name":"Horsens","latitude":55.86066,"longitude":9.85034}
+{"source_id":30726,"state_id":1531,"country_code":"DK","name":"Horsens Kommune","latitude":55.9274,"longitude":9.77377}
+{"source_id":30738,"state_id":1531,"country_code":"DK","name":"Hørning","latitude":56.08701,"longitude":10.03716}
+{"source_id":30730,"state_id":1531,"country_code":"DK","name":"Hvide Sande","latitude":55.99866,"longitude":8.12605}
+{"source_id":30743,"state_id":1531,"country_code":"DK","name":"Ikast","latitude":56.13883,"longitude":9.15768}
+{"source_id":30744,"state_id":1531,"country_code":"DK","name":"Ikast-Brande Kommune","latitude":55.98333,"longitude":9.21667}
+{"source_id":30749,"state_id":1531,"country_code":"DK","name":"Juelsminde","latitude":55.70876,"longitude":10.01668}
+{"source_id":30755,"state_id":1531,"country_code":"DK","name":"Karup","latitude":56.30673,"longitude":9.16835}
+{"source_id":30758,"state_id":1531,"country_code":"DK","name":"Kibæk","latitude":56.0317,"longitude":8.85697}
+{"source_id":30760,"state_id":1531,"country_code":"DK","name":"Kjellerup","latitude":56.28581,"longitude":9.43528}
+{"source_id":30765,"state_id":1531,"country_code":"DK","name":"Kolt","latitude":56.10845,"longitude":10.06986}
+{"source_id":30775,"state_id":1531,"country_code":"DK","name":"Langå","latitude":56.39026,"longitude":9.89486}
+{"source_id":30778,"state_id":1531,"country_code":"DK","name":"Lemvig","latitude":56.54856,"longitude":8.31019}
+{"source_id":30779,"state_id":1531,"country_code":"DK","name":"Lemvig Kommune","latitude":56.49136,"longitude":8.29927}
+{"source_id":30781,"state_id":1531,"country_code":"DK","name":"Lind","latitude":56.106,"longitude":8.97915}
+{"source_id":30790,"state_id":1531,"country_code":"DK","name":"Løgten","latitude":56.27459,"longitude":10.31181}
+{"source_id":30787,"state_id":1531,"country_code":"DK","name":"Lystrup","latitude":56.2375,"longitude":10.23778}
+{"source_id":30794,"state_id":1531,"country_code":"DK","name":"Malling","latitude":56.03632,"longitude":10.19632}
+{"source_id":30804,"state_id":1531,"country_code":"DK","name":"Mårslet","latitude":56.0669,"longitude":10.16112}
+{"source_id":30813,"state_id":1531,"country_code":"DK","name":"Norddjurs Kommune","latitude":56.44124,"longitude":10.7666}
+{"source_id":30827,"state_id":1531,"country_code":"DK","name":"Odder","latitude":55.97313,"longitude":10.153}
+{"source_id":30828,"state_id":1531,"country_code":"DK","name":"Odder Kommune","latitude":55.92967,"longitude":10.15304}
+{"source_id":30838,"state_id":1531,"country_code":"DK","name":"Randers","latitude":56.4607,"longitude":10.03639}
+{"source_id":30839,"state_id":1531,"country_code":"DK","name":"Randers Kommune","latitude":56.51561,"longitude":10.06901}
+{"source_id":30843,"state_id":1531,"country_code":"DK","name":"Ringkøbing","latitude":56.09006,"longitude":8.24402}
+{"source_id":30844,"state_id":1531,"country_code":"DK","name":"Ringkøbing-Skjern Kommune","latitude":56.01,"longitude":8.39667}
+{"source_id":30860,"state_id":1531,"country_code":"DK","name":"Rønde","latitude":56.30145,"longitude":10.47505}
+{"source_id":30851,"state_id":1531,"country_code":"DK","name":"Ry","latitude":56.09038,"longitude":9.76505}
+{"source_id":30852,"state_id":1531,"country_code":"DK","name":"Ryomgård","latitude":56.3843,"longitude":10.50295}
+{"source_id":30863,"state_id":1531,"country_code":"DK","name":"Sabro","latitude":56.21333,"longitude":10.03441}
+{"source_id":30865,"state_id":1531,"country_code":"DK","name":"Samsø Kommune","latitude":55.85245,"longitude":10.60045}
+{"source_id":30867,"state_id":1531,"country_code":"DK","name":"Silkeborg","latitude":56.1697,"longitude":9.54508}
+{"source_id":30868,"state_id":1531,"country_code":"DK","name":"Silkeborg Kommune","latitude":56.17495,"longitude":9.54666}
+{"source_id":30872,"state_id":1531,"country_code":"DK","name":"Skanderborg","latitude":56.03434,"longitude":9.93177}
+{"source_id":30873,"state_id":1531,"country_code":"DK","name":"Skanderborg Kommune","latitude":56.07956,"longitude":9.89868}
+{"source_id":30875,"state_id":1531,"country_code":"DK","name":"Skive","latitude":56.56699,"longitude":9.02707}
+{"source_id":30876,"state_id":1531,"country_code":"DK","name":"Skive Kommune","latitude":56.64478,"longitude":8.9766}
+{"source_id":30877,"state_id":1531,"country_code":"DK","name":"Skjern","latitude":55.95,"longitude":8.5}
+{"source_id":30878,"state_id":1531,"country_code":"DK","name":"Skovby","latitude":56.15672,"longitude":9.94523}
+{"source_id":30886,"state_id":1531,"country_code":"DK","name":"Snejbjerg","latitude":56.13291,"longitude":8.90353}
+{"source_id":30888,"state_id":1531,"country_code":"DK","name":"Solbjerg","latitude":56.04271,"longitude":10.08631}
+{"source_id":30925,"state_id":1531,"country_code":"DK","name":"Søften","latitude":56.23801,"longitude":10.0851}
+{"source_id":30894,"state_id":1531,"country_code":"DK","name":"Spentrup","latitude":56.53703,"longitude":10.03792}
+{"source_id":30897,"state_id":1531,"country_code":"DK","name":"Stavtrup","latitude":56.13124,"longitude":10.11987}
+{"source_id":30903,"state_id":1531,"country_code":"DK","name":"Stilling","latitude":56.06224,"longitude":9.98822}
+{"source_id":30904,"state_id":1531,"country_code":"DK","name":"Stoholm","latitude":56.48454,"longitude":9.14617}
+{"source_id":30909,"state_id":1531,"country_code":"DK","name":"Struer","latitude":56.49205,"longitude":8.59397}
+{"source_id":30910,"state_id":1531,"country_code":"DK","name":"Struer Kommune","latitude":56.46667,"longitude":8.58333}
+{"source_id":30915,"state_id":1531,"country_code":"DK","name":"Sunds","latitude":56.20743,"longitude":9.01386}
+{"source_id":30917,"state_id":1531,"country_code":"DK","name":"Svejbæk","latitude":56.13255,"longitude":9.63289}
+{"source_id":30923,"state_id":1531,"country_code":"DK","name":"Syddjurs Kommune","latitude":56.3125,"longitude":10.52083}
+{"source_id":30931,"state_id":1531,"country_code":"DK","name":"Tarm","latitude":55.90861,"longitude":8.53041}
+{"source_id":30936,"state_id":1531,"country_code":"DK","name":"Thyborøn","latitude":56.69846,"longitude":8.21238}
+{"source_id":30952,"state_id":1531,"country_code":"DK","name":"Tørring","latitude":55.85,"longitude":9.48333}
+{"source_id":30942,"state_id":1531,"country_code":"DK","name":"Tranbjerg","latitude":56.09519,"longitude":10.13605}
+{"source_id":30943,"state_id":1531,"country_code":"DK","name":"Trige","latitude":56.25291,"longitude":10.1484}
+{"source_id":30953,"state_id":1531,"country_code":"DK","name":"Ulfborg","latitude":56.26725,"longitude":8.32167}
+{"source_id":30955,"state_id":1531,"country_code":"DK","name":"Ulstrup","latitude":56.38994,"longitude":9.79354}
+{"source_id":30972,"state_id":1531,"country_code":"DK","name":"Viborg","latitude":56.45319,"longitude":9.40201}
+{"source_id":30973,"state_id":1531,"country_code":"DK","name":"Viborg Kommune","latitude":56.45,"longitude":9.36667}
+{"source_id":30975,"state_id":1531,"country_code":"DK","name":"Videbæk","latitude":56.0876,"longitude":8.62852}
+{"source_id":30976,"state_id":1531,"country_code":"DK","name":"Vildbjerg","latitude":56.2,"longitude":8.76667}
+{"source_id":30978,"state_id":1531,"country_code":"DK","name":"Vinderup","latitude":56.48176,"longitude":8.77991}
+{"source_id":30981,"state_id":1531,"country_code":"DK","name":"Virklund","latitude":56.13218,"longitude":9.55582}
+{"source_id":30575,"state_id":1532,"country_code":"DK","name":"Aalborg","latitude":57.048,"longitude":9.9187}
+{"source_id":30576,"state_id":1532,"country_code":"DK","name":"Aars","latitude":56.80399,"longitude":9.51441}
+{"source_id":30989,"state_id":1532,"country_code":"DK","name":"Åbybro","latitude":57.16249,"longitude":9.72996}
+{"source_id":30991,"state_id":1532,"country_code":"DK","name":"Ålborg Kommune","latitude":57,"longitude":9.95}
+{"source_id":30992,"state_id":1532,"country_code":"DK","name":"Ålestrup","latitude":56.6947,"longitude":9.49336}
+{"source_id":30581,"state_id":1532,"country_code":"DK","name":"Arden","latitude":56.76899,"longitude":9.86184}
+{"source_id":30608,"state_id":1532,"country_code":"DK","name":"Brovst","latitude":57.0975,"longitude":9.52264}
+{"source_id":30611,"state_id":1532,"country_code":"DK","name":"Brønderslev","latitude":57.27021,"longitude":9.94102}
+{"source_id":30612,"state_id":1532,"country_code":"DK","name":"Brønderslev Kommune","latitude":57.23506,"longitude":10.10061}
+{"source_id":164612,"state_id":1532,"country_code":"DK","name":"Byrum","latitude":57.25679,"longitude":10.99738}
+{"source_id":30624,"state_id":1532,"country_code":"DK","name":"Dronninglund","latitude":57.16035,"longitude":10.29287}
+{"source_id":30637,"state_id":1532,"country_code":"DK","name":"Farsø","latitude":56.77276,"longitude":9.33925}
+{"source_id":30644,"state_id":1532,"country_code":"DK","name":"Fjerritslev","latitude":57.08822,"longitude":9.26622}
+{"source_id":30655,"state_id":1532,"country_code":"DK","name":"Frederikshavn","latitude":57.44073,"longitude":10.53661}
+{"source_id":30656,"state_id":1532,"country_code":"DK","name":"Frederikshavn Kommune","latitude":57.43347,"longitude":10.42507}
+{"source_id":30660,"state_id":1532,"country_code":"DK","name":"Frejlev","latitude":57.00623,"longitude":9.81711}
+{"source_id":30667,"state_id":1532,"country_code":"DK","name":"Gistrup","latitude":56.9943,"longitude":9.99085}
+{"source_id":30689,"state_id":1532,"country_code":"DK","name":"Hadsund","latitude":56.71482,"longitude":10.11682}
+{"source_id":30690,"state_id":1532,"country_code":"DK","name":"Hals","latitude":56.99609,"longitude":10.30807}
+{"source_id":30694,"state_id":1532,"country_code":"DK","name":"Hanstholm","latitude":57.11667,"longitude":8.61667}
+{"source_id":30710,"state_id":1532,"country_code":"DK","name":"Hirtshals","latitude":57.58812,"longitude":9.95922}
+{"source_id":30711,"state_id":1532,"country_code":"DK","name":"Hjallerup","latitude":57.16466,"longitude":10.14571}
+{"source_id":30713,"state_id":1532,"country_code":"DK","name":"Hjørring","latitude":57.46417,"longitude":9.98229}
+{"source_id":30714,"state_id":1532,"country_code":"DK","name":"Hjørring Kommune","latitude":57.45682,"longitude":10.05859}
+{"source_id":30715,"state_id":1532,"country_code":"DK","name":"Hobro","latitude":56.64306,"longitude":9.79029}
+{"source_id":30729,"state_id":1532,"country_code":"DK","name":"Hurup","latitude":56.74944,"longitude":8.41953}
+{"source_id":30747,"state_id":1532,"country_code":"DK","name":"Jammerbugt Kommune","latitude":57.14583,"longitude":9.5625}
+{"source_id":30769,"state_id":1532,"country_code":"DK","name":"Kås","latitude":57.19774,"longitude":9.67173}
+{"source_id":30761,"state_id":1532,"country_code":"DK","name":"Klarup","latitude":57.01194,"longitude":10.05617}
+{"source_id":30788,"state_id":1532,"country_code":"DK","name":"Læso Kommune","latitude":57.26774,"longitude":11.02265}
+{"source_id":30789,"state_id":1532,"country_code":"DK","name":"Løgstør","latitude":56.96245,"longitude":9.2583}
+{"source_id":30793,"state_id":1532,"country_code":"DK","name":"Løkken","latitude":57.37047,"longitude":9.71466}
+{"source_id":30795,"state_id":1532,"country_code":"DK","name":"Mariager","latitude":56.64985,"longitude":9.97515}
+{"source_id":30796,"state_id":1532,"country_code":"DK","name":"Mariagerfjord Kommune","latitude":56.69722,"longitude":9.84722}
+{"source_id":30801,"state_id":1532,"country_code":"DK","name":"Morsø Kommune","latitude":56.79622,"longitude":8.73272}
+{"source_id":30809,"state_id":1532,"country_code":"DK","name":"Nibe","latitude":56.9815,"longitude":9.63917}
+{"source_id":30826,"state_id":1532,"country_code":"DK","name":"Nørresundby","latitude":57.05877,"longitude":9.92284}
+{"source_id":30818,"state_id":1532,"country_code":"DK","name":"Nykøbing Mors","latitude":56.79334,"longitude":8.85282}
+{"source_id":30836,"state_id":1532,"country_code":"DK","name":"Pandrup","latitude":57.22147,"longitude":9.67569}
+{"source_id":30840,"state_id":1532,"country_code":"DK","name":"Rebild Kommune","latitude":56.80556,"longitude":9.77778}
+{"source_id":30924,"state_id":1532,"country_code":"DK","name":"Sæby","latitude":57.33188,"longitude":10.52251}
+{"source_id":30869,"state_id":1532,"country_code":"DK","name":"Sindal","latitude":57.47117,"longitude":10.20312}
+{"source_id":30871,"state_id":1532,"country_code":"DK","name":"Skagen","latitude":57.72093,"longitude":10.58394}
+{"source_id":30881,"state_id":1532,"country_code":"DK","name":"Skørping","latitude":56.83626,"longitude":9.89255}
+{"source_id":30906,"state_id":1532,"country_code":"DK","name":"Storvorde","latitude":57.00392,"longitude":10.10125}
+{"source_id":30913,"state_id":1532,"country_code":"DK","name":"Støvring","latitude":56.88536,"longitude":9.83839}
+{"source_id":30907,"state_id":1532,"country_code":"DK","name":"Strandby","latitude":57.4915,"longitude":10.49609}
+{"source_id":30920,"state_id":1532,"country_code":"DK","name":"Svenstrup","latitude":56.9723,"longitude":9.84806}
+{"source_id":30948,"state_id":1532,"country_code":"DK","name":"Tårs","latitude":57.38333,"longitude":10.11667}
+{"source_id":30933,"state_id":1532,"country_code":"DK","name":"Thisted","latitude":56.95523,"longitude":8.69491}
+{"source_id":30934,"state_id":1532,"country_code":"DK","name":"Thisted Kommune","latitude":57.00397,"longitude":8.61834}
+{"source_id":30956,"state_id":1532,"country_code":"DK","name":"Vadum","latitude":57.1179,"longitude":9.857}
+{"source_id":30968,"state_id":1532,"country_code":"DK","name":"Vestbjerg","latitude":57.13166,"longitude":9.95942}
+{"source_id":30969,"state_id":1532,"country_code":"DK","name":"Vester Hassing","latitude":57.06767,"longitude":10.12558}
+{"source_id":30971,"state_id":1532,"country_code":"DK","name":"Vesthimmerland Kommune","latitude":56.8,"longitude":9.37083}
+{"source_id":30983,"state_id":1532,"country_code":"DK","name":"Vodskov","latitude":57.10854,"longitude":10.02215}
+{"source_id":30987,"state_id":1532,"country_code":"DK","name":"Vrå","latitude":57.3537,"longitude":9.94176}
+{"source_id":30573,"state_id":1529,"country_code":"DK","name":"Aabenraa","latitude":55.04434,"longitude":9.41741}
+{"source_id":30574,"state_id":1529,"country_code":"DK","name":"Aabenraa Kommune","latitude":54.9898,"longitude":9.31282}
+{"source_id":30995,"state_id":1529,"country_code":"DK","name":"Årslev","latitude":55.30353,"longitude":10.46428}
+{"source_id":30996,"state_id":1529,"country_code":"DK","name":"Årup","latitude":55.37315,"longitude":10.04131}
+{"source_id":30583,"state_id":1529,"country_code":"DK","name":"Assens","latitude":55.27023,"longitude":9.90081}
+{"source_id":30584,"state_id":1529,"country_code":"DK","name":"Assens Kommune","latitude":55.29958,"longitude":10.07952}
+{"source_id":30586,"state_id":1529,"country_code":"DK","name":"Augustenborg","latitude":54.95201,"longitude":9.87216}
+{"source_id":30997,"state_id":1529,"country_code":"DK","name":"Ærø Kommune","latitude":54.85833,"longitude":10.43333}
+{"source_id":30998,"state_id":1529,"country_code":"DK","name":"Ærøskøbing","latitude":54.88803,"longitude":10.41117}
+{"source_id":30592,"state_id":1529,"country_code":"DK","name":"Bellinge","latitude":55.33535,"longitude":10.32045}
+{"source_id":30593,"state_id":1529,"country_code":"DK","name":"Billund","latitude":55.73349,"longitude":9.10785}
+{"source_id":30594,"state_id":1529,"country_code":"DK","name":"Billund Kommune","latitude":55.73079,"longitude":8.96844}
+{"source_id":30599,"state_id":1529,"country_code":"DK","name":"Bogense","latitude":55.56691,"longitude":10.08863}
+{"source_id":30615,"state_id":1529,"country_code":"DK","name":"Børkop","latitude":55.64195,"longitude":9.64958}
+{"source_id":30603,"state_id":1529,"country_code":"DK","name":"Bramming","latitude":55.46946,"longitude":8.70007}
+{"source_id":30605,"state_id":1529,"country_code":"DK","name":"Brejning","latitude":55.66594,"longitude":9.67217}
+{"source_id":30606,"state_id":1529,"country_code":"DK","name":"Brenderup","latitude":55.48407,"longitude":9.97908}
+{"source_id":30607,"state_id":1529,"country_code":"DK","name":"Broager","latitude":54.8894,"longitude":9.67465}
+{"source_id":30613,"state_id":1529,"country_code":"DK","name":"Brørup","latitude":55.48194,"longitude":9.01756}
+{"source_id":30614,"state_id":1529,"country_code":"DK","name":"Bullerup","latitude":55.42686,"longitude":10.47137}
+{"source_id":30617,"state_id":1529,"country_code":"DK","name":"Christiansfeld","latitude":55.35817,"longitude":9.48701}
+{"source_id":30625,"state_id":1529,"country_code":"DK","name":"Dybbøl","latitude":54.91079,"longitude":9.73601}
+{"source_id":30628,"state_id":1529,"country_code":"DK","name":"Egtved","latitude":55.61613,"longitude":9.30763}
+{"source_id":30629,"state_id":1529,"country_code":"DK","name":"Ejby","latitude":55.4301,"longitude":9.92973}
+{"source_id":30631,"state_id":1529,"country_code":"DK","name":"Esbjerg","latitude":55.47028,"longitude":8.45187}
+{"source_id":30632,"state_id":1529,"country_code":"DK","name":"Esbjerg Kommune","latitude":55.46893,"longitude":8.46222}
+{"source_id":30634,"state_id":1529,"country_code":"DK","name":"Faaborg","latitude":55.0951,"longitude":10.24226}
+{"source_id":30635,"state_id":1529,"country_code":"DK","name":"Faaborg-Midtfyn Kommune","latitude":55.22667,"longitude":10.40667}
+{"source_id":30636,"state_id":1529,"country_code":"DK","name":"Fanø Kommune","latitude":55.41667,"longitude":8.41667}
+{"source_id":30650,"state_id":1529,"country_code":"DK","name":"Fredericia","latitude":55.56568,"longitude":9.75257}
+{"source_id":30651,"state_id":1529,"country_code":"DK","name":"Fredericia Kommune","latitude":55.57271,"longitude":9.69489}
+{"source_id":30668,"state_id":1529,"country_code":"DK","name":"Give","latitude":55.84523,"longitude":9.23769}
+{"source_id":30671,"state_id":1529,"country_code":"DK","name":"Glamsbjerg","latitude":55.27237,"longitude":10.10483}
+{"source_id":30674,"state_id":1529,"country_code":"DK","name":"Gram","latitude":55.28948,"longitude":9.04913}
+{"source_id":30680,"state_id":1529,"country_code":"DK","name":"Gråsten","latitude":54.91918,"longitude":9.59523}
+{"source_id":30679,"state_id":1529,"country_code":"DK","name":"Grindsted","latitude":55.75726,"longitude":8.9275}
+{"source_id":30682,"state_id":1529,"country_code":"DK","name":"Guderup","latitude":54.98978,"longitude":9.87174}
+{"source_id":30733,"state_id":1529,"country_code":"DK","name":"Haarby","latitude":55.22357,"longitude":10.12268}
+{"source_id":30686,"state_id":1529,"country_code":"DK","name":"Haderslev","latitude":55.24943,"longitude":9.48771}
+{"source_id":30687,"state_id":1529,"country_code":"DK","name":"Haderslev Kommune","latitude":55.24441,"longitude":9.32261}
+{"source_id":30721,"state_id":1529,"country_code":"DK","name":"Holsted","latitude":55.51086,"longitude":8.91872}
+{"source_id":30735,"state_id":1529,"country_code":"DK","name":"Højby","latitude":55.33177,"longitude":10.43725}
+{"source_id":30741,"state_id":1529,"country_code":"DK","name":"Høruphav","latitude":54.91017,"longitude":9.89872}
+{"source_id":30748,"state_id":1529,"country_code":"DK","name":"Jelling","latitude":55.75588,"longitude":9.4258}
+{"source_id":30756,"state_id":1529,"country_code":"DK","name":"Kerteminde","latitude":55.44903,"longitude":10.65769}
+{"source_id":30757,"state_id":1529,"country_code":"DK","name":"Kerteminde Kommune","latitude":55.45498,"longitude":10.6222}
+{"source_id":30763,"state_id":1529,"country_code":"DK","name":"Kolding","latitude":55.4904,"longitude":9.47216}
+{"source_id":30764,"state_id":1529,"country_code":"DK","name":"Kolding Kommune","latitude":55.45006,"longitude":9.45807}
+{"source_id":30768,"state_id":1529,"country_code":"DK","name":"Kruså","latitude":54.85097,"longitude":9.40129}
+{"source_id":30773,"state_id":1529,"country_code":"DK","name":"Langeland Kommune","latitude":54.9,"longitude":10.77222}
+{"source_id":30774,"state_id":1529,"country_code":"DK","name":"Langeskov","latitude":55.35655,"longitude":10.58447}
+{"source_id":30791,"state_id":1529,"country_code":"DK","name":"Løgumkloster","latitude":55.05941,"longitude":8.95508}
+{"source_id":30792,"state_id":1529,"country_code":"DK","name":"Løjt Kirkeby","latitude":55.08959,"longitude":9.46084}
+{"source_id":30784,"state_id":1529,"country_code":"DK","name":"Lunderskov","latitude":55.48375,"longitude":9.29917}
+{"source_id":30798,"state_id":1529,"country_code":"DK","name":"Marstal","latitude":54.85621,"longitude":10.51726}
+{"source_id":30799,"state_id":1529,"country_code":"DK","name":"Middelfart","latitude":55.50591,"longitude":9.73054}
+{"source_id":30800,"state_id":1529,"country_code":"DK","name":"Middelfart Kommune","latitude":55.45782,"longitude":9.881}
+{"source_id":30802,"state_id":1529,"country_code":"DK","name":"Munkebo","latitude":55.45553,"longitude":10.55433}
+{"source_id":30806,"state_id":1529,"country_code":"DK","name":"Neder Holluf","latitude":55.36451,"longitude":10.44824}
+{"source_id":30811,"state_id":1529,"country_code":"DK","name":"Nordborg","latitude":55.05732,"longitude":9.7408}
+{"source_id":30812,"state_id":1529,"country_code":"DK","name":"Nordby","latitude":55.44603,"longitude":8.39786}
+{"source_id":30814,"state_id":1529,"country_code":"DK","name":"Nordfyns Kommune","latitude":55.52222,"longitude":10.22222}
+{"source_id":30825,"state_id":1529,"country_code":"DK","name":"Nørre Åby","latitude":55.46107,"longitude":9.8794}
+{"source_id":30815,"state_id":1529,"country_code":"DK","name":"Nyborg","latitude":55.31274,"longitude":10.78964}
+{"source_id":30816,"state_id":1529,"country_code":"DK","name":"Nyborg Kommune","latitude":55.29473,"longitude":10.7031}
+{"source_id":30829,"state_id":1529,"country_code":"DK","name":"Odense","latitude":55.39594,"longitude":10.38831}
+{"source_id":30830,"state_id":1529,"country_code":"DK","name":"Odense Kommune","latitude":55.3957,"longitude":10.37761}
+{"source_id":30832,"state_id":1529,"country_code":"DK","name":"Oksbøl","latitude":55.6268,"longitude":8.28757}
+{"source_id":30834,"state_id":1529,"country_code":"DK","name":"Otterup","latitude":55.51527,"longitude":10.39756}
+{"source_id":30999,"state_id":1529,"country_code":"DK","name":"Ølgod","latitude":55.80682,"longitude":8.62859}
+{"source_id":30835,"state_id":1529,"country_code":"DK","name":"Padborg","latitude":54.82657,"longitude":9.36247}
+{"source_id":30841,"state_id":1529,"country_code":"DK","name":"Ribe","latitude":55.33051,"longitude":8.76966}
+{"source_id":30842,"state_id":1529,"country_code":"DK","name":"Ringe","latitude":55.23828,"longitude":10.4786}
+{"source_id":30855,"state_id":1529,"country_code":"DK","name":"Rødding","latitude":55.36569,"longitude":9.06316}
+{"source_id":30856,"state_id":1529,"country_code":"DK","name":"Rødekro","latitude":55.07076,"longitude":9.33531}
+{"source_id":30850,"state_id":1529,"country_code":"DK","name":"Rudkøbing","latitude":54.93639,"longitude":10.71019}
+{"source_id":30866,"state_id":1529,"country_code":"DK","name":"Seden","latitude":55.42648,"longitude":10.44265}
+{"source_id":30870,"state_id":1529,"country_code":"DK","name":"Skaerbaek","latitude":55.15735,"longitude":8.76901}
+{"source_id":30887,"state_id":1529,"country_code":"DK","name":"Snoghøj","latitude":55.52253,"longitude":9.72125}
+{"source_id":30926,"state_id":1529,"country_code":"DK","name":"Sønder Bjert","latitude":55.45272,"longitude":9.56741}
+{"source_id":30927,"state_id":1529,"country_code":"DK","name":"Sønderborg","latitude":54.90896,"longitude":9.78917}
+{"source_id":30928,"state_id":1529,"country_code":"DK","name":"Sønderborg Kommune","latitude":54.91667,"longitude":9.8}
+{"source_id":30929,"state_id":1529,"country_code":"DK","name":"Søndersø","latitude":55.48526,"longitude":10.2554}
+{"source_id":30895,"state_id":1529,"country_code":"DK","name":"Starup","latitude":55.24097,"longitude":9.53503}
+{"source_id":30902,"state_id":1529,"country_code":"DK","name":"Stige","latitude":55.43941,"longitude":10.4094}
+{"source_id":30908,"state_id":1529,"country_code":"DK","name":"Strib","latitude":55.54021,"longitude":9.76748}
+{"source_id":30918,"state_id":1529,"country_code":"DK","name":"Svendborg","latitude":55.05982,"longitude":10.60677}
+{"source_id":30919,"state_id":1529,"country_code":"DK","name":"Svendborg Kommune","latitude":55.0841,"longitude":10.61391}
+{"source_id":30932,"state_id":1529,"country_code":"DK","name":"Taulov","latitude":55.54582,"longitude":9.61553}
+{"source_id":30935,"state_id":1529,"country_code":"DK","name":"Thurø By","latitude":55.0474,"longitude":10.66385}
+{"source_id":30937,"state_id":1529,"country_code":"DK","name":"Tinglev","latitude":54.93788,"longitude":9.25547}
+{"source_id":30938,"state_id":1529,"country_code":"DK","name":"Tjæreborg","latitude":55.46457,"longitude":8.57968}
+{"source_id":30939,"state_id":1529,"country_code":"DK","name":"Toftlund","latitude":55.18858,"longitude":9.06925}
+{"source_id":30940,"state_id":1529,"country_code":"DK","name":"Tommerup","latitude":55.31952,"longitude":10.20659}
+{"source_id":30941,"state_id":1529,"country_code":"DK","name":"Tommerup Stationsby","latitude":55.34535,"longitude":10.17594}
+{"source_id":30950,"state_id":1529,"country_code":"DK","name":"Tønder","latitude":54.93306,"longitude":8.86674}
+{"source_id":30951,"state_id":1529,"country_code":"DK","name":"Tønder Kommune","latitude":55.07304,"longitude":8.87214}
+{"source_id":30954,"state_id":1529,"country_code":"DK","name":"Ullerslev","latitude":55.36172,"longitude":10.6519}
+{"source_id":30959,"state_id":1529,"country_code":"DK","name":"Vamdrup","latitude":55.42764,"longitude":9.28435}
+{"source_id":30961,"state_id":1529,"country_code":"DK","name":"Varde","latitude":55.62112,"longitude":8.48069}
+{"source_id":30962,"state_id":1529,"country_code":"DK","name":"Varde Kommune","latitude":55.61667,"longitude":8.5}
+{"source_id":30963,"state_id":1529,"country_code":"DK","name":"Vejen","latitude":55.48117,"longitude":9.13795}
+{"source_id":30964,"state_id":1529,"country_code":"DK","name":"Vejen Kommune","latitude":55.46312,"longitude":9.05004}
+{"source_id":30965,"state_id":1529,"country_code":"DK","name":"Vejle","latitude":55.70927,"longitude":9.5357}
+{"source_id":30966,"state_id":1529,"country_code":"DK","name":"Vejle Kommune","latitude":55.74874,"longitude":9.40421}
+{"source_id":30970,"state_id":1529,"country_code":"DK","name":"Vester-Skerninge","latitude":55.07322,"longitude":10.45536}
+{"source_id":30977,"state_id":1529,"country_code":"DK","name":"Vindeby","latitude":55.04489,"longitude":10.61309}
+{"source_id":30982,"state_id":1529,"country_code":"DK","name":"Vissenbjerg","latitude":55.38482,"longitude":10.13784}
+{"source_id":30984,"state_id":1529,"country_code":"DK","name":"Vojens","latitude":55.24639,"longitude":9.30603}
+{"source_id":30582,"state_id":1528,"country_code":"DK","name":"Asnæs","latitude":55.81229,"longitude":11.50129}
+{"source_id":30597,"state_id":1528,"country_code":"DK","name":"Bjæverskov","latitude":55.45756,"longitude":12.03651}
+{"source_id":30602,"state_id":1528,"country_code":"DK","name":"Borup","latitude":55.49472,"longitude":11.97584}
+{"source_id":30621,"state_id":1528,"country_code":"DK","name":"Dianalund","latitude":55.53133,"longitude":11.4925}
+{"source_id":30630,"state_id":1528,"country_code":"DK","name":"Ejby","latitude":55.4858,"longitude":12.08171}
+{"source_id":30640,"state_id":1528,"country_code":"DK","name":"Faxe","latitude":55.25561,"longitude":12.11926}
+{"source_id":30641,"state_id":1528,"country_code":"DK","name":"Faxe Kommune","latitude":55.29444,"longitude":12.06111}
+{"source_id":30642,"state_id":1528,"country_code":"DK","name":"Faxe Ladeplads","latitude":55.21981,"longitude":12.17013}
+{"source_id":30643,"state_id":1528,"country_code":"DK","name":"Fensmark","latitude":55.27919,"longitude":11.80382}
+{"source_id":30646,"state_id":1528,"country_code":"DK","name":"Forlev","latitude":55.37445,"longitude":11.25966}
+{"source_id":30653,"state_id":1528,"country_code":"DK","name":"Frederiksberg","latitude":55.41618,"longitude":11.56934}
+{"source_id":30661,"state_id":1528,"country_code":"DK","name":"Fuglebjerg","latitude":55.30604,"longitude":11.54766}
+{"source_id":30685,"state_id":1528,"country_code":"DK","name":"Gørlev","latitude":55.53926,"longitude":11.22708}
+{"source_id":30676,"state_id":1528,"country_code":"DK","name":"Greve","latitude":55.58333,"longitude":12.3}
+{"source_id":30677,"state_id":1528,"country_code":"DK","name":"Greve Kommune","latitude":55.5877,"longitude":12.2506}
+{"source_id":30683,"state_id":1528,"country_code":"DK","name":"Guldborgsund Kommune","latitude":54.76944,"longitude":11.83611}
+{"source_id":30684,"state_id":1528,"country_code":"DK","name":"Gundsømagle","latitude":55.73565,"longitude":12.15158}
+{"source_id":30734,"state_id":1528,"country_code":"DK","name":"Hårlev","latitude":55.34936,"longitude":12.23382}
+{"source_id":30696,"state_id":1528,"country_code":"DK","name":"Haslev","latitude":55.32346,"longitude":11.96389}
+{"source_id":30697,"state_id":1528,"country_code":"DK","name":"Havdrup","latitude":55.54481,"longitude":12.12392}
+{"source_id":30716,"state_id":1528,"country_code":"DK","name":"Holbæk","latitude":55.7175,"longitude":11.71279}
+{"source_id":30717,"state_id":1528,"country_code":"DK","name":"Holbæk Kommune","latitude":55.65919,"longitude":11.62049}
+{"source_id":30718,"state_id":1528,"country_code":"DK","name":"Holeby","latitude":54.71148,"longitude":11.46416}
+{"source_id":30737,"state_id":1528,"country_code":"DK","name":"Høng","latitude":55.50736,"longitude":11.28873}
+{"source_id":30742,"state_id":1528,"country_code":"DK","name":"Hørve","latitude":55.75292,"longitude":11.45298}
+{"source_id":30750,"state_id":1528,"country_code":"DK","name":"Jyderup","latitude":55.66399,"longitude":11.42029}
+{"source_id":30751,"state_id":1528,"country_code":"DK","name":"Jyllinge","latitude":55.75295,"longitude":12.10315}
+{"source_id":30753,"state_id":1528,"country_code":"DK","name":"Kalundborg","latitude":55.67954,"longitude":11.08864}
+{"source_id":30754,"state_id":1528,"country_code":"DK","name":"Kalundborg Kommune","latitude":55.63545,"longitude":11.19993}
+{"source_id":30759,"state_id":1528,"country_code":"DK","name":"Kirke Hvalsø","latitude":55.5917,"longitude":11.86253}
+{"source_id":30767,"state_id":1528,"country_code":"DK","name":"Korsør","latitude":55.32993,"longitude":11.13857}
+{"source_id":30771,"state_id":1528,"country_code":"DK","name":"Køge","latitude":55.45802,"longitude":12.18214}
+{"source_id":30772,"state_id":1528,"country_code":"DK","name":"Køge Kommune","latitude":55.45668,"longitude":12.07332}
+{"source_id":30776,"state_id":1528,"country_code":"DK","name":"Lejre","latitude":55.60461,"longitude":11.97477}
+{"source_id":30777,"state_id":1528,"country_code":"DK","name":"Lejre Kommune","latitude":55.63375,"longitude":11.92234}
+{"source_id":30783,"state_id":1528,"country_code":"DK","name":"Lolland Kommune","latitude":54.80238,"longitude":11.29524}
+{"source_id":30797,"state_id":1528,"country_code":"DK","name":"Maribo","latitude":54.77662,"longitude":11.50017}
+{"source_id":30805,"state_id":1528,"country_code":"DK","name":"Nakskov","latitude":54.83038,"longitude":11.13567}
+{"source_id":30821,"state_id":1528,"country_code":"DK","name":"Næstved","latitude":55.22992,"longitude":11.76092}
+{"source_id":30822,"state_id":1528,"country_code":"DK","name":"Næstved Kommune","latitude":55.25855,"longitude":11.74615}
+{"source_id":30807,"state_id":1528,"country_code":"DK","name":"Neder Vindinge","latitude":55.03211,"longitude":11.88356}
+{"source_id":30824,"state_id":1528,"country_code":"DK","name":"Nørre Alslev","latitude":54.89784,"longitude":11.88414}
+{"source_id":30817,"state_id":1528,"country_code":"DK","name":"Nykøbing Falster","latitude":54.76906,"longitude":11.87425}
+{"source_id":30819,"state_id":1528,"country_code":"DK","name":"Nykøbing Sjælland","latitude":55.92491,"longitude":11.67109}
+{"source_id":30820,"state_id":1528,"country_code":"DK","name":"Nyråd","latitude":55.00511,"longitude":11.9606}
+{"source_id":30831,"state_id":1528,"country_code":"DK","name":"Odsherred Kommune","latitude":55.88333,"longitude":11.59444}
+{"source_id":30833,"state_id":1528,"country_code":"DK","name":"Osted","latitude":55.56228,"longitude":11.95786}
+{"source_id":31001,"state_id":1528,"country_code":"DK","name":"Ørslev","latitude":55.04356,"longitude":11.96792}
+{"source_id":30837,"state_id":1528,"country_code":"DK","name":"Præstø","latitude":55.12374,"longitude":12.04477}
+{"source_id":30845,"state_id":1528,"country_code":"DK","name":"Ringsted","latitude":55.4426,"longitude":11.79011}
+{"source_id":30846,"state_id":1528,"country_code":"DK","name":"Ringsted Kommune","latitude":55.44721,"longitude":11.8172}
+{"source_id":30847,"state_id":1528,"country_code":"DK","name":"Roskilde","latitude":55.64152,"longitude":12.08035}
+{"source_id":30848,"state_id":1528,"country_code":"DK","name":"Roskilde Kommune","latitude":55.65,"longitude":12.1}
+{"source_id":30853,"state_id":1528,"country_code":"DK","name":"Rødby","latitude":54.69495,"longitude":11.38885}
+{"source_id":30854,"state_id":1528,"country_code":"DK","name":"Rødbyhavn","latitude":54.65944,"longitude":11.35504}
+{"source_id":30859,"state_id":1528,"country_code":"DK","name":"Rødvig","latitude":55.2554,"longitude":12.37936}
+{"source_id":30862,"state_id":1528,"country_code":"DK","name":"Rønnede","latitude":55.2571,"longitude":12.02125}
+{"source_id":30864,"state_id":1528,"country_code":"DK","name":"Sakskøbing","latitude":54.7997,"longitude":11.62599}
+{"source_id":30879,"state_id":1528,"country_code":"DK","name":"Skælskør","latitude":55.25058,"longitude":11.29352}
+{"source_id":30882,"state_id":1528,"country_code":"DK","name":"Slagelse","latitude":55.40276,"longitude":11.35459}
+{"source_id":30883,"state_id":1528,"country_code":"DK","name":"Slagelse Kommune","latitude":55.34546,"longitude":11.3339}
+{"source_id":30889,"state_id":1528,"country_code":"DK","name":"Solrød","latitude":55.53628,"longitude":12.1827}
+{"source_id":30890,"state_id":1528,"country_code":"DK","name":"Solrød Kommune","latitude":55.53553,"longitude":12.17337}
+{"source_id":30891,"state_id":1528,"country_code":"DK","name":"Solrød Strand","latitude":55.53285,"longitude":12.22227}
+{"source_id":30892,"state_id":1528,"country_code":"DK","name":"Sorø","latitude":55.43184,"longitude":11.55547}
+{"source_id":30893,"state_id":1528,"country_code":"DK","name":"Sorø Kommune","latitude":55.48268,"longitude":11.55693}
+{"source_id":30898,"state_id":1528,"country_code":"DK","name":"Stege","latitude":54.98704,"longitude":12.28461}
+{"source_id":30899,"state_id":1528,"country_code":"DK","name":"Stenlille","latitude":55.53888,"longitude":11.5912}
+{"source_id":30901,"state_id":1528,"country_code":"DK","name":"Stevns Kommune","latitude":55.33373,"longitude":12.30692}
+{"source_id":30905,"state_id":1528,"country_code":"DK","name":"Store Heddinge","latitude":55.30965,"longitude":12.38885}
+{"source_id":30911,"state_id":1528,"country_code":"DK","name":"Strøby Egede","latitude":55.41382,"longitude":12.24502}
+{"source_id":30912,"state_id":1528,"country_code":"DK","name":"Stubbekøbing","latitude":54.88875,"longitude":12.04102}
+{"source_id":30914,"state_id":1528,"country_code":"DK","name":"Sundby","latitude":54.76711,"longitude":11.84979}
+{"source_id":30916,"state_id":1528,"country_code":"DK","name":"Svebølle","latitude":55.65183,"longitude":11.28658}
+{"source_id":30921,"state_id":1528,"country_code":"DK","name":"Svinninge","latitude":55.72111,"longitude":11.46547}
+{"source_id":30922,"state_id":1528,"country_code":"DK","name":"Svogerslev","latitude":55.63423,"longitude":12.01465}
+{"source_id":30949,"state_id":1528,"country_code":"DK","name":"Tølløse","latitude":55.6125,"longitude":11.77034}
+{"source_id":30945,"state_id":1528,"country_code":"DK","name":"Tune","latitude":55.59287,"longitude":12.16968}
+{"source_id":30974,"state_id":1528,"country_code":"DK","name":"Viby","latitude":55.54872,"longitude":12.02391}
+{"source_id":30979,"state_id":1528,"country_code":"DK","name":"Vindinge","latitude":55.62298,"longitude":12.1387}
+{"source_id":30980,"state_id":1528,"country_code":"DK","name":"Vipperød","latitude":55.66768,"longitude":11.73967}
+{"source_id":30985,"state_id":1528,"country_code":"DK","name":"Vordingborg","latitude":55.00801,"longitude":11.91057}
+{"source_id":30986,"state_id":1528,"country_code":"DK","name":"Vordingborg Kommune","latitude":55.01383,"longitude":12.10008}

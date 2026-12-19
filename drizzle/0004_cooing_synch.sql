@@ -1,0 +1,1 @@
+ALTER TABLE "orders" ADD COLUMN "listing_snapshot" jsonb DEFAULT '{}'::jsonb NOT NULL;

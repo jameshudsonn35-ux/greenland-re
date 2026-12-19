@@ -1,0 +1,32 @@
+{
+    "generated_at": "2026-11-29T04:36:42+00:00",
+    "filter": "all countries",
+    "counts": {
+        "countries": 250,
+        "states": 5327,
+        "cities": 156169
+    },
+    "sources": {
+        "countries": {
+            "url": "https://raw.githubusercontent.com/dr5hn/countries-states-cities-database/master/json/countries.json",
+            "bytes": 506458,
+            "sha256": "43df689ce9303665de103f0643b2b633adb1dca8320bf49db5d1df4b30c3a182"
+        },
+        "states": {
+            "url": "https://raw.githubusercontent.com/dr5hn/countries-states-cities-database/master/json/states.json",
+            "bytes": 6626736,
+            "sha256": "698fee214a1b41e17c46a16bc9f88cc71e44a8474f2cb6deb84d1d99a36d9e61"
+        },
+        "cities": {
+            "url": "https://github.com/dr5hn/countries-states-cities-database/releases/latest/download/json-cities.json.gz",
+            "bytes": 202905735,
+            "sha256": "bc3335a3dba8d6c962daf1c2812b74096c0b89464a3881df826f46501f6d5211"
+        },
+        "enrichment": {
+            "url": "https://raw.githubusercontent.com/mledoze/countries/master/countries.json",
+            "bytes": 1398218,
+            "sha256": "c48c0d479fc71799c8f5b1b1a6eee4a4a6a86f626c29b9db62b542bf1b8d8741"
+        }
+    },
+    "attribution": "Geographic data: dr5hn/countries-states-cities-database and mledoze/countries (Open Database License, ODbL). Flags: lipis/flag-icons (MIT). Review each licence before launch."
+}

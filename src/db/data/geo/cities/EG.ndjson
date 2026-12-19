@@ -1,0 +1,203 @@
+{"source_id":149594,"state_id":3235,"country_code":"EG","name":"Abu Qir","latitude":31.3166667,"longitude":30.0666667}
+{"source_id":149595,"state_id":3235,"country_code":"EG","name":"Agami","latitude":31.0959,"longitude":29.7604}
+{"source_id":31787,"state_id":3235,"country_code":"EG","name":"Alexandria","latitude":31.20176,"longitude":29.91582}
+{"source_id":149596,"state_id":3235,"country_code":"EG","name":"Ar-Raml","latitude":31.24821,"longitude":29.97368}
+{"source_id":149597,"state_id":3235,"country_code":"EG","name":"Borg El Arab","latitude":30.9166667,"longitude":29.5333333}
+{"source_id":149598,"state_id":3235,"country_code":"EG","name":"Montaza","latitude":31.2827,"longitude":30.0219}
+{"source_id":149599,"state_id":3235,"country_code":"EG","name":"New Borg El Arab","latitude":30.88525,"longitude":29.57721}
+{"source_id":149600,"state_id":3235,"country_code":"EG","name":"Sidi Bishr","latitude":31.2521,"longitude":29.9945}
+{"source_id":31756,"state_id":3225,"country_code":"EG","name":"Abu Simbel","latitude":22.3457,"longitude":31.61624}
+{"source_id":164670,"state_id":3225,"country_code":"EG","name":"As Sibā‘īyah","latitude":25.19413,"longitude":32.6771}
+{"source_id":31791,"state_id":3225,"country_code":"EG","name":"Aswan","latitude":24.09082,"longitude":32.89942}
+{"source_id":164644,"state_id":3225,"country_code":"EG","name":"Darāw","latitude":24.40796,"longitude":32.92324}
+{"source_id":31819,"state_id":3225,"country_code":"EG","name":"Edfu","latitude":24.97916,"longitude":32.87722}
+{"source_id":31829,"state_id":3225,"country_code":"EG","name":"Kom Ombo","latitude":24.47669,"longitude":32.94626}
+{"source_id":31755,"state_id":3236,"country_code":"EG","name":"Abnūb","latitude":27.2696,"longitude":31.15105}
+{"source_id":31758,"state_id":3236,"country_code":"EG","name":"Abū Tīj","latitude":27.04411,"longitude":31.31897}
+{"source_id":31764,"state_id":3236,"country_code":"EG","name":"Al Badārī","latitude":26.99257,"longitude":31.41554}
+{"source_id":31781,"state_id":3236,"country_code":"EG","name":"Al Qūşīyah","latitude":27.4402,"longitude":30.81841}
+{"source_id":31792,"state_id":3236,"country_code":"EG","name":"Asyūţ","latitude":27.18096,"longitude":31.18368}
+{"source_id":31807,"state_id":3236,"country_code":"EG","name":"Dayrūţ","latitude":27.55602,"longitude":30.80764}
+{"source_id":31836,"state_id":3236,"country_code":"EG","name":"Manfalūţ","latitude":27.3104,"longitude":30.97004}
+{"source_id":31759,"state_id":3241,"country_code":"EG","name":"Abū al Maţāmīr","latitude":30.91018,"longitude":30.17438}
+{"source_id":164645,"state_id":3241,"country_code":"EG","name":"Abū Ḩummuş","latitude":31.09311,"longitude":30.31418}
+{"source_id":31760,"state_id":3241,"country_code":"EG","name":"Ad Dilinjāt","latitude":30.82796,"longitude":30.53552}
+{"source_id":164659,"state_id":3241,"country_code":"EG","name":"Al Maḩmūdīyah","latitude":31.18352,"longitude":30.52448}
+{"source_id":164652,"state_id":3241,"country_code":"EG","name":"Ar Raḩmānīyah","latitude":31.10483,"longitude":30.64135}
+{"source_id":31804,"state_id":3241,"country_code":"EG","name":"Damanhur","latitude":31.03408,"longitude":30.46823}
+{"source_id":31879,"state_id":3241,"country_code":"EG","name":"Ḩawsh ‘Īsá","latitude":30.9128,"longitude":30.29019}
+{"source_id":31820,"state_id":3241,"country_code":"EG","name":"Idkū","latitude":31.3073,"longitude":30.2981}
+{"source_id":31826,"state_id":3241,"country_code":"EG","name":"Kafr ad Dawwār","latitude":31.13379,"longitude":30.12969}
+{"source_id":31830,"state_id":3241,"country_code":"EG","name":"Kawm Ḩamādah","latitude":30.76128,"longitude":30.69972}
+{"source_id":31857,"state_id":3241,"country_code":"EG","name":"Rosetta","latitude":31.39951,"longitude":30.41718}
+{"source_id":164654,"state_id":3241,"country_code":"EG","name":"Shubrākhīt","latitude":31.02795,"longitude":30.71493}
+{"source_id":31768,"state_id":3230,"country_code":"EG","name":"Al Fashn","latitude":28.82431,"longitude":30.89948}
+{"source_id":31782,"state_id":3230,"country_code":"EG","name":"Al Wāsiţah","latitude":29.33778,"longitude":31.20556}
+{"source_id":31798,"state_id":3230,"country_code":"EG","name":"Banī Suwayf","latitude":29.07441,"longitude":31.09785}
+{"source_id":164642,"state_id":3230,"country_code":"EG","name":"Bibā","latitude":28.92406,"longitude":30.98544}
+{"source_id":31801,"state_id":3230,"country_code":"EG","name":"Būsh","latitude":29.14816,"longitude":31.12733}
+{"source_id":31869,"state_id":3230,"country_code":"EG","name":"Sumusţā as Sulţānī","latitude":28.91667,"longitude":30.85}
+{"source_id":149582,"state_id":3223,"country_code":"EG","name":"Badr","latitude":30.136,"longitude":31.715}
+{"source_id":149583,"state_id":3223,"country_code":"EG","name":"Bulaq","latitude":30.053,"longitude":31.23}
+{"source_id":31802,"state_id":3223,"country_code":"EG","name":"Cairo","latitude":30.06263,"longitude":31.24967}
+{"source_id":160438,"state_id":3223,"country_code":"EG","name":"Cairo Downtown","latitude":30.0475,"longitude":31.2383}
+{"source_id":149584,"state_id":3223,"country_code":"EG","name":"El Mataria","latitude":30.1295,"longitude":31.2889}
+{"source_id":149585,"state_id":3223,"country_code":"EG","name":"Fustat","latitude":30,"longitude":31.2333333}
+{"source_id":149586,"state_id":3223,"country_code":"EG","name":"Hadayek El Kobba","latitude":30.0967,"longitude":31.3103}
+{"source_id":149587,"state_id":3223,"country_code":"EG","name":"Heliopolis","latitude":30.1333333,"longitude":31.3}
+{"source_id":149588,"state_id":3223,"country_code":"EG","name":"Helwan","latitude":29.8419444,"longitude":31.3341667}
+{"source_id":149589,"state_id":3223,"country_code":"EG","name":"Maadi","latitude":29.9667,"longitude":31.25}
+{"source_id":160437,"state_id":3223,"country_code":"EG","name":"Nasr City","latitude":30.05,"longitude":31.36667}
+{"source_id":149591,"state_id":3223,"country_code":"EG","name":"New Administrative Capital of Egypt","latitude":30.0275,"longitude":31.765}
+{"source_id":160442,"state_id":3223,"country_code":"EG","name":"New Cairo","latitude":30.03,"longitude":31.47}
+{"source_id":160440,"state_id":3223,"country_code":"EG","name":"Rehab","latitude":30.05,"longitude":31.3667}
+{"source_id":149592,"state_id":3223,"country_code":"EG","name":"Shubra","latitude":30.0725,"longitude":31.2408}
+{"source_id":149593,"state_id":3223,"country_code":"EG","name":"Tura","latitude":29.939279,"longitude":31.290007}
+{"source_id":160439,"state_id":3223,"country_code":"EG","name":"Zamalek","latitude":30.0619444,"longitude":31.2205556}
+{"source_id":31762,"state_id":3245,"country_code":"EG","name":"Aga","latitude":30.94162,"longitude":31.29039}
+{"source_id":31770,"state_id":3245,"country_code":"EG","name":"Al Jammālīyah","latitude":31.18065,"longitude":31.86497}
+{"source_id":31775,"state_id":3245,"country_code":"EG","name":"Al Manşūrah","latitude":31.03637,"longitude":31.38069}
+{"source_id":31774,"state_id":3245,"country_code":"EG","name":"Al Manzalah","latitude":31.15823,"longitude":31.936}
+{"source_id":31776,"state_id":3245,"country_code":"EG","name":"Al Maţarīyah","latitude":31.18287,"longitude":32.03108}
+{"source_id":164639,"state_id":3245,"country_code":"EG","name":"As Sinbillāwayn","latitude":30.88251,"longitude":31.46275}
+{"source_id":31800,"state_id":3245,"country_code":"EG","name":"Bilqās","latitude":31.21452,"longitude":31.35798}
+{"source_id":31808,"state_id":3245,"country_code":"EG","name":"Dikirnis","latitude":31.08898,"longitude":31.59478}
+{"source_id":31844,"state_id":3245,"country_code":"EG","name":"Minyat an Naşr","latitude":31.12624,"longitude":31.64313}
+{"source_id":164638,"state_id":3245,"country_code":"EG","name":"Mīt Ghamr","latitude":30.71524,"longitude":31.2592}
+{"source_id":164646,"state_id":3245,"country_code":"EG","name":"Nabarūh","latitude":31.09755,"longitude":31.30312}
+{"source_id":31865,"state_id":3245,"country_code":"EG","name":"Shirbīn","latitude":31.19688,"longitude":31.5243}
+{"source_id":31876,"state_id":3245,"country_code":"EG","name":"Ţalkhā","latitude":31.0539,"longitude":31.37787}
+{"source_id":31880,"state_id":3224,"country_code":"EG","name":"‘Izbat al Burj","latitude":31.5084,"longitude":31.84106}
+{"source_id":31794,"state_id":3224,"country_code":"EG","name":"Az Zarqā","latitude":31.20864,"longitude":31.63528}
+{"source_id":31805,"state_id":3224,"country_code":"EG","name":"Damietta","latitude":31.41648,"longitude":31.81332}
+{"source_id":31815,"state_id":3224,"country_code":"EG","name":"Fāraskūr","latitude":31.32977,"longitude":31.71507}
+{"source_id":164671,"state_id":3224,"country_code":"EG","name":"Mīt Abū Ghālib","latitude":31.28837,"longitude":31.67719}
+{"source_id":31769,"state_id":3238,"country_code":"EG","name":"Al Fayyūm","latitude":29.30995,"longitude":30.8418}
+{"source_id":31818,"state_id":3238,"country_code":"EG","name":"Ibshawāy","latitude":29.35896,"longitude":30.68061}
+{"source_id":31823,"state_id":3238,"country_code":"EG","name":"Iţsā","latitude":29.2376,"longitude":30.78944}
+{"source_id":31877,"state_id":3238,"country_code":"EG","name":"Ţāmiyah","latitude":29.47639,"longitude":30.96119}
+{"source_id":31777,"state_id":3234,"country_code":"EG","name":"Al Maḩallah al Kubrá","latitude":30.97063,"longitude":31.1669}
+{"source_id":31799,"state_id":3234,"country_code":"EG","name":"Basyūn","latitude":30.93976,"longitude":30.81338}
+{"source_id":31828,"state_id":3234,"country_code":"EG","name":"Kafr az Zayyāt","latitude":30.8248,"longitude":30.81805}
+{"source_id":31855,"state_id":3234,"country_code":"EG","name":"Quţūr","latitude":30.97225,"longitude":30.95614}
+{"source_id":31860,"state_id":3234,"country_code":"EG","name":"Samannūd","latitude":30.9616,"longitude":31.24069}
+{"source_id":31872,"state_id":3234,"country_code":"EG","name":"Tanta","latitude":30.78847,"longitude":31.00192}
+{"source_id":31874,"state_id":3234,"country_code":"EG","name":"Zefta","latitude":30.7142,"longitude":31.24425}
+{"source_id":31786,"state_id":3239,"country_code":"EG","name":"Al ‘Ayyāţ","latitude":29.61972,"longitude":31.2575}
+{"source_id":31766,"state_id":3239,"country_code":"EG","name":"Al Bawīţī","latitude":28.34919,"longitude":28.86591}
+{"source_id":31783,"state_id":3239,"country_code":"EG","name":"Al Ḩawāmidīyah","latitude":29.9,"longitude":31.25}
+{"source_id":31795,"state_id":3239,"country_code":"EG","name":"Aş Şaff","latitude":29.56472,"longitude":31.28111}
+{"source_id":31793,"state_id":3239,"country_code":"EG","name":"Awsīm","latitude":30.12303,"longitude":31.13571}
+{"source_id":31816,"state_id":3239,"country_code":"EG","name":"Giza","latitude":30.00808,"longitude":31.21093}
+{"source_id":31833,"state_id":3239,"country_code":"EG","name":"Madīnat Sittah Uktūbar","latitude":29.81667,"longitude":31.05}
+{"source_id":164661,"state_id":3244,"country_code":"EG","name":"Al Qanţarah","latitude":30.85711,"longitude":32.31183}
+{"source_id":164657,"state_id":3244,"country_code":"EG","name":"Fāyīd","latitude":30.31263,"longitude":32.30935}
+{"source_id":31821,"state_id":3244,"country_code":"EG","name":"Ismailia","latitude":30.60427,"longitude":32.27225}
+{"source_id":31784,"state_id":3222,"country_code":"EG","name":"Al Ḩāmūl","latitude":31.31146,"longitude":31.14766}
+{"source_id":164648,"state_id":3222,"country_code":"EG","name":"Balţīm","latitude":31.55582,"longitude":31.08918}
+{"source_id":164643,"state_id":3222,"country_code":"EG","name":"Biyalā","latitude":31.17419,"longitude":31.2218}
+{"source_id":31810,"state_id":3222,"country_code":"EG","name":"Disūq","latitude":31.13259,"longitude":30.64784}
+{"source_id":31814,"state_id":3222,"country_code":"EG","name":"Fuwwah","latitude":31.20365,"longitude":30.54908}
+{"source_id":31827,"state_id":3222,"country_code":"EG","name":"Kafr ash Shaykh","latitude":31.11174,"longitude":30.93991}
+{"source_id":31837,"state_id":3222,"country_code":"EG","name":"Markaz Disūq","latitude":31.1459,"longitude":30.71609}
+{"source_id":31845,"state_id":3222,"country_code":"EG","name":"Munshāt ‘Alī Āghā","latitude":31.15791,"longitude":30.70177}
+{"source_id":164653,"state_id":3222,"country_code":"EG","name":"Muţūbas","latitude":31.29443,"longitude":30.52248}
+{"source_id":164650,"state_id":3222,"country_code":"EG","name":"Qillīn","latitude":31.0475,"longitude":30.85487}
+{"source_id":31870,"state_id":3222,"country_code":"EG","name":"Sīdī Sālim","latitude":31.27133,"longitude":30.78617}
+{"source_id":31822,"state_id":3242,"country_code":"EG","name":"Esna","latitude":25.29336,"longitude":32.55402}
+{"source_id":31832,"state_id":3242,"country_code":"EG","name":"Luxor","latitude":25.69893,"longitude":32.6421}
+{"source_id":31840,"state_id":3242,"country_code":"EG","name":"Markaz al Uqşur","latitude":25.62986,"longitude":32.59017}
+{"source_id":164663,"state_id":3242,"country_code":"EG","name":"Ţūd","latitude":25.58278,"longitude":32.5329}
+{"source_id":31785,"state_id":3231,"country_code":"EG","name":"Al ‘Alamayn","latitude":30.83007,"longitude":28.95502}
+{"source_id":164674,"state_id":3231,"country_code":"EG","name":"Al Ḩammām","latitude":30.84532,"longitude":29.38818}
+{"source_id":164673,"state_id":3231,"country_code":"EG","name":"An-Najaylah","latitude":31.4071,"longitude":26.5832}
+{"source_id":164676,"state_id":3231,"country_code":"EG","name":"As Sallūm","latitude":31.55371,"longitude":25.15793}
+{"source_id":164664,"state_id":3231,"country_code":"EG","name":"El Dabaa","latitude":31.02819,"longitude":28.44498}
+{"source_id":31843,"state_id":3231,"country_code":"EG","name":"Mersa Matruh","latitude":31.3529,"longitude":27.23725}
+{"source_id":164655,"state_id":3231,"country_code":"EG","name":"Sīdī Barānī","latitude":31.61166,"longitude":25.92539}
+{"source_id":31866,"state_id":3231,"country_code":"EG","name":"Siwa Oasis","latitude":29.2032,"longitude":25.51965}
+{"source_id":31757,"state_id":3243,"country_code":"EG","name":"Abū Qurqāş","latitude":27.9312,"longitude":30.83841}
+{"source_id":164669,"state_id":3243,"country_code":"EG","name":"Al ‘Idwah","latitude":28.69919,"longitude":30.7673}
+{"source_id":31797,"state_id":3243,"country_code":"EG","name":"Banī Mazār","latitude":28.5036,"longitude":30.8004}
+{"source_id":31806,"state_id":3243,"country_code":"EG","name":"Dayr Mawās","latitude":27.64176,"longitude":30.84662}
+{"source_id":164640,"state_id":3243,"country_code":"EG","name":"Maghāghah","latitude":28.64776,"longitude":30.841}
+{"source_id":31835,"state_id":3243,"country_code":"EG","name":"Mallawī","latitude":27.7314,"longitude":30.84165}
+{"source_id":31842,"state_id":3243,"country_code":"EG","name":"Maţāy","latitude":28.41899,"longitude":30.77924}
+{"source_id":31778,"state_id":3243,"country_code":"EG","name":"Minya","latitude":28.10988,"longitude":30.7503}
+{"source_id":31861,"state_id":3243,"country_code":"EG","name":"Samālūţ","latitude":28.31214,"longitude":30.71007}
+{"source_id":31767,"state_id":3228,"country_code":"EG","name":"Al Bājūr","latitude":30.43046,"longitude":31.03679}
+{"source_id":31789,"state_id":3228,"country_code":"EG","name":"Ash Shuhadā’","latitude":30.59683,"longitude":30.89931}
+{"source_id":31790,"state_id":3228,"country_code":"EG","name":"Ashmūn","latitude":30.29735,"longitude":30.97641}
+{"source_id":164649,"state_id":3228,"country_code":"EG","name":"Birkat as Sab‘","latitude":30.62914,"longitude":31.08235}
+{"source_id":31846,"state_id":3228,"country_code":"EG","name":"Munūf","latitude":30.46597,"longitude":30.93199}
+{"source_id":31854,"state_id":3228,"country_code":"EG","name":"Quwaysinā","latitude":30.56482,"longitude":31.15777}
+{"source_id":31863,"state_id":3228,"country_code":"EG","name":"Shibīn al Kawm","latitude":30.55258,"longitude":31.00904}
+{"source_id":31871,"state_id":3228,"country_code":"EG","name":"Talā","latitude":30.6798,"longitude":30.94364}
+{"source_id":31772,"state_id":3246,"country_code":"EG","name":"Al Khārijah","latitude":25.45141,"longitude":30.54635}
+{"source_id":164666,"state_id":3246,"country_code":"EG","name":"Mūţ","latitude":25.48742,"longitude":28.97918}
+{"source_id":31852,"state_id":3246,"country_code":"EG","name":"Qaşr al Farāfirah","latitude":27.0568,"longitude":27.96979}
+{"source_id":31788,"state_id":3227,"country_code":"EG","name":"Arish","latitude":31.13159,"longitude":33.79844}
+{"source_id":164668,"state_id":3227,"country_code":"EG","name":"Ash Shaykh Zuwayd","latitude":31.2163,"longitude":34.11074}
+{"source_id":31850,"state_id":3229,"country_code":"EG","name":"Port Said","latitude":31.25654,"longitude":32.28411}
+{"source_id":31771,"state_id":3232,"country_code":"EG","name":"Al Khānkah","latitude":30.21035,"longitude":31.36812}
+{"source_id":31779,"state_id":3232,"country_code":"EG","name":"Al Qanāţir al Khayrīyah","latitude":30.19327,"longitude":31.13703}
+{"source_id":31796,"state_id":3232,"country_code":"EG","name":"Banhā","latitude":30.45977,"longitude":31.1842}
+{"source_id":149590,"state_id":3232,"country_code":"EG","name":"Musturud","latitude":30.1388194,"longitude":31.2924111}
+{"source_id":160441,"state_id":3232,"country_code":"EG","name":"Obour City","latitude":30.205,"longitude":31.4575}
+{"source_id":164656,"state_id":3232,"country_code":"EG","name":"Qahā","latitude":30.28011,"longitude":31.20531}
+{"source_id":31851,"state_id":3232,"country_code":"EG","name":"Qalyub","latitude":30.17922,"longitude":31.2056}
+{"source_id":31864,"state_id":3232,"country_code":"EG","name":"Shibīn al Qanāṭir","latitude":30.31269,"longitude":31.32018}
+{"source_id":164637,"state_id":3232,"country_code":"EG","name":"Shubrā al Khaymah","latitude":30.12511,"longitude":31.25053}
+{"source_id":31873,"state_id":3232,"country_code":"EG","name":"Toukh","latitude":30.35487,"longitude":31.20105}
+{"source_id":164675,"state_id":3247,"country_code":"EG","name":"Abū Ţisht","latitude":26.12039,"longitude":32.09543}
+{"source_id":164658,"state_id":3247,"country_code":"EG","name":"Al Waqf","latitude":26.08657,"longitude":32.42265}
+{"source_id":31809,"state_id":3247,"country_code":"EG","name":"Dishnā","latitude":26.12467,"longitude":32.47598}
+{"source_id":31813,"state_id":3247,"country_code":"EG","name":"Farshūţ","latitude":26.05494,"longitude":32.16329}
+{"source_id":164672,"state_id":3247,"country_code":"EG","name":"Jarājūs","latitude":25.87198,"longitude":32.75585}
+{"source_id":31831,"state_id":3247,"country_code":"EG","name":"Kousa","latitude":25.91407,"longitude":32.76362}
+{"source_id":31847,"state_id":3247,"country_code":"EG","name":"Naja' Ḥammādī","latitude":26.04949,"longitude":32.24142}
+{"source_id":164667,"state_id":3247,"country_code":"EG","name":"Naqādah","latitude":25.90107,"longitude":32.72392}
+{"source_id":31853,"state_id":3247,"country_code":"EG","name":"Qinā","latitude":26.16418,"longitude":32.72671}
+{"source_id":31780,"state_id":3240,"country_code":"EG","name":"Al Quşayr","latitude":26.10426,"longitude":34.27793}
+{"source_id":31811,"state_id":3240,"country_code":"EG","name":"El Gouna","latitude":27.39417,"longitude":33.67825}
+{"source_id":164665,"state_id":3240,"country_code":"EG","name":"Hala'ib","latitude":22.22273,"longitude":36.64679}
+{"source_id":31817,"state_id":3240,"country_code":"EG","name":"Hurghada","latitude":27.25738,"longitude":33.81291}
+{"source_id":31834,"state_id":3240,"country_code":"EG","name":"Makadi Bay","latitude":26.99123,"longitude":33.89952}
+{"source_id":31841,"state_id":3240,"country_code":"EG","name":"Marsa Alam","latitude":25.06305,"longitude":34.89005}
+{"source_id":31856,"state_id":3240,"country_code":"EG","name":"Ras Gharib","latitude":28.35831,"longitude":33.07829}
+{"source_id":31858,"state_id":3240,"country_code":"EG","name":"Safaga","latitude":26.74906,"longitude":33.93891}
+{"source_id":149220,"state_id":5067,"country_code":"EG","name":"10th of Ramadan","latitude":30.2993939,"longitude":31.6141789}
+{"source_id":149228,"state_id":5067,"country_code":"EG","name":"Al Qurein","latitude":26.2930066,"longitude":31.8495035}
+{"source_id":164651,"state_id":5067,"country_code":"EG","name":"At Tall al Kabīr","latitude":30.54323,"longitude":31.78504}
+{"source_id":149223,"state_id":5067,"country_code":"EG","name":"Awlad Saqr","latitude":30.9309623,"longitude":31.6913238}
+{"source_id":149224,"state_id":5067,"country_code":"EG","name":"Bilbeis","latitude":30.4167692,"longitude":31.5543048}
+{"source_id":149225,"state_id":5067,"country_code":"EG","name":"Diyarb Negm","latitude":30.7480082,"longitude":31.3889308}
+{"source_id":149226,"state_id":5067,"country_code":"EG","name":"El Husseiniya","latitude":31.1393396,"longitude":32.1494967}
+{"source_id":149229,"state_id":5067,"country_code":"EG","name":"Faqous","latitude":30.7229174,"longitude":31.7613658}
+{"source_id":149230,"state_id":5067,"country_code":"EG","name":"Hihya","latitude":30.6551621,"longitude":31.5067157}
+{"source_id":149231,"state_id":5067,"country_code":"EG","name":"Kafr Saqr","latitude":30.7795514,"longitude":31.6177412}
+{"source_id":149221,"state_id":5067,"country_code":"EG","name":"Markaz Abū Ḩammād","latitude":30.5360443,"longitude":31.6597023}
+{"source_id":149232,"state_id":5067,"country_code":"EG","name":"Mashtoul El Souk","latitude":30.3557011,"longitude":31.3627853}
+{"source_id":149233,"state_id":5067,"country_code":"EG","name":"Minya El Qamh","latitude":30.5003745,"longitude":31.2376685}
+{"source_id":149234,"state_id":5067,"country_code":"EG","name":"New Salhia","latitude":30.6286879,"longitude":31.9209906}
+{"source_id":164662,"state_id":5067,"country_code":"EG","name":"Şān al Ḩajar al Qiblīyah","latitude":30.97478,"longitude":31.87231}
+{"source_id":149235,"state_id":5067,"country_code":"EG","name":"Zagazig","latitude":30.5845623,"longitude":31.3474779}
+{"source_id":31763,"state_id":3226,"country_code":"EG","name":"Akhmīm","latitude":26.56217,"longitude":31.74503}
+{"source_id":31765,"state_id":3226,"country_code":"EG","name":"Al Balyanā","latitude":26.23568,"longitude":32.00347}
+{"source_id":31773,"state_id":3226,"country_code":"EG","name":"Al Manshāh","latitude":26.47686,"longitude":31.8035}
+{"source_id":164647,"state_id":3226,"country_code":"EG","name":"Al Marāghah","latitude":26.69981,"longitude":31.60464}
+{"source_id":31824,"state_id":3226,"country_code":"EG","name":"Girga","latitude":26.33826,"longitude":31.89161}
+{"source_id":31825,"state_id":3226,"country_code":"EG","name":"Juhaynah","latitude":26.67319,"longitude":31.4976}
+{"source_id":31838,"state_id":3226,"country_code":"EG","name":"Markaz Jirjā","latitude":26.30683,"longitude":31.84574}
+{"source_id":31839,"state_id":3226,"country_code":"EG","name":"Markaz Sūhāj","latitude":26.53948,"longitude":31.67524}
+{"source_id":164660,"state_id":3226,"country_code":"EG","name":"Sāqultah","latitude":26.65817,"longitude":31.67137}
+{"source_id":31867,"state_id":3226,"country_code":"EG","name":"Sohag","latitude":26.55695,"longitude":31.69478}
+{"source_id":31875,"state_id":3226,"country_code":"EG","name":"Ţahţā","latitude":26.7693,"longitude":31.50214}
+{"source_id":164641,"state_id":3226,"country_code":"EG","name":"Ţimā","latitude":26.90843,"longitude":31.43469}
+{"source_id":31803,"state_id":3237,"country_code":"EG","name":"Dahab","latitude":28.48208,"longitude":34.49505}
+{"source_id":31812,"state_id":3237,"country_code":"EG","name":"El-Tor","latitude":28.24168,"longitude":33.6222}
+{"source_id":31849,"state_id":3237,"country_code":"EG","name":"Nuwaybi‘a","latitude":29.04681,"longitude":34.6634}
+{"source_id":31859,"state_id":3237,"country_code":"EG","name":"Saint Catherine","latitude":28.56191,"longitude":33.94934}
+{"source_id":31862,"state_id":3237,"country_code":"EG","name":"Sharm el-Sheikh","latitude":27.91582,"longitude":34.32995}
+{"source_id":31761,"state_id":3233,"country_code":"EG","name":"Ain Sukhna","latitude":29.60018,"longitude":32.31671}
+{"source_id":31868,"state_id":3233,"country_code":"EG","name":"Suez","latitude":29.97371,"longitude":32.52627}

@@ -1,0 +1,1 @@
+CREATE UNIQUE INDEX "service_orders_giftcard_idempotency_idx" ON "service_orders" USING btree ("idempotency_key") WHERE "service_orders"."service_type" = 'giftcard' AND "service_orders"."idempotency_key" IS NOT NULL;

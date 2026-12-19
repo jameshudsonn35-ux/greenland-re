@@ -1,0 +1,133 @@
+{"source_id":31493,"state_id":2923,"country_code":"EC","name":"Cantón San Fernando","latitude":-3.13349,"longitude":-79.26893}
+{"source_id":31501,"state_id":2923,"country_code":"EC","name":"Cuenca","latitude":-2.90055,"longitude":-79.00453}
+{"source_id":31507,"state_id":2923,"country_code":"EC","name":"Gualaceo","latitude":-2.89264,"longitude":-78.77814}
+{"source_id":31519,"state_id":2923,"country_code":"EC","name":"La Unión","latitude":-2.85,"longitude":-78.78333}
+{"source_id":31521,"state_id":2923,"country_code":"EC","name":"Llacao","latitude":-2.86667,"longitude":-78.88333}
+{"source_id":31535,"state_id":2923,"country_code":"EC","name":"Nulti","latitude":-2.91667,"longitude":-78.85}
+{"source_id":164625,"state_id":2920,"country_code":"EC","name":"Chillanes","latitude":-1.9429,"longitude":-79.06646}
+{"source_id":164627,"state_id":2920,"country_code":"EC","name":"Echeandía","latitude":-1.43208,"longitude":-79.28018}
+{"source_id":31510,"state_id":2920,"country_code":"EC","name":"Guaranda","latitude":-1.59263,"longitude":-79.00098}
+{"source_id":31569,"state_id":2920,"country_code":"EC","name":"San Miguel","latitude":-1.70884,"longitude":-79.04311}
+{"source_id":31484,"state_id":2917,"country_code":"EC","name":"Azogues","latitude":-2.73969,"longitude":-78.8486}
+{"source_id":31496,"state_id":2917,"country_code":"EC","name":"Cañar","latitude":-2.56062,"longitude":-78.9394}
+{"source_id":31518,"state_id":2917,"country_code":"EC","name":"La Troncal","latitude":-2.42355,"longitude":-79.33977}
+{"source_id":31503,"state_id":2915,"country_code":"EC","name":"El Ángel","latitude":0.62279,"longitude":-77.94003}
+{"source_id":31567,"state_id":2915,"country_code":"EC","name":"San Gabriel","latitude":0.59318,"longitude":-77.83078}
+{"source_id":31583,"state_id":2915,"country_code":"EC","name":"Tulcán","latitude":0.81187,"longitude":-77.71727}
+{"source_id":31479,"state_id":2925,"country_code":"EC","name":"Alausí","latitude":-2.20329,"longitude":-78.84714}
+{"source_id":164626,"state_id":2925,"country_code":"EC","name":"Cumandá","latitude":-2.20497,"longitude":-79.1358}
+{"source_id":31509,"state_id":2925,"country_code":"EC","name":"Guano","latitude":-1.60789,"longitude":-78.63105}
+{"source_id":31562,"state_id":2925,"country_code":"EC","name":"Riobamba","latitude":-1.67098,"longitude":-78.64712}
+{"source_id":164628,"state_id":2921,"country_code":"EC","name":"El Corazón","latitude":-1.13663,"longitude":-79.08137}
+{"source_id":31517,"state_id":2921,"country_code":"EC","name":"La Maná","latitude":-0.94094,"longitude":-79.22506}
+{"source_id":31520,"state_id":2921,"country_code":"EC","name":"Latacunga","latitude":-0.93521,"longitude":-78.61554}
+{"source_id":31556,"state_id":2921,"country_code":"EC","name":"Pujilí","latitude":-0.95759,"longitude":-78.69636}
+{"source_id":31570,"state_id":2921,"country_code":"EC","name":"San Miguel de Salcedo","latitude":-1.04547,"longitude":-78.59063}
+{"source_id":31578,"state_id":2921,"country_code":"EC","name":"Saquisilí","latitude":-0.8399,"longitude":-78.667}
+{"source_id":164635,"state_id":2921,"country_code":"EC","name":"Sigchos","latitude":-0.7047,"longitude":-78.88868}
+{"source_id":164619,"state_id":2924,"country_code":"EC","name":"Guabo","latitude":-3.24401,"longitude":-79.82874}
+{"source_id":31512,"state_id":2924,"country_code":"EC","name":"Huaquillas","latitude":-3.47523,"longitude":-80.23084}
+{"source_id":31526,"state_id":2924,"country_code":"EC","name":"Machala","latitude":-3.25861,"longitude":-79.96053}
+{"source_id":31542,"state_id":2924,"country_code":"EC","name":"Pasaje","latitude":-3.32561,"longitude":-79.80697}
+{"source_id":31547,"state_id":2924,"country_code":"EC","name":"Piñas","latitude":-3.68107,"longitude":-79.68083}
+{"source_id":31549,"state_id":2924,"country_code":"EC","name":"Portovelo","latitude":-3.72145,"longitude":-79.62187}
+{"source_id":31553,"state_id":2924,"country_code":"EC","name":"Puerto Bolívar","latitude":-3.26649,"longitude":-79.99749}
+{"source_id":31576,"state_id":2924,"country_code":"EC","name":"Santa Rosa","latitude":-3.44882,"longitude":-79.95952}
+{"source_id":31592,"state_id":2924,"country_code":"EC","name":"Zaruma","latitude":-3.69132,"longitude":-79.61174}
+{"source_id":164624,"state_id":2922,"country_code":"EC","name":"Atacames","latitude":0.86903,"longitude":-79.84806}
+{"source_id":31505,"state_id":2922,"country_code":"EC","name":"Esmeraldas","latitude":0.9592,"longitude":-79.65397}
+{"source_id":31531,"state_id":2922,"country_code":"EC","name":"Muisne","latitude":0.61129,"longitude":-80.01863}
+{"source_id":31541,"state_id":2922,"country_code":"EC","name":"Pampanal de Bolívar","latitude":1.35251,"longitude":-78.8936}
+{"source_id":31561,"state_id":2922,"country_code":"EC","name":"Rio Verde","latitude":1.06235,"longitude":-79.39939}
+{"source_id":31564,"state_id":2922,"country_code":"EC","name":"Rosa Zarate","latitude":0.32779,"longitude":-79.47407}
+{"source_id":31568,"state_id":2922,"country_code":"EC","name":"San Lorenzo de Esmeraldas","latitude":1.28626,"longitude":-78.83514}
+{"source_id":31585,"state_id":2922,"country_code":"EC","name":"Valdez","latitude":1.24917,"longitude":-78.98306}
+{"source_id":31551,"state_id":2905,"country_code":"EC","name":"Puerto Ayora","latitude":-0.74018,"longitude":-90.3138}
+{"source_id":31552,"state_id":2905,"country_code":"EC","name":"Puerto Baquerizo Moreno","latitude":-0.90172,"longitude":-89.61021}
+{"source_id":31555,"state_id":2905,"country_code":"EC","name":"Puerto Villamil","latitude":-0.95542,"longitude":-90.96654}
+{"source_id":31480,"state_id":2914,"country_code":"EC","name":"Alfredo Baquerizo Moreno","latitude":-1.91667,"longitude":-79.51667}
+{"source_id":31488,"state_id":2914,"country_code":"EC","name":"Baláo","latitude":-2.911,"longitude":-79.81441}
+{"source_id":31487,"state_id":2914,"country_code":"EC","name":"Balzar","latitude":-1.36501,"longitude":-79.90494}
+{"source_id":31498,"state_id":2914,"country_code":"EC","name":"Colimes","latitude":-1.54553,"longitude":-80.01165}
+{"source_id":31499,"state_id":2914,"country_code":"EC","name":"Coronel Marcelino Maridueña","latitude":-2.20924,"longitude":-79.43248}
+{"source_id":164618,"state_id":2914,"country_code":"EC","name":"Daule","latitude":-1.86032,"longitude":-79.97683}
+{"source_id":31502,"state_id":2914,"country_code":"EC","name":"El Triunfo","latitude":-1.93333,"longitude":-79.96667}
+{"source_id":31504,"state_id":2914,"country_code":"EC","name":"Eloy Alfaro","latitude":-2.17579,"longitude":-79.85519}
+{"source_id":31511,"state_id":2914,"country_code":"EC","name":"Guayaquil","latitude":-2.19616,"longitude":-79.88621}
+{"source_id":164629,"state_id":2914,"country_code":"EC","name":"Isidro Ayora","latitude":-1.88048,"longitude":-80.14509}
+{"source_id":31522,"state_id":2914,"country_code":"EC","name":"Lomas de Sargentillo","latitude":-1.88333,"longitude":-80.08333}
+{"source_id":31528,"state_id":2914,"country_code":"EC","name":"Milagro","latitude":-2.13404,"longitude":-79.59415}
+{"source_id":31532,"state_id":2914,"country_code":"EC","name":"Naranjal","latitude":-2.67364,"longitude":-79.6183}
+{"source_id":31533,"state_id":2914,"country_code":"EC","name":"Naranjito","latitude":-2.16671,"longitude":-79.4654}
+{"source_id":31539,"state_id":2914,"country_code":"EC","name":"Palestina","latitude":-1.93709,"longitude":-79.71396}
+{"source_id":31544,"state_id":2914,"country_code":"EC","name":"Pedro Carbo","latitude":-1.81563,"longitude":-80.23309}
+{"source_id":31548,"state_id":2914,"country_code":"EC","name":"Playas","latitude":-2.63199,"longitude":-80.38808}
+{"source_id":31566,"state_id":2914,"country_code":"EC","name":"Samborondón","latitude":-1.96276,"longitude":-79.72402}
+{"source_id":31575,"state_id":2914,"country_code":"EC","name":"Santa Lucía","latitude":-2.18333,"longitude":-80}
+{"source_id":164636,"state_id":2914,"country_code":"EC","name":"Simón Bolívar","latitude":-2.00248,"longitude":-79.48517}
+{"source_id":31586,"state_id":2914,"country_code":"EC","name":"Velasco Ibarra","latitude":-1.04376,"longitude":-79.63837}
+{"source_id":31589,"state_id":2914,"country_code":"EC","name":"Yaguachi Nuevo","latitude":-2.0968,"longitude":-79.69485}
+{"source_id":31483,"state_id":2911,"country_code":"EC","name":"Atuntaqui","latitude":0.33247,"longitude":-78.21371}
+{"source_id":31500,"state_id":2911,"country_code":"EC","name":"Cotacachi","latitude":0.30107,"longitude":-78.26428}
+{"source_id":31513,"state_id":2911,"country_code":"EC","name":"Ibarra","latitude":0.35171,"longitude":-78.12233}
+{"source_id":31536,"state_id":2911,"country_code":"EC","name":"Otavalo","latitude":0.23457,"longitude":-78.26248}
+{"source_id":31546,"state_id":2911,"country_code":"EC","name":"Pimampiro","latitude":0.39116,"longitude":-77.94068}
+{"source_id":164622,"state_id":5068,"country_code":"EC","name":"Cariamanga","latitude":-4.32804,"longitude":-79.55575}
+{"source_id":164623,"state_id":5068,"country_code":"EC","name":"Catacocha","latitude":-4.05031,"longitude":-79.64982}
+{"source_id":164621,"state_id":5068,"country_code":"EC","name":"Catamayo","latitude":-3.98661,"longitude":-79.35763}
+{"source_id":149262,"state_id":5068,"country_code":"EC","name":"Loja","latitude":-3.99313,"longitude":-79.20422}
+{"source_id":164634,"state_id":5068,"country_code":"EC","name":"Saraguro","latitude":-3.62459,"longitude":-79.23919}
+{"source_id":31485,"state_id":2910,"country_code":"EC","name":"Babahoyo","latitude":-1.80217,"longitude":-79.53443}
+{"source_id":31494,"state_id":2910,"country_code":"EC","name":"Catarama","latitude":-1.57504,"longitude":-79.45998}
+{"source_id":31529,"state_id":2910,"country_code":"EC","name":"Montalvo","latitude":-1.79008,"longitude":-79.28759}
+{"source_id":31538,"state_id":2910,"country_code":"EC","name":"Palenque","latitude":-1.43795,"longitude":-79.75647}
+{"source_id":31559,"state_id":2910,"country_code":"EC","name":"Quevedo","latitude":-1.02863,"longitude":-79.46352}
+{"source_id":164633,"state_id":2910,"country_code":"EC","name":"San Jacinto de Buena Fé","latitude":-0.89409,"longitude":-79.48985}
+{"source_id":164620,"state_id":2910,"country_code":"EC","name":"Valencia","latitude":-0.95312,"longitude":-79.35513}
+{"source_id":31587,"state_id":2910,"country_code":"EC","name":"Ventanas","latitude":-1.44158,"longitude":-79.45943}
+{"source_id":31588,"state_id":2910,"country_code":"EC","name":"Vinces","latitude":-1.55611,"longitude":-79.75191}
+{"source_id":31486,"state_id":2913,"country_code":"EC","name":"Bahía de Caráquez","latitude":-0.59792,"longitude":-80.42367}
+{"source_id":31491,"state_id":2913,"country_code":"EC","name":"Calceta","latitude":-0.84582,"longitude":-80.16389}
+{"source_id":31492,"state_id":2913,"country_code":"EC","name":"Cantón Portoviejo","latitude":-1.05,"longitude":-80.45}
+{"source_id":31497,"state_id":2913,"country_code":"EC","name":"Chone","latitude":-0.69819,"longitude":-80.09361}
+{"source_id":164630,"state_id":2913,"country_code":"EC","name":"Jama","latitude":-0.20172,"longitude":-80.26358}
+{"source_id":31514,"state_id":2913,"country_code":"EC","name":"Jipijapa","latitude":-1.34872,"longitude":-80.57875}
+{"source_id":31515,"state_id":2913,"country_code":"EC","name":"Junín","latitude":-0.92777,"longitude":-80.20583}
+{"source_id":31527,"state_id":2913,"country_code":"EC","name":"Manta","latitude":-0.96212,"longitude":-80.71271}
+{"source_id":31530,"state_id":2913,"country_code":"EC","name":"Montecristi","latitude":-1.04576,"longitude":-80.65889}
+{"source_id":31537,"state_id":2913,"country_code":"EC","name":"Paján","latitude":-1.55238,"longitude":-80.42958}
+{"source_id":31543,"state_id":2913,"country_code":"EC","name":"Pedernales","latitude":0.07167,"longitude":-80.0525}
+{"source_id":31550,"state_id":2913,"country_code":"EC","name":"Portoviejo","latitude":-1.05458,"longitude":-80.45445}
+{"source_id":164632,"state_id":2913,"country_code":"EC","name":"Puerto López","latitude":-1.55873,"longitude":-80.80931}
+{"source_id":31563,"state_id":2913,"country_code":"EC","name":"Rocafuerte","latitude":-0.9236,"longitude":-80.44946}
+{"source_id":31571,"state_id":2913,"country_code":"EC","name":"San Vicente","latitude":-0.60435,"longitude":-80.40267}
+{"source_id":31573,"state_id":2913,"country_code":"EC","name":"Santa Ana","latitude":-1.20726,"longitude":-80.37132}
+{"source_id":31579,"state_id":2913,"country_code":"EC","name":"Sucre","latitude":-1.27974,"longitude":-80.41885}
+{"source_id":31582,"state_id":2913,"country_code":"EC","name":"Tosagua","latitude":-0.78679,"longitude":-80.23473}
+{"source_id":31508,"state_id":2918,"country_code":"EC","name":"Gualaquiza","latitude":-3.40359,"longitude":-78.58166}
+{"source_id":31524,"state_id":2918,"country_code":"EC","name":"Macas","latitude":-2.30868,"longitude":-78.11135}
+{"source_id":31540,"state_id":2918,"country_code":"EC","name":"Palora","latitude":-1.70131,"longitude":-77.96516}
+{"source_id":31580,"state_id":2918,"country_code":"EC","name":"Sucúa","latitude":-2.45866,"longitude":-78.17171}
+{"source_id":31482,"state_id":2916,"country_code":"EC","name":"Archidona","latitude":-0.9095,"longitude":-77.80772}
+{"source_id":31581,"state_id":2916,"country_code":"EC","name":"Tena","latitude":-0.9938,"longitude":-77.81286}
+{"source_id":31490,"state_id":2926,"country_code":"EC","name":"Boca Suno","latitude":-0.69832,"longitude":-77.14083}
+{"source_id":31506,"state_id":2926,"country_code":"EC","name":"Francisco de Orellana Canton","latitude":-0.46667,"longitude":-76.96667}
+{"source_id":31523,"state_id":2926,"country_code":"EC","name":"Loreto Canton","latitude":-0.69487,"longitude":-77.30255}
+{"source_id":31554,"state_id":2926,"country_code":"EC","name":"Puerto Francisco de Orellana","latitude":-0.46645,"longitude":-76.98719}
+{"source_id":31557,"state_id":2907,"country_code":"EC","name":"Puyo","latitude":-1.48369,"longitude":-78.00257}
+{"source_id":31495,"state_id":2927,"country_code":"EC","name":"Cayambe","latitude":0.04084,"longitude":-78.14524}
+{"source_id":31525,"state_id":2927,"country_code":"EC","name":"Machachi","latitude":-0.51011,"longitude":-78.56712}
+{"source_id":31560,"state_id":2927,"country_code":"EC","name":"Quito","latitude":-0.22985,"longitude":-78.52495}
+{"source_id":31572,"state_id":2927,"country_code":"EC","name":"Sangolquí","latitude":-0.33405,"longitude":-78.45217}
+{"source_id":31516,"state_id":2912,"country_code":"EC","name":"La Libertad","latitude":-2.233,"longitude":-80.91039}
+{"source_id":31565,"state_id":2912,"country_code":"EC","name":"Salinas","latitude":-2.21452,"longitude":-80.95151}
+{"source_id":31574,"state_id":2912,"country_code":"EC","name":"Santa Elena","latitude":-2.22622,"longitude":-80.85873}
+{"source_id":164631,"state_id":2919,"country_code":"EC","name":"La Concordia","latitude":0.00801,"longitude":-79.39462}
+{"source_id":31577,"state_id":2919,"country_code":"EC","name":"Santo Domingo de los Colorados","latitude":-0.25305,"longitude":-79.17536}
+{"source_id":31534,"state_id":2906,"country_code":"EC","name":"Nueva Loja","latitude":0.086,"longitude":-76.89528}
+{"source_id":31481,"state_id":2908,"country_code":"EC","name":"Ambato","latitude":-1.24908,"longitude":-78.61675}
+{"source_id":31489,"state_id":2908,"country_code":"EC","name":"Baños","latitude":-1.39699,"longitude":-78.42289}
+{"source_id":31545,"state_id":2908,"country_code":"EC","name":"Pelileo","latitude":-1.3299,"longitude":-78.54341}
+{"source_id":31558,"state_id":2908,"country_code":"EC","name":"Píllaro","latitude":-1.17414,"longitude":-78.54676}
+{"source_id":31590,"state_id":2909,"country_code":"EC","name":"Yantzaza","latitude":-3.83261,"longitude":-78.76076}
+{"source_id":31591,"state_id":2909,"country_code":"EC","name":"Zamora","latitude":-4.06685,"longitude":-78.95488}

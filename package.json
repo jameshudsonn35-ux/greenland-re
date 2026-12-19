@@ -1,0 +1,53 @@
+{
+  "name": "nextjs-postgresql-template",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --port 3002",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "db:generate": "drizzle-kit generate --config=drizzle.config.ts",
+    "db:migrate": "drizzle-kit migrate --config=drizzle.config.ts",
+    "db:seed": "node --env-file=.env.local --import tsx src/db/seed.ts",
+    "db:seed-gifts": "node --env-file=.env.local --import tsx src/db/seed-gifts.ts",
+    "db:seed-countries": "node --env-file=.env.local --import tsx src/db/seed-countries.ts",
+    "db:seed-premium": "node --env-file=.env.local --import tsx src/db/seed-premium.ts",
+    "db:seed-boost": "node --env-file=.env.local --import tsx src/db/seed-boost.ts",
+    "boost:sync-catalog": "node --env-file=.env.local --import tsx scripts/sync-boost-catalog.ts",
+    "boost:sync-orders": "node --env-file=.env.local --import tsx scripts/sync-boost-orders.ts",
+    "topups:sync-orders": "node --env-file=.env.local --import tsx scripts/sync-topup-orders.ts",
+    "referrals:settle": "node --import tsx scripts/process-referrals.ts",
+    "referrals:test": "node --import tsx --test src/lib/referrals.test.ts",
+    "topups:test": "node --import tsx --test src/lib/topups/pricing.test.ts src/lib/topups/checkout.test.ts",
+    "boost:test": "node --import tsx --test src/lib/boost/pricing.test.ts",
+    "geo:sync": "node --import tsx scripts/sync-geo-data.ts"
+  },
+  "dependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "bcryptjs": "^3.0.3",
+    "clsx": "^2.1.1",
+    "dotenv": "17.3.1",
+    "drizzle-orm": "0.45.2",
+    "lucide-react": "^1.90.0",
+    "next": "16.4.6",
+    "pg": "8.20.0",
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "tsx": "^4.23.15",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.1.17",
+    "@types/node": "22.19.15",
+    "@types/pg": "8.18.0",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "drizzle-kit": "0.31.10",
+    "eslint": "9.39.4",
+    "eslint-config-next": "16.4.6",
+    "postcss": "8.5.23",
+    "tailwindcss": "4.1.17",
+    "typescript": "5.9.3"
+  }
+}

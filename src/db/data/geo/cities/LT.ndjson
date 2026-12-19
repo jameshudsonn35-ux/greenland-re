@@ -1,0 +1,128 @@
+{"source_id":66577,"state_id":1561,"country_code":"LT","name":"Akmenė","latitude":56.25,"longitude":22.75}
+{"source_id":66642,"state_id":1561,"country_code":"LT","name":"Naujoji Akmene","latitude":56.31667,"longitude":22.9}
+{"source_id":66696,"state_id":1561,"country_code":"LT","name":"Venta","latitude":56.19162,"longitude":22.69528}
+{"source_id":66592,"state_id":5722,"country_code":"LT","name":"Daugai","latitude":54.36667,"longitude":24.33333}
+{"source_id":66678,"state_id":5722,"country_code":"LT","name":"Simnas","latitude":54.382,"longitude":23.646}
+{"source_id":66581,"state_id":1605,"country_code":"LT","name":"Alytus","latitude":54.39635,"longitude":24.04142}
+{"source_id":66630,"state_id":1605,"country_code":"LT","name":"Lazdijai","latitude":54.23333,"longitude":23.51667}
+{"source_id":66694,"state_id":1605,"country_code":"LT","name":"Varėna","latitude":54.21667,"longitude":24.56667}
+{"source_id":66587,"state_id":1566,"country_code":"LT","name":"Birzai","latitude":56.2,"longitude":24.75}
+{"source_id":66692,"state_id":1566,"country_code":"LT","name":"Vabalninkas","latitude":55.98151,"longitude":24.74828}
+{"source_id":66593,"state_id":1579,"country_code":"LT","name":"Druskininkai","latitude":54.01573,"longitude":23.98703}
+{"source_id":66597,"state_id":1559,"country_code":"LT","name":"Elektrėnai","latitude":54.78544,"longitude":24.66302}
+{"source_id":66594,"state_id":1562,"country_code":"LT","name":"Dūkštas","latitude":55.522,"longitude":26.321}
+{"source_id":66606,"state_id":1567,"country_code":"LT","name":"Jonava","latitude":55.08333,"longitude":24.28333}
+{"source_id":66607,"state_id":1581,"country_code":"LT","name":"Joniškis","latitude":56.23333,"longitude":23.61667}
+{"source_id":66721,"state_id":1581,"country_code":"LT","name":"Žagarė","latitude":56.36149,"longitude":23.25094}
+{"source_id":66609,"state_id":1555,"country_code":"LT","name":"Jurbarkas","latitude":55.10859,"longitude":22.79885}
+{"source_id":66723,"state_id":1583,"country_code":"LT","name":"Žiežmariai","latitude":54.80725,"longitude":24.44073}
+{"source_id":66612,"state_id":1591,"country_code":"LT","name":"Kalvarija","latitude":54.417,"longitude":23.223}
+{"source_id":66598,"state_id":5723,"country_code":"LT","name":"Ežerėlis","latitude":54.88315,"longitude":23.60396}
+{"source_id":66601,"state_id":5723,"country_code":"LT","name":"Garliava","latitude":54.82139,"longitude":23.8713}
+{"source_id":66614,"state_id":5723,"country_code":"LT","name":"Karmėlava","latitude":54.97055,"longitude":24.06182}
+{"source_id":66624,"state_id":5723,"country_code":"LT","name":"Kulautuva","latitude":54.94212,"longitude":23.64218}
+{"source_id":66664,"state_id":5723,"country_code":"LT","name":"Ramučiai","latitude":54.9483,"longitude":24.0305}
+{"source_id":66701,"state_id":5723,"country_code":"LT","name":"Vilkija","latitude":55.04609,"longitude":23.58552}
+{"source_id":66576,"state_id":1580,"country_code":"LT","name":"Akademija (Kaunas)","latitude":54.8964,"longitude":23.82411}
+{"source_id":66579,"state_id":1580,"country_code":"LT","name":"Aleksotas","latitude":54.88037,"longitude":23.90842}
+{"source_id":66588,"state_id":1580,"country_code":"LT","name":"Birštonas","latitude":54.61667,"longitude":24.03333}
+{"source_id":66591,"state_id":1580,"country_code":"LT","name":"Dainava (Kaunas)","latitude":54.91525,"longitude":23.96831}
+{"source_id":66595,"state_id":1580,"country_code":"LT","name":"Eiguliai","latitude":54.93133,"longitude":23.93243}
+{"source_id":66611,"state_id":1580,"country_code":"LT","name":"Kaišiadorys","latitude":54.86667,"longitude":24.45}
+{"source_id":66615,"state_id":1580,"country_code":"LT","name":"Kaunas","latitude":54.90272,"longitude":23.90961}
+{"source_id":66636,"state_id":1580,"country_code":"LT","name":"Mastaiciai","latitude":54.81998,"longitude":23.84462}
+{"source_id":66661,"state_id":1580,"country_code":"LT","name":"Prienai","latitude":54.63333,"longitude":23.95}
+{"source_id":66666,"state_id":1580,"country_code":"LT","name":"Raseiniai","latitude":55.36667,"longitude":23.11667}
+{"source_id":66674,"state_id":1580,"country_code":"LT","name":"Sargėnai","latitude":54.94933,"longitude":23.88316}
+{"source_id":66714,"state_id":1580,"country_code":"LT","name":"Šilainiai","latitude":54.92911,"longitude":23.88599}
+{"source_id":66617,"state_id":1575,"country_code":"LT","name":"Kazlų Rūda","latitude":54.749,"longitude":23.49}
+{"source_id":66629,"state_id":1584,"country_code":"LT","name":"Kėdainiai","latitude":55.28333,"longitude":23.96667}
+{"source_id":66600,"state_id":1604,"country_code":"LT","name":"Gargždai","latitude":55.70951,"longitude":21.39441}
+{"source_id":66644,"state_id":1604,"country_code":"LT","name":"Neringa","latitude":55.36667,"longitude":21.06667}
+{"source_id":66645,"state_id":1604,"country_code":"LT","name":"Nida","latitude":55.3086,"longitude":20.99651}
+{"source_id":66660,"state_id":1604,"country_code":"LT","name":"Priekulė","latitude":55.55427,"longitude":21.31903}
+{"source_id":66670,"state_id":1604,"country_code":"LT","name":"Rusnė","latitude":55.2982,"longitude":21.3712}
+{"source_id":66681,"state_id":1604,"country_code":"LT","name":"Skuodas","latitude":56.26667,"longitude":21.53333}
+{"source_id":66718,"state_id":1604,"country_code":"LT","name":"Šventoji","latitude":56.0261,"longitude":21.08411}
+{"source_id":66722,"state_id":1604,"country_code":"LT","name":"Žemaičių Naumiestis","latitude":55.35941,"longitude":21.70364}
+{"source_id":66620,"state_id":5720,"country_code":"LT","name":"Klaipėda","latitude":55.71667,"longitude":21.11667}
+{"source_id":66622,"state_id":1571,"country_code":"LT","name":"Kretinga","latitude":55.8888,"longitude":21.24448}
+{"source_id":66673,"state_id":1571,"country_code":"LT","name":"Salantai","latitude":56.0565,"longitude":21.5689}
+{"source_id":66625,"state_id":1585,"country_code":"LT","name":"Kupiskis","latitude":55.84027,"longitude":24.97976}
+{"source_id":66695,"state_id":1611,"country_code":"LT","name":"Veisiejai","latitude":54.1011,"longitude":23.69614}
+{"source_id":66613,"state_id":1610,"country_code":"LT","name":"Kalvarija Municipality","latitude":54.41468,"longitude":23.22484}
+{"source_id":66618,"state_id":1610,"country_code":"LT","name":"Kazlų Rūda Municipality","latitude":54.74751,"longitude":23.49272}
+{"source_id":66623,"state_id":1610,"country_code":"LT","name":"Kudirkos Naumiestis","latitude":54.77353,"longitude":22.86138}
+{"source_id":66634,"state_id":1610,"country_code":"LT","name":"Marijampolė","latitude":54.55991,"longitude":23.35412}
+{"source_id":66635,"state_id":1610,"country_code":"LT","name":"Marijampolė Municipality","latitude":54.56667,"longitude":23.35}
+{"source_id":66672,"state_id":1610,"country_code":"LT","name":"Sakiai","latitude":54.95,"longitude":23.05}
+{"source_id":66699,"state_id":1610,"country_code":"LT","name":"Vilkaviskis","latitude":54.65167,"longitude":23.03222}
+{"source_id":66700,"state_id":1610,"country_code":"LT","name":"Vilkaviškis District Municipality","latitude":54.65,"longitude":23.03333}
+{"source_id":66637,"state_id":1557,"country_code":"LT","name":"Mazeikiai","latitude":56.31667,"longitude":22.33333}
+{"source_id":66675,"state_id":1557,"country_code":"LT","name":"Seda","latitude":56.16854,"longitude":22.09071}
+{"source_id":66697,"state_id":1557,"country_code":"LT","name":"Viekšniai","latitude":56.23598,"longitude":22.51667}
+{"source_id":66639,"state_id":1582,"country_code":"LT","name":"Moletai","latitude":55.23333,"longitude":25.41667}
+{"source_id":66633,"state_id":1595,"country_code":"LT","name":"Linkuva","latitude":56.08596,"longitude":23.97061}
+{"source_id":66650,"state_id":1588,"country_code":"LT","name":"Palanga","latitude":55.9175,"longitude":21.06861}
+{"source_id":66651,"state_id":5721,"country_code":"LT","name":"Panevėžys","latitude":55.73333,"longitude":24.35}
+{"source_id":66646,"state_id":1614,"country_code":"LT","name":"Obeliai","latitude":55.96895,"longitude":25.15648}
+{"source_id":66653,"state_id":1614,"country_code":"LT","name":"Panevėžys District Municipality","latitude":55.73301,"longitude":24.37609}
+{"source_id":66654,"state_id":1614,"country_code":"LT","name":"Pasvalys","latitude":56.06667,"longitude":24.4}
+{"source_id":66665,"state_id":1614,"country_code":"LT","name":"Ramygala","latitude":55.514,"longitude":24.3}
+{"source_id":66669,"state_id":1614,"country_code":"LT","name":"Rokiškis","latitude":55.96667,"longitude":25.58333}
+{"source_id":66657,"state_id":1553,"country_code":"LT","name":"Plateliai","latitude":56.04657,"longitude":21.81615}
+{"source_id":66658,"state_id":1553,"country_code":"LT","name":"Plunge","latitude":55.91139,"longitude":21.84417}
+{"source_id":66605,"state_id":1578,"country_code":"LT","name":"Jieznas","latitude":54.59937,"longitude":24.17593}
+{"source_id":66662,"state_id":1568,"country_code":"LT","name":"Radviliskis","latitude":55.81667,"longitude":23.53333}
+{"source_id":66710,"state_id":1568,"country_code":"LT","name":"Šeduva","latitude":55.7493,"longitude":23.7561}
+{"source_id":66584,"state_id":1587,"country_code":"LT","name":"Ariogala","latitude":55.262,"longitude":23.477}
+{"source_id":66608,"state_id":1615,"country_code":"LT","name":"Juodupė","latitude":56.087,"longitude":25.607}
+{"source_id":66602,"state_id":1576,"country_code":"LT","name":"Gelgaudiškis","latitude":55.07688,"longitude":22.97699}
+{"source_id":66596,"state_id":1577,"country_code":"LT","name":"Eišiškės","latitude":54.17414,"longitude":24.99917}
+{"source_id":66619,"state_id":1609,"country_code":"LT","name":"Kelmė","latitude":55.63333,"longitude":22.93333}
+{"source_id":66649,"state_id":1609,"country_code":"LT","name":"Pakruojis","latitude":55.96667,"longitude":23.86667}
+{"source_id":66712,"state_id":1609,"country_code":"LT","name":"Šiauliai","latitude":55.93333,"longitude":23.31667}
+{"source_id":66688,"state_id":1609,"country_code":"LT","name":"Tytuvėnėliai","latitude":55.62345,"longitude":23.17162}
+{"source_id":66627,"state_id":5724,"country_code":"LT","name":"Kuršėnai","latitude":56.00318,"longitude":22.93662}
+{"source_id":66715,"state_id":1613,"country_code":"LT","name":"Šilalė","latitude":55.46667,"longitude":22.2}
+{"source_id":66677,"state_id":1607,"country_code":"LT","name":"Silute","latitude":55.34889,"longitude":21.48306}
+{"source_id":66647,"state_id":1560,"country_code":"LT","name":"Pabradė","latitude":54.981,"longitude":25.761}
+{"source_id":66720,"state_id":1560,"country_code":"LT","name":"Švenčionėliai","latitude":55.16163,"longitude":26.00177}
+{"source_id":66648,"state_id":1573,"country_code":"LT","name":"Pagėgiai","latitude":55.134,"longitude":21.90446}
+{"source_id":66590,"state_id":1572,"country_code":"LT","name":"Būgai","latitude":55.41387,"longitude":22.60894}
+{"source_id":66683,"state_id":1572,"country_code":"LT","name":"Taurage","latitude":55.25222,"longitude":22.28972}
+{"source_id":66668,"state_id":1608,"country_code":"LT","name":"Rietavas","latitude":55.72375,"longitude":21.93266}
+{"source_id":66685,"state_id":1608,"country_code":"LT","name":"Telsiai","latitude":55.98139,"longitude":22.24722}
+{"source_id":66693,"state_id":1608,"country_code":"LT","name":"Varniai","latitude":55.74435,"longitude":22.37251}
+{"source_id":66585,"state_id":1593,"country_code":"LT","name":"Aukstadvaris","latitude":54.57946,"longitude":24.52683}
+{"source_id":66671,"state_id":1593,"country_code":"LT","name":"Rūdiškės","latitude":54.51609,"longitude":24.83084}
+{"source_id":66687,"state_id":1593,"country_code":"LT","name":"Trakai","latitude":54.63783,"longitude":24.93433}
+{"source_id":66689,"state_id":1596,"country_code":"LT","name":"Ukmerge","latitude":55.25,"longitude":24.75}
+{"source_id":66691,"state_id":1598,"country_code":"LT","name":"Utena","latitude":55.49764,"longitude":25.59918}
+{"source_id":66582,"state_id":1621,"country_code":"LT","name":"Anykščiai","latitude":55.52557,"longitude":25.10264}
+{"source_id":66604,"state_id":1621,"country_code":"LT","name":"Ignalina","latitude":55.35,"longitude":26.16667}
+{"source_id":66628,"state_id":1620,"country_code":"LT","name":"Kybartai","latitude":54.63858,"longitude":22.76316}
+{"source_id":66705,"state_id":1620,"country_code":"LT","name":"Virbalis","latitude":54.62858,"longitude":22.82272}
+{"source_id":66643,"state_id":5725,"country_code":"LT","name":"Nemenčinė","latitude":54.84776,"longitude":25.46992}
+{"source_id":66680,"state_id":5725,"country_code":"LT","name":"Skaidiškės","latitude":54.61398,"longitude":25.39573}
+{"source_id":66586,"state_id":1606,"country_code":"LT","name":"Baltoji Vokė","latitude":54.60002,"longitude":25.19318}
+{"source_id":66599,"state_id":1606,"country_code":"LT","name":"Fabijoniškės","latitude":54.73333,"longitude":25.24167}
+{"source_id":66603,"state_id":1606,"country_code":"LT","name":"Grigiškės","latitude":54.68333,"longitude":25.08333}
+{"source_id":66610,"state_id":1606,"country_code":"LT","name":"Justiniškės","latitude":54.71664,"longitude":25.2174}
+{"source_id":66631,"state_id":1606,"country_code":"LT","name":"Lazdynai","latitude":54.66815,"longitude":25.20684}
+{"source_id":66632,"state_id":1606,"country_code":"LT","name":"Lentvaris","latitude":54.64364,"longitude":25.05162}
+{"source_id":66641,"state_id":1606,"country_code":"LT","name":"Naujamiestis","latitude":54.67951,"longitude":25.26855}
+{"source_id":66655,"state_id":1606,"country_code":"LT","name":"Pašilaičiai","latitude":54.73429,"longitude":25.21912}
+{"source_id":66656,"state_id":1606,"country_code":"LT","name":"Pilaitė","latitude":54.69981,"longitude":25.18393}
+{"source_id":66667,"state_id":1606,"country_code":"LT","name":"Rasos","latitude":54.67877,"longitude":25.31173}
+{"source_id":66709,"state_id":1606,"country_code":"LT","name":"Šalčininkai","latitude":54.3,"longitude":25.38333}
+{"source_id":66676,"state_id":1606,"country_code":"LT","name":"Senieji Trakai","latitude":54.609,"longitude":24.98}
+{"source_id":66711,"state_id":1606,"country_code":"LT","name":"Šeškinė","latitude":54.70972,"longitude":25.25053}
+{"source_id":66679,"state_id":1606,"country_code":"LT","name":"Sirvintos","latitude":55.05,"longitude":24.95}
+{"source_id":66682,"state_id":1606,"country_code":"LT","name":"Svencionys","latitude":55.15,"longitude":26.16667}
+{"source_id":66698,"state_id":1606,"country_code":"LT","name":"Vievis","latitude":54.76667,"longitude":24.8}
+{"source_id":66702,"state_id":1606,"country_code":"LT","name":"Vilkpėdė","latitude":54.66969,"longitude":25.2477}
+{"source_id":66703,"state_id":1606,"country_code":"LT","name":"Vilnius","latitude":54.68916,"longitude":25.2798}
+{"source_id":66704,"state_id":1606,"country_code":"LT","name":"Vilnius District Municipality","latitude":54.73333,"longitude":25.38333}
+{"source_id":66706,"state_id":1564,"country_code":"LT","name":"Visaginas","latitude":55.6,"longitude":26.41667}
+{"source_id":66707,"state_id":1619,"country_code":"LT","name":"Zarasai","latitude":55.73333,"longitude":26.25}

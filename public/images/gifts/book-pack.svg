@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="34" y1="22" x2="600" y2="385" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EEE4D3"/><stop offset="1" stop-color="#CBB69C"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h640v400H0z"/>
+  <path d="M0 318c132-44 236-43 329-7 93 37 185 40 311 1v88H0v-82Z" fill="#7E6C57" fill-opacity=".18"/>
+  <circle cx="506" cy="93" r="106" fill="#FFF" fill-opacity=".2"/>
+  <path d="M156 115c50-14 102-12 155 7v191c-52-19-104-21-155-7V115Z" fill="#394B54"/>
+  <path d="M311 122c51-20 104-23 158-8v191c-55-15-108-12-158 8V122Z" fill="#A46048"/>
+  <path d="M311 122v191M175 146c37-8 73-6 108 7M175 169c37-8 73-6 108 7M347 153c35-13 72-16 110-9M347 177c35-13 72-16 110-9" stroke="#F0DFC1" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+  <path d="M212 224c20-34 40-46 61-39-5 29-23 47-54 54M392 232c-17-33-16-57 4-72 24 18 30 42 17 72" fill="#88947A"/>
+  <path d="M232 254c29-20 54-30 78-31M377 261c-18-21-36-39-57-54" stroke="#E8D6B7" stroke-width="4" stroke-linecap="round"/>
+  <path d="M278 319h69" stroke="#6D5442" stroke-width="6" stroke-linecap="round"/>
+  <text x="320" y="365" fill="#4C4D48" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="3" text-anchor="middle">A NEW CHAPTER</text>
+</svg>

@@ -1,0 +1,237 @@
+{"source_id":8233,"state_id":460,"country_code":"BA","name":"Brčko","latitude":44.86995,"longitude":18.81012}
+{"source_id":8230,"state_id":460,"country_code":"BA","name":"Brka","latitude":44.82837,"longitude":18.7242}
+{"source_id":8217,"state_id":467,"country_code":"BA","name":"Banovići","latitude":44.40596,"longitude":18.52648}
+{"source_id":8218,"state_id":467,"country_code":"BA","name":"Barice","latitude":44.54065,"longitude":18.48069}
+{"source_id":8219,"state_id":467,"country_code":"BA","name":"Bihać","latitude":44.81694,"longitude":15.87083}
+{"source_id":8220,"state_id":467,"country_code":"BA","name":"Bijela","latitude":43.60871,"longitude":17.95078}
+{"source_id":8222,"state_id":467,"country_code":"BA","name":"Bila","latitude":43.78265,"longitude":16.92676}
+{"source_id":8224,"state_id":467,"country_code":"BA","name":"Blagaj","latitude":43.25892,"longitude":17.88815}
+{"source_id":8226,"state_id":467,"country_code":"BA","name":"Bosanska Krupa","latitude":44.8825,"longitude":16.15139}
+{"source_id":8227,"state_id":467,"country_code":"BA","name":"Bosanski Petrovac","latitude":44.55537,"longitude":16.36897}
+{"source_id":8228,"state_id":467,"country_code":"BA","name":"Bosansko Grahovo","latitude":44.17944,"longitude":16.36389}
+{"source_id":8229,"state_id":467,"country_code":"BA","name":"Breza","latitude":44.01862,"longitude":18.26063}
+{"source_id":8234,"state_id":467,"country_code":"BA","name":"Bugojno","latitude":44.05722,"longitude":17.45083}
+{"source_id":8235,"state_id":467,"country_code":"BA","name":"Busovača","latitude":44.09769,"longitude":17.8783}
+{"source_id":8236,"state_id":467,"country_code":"BA","name":"Bužim","latitude":45.05361,"longitude":16.03254}
+{"source_id":8431,"state_id":467,"country_code":"BA","name":"Čapljina","latitude":43.12139,"longitude":17.68444}
+{"source_id":8237,"state_id":467,"country_code":"BA","name":"Cazin","latitude":44.96694,"longitude":15.94306}
+{"source_id":8433,"state_id":467,"country_code":"BA","name":"Čelić","latitude":44.72524,"longitude":18.81474}
+{"source_id":8238,"state_id":467,"country_code":"BA","name":"Cim","latitude":43.35401,"longitude":17.78045}
+{"source_id":8435,"state_id":467,"country_code":"BA","name":"Čitluk","latitude":43.22861,"longitude":17.70083}
+{"source_id":8429,"state_id":467,"country_code":"BA","name":"Ćoralići","latitude":45.00694,"longitude":15.87194}
+{"source_id":8239,"state_id":467,"country_code":"BA","name":"Crnići","latitude":43.13156,"longitude":17.86452}
+{"source_id":8241,"state_id":467,"country_code":"BA","name":"Divičani","latitude":44.36682,"longitude":17.32678}
+{"source_id":8243,"state_id":467,"country_code":"BA","name":"Dobrinje","latitude":44.05008,"longitude":18.11958}
+{"source_id":8245,"state_id":467,"country_code":"BA","name":"Domaljevac","latitude":45.0611,"longitude":18.58612}
+{"source_id":8246,"state_id":467,"country_code":"BA","name":"Donja Dubica","latitude":45.07559,"longitude":18.41023}
+{"source_id":8247,"state_id":467,"country_code":"BA","name":"Donja Mahala","latitude":45.04327,"longitude":18.66996}
+{"source_id":8248,"state_id":467,"country_code":"BA","name":"Donja Međiđa","latitude":44.80235,"longitude":18.40477}
+{"source_id":8249,"state_id":467,"country_code":"BA","name":"Donji Vakuf","latitude":44.14361,"longitude":17.4}
+{"source_id":8250,"state_id":467,"country_code":"BA","name":"Drežnica","latitude":43.52891,"longitude":17.2812}
+{"source_id":8251,"state_id":467,"country_code":"BA","name":"Drinovci","latitude":43.35454,"longitude":17.32536}
+{"source_id":8252,"state_id":467,"country_code":"BA","name":"Drvar","latitude":44.37389,"longitude":16.38083}
+{"source_id":8253,"state_id":467,"country_code":"BA","name":"Dubrave Donje","latitude":44.4806,"longitude":18.69709}
+{"source_id":8254,"state_id":467,"country_code":"BA","name":"Dubrave Gornje","latitude":44.47229,"longitude":18.72685}
+{"source_id":8255,"state_id":467,"country_code":"BA","name":"Dubravica","latitude":44.44131,"longitude":18.11883}
+{"source_id":8257,"state_id":467,"country_code":"BA","name":"Fojnica","latitude":43.95952,"longitude":17.90288}
+{"source_id":8260,"state_id":467,"country_code":"BA","name":"Glamoč","latitude":44.04583,"longitude":16.84861}
+{"source_id":8261,"state_id":467,"country_code":"BA","name":"Gnojnica","latitude":44.62058,"longitude":18.44684}
+{"source_id":8262,"state_id":467,"country_code":"BA","name":"Goražde","latitude":43.66795,"longitude":18.97564}
+{"source_id":8263,"state_id":467,"country_code":"BA","name":"Gorica","latitude":43.41833,"longitude":17.285}
+{"source_id":8264,"state_id":467,"country_code":"BA","name":"Gornja Breza","latitude":44.03758,"longitude":18.24564}
+{"source_id":8265,"state_id":467,"country_code":"BA","name":"Gornja Koprivna","latitude":45.01091,"longitude":15.95487}
+{"source_id":8266,"state_id":467,"country_code":"BA","name":"Gornja Tuzla","latitude":44.55659,"longitude":18.76159}
+{"source_id":8267,"state_id":467,"country_code":"BA","name":"Gornje Moštre","latitude":44.01911,"longitude":18.15477}
+{"source_id":8268,"state_id":467,"country_code":"BA","name":"Gornje Živinice","latitude":44.42921,"longitude":18.61667}
+{"source_id":8269,"state_id":467,"country_code":"BA","name":"Gornji Vakuf","latitude":43.93806,"longitude":17.58833}
+{"source_id":8270,"state_id":467,"country_code":"BA","name":"Gostovići","latitude":44.41124,"longitude":18.17029}
+{"source_id":8273,"state_id":467,"country_code":"BA","name":"Gračanica","latitude":43.73333,"longitude":18.28333}
+{"source_id":8271,"state_id":467,"country_code":"BA","name":"Gradačac","latitude":44.87851,"longitude":18.42764}
+{"source_id":8274,"state_id":467,"country_code":"BA","name":"Gromiljak","latitude":43.96668,"longitude":18.05504}
+{"source_id":8275,"state_id":467,"country_code":"BA","name":"Grude","latitude":43.37208,"longitude":17.41449}
+{"source_id":8276,"state_id":467,"country_code":"BA","name":"Hadžići","latitude":43.82222,"longitude":18.20667}
+{"source_id":8277,"state_id":467,"country_code":"BA","name":"Hercegovačko-Neretvanski Kanton","latitude":43.45722,"longitude":17.8125}
+{"source_id":8279,"state_id":467,"country_code":"BA","name":"Hotonj","latitude":43.89341,"longitude":18.37751}
+{"source_id":8281,"state_id":467,"country_code":"BA","name":"Ilići","latitude":43.34765,"longitude":17.76848}
+{"source_id":164472,"state_id":467,"country_code":"BA","name":"Ilidža","latitude":43.83148,"longitude":18.30697}
+{"source_id":8280,"state_id":467,"country_code":"BA","name":"Ilijaš","latitude":43.95128,"longitude":18.27128}
+{"source_id":8283,"state_id":467,"country_code":"BA","name":"Izačić","latitude":44.87485,"longitude":15.78256}
+{"source_id":8284,"state_id":467,"country_code":"BA","name":"Jablanica","latitude":43.66028,"longitude":17.76167}
+{"source_id":8285,"state_id":467,"country_code":"BA","name":"Jajce","latitude":44.34203,"longitude":17.27059}
+{"source_id":8287,"state_id":467,"country_code":"BA","name":"Jelah","latitude":44.654,"longitude":17.95897}
+{"source_id":8288,"state_id":467,"country_code":"BA","name":"Jezerski","latitude":44.98172,"longitude":16.09447}
+{"source_id":8293,"state_id":467,"country_code":"BA","name":"Kačuni","latitude":44.06433,"longitude":17.93894}
+{"source_id":8289,"state_id":467,"country_code":"BA","name":"Kakanj","latitude":44.13311,"longitude":18.12292}
+{"source_id":8291,"state_id":467,"country_code":"BA","name":"Kanton Sarajevo","latitude":43.84333,"longitude":18.24222}
+{"source_id":8292,"state_id":467,"country_code":"BA","name":"Karadaglije","latitude":44.57065,"longitude":18.01775}
+{"source_id":8294,"state_id":467,"country_code":"BA","name":"Kiseljak","latitude":44.48904,"longitude":18.56982}
+{"source_id":8295,"state_id":467,"country_code":"BA","name":"Kladanj","latitude":44.22669,"longitude":18.69274}
+{"source_id":8296,"state_id":467,"country_code":"BA","name":"Ključ","latitude":44.53251,"longitude":16.77682}
+{"source_id":8299,"state_id":467,"country_code":"BA","name":"Kobilja Glava","latitude":43.88188,"longitude":18.38864}
+{"source_id":8306,"state_id":467,"country_code":"BA","name":"Kočerin","latitude":43.39005,"longitude":17.48552}
+{"source_id":8300,"state_id":467,"country_code":"BA","name":"Konjic","latitude":43.65126,"longitude":17.96082}
+{"source_id":8304,"state_id":467,"country_code":"BA","name":"Kovači","latitude":44.44874,"longitude":18.20521}
+{"source_id":8310,"state_id":467,"country_code":"BA","name":"Liješnica","latitude":44.49497,"longitude":18.07644}
+{"source_id":8311,"state_id":467,"country_code":"BA","name":"Livno","latitude":43.82695,"longitude":17.00746}
+{"source_id":8313,"state_id":467,"country_code":"BA","name":"Ljubuški","latitude":43.19694,"longitude":17.545}
+{"source_id":8314,"state_id":467,"country_code":"BA","name":"Lokvine","latitude":44.20466,"longitude":17.85665}
+{"source_id":8316,"state_id":467,"country_code":"BA","name":"Lukavac","latitude":44.54245,"longitude":18.52618}
+{"source_id":8317,"state_id":467,"country_code":"BA","name":"Lukavica","latitude":44.76452,"longitude":18.16887}
+{"source_id":8318,"state_id":467,"country_code":"BA","name":"Maglaj","latitude":44.54771,"longitude":18.10003}
+{"source_id":8320,"state_id":467,"country_code":"BA","name":"Mahala","latitude":44.01194,"longitude":18.25528}
+{"source_id":8321,"state_id":467,"country_code":"BA","name":"Mala Kladuša","latitude":45.13443,"longitude":15.85217}
+{"source_id":8322,"state_id":467,"country_code":"BA","name":"Malešići","latitude":44.73824,"longitude":18.27335}
+{"source_id":8327,"state_id":467,"country_code":"BA","name":"Mionica","latitude":44.86646,"longitude":18.46603}
+{"source_id":8329,"state_id":467,"country_code":"BA","name":"Mostar","latitude":43.34333,"longitude":17.80806}
+{"source_id":8330,"state_id":467,"country_code":"BA","name":"Mramor","latitude":44.59234,"longitude":18.56458}
+{"source_id":8332,"state_id":467,"country_code":"BA","name":"Neum","latitude":42.92333,"longitude":17.61556}
+{"source_id":8336,"state_id":467,"country_code":"BA","name":"Novi Šeher","latitude":44.51031,"longitude":18.02624}
+{"source_id":8335,"state_id":467,"country_code":"BA","name":"Novi Travnik","latitude":44.17133,"longitude":17.65816}
+{"source_id":8338,"state_id":467,"country_code":"BA","name":"Odžak","latitude":45.02461,"longitude":18.32107}
+{"source_id":8339,"state_id":467,"country_code":"BA","name":"Olovo","latitude":44.1277,"longitude":18.58065}
+{"source_id":8340,"state_id":467,"country_code":"BA","name":"Omanjska","latitude":44.69831,"longitude":17.95757}
+{"source_id":8344,"state_id":467,"country_code":"BA","name":"Orahovica Donja","latitude":44.65345,"longitude":18.36951}
+{"source_id":8345,"state_id":467,"country_code":"BA","name":"Orašac","latitude":44.63039,"longitude":16.07443}
+{"source_id":8346,"state_id":467,"country_code":"BA","name":"Orašje","latitude":45.03366,"longitude":18.69334}
+{"source_id":8347,"state_id":467,"country_code":"BA","name":"Orguz","latitude":43.77414,"longitude":16.86329}
+{"source_id":8348,"state_id":467,"country_code":"BA","name":"Ostrožac","latitude":44.90866,"longitude":15.94045}
+{"source_id":8349,"state_id":467,"country_code":"BA","name":"Otoka","latitude":44.96,"longitude":16.17917}
+{"source_id":8351,"state_id":467,"country_code":"BA","name":"Pajić Polje","latitude":43.97583,"longitude":17.5275}
+{"source_id":8353,"state_id":467,"country_code":"BA","name":"Pazarić","latitude":43.78882,"longitude":18.16049}
+{"source_id":8356,"state_id":467,"country_code":"BA","name":"Peći","latitude":44.63139,"longitude":16.7825}
+{"source_id":8357,"state_id":467,"country_code":"BA","name":"Pećigrad","latitude":45.05444,"longitude":15.89694}
+{"source_id":8359,"state_id":467,"country_code":"BA","name":"Pjanići","latitude":44.98568,"longitude":15.82304}
+{"source_id":8361,"state_id":467,"country_code":"BA","name":"Podhum","latitude":43.72295,"longitude":16.99887}
+{"source_id":8362,"state_id":467,"country_code":"BA","name":"Podzvizd","latitude":45.17417,"longitude":15.87361}
+{"source_id":8363,"state_id":467,"country_code":"BA","name":"Polje","latitude":43.88014,"longitude":18.07452}
+{"source_id":8364,"state_id":467,"country_code":"BA","name":"Polje-Bijela","latitude":43.63299,"longitude":17.97216}
+{"source_id":8366,"state_id":467,"country_code":"BA","name":"Potoci","latitude":43.40953,"longitude":17.87855}
+{"source_id":8370,"state_id":467,"country_code":"BA","name":"Prozor","latitude":43.82222,"longitude":17.60917}
+{"source_id":8371,"state_id":467,"country_code":"BA","name":"Puračić","latitude":44.54562,"longitude":18.47865}
+{"source_id":8372,"state_id":467,"country_code":"BA","name":"Radišići","latitude":43.22302,"longitude":17.54056}
+{"source_id":8373,"state_id":467,"country_code":"BA","name":"Rodoč","latitude":43.31453,"longitude":17.8029}
+{"source_id":8376,"state_id":467,"country_code":"BA","name":"Rumboci","latitude":43.83154,"longitude":17.50273}
+{"source_id":8377,"state_id":467,"country_code":"BA","name":"Sanica","latitude":44.61354,"longitude":16.64062}
+{"source_id":8378,"state_id":467,"country_code":"BA","name":"Sanski Most","latitude":44.7667,"longitude":16.667}
+{"source_id":8379,"state_id":467,"country_code":"BA","name":"Sapna","latitude":44.5038,"longitude":18.99818}
+{"source_id":8380,"state_id":467,"country_code":"BA","name":"Sarajevo","latitude":43.84864,"longitude":18.35644}
+{"source_id":8438,"state_id":467,"country_code":"BA","name":"Šerići","latitude":44.46674,"longitude":18.5637}
+{"source_id":8440,"state_id":467,"country_code":"BA","name":"Široki Brijeg","latitude":43.3829,"longitude":17.59416}
+{"source_id":8381,"state_id":467,"country_code":"BA","name":"Skokovi","latitude":45.03139,"longitude":15.91444}
+{"source_id":8382,"state_id":467,"country_code":"BA","name":"Sladna","latitude":44.72897,"longitude":18.42575}
+{"source_id":8384,"state_id":467,"country_code":"BA","name":"Solina","latitude":44.56226,"longitude":18.69322}
+{"source_id":8387,"state_id":467,"country_code":"BA","name":"Srebrenik","latitude":44.70819,"longitude":18.48834}
+{"source_id":8390,"state_id":467,"country_code":"BA","name":"Stijena","latitude":44.9363,"longitude":16.02224}
+{"source_id":8391,"state_id":467,"country_code":"BA","name":"Stjepan-Polje","latitude":44.71634,"longitude":18.25783}
+{"source_id":8392,"state_id":467,"country_code":"BA","name":"Stolac","latitude":43.084,"longitude":17.95995}
+{"source_id":8441,"state_id":467,"country_code":"BA","name":"Šturlić","latitude":45.06389,"longitude":15.77806}
+{"source_id":8442,"state_id":467,"country_code":"BA","name":"Šumatac","latitude":45.09743,"longitude":15.85818}
+{"source_id":8394,"state_id":467,"country_code":"BA","name":"Tasovčići","latitude":43.11333,"longitude":17.72}
+{"source_id":8396,"state_id":467,"country_code":"BA","name":"Tešanj","latitude":44.61191,"longitude":17.98552}
+{"source_id":8397,"state_id":467,"country_code":"BA","name":"Tešanjka","latitude":44.67228,"longitude":18.01109}
+{"source_id":8398,"state_id":467,"country_code":"BA","name":"Todorovo","latitude":45.08833,"longitude":15.93083}
+{"source_id":8399,"state_id":467,"country_code":"BA","name":"Tojšići","latitude":44.50133,"longitude":18.78523}
+{"source_id":8400,"state_id":467,"country_code":"BA","name":"Tomislavgrad","latitude":43.71849,"longitude":17.22515}
+{"source_id":8401,"state_id":467,"country_code":"BA","name":"Travnik","latitude":44.22637,"longitude":17.66583}
+{"source_id":8404,"state_id":467,"country_code":"BA","name":"Tržačka Raštela","latitude":44.97597,"longitude":15.78489}
+{"source_id":8405,"state_id":467,"country_code":"BA","name":"Turbe","latitude":44.24352,"longitude":17.57499}
+{"source_id":8406,"state_id":467,"country_code":"BA","name":"Tuzla","latitude":44.53842,"longitude":18.66709}
+{"source_id":8408,"state_id":467,"country_code":"BA","name":"Ustikolina","latitude":43.58338,"longitude":18.79106}
+{"source_id":8409,"state_id":467,"country_code":"BA","name":"Vareš","latitude":44.16444,"longitude":18.32833}
+{"source_id":8410,"state_id":467,"country_code":"BA","name":"Varoška Rijeka","latitude":45.08936,"longitude":16.01906}
+{"source_id":8411,"state_id":467,"country_code":"BA","name":"Velagići","latitude":44.55618,"longitude":16.73349}
+{"source_id":8412,"state_id":467,"country_code":"BA","name":"Velika Kladuša","latitude":45.18497,"longitude":15.80579}
+{"source_id":8414,"state_id":467,"country_code":"BA","name":"Vidoši","latitude":43.77139,"longitude":17.02833}
+{"source_id":8415,"state_id":467,"country_code":"BA","name":"Visoko","latitude":43.98889,"longitude":18.17806}
+{"source_id":8416,"state_id":467,"country_code":"BA","name":"Vitez","latitude":44.15424,"longitude":17.79009}
+{"source_id":8417,"state_id":467,"country_code":"BA","name":"Vitina","latitude":43.2375,"longitude":17.48389}
+{"source_id":8420,"state_id":467,"country_code":"BA","name":"Vogošća","latitude":43.90225,"longitude":18.34438}
+{"source_id":8421,"state_id":467,"country_code":"BA","name":"Voljevac","latitude":43.87873,"longitude":17.65861}
+{"source_id":8422,"state_id":467,"country_code":"BA","name":"Vrnograč","latitude":45.16369,"longitude":15.95444}
+{"source_id":8423,"state_id":467,"country_code":"BA","name":"Vukovije Donje","latitude":44.46209,"longitude":18.74941}
+{"source_id":8424,"state_id":467,"country_code":"BA","name":"Zabrišće","latitude":43.79224,"longitude":16.94224}
+{"source_id":8425,"state_id":467,"country_code":"BA","name":"Zavidovići","latitude":44.44583,"longitude":18.14972}
+{"source_id":8426,"state_id":467,"country_code":"BA","name":"Zborište","latitude":45.14593,"longitude":16.01728}
+{"source_id":8443,"state_id":467,"country_code":"BA","name":"Željezno Polje","latitude":44.39875,"longitude":17.94103}
+{"source_id":8427,"state_id":467,"country_code":"BA","name":"Zenica","latitude":44.20169,"longitude":17.90397}
+{"source_id":8444,"state_id":467,"country_code":"BA","name":"Žepče","latitude":44.42667,"longitude":18.03778}
+{"source_id":8445,"state_id":467,"country_code":"BA","name":"Živinice","latitude":44.44929,"longitude":18.64978}
+{"source_id":8215,"state_id":470,"country_code":"BA","name":"Balatun","latitude":44.86332,"longitude":19.33931}
+{"source_id":8216,"state_id":470,"country_code":"BA","name":"Banja Luka","latitude":44.77842,"longitude":17.19386}
+{"source_id":8221,"state_id":470,"country_code":"BA","name":"Bijeljina","latitude":44.76583,"longitude":19.15083}
+{"source_id":8223,"state_id":470,"country_code":"BA","name":"Bileća","latitude":42.87645,"longitude":18.42967}
+{"source_id":8225,"state_id":470,"country_code":"BA","name":"Blatnica","latitude":44.48677,"longitude":17.82278}
+{"source_id":8231,"state_id":470,"country_code":"BA","name":"Brod","latitude":45.13747,"longitude":17.98722}
+{"source_id":8232,"state_id":470,"country_code":"BA","name":"Bronzani Majdan","latitude":44.79237,"longitude":16.94039}
+{"source_id":8430,"state_id":470,"country_code":"BA","name":"Čajniče","latitude":43.55712,"longitude":19.07186}
+{"source_id":8434,"state_id":470,"country_code":"BA","name":"Čečava","latitude":44.67961,"longitude":17.7578}
+{"source_id":8432,"state_id":470,"country_code":"BA","name":"Čelinac","latitude":44.72453,"longitude":17.32431}
+{"source_id":8240,"state_id":470,"country_code":"BA","name":"Derventa","latitude":44.97839,"longitude":17.90779}
+{"source_id":8242,"state_id":470,"country_code":"BA","name":"Doboj","latitude":44.75944,"longitude":18.065}
+{"source_id":8244,"state_id":470,"country_code":"BA","name":"Dobrljin","latitude":45.15106,"longitude":16.47869}
+{"source_id":164473,"state_id":470,"country_code":"BA","name":"Donji Dubovik","latitude":44.89021,"longitude":16.3251}
+{"source_id":164474,"state_id":470,"country_code":"BA","name":"Drinić","latitude":44.50671,"longitude":16.46699}
+{"source_id":8256,"state_id":470,"country_code":"BA","name":"Dvorovi","latitude":44.80753,"longitude":19.25999}
+{"source_id":8258,"state_id":470,"country_code":"BA","name":"Foča","latitude":43.50646,"longitude":18.77854}
+{"source_id":8259,"state_id":470,"country_code":"BA","name":"Gacko","latitude":43.16722,"longitude":18.53528}
+{"source_id":164475,"state_id":470,"country_code":"BA","name":"Gornji Ribnik","latitude":44.41752,"longitude":16.8169}
+{"source_id":8272,"state_id":470,"country_code":"BA","name":"Gradiška","latitude":45.14484,"longitude":17.25453}
+{"source_id":8278,"state_id":470,"country_code":"BA","name":"Hiseti","latitude":44.76111,"longitude":17.17944}
+{"source_id":8282,"state_id":470,"country_code":"BA","name":"Istočni Mostar","latitude":43.42056,"longitude":18.00833}
+{"source_id":8286,"state_id":470,"country_code":"BA","name":"Janja","latitude":44.66554,"longitude":19.24691}
+{"source_id":8290,"state_id":470,"country_code":"BA","name":"Kalenderovci Donji","latitude":44.94673,"longitude":17.83785}
+{"source_id":8297,"state_id":470,"country_code":"BA","name":"Kneževo","latitude":44.49071,"longitude":17.38161}
+{"source_id":8298,"state_id":470,"country_code":"BA","name":"Knežica","latitude":45.10548,"longitude":16.67668}
+{"source_id":8301,"state_id":470,"country_code":"BA","name":"Koran","latitude":43.81038,"longitude":18.56999}
+{"source_id":8302,"state_id":470,"country_code":"BA","name":"Kostajnica","latitude":45.21956,"longitude":16.53929}
+{"source_id":8303,"state_id":470,"country_code":"BA","name":"Kotor Varoš","latitude":44.61831,"longitude":17.37204}
+{"source_id":8305,"state_id":470,"country_code":"BA","name":"Kozarska Dubica","latitude":45.17667,"longitude":16.80944}
+{"source_id":8307,"state_id":470,"country_code":"BA","name":"Krupa na Vrbasu","latitude":44.61875,"longitude":17.14351}
+{"source_id":8308,"state_id":470,"country_code":"BA","name":"Laktaši","latitude":44.90857,"longitude":17.30135}
+{"source_id":8309,"state_id":470,"country_code":"BA","name":"Lamovita","latitude":44.92018,"longitude":16.89933}
+{"source_id":8312,"state_id":470,"country_code":"BA","name":"Ljubinje","latitude":42.9512,"longitude":18.08702}
+{"source_id":8315,"state_id":470,"country_code":"BA","name":"Lopare","latitude":44.63498,"longitude":18.8434}
+{"source_id":8319,"state_id":470,"country_code":"BA","name":"Maglajani","latitude":44.94975,"longitude":17.35014}
+{"source_id":8323,"state_id":470,"country_code":"BA","name":"Marićka","latitude":44.86801,"longitude":16.8551}
+{"source_id":8324,"state_id":470,"country_code":"BA","name":"Maslovare","latitude":44.56594,"longitude":17.53216}
+{"source_id":8325,"state_id":470,"country_code":"BA","name":"Mejdan - Obilićevo","latitude":44.76324,"longitude":17.19012}
+{"source_id":8326,"state_id":470,"country_code":"BA","name":"Milići","latitude":44.17016,"longitude":19.09195}
+{"source_id":8328,"state_id":470,"country_code":"BA","name":"Modriča","latitude":44.95444,"longitude":18.30361}
+{"source_id":8331,"state_id":470,"country_code":"BA","name":"Mrkonjić Grad","latitude":44.41729,"longitude":17.08288}
+{"source_id":8333,"state_id":470,"country_code":"BA","name":"Nevesinje","latitude":43.25861,"longitude":18.11333}
+{"source_id":8334,"state_id":470,"country_code":"BA","name":"Novi Grad","latitude":45.04643,"longitude":16.37782}
+{"source_id":8337,"state_id":470,"country_code":"BA","name":"Obudovac","latitude":44.95215,"longitude":18.59869}
+{"source_id":8341,"state_id":470,"country_code":"BA","name":"Omarska","latitude":44.8917,"longitude":16.89814}
+{"source_id":8342,"state_id":470,"country_code":"BA","name":"Opština Oštra Luka","latitude":44.73278,"longitude":16.82861}
+{"source_id":8343,"state_id":470,"country_code":"BA","name":"Opština Višegrad","latitude":43.72167,"longitude":19.31361}
+{"source_id":8350,"state_id":470,"country_code":"BA","name":"Oštra Luka","latitude":44.99724,"longitude":18.58464}
+{"source_id":8352,"state_id":470,"country_code":"BA","name":"Pale","latitude":43.81664,"longitude":18.56949}
+{"source_id":8354,"state_id":470,"country_code":"BA","name":"Pelagićevo","latitude":44.90105,"longitude":18.59185}
+{"source_id":8355,"state_id":470,"country_code":"BA","name":"Petkovci","latitude":44.46849,"longitude":19.07466}
+{"source_id":164476,"state_id":470,"country_code":"BA","name":"Petrovo","latitude":44.62804,"longitude":18.35323}
+{"source_id":8358,"state_id":470,"country_code":"BA","name":"Piskavica","latitude":44.86717,"longitude":16.97464}
+{"source_id":8360,"state_id":470,"country_code":"BA","name":"Podbrdo","latitude":44.44189,"longitude":17.01495}
+{"source_id":8365,"state_id":470,"country_code":"BA","name":"Popovi","latitude":44.76547,"longitude":19.28667}
+{"source_id":8367,"state_id":470,"country_code":"BA","name":"Pribinić","latitude":44.6101,"longitude":17.68981}
+{"source_id":8368,"state_id":470,"country_code":"BA","name":"Priboj","latitude":44.60233,"longitude":18.93165}
+{"source_id":8369,"state_id":470,"country_code":"BA","name":"Prijedor","latitude":44.97991,"longitude":16.71401}
+{"source_id":8374,"state_id":470,"country_code":"BA","name":"Rogatica","latitude":43.79894,"longitude":19.00363}
+{"source_id":8375,"state_id":470,"country_code":"BA","name":"Rudo","latitude":43.61781,"longitude":19.36719}
+{"source_id":8436,"state_id":470,"country_code":"BA","name":"Šamac","latitude":45.05987,"longitude":18.46756}
+{"source_id":8437,"state_id":470,"country_code":"BA","name":"Šekovići","latitude":44.29896,"longitude":18.85532}
+{"source_id":8439,"state_id":470,"country_code":"BA","name":"Šipovo","latitude":44.28237,"longitude":17.08597}
+{"source_id":8383,"state_id":470,"country_code":"BA","name":"Sokolac","latitude":43.93817,"longitude":18.80079}
+{"source_id":8385,"state_id":470,"country_code":"BA","name":"Srbac","latitude":45.0973,"longitude":17.52331}
+{"source_id":8386,"state_id":470,"country_code":"BA","name":"Srebrenica","latitude":44.10748,"longitude":19.29669}
+{"source_id":8388,"state_id":470,"country_code":"BA","name":"Stanari","latitude":44.74475,"longitude":17.82714}
+{"source_id":8389,"state_id":470,"country_code":"BA","name":"Starcevica","latitude":44.75708,"longitude":17.21178}
+{"source_id":8393,"state_id":470,"country_code":"BA","name":"Svodna","latitude":45.0377,"longitude":16.54019}
+{"source_id":8395,"state_id":470,"country_code":"BA","name":"Teslić","latitude":44.60639,"longitude":17.85972}
+{"source_id":8402,"state_id":470,"country_code":"BA","name":"Trebinje","latitude":42.71197,"longitude":18.34362}
+{"source_id":8403,"state_id":470,"country_code":"BA","name":"Trn","latitude":44.85829,"longitude":17.23583}
+{"source_id":8407,"state_id":470,"country_code":"BA","name":"Ugljevik","latitude":44.66361,"longitude":19.02028}
+{"source_id":8413,"state_id":470,"country_code":"BA","name":"Velika Obarska","latitude":44.80461,"longitude":19.16183}
+{"source_id":8418,"state_id":470,"country_code":"BA","name":"Višegrad","latitude":43.7826,"longitude":19.29256}
+{"source_id":8419,"state_id":470,"country_code":"BA","name":"Vlasenica","latitude":44.18183,"longitude":18.94096}
+{"source_id":8446,"state_id":470,"country_code":"BA","name":"Živinice","latitude":44.54765,"longitude":17.37357}
+{"source_id":8428,"state_id":470,"country_code":"BA","name":"Zvornik","latitude":44.38605,"longitude":19.10247}

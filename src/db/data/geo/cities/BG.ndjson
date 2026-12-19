@@ -1,0 +1,504 @@
+{"source_id":9265,"state_id":4699,"country_code":"BG","name":"Bansko","latitude":41.8383,"longitude":23.48851}
+{"source_id":9270,"state_id":4699,"country_code":"BG","name":"Belitsa","latitude":41.95694,"longitude":23.5725}
+{"source_id":9275,"state_id":4699,"country_code":"BG","name":"Blagoevgrad","latitude":42.01667,"longitude":23.1}
+{"source_id":9329,"state_id":4699,"country_code":"BG","name":"Garmen","latitude":41.6,"longitude":23.81667}
+{"source_id":9335,"state_id":4699,"country_code":"BG","name":"Gotse Delchev","latitude":41.56667,"longitude":23.73333}
+{"source_id":9341,"state_id":4699,"country_code":"BG","name":"Hadzhidimovo","latitude":41.52222,"longitude":23.86861}
+{"source_id":9368,"state_id":4699,"country_code":"BG","name":"Kolarovo","latitude":41.36385,"longitude":23.10669}
+{"source_id":9374,"state_id":4699,"country_code":"BG","name":"Kresna","latitude":41.73333,"longitude":23.15}
+{"source_id":9422,"state_id":4699,"country_code":"BG","name":"Obshtina Bansko","latitude":41.8,"longitude":23.6}
+{"source_id":9425,"state_id":4699,"country_code":"BG","name":"Obshtina Belitsa","latitude":42.01667,"longitude":23.58333}
+{"source_id":9429,"state_id":4699,"country_code":"BG","name":"Obshtina Blagoevgrad","latitude":42.01667,"longitude":23.16667}
+{"source_id":9476,"state_id":4699,"country_code":"BG","name":"Obshtina Garmen","latitude":41.7,"longitude":23.85}
+{"source_id":9482,"state_id":4699,"country_code":"BG","name":"Obshtina Gotse Delchev","latitude":41.63333,"longitude":23.68333}
+{"source_id":9511,"state_id":4699,"country_code":"BG","name":"Obshtina Kresna","latitude":41.76667,"longitude":23.23333}
+{"source_id":9555,"state_id":4699,"country_code":"BG","name":"Obshtina Petrich","latitude":41.45,"longitude":23.16667}
+{"source_id":9571,"state_id":4699,"country_code":"BG","name":"Obshtina Razlog","latitude":41.95,"longitude":23.46667}
+{"source_id":9582,"state_id":4699,"country_code":"BG","name":"Obshtina Sandanski","latitude":41.56667,"longitude":23.45}
+{"source_id":9584,"state_id":4699,"country_code":"BG","name":"Obshtina Satovcha","latitude":41.59848,"longitude":24.00781}
+{"source_id":9589,"state_id":4699,"country_code":"BG","name":"Obshtina Simitli","latitude":41.88333,"longitude":23.16667}
+{"source_id":9603,"state_id":4699,"country_code":"BG","name":"Obshtina Strumyani","latitude":41.63333,"longitude":23.2}
+{"source_id":9633,"state_id":4699,"country_code":"BG","name":"Obshtina Yakoruda","latitude":42.08333,"longitude":23.7}
+{"source_id":9653,"state_id":4699,"country_code":"BG","name":"Petrich","latitude":41.39846,"longitude":23.20702}
+{"source_id":9670,"state_id":4699,"country_code":"BG","name":"Razlog","latitude":41.8863,"longitude":23.46714}
+{"source_id":9681,"state_id":4699,"country_code":"BG","name":"Sandanski","latitude":41.56667,"longitude":23.28333}
+{"source_id":9686,"state_id":4699,"country_code":"BG","name":"Satovcha","latitude":41.61667,"longitude":23.98333}
+{"source_id":9694,"state_id":4699,"country_code":"BG","name":"Simitli","latitude":41.88333,"longitude":23.11667}
+{"source_id":9705,"state_id":4699,"country_code":"BG","name":"Stara Kresna","latitude":41.8,"longitude":23.18333}
+{"source_id":9711,"state_id":4699,"country_code":"BG","name":"Strumyani","latitude":41.6384659,"longitude":23.2021914}
+{"source_id":9745,"state_id":4699,"country_code":"BG","name":"Yakoruda","latitude":42.02528,"longitude":23.68417}
+{"source_id":9250,"state_id":4715,"country_code":"BG","name":"Aheloy","latitude":42.64987,"longitude":27.64838}
+{"source_id":9251,"state_id":4715,"country_code":"BG","name":"Ahtopol","latitude":42.09768,"longitude":27.93961}
+{"source_id":9261,"state_id":4715,"country_code":"BG","name":"Aytos","latitude":42.7018865,"longitude":27.2520386}
+{"source_id":9266,"state_id":4715,"country_code":"BG","name":"Bata","latitude":42.73802,"longitude":27.49643}
+{"source_id":9292,"state_id":4715,"country_code":"BG","name":"Burgas","latitude":42.50606,"longitude":27.46781}
+{"source_id":9299,"state_id":4715,"country_code":"BG","name":"Chernomorets","latitude":42.44408,"longitude":27.63902}
+{"source_id":9353,"state_id":4715,"country_code":"BG","name":"Kameno","latitude":42.57084,"longitude":27.29875}
+{"source_id":9356,"state_id":4715,"country_code":"BG","name":"Karnobat","latitude":42.6498554,"longitude":26.9823125}
+{"source_id":9363,"state_id":4715,"country_code":"BG","name":"Kiten","latitude":42.23424,"longitude":27.7749}
+{"source_id":9397,"state_id":4715,"country_code":"BG","name":"Malko Tarnovo","latitude":41.97958,"longitude":27.52477}
+{"source_id":9406,"state_id":4715,"country_code":"BG","name":"Nesebar","latitude":42.65921,"longitude":27.73602}
+{"source_id":9419,"state_id":4715,"country_code":"BG","name":"Obshtina Aytos","latitude":42.7,"longitude":27.25}
+{"source_id":9442,"state_id":4715,"country_code":"BG","name":"Obshtina Burgas","latitude":42.5,"longitude":27.46667}
+{"source_id":9495,"state_id":4715,"country_code":"BG","name":"Obshtina Kameno","latitude":42.51667,"longitude":27.18333}
+{"source_id":9498,"state_id":4715,"country_code":"BG","name":"Obshtina Karnobat","latitude":42.65,"longitude":26.98333}
+{"source_id":9529,"state_id":4715,"country_code":"BG","name":"Obshtina Malko Tarnovo","latitude":42.08333,"longitude":27.53333}
+{"source_id":9538,"state_id":4715,"country_code":"BG","name":"Obshtina Nesebar","latitude":42.78333,"longitude":27.73333}
+{"source_id":9560,"state_id":4715,"country_code":"BG","name":"Obshtina Pomorie","latitude":42.73333,"longitude":27.55}
+{"source_id":9564,"state_id":4715,"country_code":"BG","name":"Obshtina Primorsko","latitude":42.25,"longitude":27.63333}
+{"source_id":9596,"state_id":4715,"country_code":"BG","name":"Obshtina Sozopol","latitude":42.31123,"longitude":27.51733}
+{"source_id":9605,"state_id":4715,"country_code":"BG","name":"Obshtina Sungurlare","latitude":42.83333,"longitude":26.83333}
+{"source_id":9640,"state_id":4715,"country_code":"BG","name":"Obzor","latitude":42.81998,"longitude":27.88007}
+{"source_id":9658,"state_id":4715,"country_code":"BG","name":"Pomorie","latitude":42.56326,"longitude":27.62986}
+{"source_id":9662,"state_id":4715,"country_code":"BG","name":"Primorsko","latitude":42.26791,"longitude":27.75611}
+{"source_id":9668,"state_id":4715,"country_code":"BG","name":"Ravda","latitude":42.64185,"longitude":27.67713}
+{"source_id":9674,"state_id":4715,"country_code":"BG","name":"Ruen","latitude":42.8,"longitude":27.28333}
+{"source_id":9683,"state_id":4715,"country_code":"BG","name":"Sarafovo","latitude":42.56079,"longitude":27.52195}
+{"source_id":9702,"state_id":4715,"country_code":"BG","name":"Sozopol","latitude":42.41801,"longitude":27.6956}
+{"source_id":9703,"state_id":4715,"country_code":"BG","name":"Sredets","latitude":42.34747,"longitude":27.17898}
+{"source_id":9713,"state_id":4715,"country_code":"BG","name":"Sungurlare","latitude":42.76667,"longitude":26.78333}
+{"source_id":9715,"state_id":4715,"country_code":"BG","name":"Sveti Vlas","latitude":42.7136,"longitude":27.75867}
+{"source_id":9728,"state_id":4715,"country_code":"BG","name":"Tsarevo","latitude":42.16955,"longitude":27.84541}
+{"source_id":9262,"state_id":4718,"country_code":"BG","name":"Balchik","latitude":43.42166,"longitude":28.15848}
+{"source_id":9310,"state_id":4718,"country_code":"BG","name":"Dobrich","latitude":43.56667,"longitude":27.83333}
+{"source_id":9330,"state_id":4718,"country_code":"BG","name":"General Toshevo","latitude":43.70123,"longitude":28.03787}
+{"source_id":9357,"state_id":4718,"country_code":"BG","name":"Kavarna","latitude":43.43601,"longitude":28.33953}
+{"source_id":9378,"state_id":4718,"country_code":"BG","name":"Krushari","latitude":43.81675,"longitude":27.75552}
+{"source_id":9420,"state_id":4718,"country_code":"BG","name":"Obshtina Balchik","latitude":43.5,"longitude":28.13333}
+{"source_id":9457,"state_id":4718,"country_code":"BG","name":"Obshtina Dobrich","latitude":43.57763,"longitude":27.80628}
+{"source_id":9458,"state_id":4718,"country_code":"BG","name":"Obshtina Dobrich-Selska","latitude":43.63333,"longitude":27.73333}
+{"source_id":9477,"state_id":4718,"country_code":"BG","name":"Obshtina General Toshevo","latitude":43.73333,"longitude":28.08333}
+{"source_id":9499,"state_id":4718,"country_code":"BG","name":"Obshtina Kavarna","latitude":43.5,"longitude":28.38333}
+{"source_id":9514,"state_id":4718,"country_code":"BG","name":"Obshtina Krushari","latitude":43.88333,"longitude":27.75}
+{"source_id":9587,"state_id":4718,"country_code":"BG","name":"Obshtina Shabla","latitude":43.61667,"longitude":28.51667}
+{"source_id":9611,"state_id":4718,"country_code":"BG","name":"Obshtina Tervel","latitude":43.75,"longitude":27.4}
+{"source_id":9690,"state_id":4718,"country_code":"BG","name":"Shabla","latitude":43.53983,"longitude":28.53429}
+{"source_id":9720,"state_id":4718,"country_code":"BG","name":"Tervel","latitude":43.74789,"longitude":27.40911}
+{"source_id":9318,"state_id":4693,"country_code":"BG","name":"Dryanovo","latitude":42.97897,"longitude":25.4785}
+{"source_id":9328,"state_id":4693,"country_code":"BG","name":"Gabrovo","latitude":42.87472,"longitude":25.33417}
+{"source_id":9465,"state_id":4693,"country_code":"BG","name":"Obshtina Dryanovo","latitude":43,"longitude":25.46667}
+{"source_id":9474,"state_id":4693,"country_code":"BG","name":"Obshtina Gabrovo","latitude":42.9,"longitude":25.3}
+{"source_id":9586,"state_id":4693,"country_code":"BG","name":"Obshtina Sevlievo","latitude":43.01667,"longitude":25.1}
+{"source_id":9615,"state_id":4693,"country_code":"BG","name":"Obshtina Tryavna","latitude":42.85,"longitude":25.55}
+{"source_id":9689,"state_id":4693,"country_code":"BG","name":"Sevlievo","latitude":43.02583,"longitude":25.11361}
+{"source_id":9726,"state_id":4693,"country_code":"BG","name":"Tryavna","latitude":42.86667,"longitude":25.5}
+{"source_id":9308,"state_id":4704,"country_code":"BG","name":"Dimitrovgrad","latitude":42.0582493,"longitude":25.5916466}
+{"source_id":9342,"state_id":4704,"country_code":"BG","name":"Harmanli","latitude":41.93333,"longitude":25.9}
+{"source_id":9343,"state_id":4704,"country_code":"BG","name":"Haskovo","latitude":41.93415,"longitude":25.55557}
+{"source_id":9350,"state_id":4704,"country_code":"BG","name":"Ivaylovgrad","latitude":41.52672,"longitude":26.1249}
+{"source_id":9392,"state_id":4704,"country_code":"BG","name":"Lyubimets","latitude":41.83333,"longitude":26.08333}
+{"source_id":9394,"state_id":4704,"country_code":"BG","name":"Madzharovo","latitude":41.63461,"longitude":25.86439}
+{"source_id":9401,"state_id":4704,"country_code":"BG","name":"Mineralni Bani","latitude":41.91667,"longitude":25.35}
+{"source_id":9455,"state_id":4704,"country_code":"BG","name":"Obshtina Dimitrovgrad","latitude":42.05,"longitude":25.6}
+{"source_id":9486,"state_id":4704,"country_code":"BG","name":"Obshtina Harmanli","latitude":41.93333,"longitude":25.98333}
+{"source_id":9487,"state_id":4704,"country_code":"BG","name":"Obshtina Haskovo","latitude":41.88333,"longitude":25.61667}
+{"source_id":9493,"state_id":4704,"country_code":"BG","name":"Obshtina Ivaylovgrad","latitude":41.48333,"longitude":26}
+{"source_id":9527,"state_id":4704,"country_code":"BG","name":"Obshtina Madzharovo","latitude":41.68333,"longitude":25.9}
+{"source_id":9532,"state_id":4704,"country_code":"BG","name":"Obshtina Mineralni Bani","latitude":41.9,"longitude":25.33333}
+{"source_id":9598,"state_id":4704,"country_code":"BG","name":"Obshtina Stambolovo","latitude":41.73333,"longitude":25.7}
+{"source_id":9607,"state_id":4704,"country_code":"BG","name":"Obshtina Svilengrad","latitude":41.86667,"longitude":26.31667}
+{"source_id":9613,"state_id":4704,"country_code":"BG","name":"Obshtina Topolovgrad","latitude":42.08333,"longitude":26.33333}
+{"source_id":9693,"state_id":4704,"country_code":"BG","name":"Simeonovgrad","latitude":42.03333,"longitude":25.83333}
+{"source_id":9716,"state_id":4704,"country_code":"BG","name":"Svilengrad","latitude":41.76667,"longitude":26.2}
+{"source_id":9722,"state_id":4704,"country_code":"BG","name":"Topolovgrad","latitude":42.0847397,"longitude":26.3320703}
+{"source_id":9257,"state_id":4702,"country_code":"BG","name":"Ardino","latitude":41.58333,"longitude":25.13333}
+{"source_id":9323,"state_id":4702,"country_code":"BG","name":"Dzhebel","latitude":41.49566,"longitude":25.30363}
+{"source_id":9354,"state_id":4702,"country_code":"BG","name":"Kardzhali","latitude":41.65,"longitude":25.36667}
+{"source_id":9362,"state_id":4702,"country_code":"BG","name":"Kirkovo","latitude":41.32715,"longitude":25.36379}
+{"source_id":9377,"state_id":4702,"country_code":"BG","name":"Krumovgrad","latitude":41.47127,"longitude":25.65485}
+{"source_id":9416,"state_id":4702,"country_code":"BG","name":"Obshtina Ardino","latitude":41.6,"longitude":25.15}
+{"source_id":9448,"state_id":4702,"country_code":"BG","name":"Obshtina Chernoochene","latitude":41.78333,"longitude":25.25}
+{"source_id":9469,"state_id":4702,"country_code":"BG","name":"Obshtina Dzhebel","latitude":41.5,"longitude":25.26667}
+{"source_id":9496,"state_id":4702,"country_code":"BG","name":"Obshtina Kardzhali","latitude":41.68333,"longitude":25.43333}
+{"source_id":9502,"state_id":4702,"country_code":"BG","name":"Obshtina Kirkovo","latitude":41.35816,"longitude":25.33731}
+{"source_id":9535,"state_id":4702,"country_code":"BG","name":"Obshtina Momchilgrad","latitude":41.53333,"longitude":25.5}
+{"source_id":9276,"state_id":4703,"country_code":"BG","name":"Boboshevo","latitude":42.15296,"longitude":23.00146}
+{"source_id":9277,"state_id":4703,"country_code":"BG","name":"Bobov Dol","latitude":42.36256,"longitude":23.00324}
+{"source_id":9321,"state_id":4703,"country_code":"BG","name":"Dupnitsa","latitude":42.26667,"longitude":23.11667}
+{"source_id":9367,"state_id":4703,"country_code":"BG","name":"Kocherinovo","latitude":42.08439,"longitude":23.0571}
+{"source_id":9381,"state_id":4703,"country_code":"BG","name":"Kyustendil","latitude":42.28389,"longitude":22.69111}
+{"source_id":9407,"state_id":4703,"country_code":"BG","name":"Nevestino","latitude":42.25551,"longitude":22.85175}
+{"source_id":9430,"state_id":4703,"country_code":"BG","name":"Obshtina Boboshevo","latitude":42.18333,"longitude":23.02731}
+{"source_id":9431,"state_id":4703,"country_code":"BG","name":"Obshtina Bobov Dol","latitude":42.31667,"longitude":22.98333}
+{"source_id":9467,"state_id":4703,"country_code":"BG","name":"Obshtina Dupnitsa","latitude":42.28333,"longitude":23.15}
+{"source_id":9504,"state_id":4703,"country_code":"BG","name":"Obshtina Kocherinovo","latitude":42.09909,"longitude":23.02942}
+{"source_id":9518,"state_id":4703,"country_code":"BG","name":"Obshtina Kyustendil","latitude":42.28333,"longitude":22.68333}
+{"source_id":9539,"state_id":4703,"country_code":"BG","name":"Obshtina Nevestino","latitude":42.16667,"longitude":22.83333}
+{"source_id":9572,"state_id":4703,"country_code":"BG","name":"Obshtina Rila","latitude":42.15,"longitude":23.31667}
+{"source_id":9583,"state_id":4703,"country_code":"BG","name":"Obshtina Sapareva Banya","latitude":42.28333,"longitude":23.31667}
+{"source_id":9614,"state_id":4703,"country_code":"BG","name":"Obshtina Treklyano","latitude":42.55,"longitude":22.6}
+{"source_id":9671,"state_id":4703,"country_code":"BG","name":"Rila","latitude":42.13333,"longitude":23.13333}
+{"source_id":9682,"state_id":4703,"country_code":"BG","name":"Sapareva Banya","latitude":42.28333,"longitude":23.26667}
+{"source_id":9256,"state_id":4710,"country_code":"BG","name":"Apriltsi","latitude":42.84142,"longitude":24.91759}
+{"source_id":9385,"state_id":4710,"country_code":"BG","name":"Letnitsa","latitude":43.31167,"longitude":25.07333}
+{"source_id":9388,"state_id":4710,"country_code":"BG","name":"Lovech","latitude":43.13333,"longitude":24.71667}
+{"source_id":9390,"state_id":4710,"country_code":"BG","name":"Lukovit","latitude":43.2,"longitude":24.16667}
+{"source_id":9523,"state_id":4710,"country_code":"BG","name":"Obshtina Lovech","latitude":43.16667,"longitude":24.8}
+{"source_id":9612,"state_id":4710,"country_code":"BG","name":"Obshtina Teteven","latitude":42.91667,"longitude":24.26667}
+{"source_id":9621,"state_id":4710,"country_code":"BG","name":"Obshtina Ugarchin","latitude":43.1,"longitude":24.41667}
+{"source_id":9721,"state_id":4710,"country_code":"BG","name":"Teteven","latitude":42.9178262,"longitude":24.2651138}
+{"source_id":9725,"state_id":4710,"country_code":"BG","name":"Troyan","latitude":42.89427,"longitude":24.71589}
+{"source_id":9732,"state_id":4710,"country_code":"BG","name":"Ugarchin","latitude":43.0960171,"longitude":24.4209919}
+{"source_id":9743,"state_id":4710,"country_code":"BG","name":"Yablanitsa","latitude":43.03139,"longitude":24.11278}
+{"source_id":9274,"state_id":4696,"country_code":"BG","name":"Berkovitsa","latitude":43.23581,"longitude":23.12738}
+{"source_id":9283,"state_id":4696,"country_code":"BG","name":"Boychinovtsi","latitude":43.47222,"longitude":23.33583}
+{"source_id":9290,"state_id":4696,"country_code":"BG","name":"Brusartsi","latitude":43.66075,"longitude":23.06732}
+{"source_id":9301,"state_id":4696,"country_code":"BG","name":"Chiprovtsi","latitude":43.38417,"longitude":22.88083}
+{"source_id":9387,"state_id":4696,"country_code":"BG","name":"Lom","latitude":43.82106,"longitude":23.23677}
+{"source_id":9398,"state_id":4696,"country_code":"BG","name":"Medkovets","latitude":43.62403,"longitude":23.16876}
+{"source_id":9404,"state_id":4696,"country_code":"BG","name":"Montana","latitude":43.4125,"longitude":23.225}
+{"source_id":9437,"state_id":4696,"country_code":"BG","name":"Obshtina Boychinovtsi","latitude":43.53333,"longitude":23.43333}
+{"source_id":9450,"state_id":4696,"country_code":"BG","name":"Obshtina Chiprovtsi","latitude":43.41667,"longitude":22.9}
+{"source_id":9478,"state_id":4696,"country_code":"BG","name":"Obshtina Georgi Damyanovo","latitude":43.35,"longitude":23}
+{"source_id":9522,"state_id":4696,"country_code":"BG","name":"Obshtina Lom","latitude":43.81667,"longitude":23.23333}
+{"source_id":9536,"state_id":4696,"country_code":"BG","name":"Obshtina Montana","latitude":43.46667,"longitude":23.2}
+{"source_id":9622,"state_id":4696,"country_code":"BG","name":"Obshtina Valchedram","latitude":43.71667,"longitude":23.51667}
+{"source_id":9625,"state_id":4696,"country_code":"BG","name":"Obshtina Varshets","latitude":43.21667,"longitude":23.33333}
+{"source_id":9632,"state_id":4696,"country_code":"BG","name":"Obshtina Yakimovo","latitude":43.63333,"longitude":23.33333}
+{"source_id":9733,"state_id":4696,"country_code":"BG","name":"Valchedram","latitude":43.69281,"longitude":23.44518}
+{"source_id":9736,"state_id":4696,"country_code":"BG","name":"Varshets","latitude":43.19356,"longitude":23.2868}
+{"source_id":9744,"state_id":4696,"country_code":"BG","name":"Yakimovo","latitude":43.63472,"longitude":23.3535}
+{"source_id":9267,"state_id":4712,"country_code":"BG","name":"Batak","latitude":41.94225,"longitude":24.21843}
+{"source_id":9273,"state_id":4712,"country_code":"BG","name":"Belovo","latitude":42.21239,"longitude":24.02081}
+{"source_id":9286,"state_id":4712,"country_code":"BG","name":"Bratsigovo","latitude":42.01667,"longitude":24.36667}
+{"source_id":9384,"state_id":4712,"country_code":"BG","name":"Lesichovo","latitude":42.35626,"longitude":24.1119}
+{"source_id":9423,"state_id":4712,"country_code":"BG","name":"Obshtina Batak","latitude":41.86667,"longitude":24.21667}
+{"source_id":9428,"state_id":4712,"country_code":"BG","name":"Obshtina Belovo","latitude":42.2,"longitude":23.93333}
+{"source_id":9440,"state_id":4712,"country_code":"BG","name":"Obshtina Bratsigovo","latitude":42,"longitude":24.4}
+{"source_id":9520,"state_id":4712,"country_code":"BG","name":"Obshtina Lesichovo","latitude":42.36667,"longitude":24.15}
+{"source_id":9547,"state_id":4712,"country_code":"BG","name":"Obshtina Panagyurishte","latitude":42.5,"longitude":24.16667}
+{"source_id":9551,"state_id":4712,"country_code":"BG","name":"Obshtina Pazardzhik","latitude":42.2,"longitude":24.33333}
+{"source_id":9554,"state_id":4712,"country_code":"BG","name":"Obshtina Peshtera","latitude":42.03333,"longitude":24.3}
+{"source_id":9568,"state_id":4712,"country_code":"BG","name":"Obshtina Rakitovo","latitude":41.99965,"longitude":24.10877}
+{"source_id":9585,"state_id":4712,"country_code":"BG","name":"Obshtina Septemvri","latitude":42.26667,"longitude":24.13333}
+{"source_id":9602,"state_id":4712,"country_code":"BG","name":"Obshtina Strelcha","latitude":42.46667,"longitude":24.36667}
+{"source_id":9627,"state_id":4712,"country_code":"BG","name":"Obshtina Velingrad","latitude":41.96667,"longitude":23.93333}
+{"source_id":9644,"state_id":4712,"country_code":"BG","name":"Panagyurishte","latitude":42.49518,"longitude":24.19021}
+{"source_id":9649,"state_id":4712,"country_code":"BG","name":"Pazardzhik","latitude":42.1884549,"longitude":24.3318993}
+{"source_id":9652,"state_id":4712,"country_code":"BG","name":"Peshtera","latitude":42.03372,"longitude":24.29995}
+{"source_id":9666,"state_id":4712,"country_code":"BG","name":"Rakitovo","latitude":41.99012,"longitude":24.0873}
+{"source_id":9684,"state_id":4712,"country_code":"BG","name":"Sarnitsa","latitude":41.73835,"longitude":24.02435}
+{"source_id":9685,"state_id":4712,"country_code":"BG","name":"Sarnitsa Obshtina","latitude":41.73333,"longitude":24.03333}
+{"source_id":9688,"state_id":4712,"country_code":"BG","name":"Septemvri","latitude":42.21138,"longitude":24.12946}
+{"source_id":9710,"state_id":4712,"country_code":"BG","name":"Strelcha","latitude":42.5,"longitude":24.31667}
+{"source_id":9738,"state_id":4712,"country_code":"BG","name":"Velingrad","latitude":42.02754,"longitude":23.99155}
+{"source_id":9268,"state_id":4695,"country_code":"BG","name":"Batanovtsi","latitude":42.59692,"longitude":22.95634}
+{"source_id":9288,"state_id":4695,"country_code":"BG","name":"Breznik","latitude":42.74085,"longitude":22.90723}
+{"source_id":9509,"state_id":4695,"country_code":"BG","name":"Obshtina Kovachevtsi","latitude":42.55,"longitude":22.83333}
+{"source_id":9552,"state_id":4695,"country_code":"BG","name":"Obshtina Pernik","latitude":42.61667,"longitude":23.08333}
+{"source_id":9567,"state_id":4695,"country_code":"BG","name":"Obshtina Radomir","latitude":42.46667,"longitude":23.01667}
+{"source_id":9636,"state_id":4695,"country_code":"BG","name":"Obshtina Zemen","latitude":42.55067,"longitude":22.7144}
+{"source_id":9650,"state_id":4695,"country_code":"BG","name":"Pernik","latitude":42.6,"longitude":23.03333}
+{"source_id":9665,"state_id":4695,"country_code":"BG","name":"Radomir","latitude":42.54565,"longitude":22.96553}
+{"source_id":9724,"state_id":4695,"country_code":"BG","name":"Tran","latitude":42.83528,"longitude":22.65167}
+{"source_id":9748,"state_id":4695,"country_code":"BG","name":"Zemen","latitude":42.47889,"longitude":22.74917}
+{"source_id":9269,"state_id":4706,"country_code":"BG","name":"Belene","latitude":43.64594,"longitude":25.12627}
+{"source_id":9300,"state_id":4706,"country_code":"BG","name":"Cherven Bryag","latitude":43.26667,"longitude":24.1}
+{"source_id":9312,"state_id":4706,"country_code":"BG","name":"Dolna Mitropolia","latitude":43.46667,"longitude":24.53333}
+{"source_id":9314,"state_id":4706,"country_code":"BG","name":"Dolni Dabnik","latitude":43.4,"longitude":24.43333}
+{"source_id":9337,"state_id":4706,"country_code":"BG","name":"Gulyantsi","latitude":43.64109,"longitude":24.69368}
+{"source_id":9347,"state_id":4706,"country_code":"BG","name":"Iskar","latitude":43.45,"longitude":24.26667}
+{"source_id":9366,"state_id":4706,"country_code":"BG","name":"Knezha","latitude":43.5,"longitude":24.08333}
+{"source_id":9372,"state_id":4706,"country_code":"BG","name":"Koynare","latitude":43.35,"longitude":24.13333}
+{"source_id":9386,"state_id":4706,"country_code":"BG","name":"Levski","latitude":43.36667,"longitude":25.13333}
+{"source_id":9409,"state_id":4706,"country_code":"BG","name":"Nikopol","latitude":43.70528,"longitude":24.89521}
+{"source_id":9424,"state_id":4706,"country_code":"BG","name":"Obshtina Belene","latitude":43.63333,"longitude":25.13333}
+{"source_id":9449,"state_id":4706,"country_code":"BG","name":"Obshtina Cherven Bryag","latitude":43.33333,"longitude":24.13333}
+{"source_id":9460,"state_id":4706,"country_code":"BG","name":"Obshtina Dolna Mitropolia","latitude":43.58333,"longitude":24.41667}
+{"source_id":9462,"state_id":4706,"country_code":"BG","name":"Obshtina Dolni Dabnik","latitude":43.36667,"longitude":24.41667}
+{"source_id":9484,"state_id":4706,"country_code":"BG","name":"Obshtina Gulyantsi","latitude":43.68333,"longitude":24.65}
+{"source_id":9490,"state_id":4706,"country_code":"BG","name":"Obshtina Iskar","latitude":43.5,"longitude":24.28333}
+{"source_id":9503,"state_id":4706,"country_code":"BG","name":"Obshtina Knezha","latitude":43.5,"longitude":24.11667}
+{"source_id":9521,"state_id":4706,"country_code":"BG","name":"Obshtina Levski","latitude":43.43333,"longitude":25.1}
+{"source_id":9541,"state_id":4706,"country_code":"BG","name":"Obshtina Nikopol","latitude":43.6,"longitude":24.93333}
+{"source_id":9557,"state_id":4706,"country_code":"BG","name":"Obshtina Pleven","latitude":43.4,"longitude":24.7}
+{"source_id":9562,"state_id":4706,"country_code":"BG","name":"Obshtina Pordim","latitude":43.38333,"longitude":24.9}
+{"source_id":9655,"state_id":4706,"country_code":"BG","name":"Pleven","latitude":43.41667,"longitude":24.61667}
+{"source_id":9660,"state_id":4706,"country_code":"BG","name":"Pordim","latitude":43.38333,"longitude":24.85}
+{"source_id":9696,"state_id":4706,"country_code":"BG","name":"Slavyanovo","latitude":43.46667,"longitude":24.86667}
+{"source_id":9259,"state_id":4701,"country_code":"BG","name":"Asenovgrad","latitude":42.01667,"longitude":24.86667}
+{"source_id":9289,"state_id":4701,"country_code":"BG","name":"Brezovo","latitude":42.35,"longitude":25.08333}
+{"source_id":9345,"state_id":4701,"country_code":"BG","name":"Hisarya","latitude":42.5,"longitude":24.7}
+{"source_id":9351,"state_id":4701,"country_code":"BG","name":"Kalofer","latitude":42.61667,"longitude":24.98333}
+{"source_id":9352,"state_id":4701,"country_code":"BG","name":"Kaloyanovo","latitude":42.35,"longitude":24.73333}
+{"source_id":9355,"state_id":4701,"country_code":"BG","name":"Karlovo","latitude":42.63333,"longitude":24.8}
+{"source_id":9365,"state_id":4701,"country_code":"BG","name":"Klisura","latitude":42.7,"longitude":24.45}
+{"source_id":9375,"state_id":4701,"country_code":"BG","name":"Krichim","latitude":42.05,"longitude":24.46667}
+{"source_id":9383,"state_id":4701,"country_code":"BG","name":"Laki","latitude":41.85,"longitude":24.81667}
+{"source_id":9417,"state_id":4701,"country_code":"BG","name":"Obshtina Asenovgrad","latitude":41.95,"longitude":24.96667}
+{"source_id":9489,"state_id":4701,"country_code":"BG","name":"Obshtina Hisarya","latitude":42.5,"longitude":24.6}
+{"source_id":9494,"state_id":4701,"country_code":"BG","name":"Obshtina Kaloyanovo","latitude":42.38333,"longitude":24.81667}
+{"source_id":9497,"state_id":4701,"country_code":"BG","name":"Obshtina Karlovo","latitude":42.68333,"longitude":24.66667}
+{"source_id":9512,"state_id":4701,"country_code":"BG","name":"Obshtina Krichim","latitude":42.00439,"longitude":24.47235}
+{"source_id":9516,"state_id":4701,"country_code":"BG","name":"Obshtina Kuklen","latitude":42.03725,"longitude":24.77949}
+{"source_id":9519,"state_id":4701,"country_code":"BG","name":"Obshtina Laki","latitude":41.81667,"longitude":24.85}
+{"source_id":9530,"state_id":4701,"country_code":"BG","name":"Obshtina Maritsa","latitude":42.23333,"longitude":24.8}
+{"source_id":9548,"state_id":4701,"country_code":"BG","name":"Obshtina Parvomay","latitude":42.03333,"longitude":25.2}
+{"source_id":9553,"state_id":4701,"country_code":"BG","name":"Obshtina Perushtitsa","latitude":42.06667,"longitude":24.55}
+{"source_id":9558,"state_id":4701,"country_code":"BG","name":"Obshtina Plovdiv","latitude":42.15,"longitude":24.75}
+{"source_id":9569,"state_id":4701,"country_code":"BG","name":"Obshtina Rakovski","latitude":42.26667,"longitude":24.98333}
+{"source_id":9573,"state_id":4701,"country_code":"BG","name":"Obshtina Rodopi","latitude":42.03333,"longitude":24.68333}
+{"source_id":9578,"state_id":4701,"country_code":"BG","name":"Obshtina Sadovo","latitude":42.13333,"longitude":25}
+{"source_id":9579,"state_id":4701,"country_code":"BG","name":"Obshtina Saedinenie","latitude":42.31667,"longitude":24.58333}
+{"source_id":9595,"state_id":4701,"country_code":"BG","name":"Obshtina Sopot","latitude":42.65214,"longitude":24.7431}
+{"source_id":9597,"state_id":4701,"country_code":"BG","name":"Obshtina Stamboliyski","latitude":42.11667,"longitude":24.51667}
+{"source_id":9645,"state_id":4701,"country_code":"BG","name":"Parvomay","latitude":42.1,"longitude":25.21667}
+{"source_id":9651,"state_id":4701,"country_code":"BG","name":"Perushtitsa","latitude":42.05,"longitude":24.55}
+{"source_id":9656,"state_id":4701,"country_code":"BG","name":"Plovdiv","latitude":42.1418541,"longitude":24.7499297}
+{"source_id":9667,"state_id":4701,"country_code":"BG","name":"Rakovski","latitude":42.27408,"longitude":24.94083}
+{"source_id":9677,"state_id":4701,"country_code":"BG","name":"Sadovo","latitude":42.13178,"longitude":24.93999}
+{"source_id":9678,"state_id":4701,"country_code":"BG","name":"Saedinenie","latitude":42.26667,"longitude":24.55}
+{"source_id":9704,"state_id":4701,"country_code":"BG","name":"Stamboliyski","latitude":42.13333,"longitude":24.53333}
+{"source_id":9723,"state_id":4701,"country_code":"BG","name":"Topolovo","latitude":41.9,"longitude":25}
+{"source_id":9348,"state_id":4698,"country_code":"BG","name":"Isperih","latitude":43.7168724,"longitude":26.8301419}
+{"source_id":9379,"state_id":4698,"country_code":"BG","name":"Kubrat","latitude":43.79658,"longitude":26.50063}
+{"source_id":9389,"state_id":4698,"country_code":"BG","name":"Loznitsa","latitude":43.36667,"longitude":26.6}
+{"source_id":9399,"state_id":4698,"country_code":"BG","name":"Medovene","latitude":43.76667,"longitude":26.51667}
+{"source_id":9491,"state_id":4698,"country_code":"BG","name":"Obshtina Isperih","latitude":43.71667,"longitude":26.83333}
+{"source_id":9515,"state_id":4698,"country_code":"BG","name":"Obshtina Kubrat","latitude":43.86667,"longitude":26.48333}
+{"source_id":9524,"state_id":4698,"country_code":"BG","name":"Obshtina Loznitsa","latitude":43.41667,"longitude":26.58333}
+{"source_id":9570,"state_id":4698,"country_code":"BG","name":"Obshtina Razgrad","latitude":43.53333,"longitude":26.51667}
+{"source_id":9581,"state_id":4698,"country_code":"BG","name":"Obshtina Samuil","latitude":43.6,"longitude":26.8}
+{"source_id":9616,"state_id":4698,"country_code":"BG","name":"Obshtina Tsar Kaloyan","latitude":43.6,"longitude":26.21667}
+{"source_id":9635,"state_id":4698,"country_code":"BG","name":"Obshtina Zavet","latitude":43.76667,"longitude":26.68333}
+{"source_id":9669,"state_id":4698,"country_code":"BG","name":"Razgrad","latitude":43.5258211,"longitude":26.5230603}
+{"source_id":9680,"state_id":4698,"country_code":"BG","name":"Samuil","latitude":43.51667,"longitude":26.75}
+{"source_id":9727,"state_id":4698,"country_code":"BG","name":"Tsar Kaloyan","latitude":43.61667,"longitude":26.25}
+{"source_id":9747,"state_id":4698,"country_code":"BG","name":"Zavet","latitude":43.76036,"longitude":26.68063}
+{"source_id":9281,"state_id":4713,"country_code":"BG","name":"Borovo","latitude":43.50086,"longitude":25.80992}
+{"source_id":9322,"state_id":4713,"country_code":"BG","name":"Dve Mogili","latitude":43.59258,"longitude":25.87486}
+{"source_id":9349,"state_id":4713,"country_code":"BG","name":"Ivanovo","latitude":43.68568,"longitude":25.95565}
+{"source_id":9435,"state_id":4713,"country_code":"BG","name":"Obshtina Borovo","latitude":43.6,"longitude":25.8}
+{"source_id":9443,"state_id":4713,"country_code":"BG","name":"Obshtina Byala","latitude":43.41667,"longitude":25.83333}
+{"source_id":9468,"state_id":4713,"country_code":"BG","name":"Obshtina Dve Mogili","latitude":43.51667,"longitude":25.96667}
+{"source_id":9492,"state_id":4713,"country_code":"BG","name":"Obshtina Ivanovo","latitude":43.7,"longitude":25.98333}
+{"source_id":9576,"state_id":4713,"country_code":"BG","name":"Obshtina Ruse","latitude":43.85,"longitude":26.08333}
+{"source_id":9593,"state_id":4713,"country_code":"BG","name":"Obshtina Slivo Pole","latitude":43.96667,"longitude":26.3}
+{"source_id":9617,"state_id":4713,"country_code":"BG","name":"Obshtina Tsenovo","latitude":43.58333,"longitude":25.61667}
+{"source_id":9628,"state_id":4713,"country_code":"BG","name":"Obshtina Vetovo","latitude":43.71667,"longitude":26.33333}
+{"source_id":9675,"state_id":4713,"country_code":"BG","name":"Ruse","latitude":43.84872,"longitude":25.9534}
+{"source_id":9687,"state_id":4713,"country_code":"BG","name":"Senovo","latitude":43.65,"longitude":26.36667}
+{"source_id":9699,"state_id":4713,"country_code":"BG","name":"Slivo Pole","latitude":43.94248,"longitude":26.20464}
+{"source_id":9729,"state_id":4713,"country_code":"BG","name":"Tsenovo","latitude":43.53588,"longitude":25.65764}
+{"source_id":9739,"state_id":4713,"country_code":"BG","name":"Vetovo","latitude":43.7,"longitude":26.26667}
+{"source_id":146184,"state_id":4882,"country_code":"BG","name":"Shumen","latitude":43.283333,"longitude":26.933333}
+{"source_id":9253,"state_id":4708,"country_code":"BG","name":"Alfatar","latitude":43.94525,"longitude":27.28751}
+{"source_id":9319,"state_id":4708,"country_code":"BG","name":"Dulovo","latitude":43.81667,"longitude":27.15}
+{"source_id":9331,"state_id":4708,"country_code":"BG","name":"Glavinitsa","latitude":43.91667,"longitude":26.83333}
+{"source_id":9358,"state_id":4708,"country_code":"BG","name":"Kaynardzha","latitude":43.99278,"longitude":27.50713}
+{"source_id":9413,"state_id":4708,"country_code":"BG","name":"Obshtina Alfatar","latitude":43.9,"longitude":27.33333}
+{"source_id":9466,"state_id":4708,"country_code":"BG","name":"Obshtina Dulovo","latitude":43.81667,"longitude":27.08333}
+{"source_id":9479,"state_id":4708,"country_code":"BG","name":"Obshtina Glavinitsa","latitude":43.95,"longitude":26.85}
+{"source_id":9500,"state_id":4708,"country_code":"BG","name":"Obshtina Kaynardzha","latitude":43.95,"longitude":27.53333}
+{"source_id":9588,"state_id":4708,"country_code":"BG","name":"Obshtina Silistra","latitude":44.03333,"longitude":27.2}
+{"source_id":9590,"state_id":4708,"country_code":"BG","name":"Obshtina Sitovo","latitude":44.01667,"longitude":27}
+{"source_id":9619,"state_id":4708,"country_code":"BG","name":"Obshtina Tutrakan","latitude":44,"longitude":26.6}
+{"source_id":9692,"state_id":4708,"country_code":"BG","name":"Silistra","latitude":44.1171,"longitude":27.26056}
+{"source_id":9695,"state_id":4708,"country_code":"BG","name":"Sitovo","latitude":44.0273,"longitude":27.01982}
+{"source_id":9730,"state_id":4708,"country_code":"BG","name":"Tutrakan","latitude":44.04906,"longitude":26.61206}
+{"source_id":9360,"state_id":4700,"country_code":"BG","name":"Kermen","latitude":42.5,"longitude":26.25}
+{"source_id":9371,"state_id":4700,"country_code":"BG","name":"Kotel","latitude":42.8873776,"longitude":26.4491598}
+{"source_id":9410,"state_id":4700,"country_code":"BG","name":"Nova Zagora","latitude":42.48333,"longitude":26.01667}
+{"source_id":9508,"state_id":4700,"country_code":"BG","name":"Obshtina Kotel","latitude":42.88333,"longitude":26.45}
+{"source_id":9542,"state_id":4700,"country_code":"BG","name":"Obshtina Nova Zagora","latitude":42.45,"longitude":26.05}
+{"source_id":9591,"state_id":4700,"country_code":"BG","name":"Obshtina Sliven","latitude":42.66667,"longitude":26.31667}
+{"source_id":9620,"state_id":4700,"country_code":"BG","name":"Obshtina Tvarditsa","latitude":42.73333,"longitude":26}
+{"source_id":9697,"state_id":4700,"country_code":"BG","name":"Sliven","latitude":42.68583,"longitude":26.32917}
+{"source_id":9731,"state_id":4700,"country_code":"BG","name":"Tvarditsa","latitude":42.7,"longitude":25.9}
+{"source_id":9264,"state_id":4694,"country_code":"BG","name":"Banite","latitude":41.61667,"longitude":25.01667}
+{"source_id":9279,"state_id":4694,"country_code":"BG","name":"Borino","latitude":41.68408,"longitude":24.293}
+{"source_id":9298,"state_id":4694,"country_code":"BG","name":"Chepelare","latitude":41.73333,"longitude":24.68333}
+{"source_id":9306,"state_id":4694,"country_code":"BG","name":"Devin","latitude":41.74327,"longitude":24.40003}
+{"source_id":9315,"state_id":4694,"country_code":"BG","name":"Dospat","latitude":41.64462,"longitude":24.15857}
+{"source_id":9339,"state_id":4694,"country_code":"BG","name":"Gyovren","latitude":41.66326,"longitude":24.37557}
+{"source_id":9393,"state_id":4694,"country_code":"BG","name":"Madan","latitude":41.49869,"longitude":24.93973}
+{"source_id":9405,"state_id":4694,"country_code":"BG","name":"Nedelino","latitude":41.45602,"longitude":25.08008}
+{"source_id":9421,"state_id":4694,"country_code":"BG","name":"Obshtina Banite","latitude":41.7,"longitude":25}
+{"source_id":9433,"state_id":4694,"country_code":"BG","name":"Obshtina Borino","latitude":41.64834,"longitude":24.31694}
+{"source_id":9447,"state_id":4694,"country_code":"BG","name":"Obshtina Chepelare","latitude":41.8,"longitude":24.68333}
+{"source_id":9453,"state_id":4694,"country_code":"BG","name":"Obshtina Devin","latitude":41.74346,"longitude":24.40192}
+{"source_id":9463,"state_id":4694,"country_code":"BG","name":"Obshtina Dospat","latitude":41.63228,"longitude":24.18765}
+{"source_id":9526,"state_id":4694,"country_code":"BG","name":"Obshtina Madan","latitude":41.53333,"longitude":24.96667}
+{"source_id":9537,"state_id":4694,"country_code":"BG","name":"Obshtina Nedelino","latitude":41.46894,"longitude":25.09481}
+{"source_id":9575,"state_id":4694,"country_code":"BG","name":"Obshtina Rudozem","latitude":41.45439,"longitude":24.8369}
+{"source_id":9594,"state_id":4694,"country_code":"BG","name":"Obshtina Smolyan","latitude":41.57516,"longitude":24.71302}
+{"source_id":9639,"state_id":4694,"country_code":"BG","name":"Obshtina Zlatograd","latitude":41.40028,"longitude":25.04591}
+{"source_id":9673,"state_id":4694,"country_code":"BG","name":"Rudozem","latitude":41.48751,"longitude":24.84945}
+{"source_id":9700,"state_id":4694,"country_code":"BG","name":"Smolyan","latitude":41.57439,"longitude":24.71204}
+{"source_id":9752,"state_id":4694,"country_code":"BG","name":"Zlatograd","latitude":41.3795,"longitude":25.09605}
+{"source_id":9254,"state_id":4719,"country_code":"BG","name":"Anton","latitude":42.75,"longitude":24.28333}
+{"source_id":9282,"state_id":4719,"country_code":"BG","name":"Botevgrad","latitude":42.9,"longitude":23.78333}
+{"source_id":9285,"state_id":4719,"country_code":"BG","name":"Bozhurishte","latitude":42.75,"longitude":23.2}
+{"source_id":9296,"state_id":4719,"country_code":"BG","name":"Chavdar","latitude":42.65,"longitude":24.05}
+{"source_id":9297,"state_id":4719,"country_code":"BG","name":"Chelopech","latitude":42.7,"longitude":24.08333}
+{"source_id":9311,"state_id":4719,"country_code":"BG","name":"Dolna Banya","latitude":42.3108246,"longitude":23.7645019}
+{"source_id":9316,"state_id":4719,"country_code":"BG","name":"Dragoman","latitude":42.92191,"longitude":22.93109}
+{"source_id":9326,"state_id":4719,"country_code":"BG","name":"Elin Pelin","latitude":42.6691132,"longitude":23.6021426}
+{"source_id":9327,"state_id":4719,"country_code":"BG","name":"Etropole","latitude":42.83333,"longitude":24}
+{"source_id":9332,"state_id":4719,"country_code":"BG","name":"Godech","latitude":43.01682,"longitude":23.04852}
+{"source_id":9333,"state_id":4719,"country_code":"BG","name":"Gorna Malina","latitude":42.68333,"longitude":23.7}
+{"source_id":9346,"state_id":4719,"country_code":"BG","name":"Ihtiman","latitude":42.43333,"longitude":23.81667}
+{"source_id":9369,"state_id":4719,"country_code":"BG","name":"Koprivshtitsa","latitude":42.63333,"longitude":24.35}
+{"source_id":9370,"state_id":4719,"country_code":"BG","name":"Kostinbrod","latitude":42.81667,"longitude":23.21667}
+{"source_id":9382,"state_id":4719,"country_code":"BG","name":"Lakatnik","latitude":43.05,"longitude":23.4}
+{"source_id":9402,"state_id":4719,"country_code":"BG","name":"Mirkovo","latitude":42.7,"longitude":23.98333}
+{"source_id":9414,"state_id":4719,"country_code":"BG","name":"Obshtina Anton","latitude":42.76667,"longitude":24.3}
+{"source_id":9436,"state_id":4719,"country_code":"BG","name":"Obshtina Botevgrad","latitude":42.95,"longitude":23.75}
+{"source_id":9439,"state_id":4719,"country_code":"BG","name":"Obshtina Bozhurishte","latitude":42.78333,"longitude":23.11667}
+{"source_id":9445,"state_id":4719,"country_code":"BG","name":"Obshtina Chavdar","latitude":42.61667,"longitude":24.08333}
+{"source_id":9446,"state_id":4719,"country_code":"BG","name":"Obshtina Chelopech","latitude":42.71667,"longitude":24.06667}
+{"source_id":9459,"state_id":4719,"country_code":"BG","name":"Obshtina Dolna Banya","latitude":42.3113902,"longitude":23.7656809}
+{"source_id":9464,"state_id":4719,"country_code":"BG","name":"Obshtina Dragoman","latitude":42.93333,"longitude":22.93333}
+{"source_id":9472,"state_id":4719,"country_code":"BG","name":"Obshtina Elin Pelin","latitude":42.66667,"longitude":23.6}
+{"source_id":9473,"state_id":4719,"country_code":"BG","name":"Obshtina Etropole","latitude":42.85,"longitude":24.03333}
+{"source_id":9480,"state_id":4719,"country_code":"BG","name":"Obshtina Gorna Malina","latitude":42.71667,"longitude":23.8}
+{"source_id":9505,"state_id":4719,"country_code":"BG","name":"Obshtina Koprivshtitsa","latitude":42.61667,"longitude":24.38333}
+{"source_id":9506,"state_id":4719,"country_code":"BG","name":"Obshtina Kostenets","latitude":42.3,"longitude":23.86667}
+{"source_id":9507,"state_id":4719,"country_code":"BG","name":"Obshtina Kostinbrod","latitude":42.88333,"longitude":23.2}
+{"source_id":9533,"state_id":4719,"country_code":"BG","name":"Obshtina Mirkovo","latitude":42.66667,"longitude":23.96667}
+{"source_id":9556,"state_id":4719,"country_code":"BG","name":"Obshtina Pirdop","latitude":42.7,"longitude":24.23333}
+{"source_id":9563,"state_id":4719,"country_code":"BG","name":"Obshtina Pravets","latitude":42.96667,"longitude":23.98333}
+{"source_id":9580,"state_id":4719,"country_code":"BG","name":"Obshtina Samokov","latitude":42.33333,"longitude":23.55}
+{"source_id":9592,"state_id":4719,"country_code":"BG","name":"Obshtina Slivnitsa","latitude":42.85,"longitude":22.98333}
+{"source_id":9609,"state_id":4719,"country_code":"BG","name":"Obshtina Svoge","latitude":43,"longitude":23.4}
+{"source_id":9638,"state_id":4719,"country_code":"BG","name":"Obshtina Zlatitsa","latitude":42.7,"longitude":24.13333}
+{"source_id":9654,"state_id":4719,"country_code":"BG","name":"Pirdop","latitude":42.7,"longitude":24.18333}
+{"source_id":9661,"state_id":4719,"country_code":"BG","name":"Pravets","latitude":42.88333,"longitude":23.91667}
+{"source_id":9679,"state_id":4719,"country_code":"BG","name":"Samokov","latitude":42.337,"longitude":23.5528}
+{"source_id":9698,"state_id":4719,"country_code":"BG","name":"Slivnitsa","latitude":42.85182,"longitude":23.03792}
+{"source_id":9718,"state_id":4719,"country_code":"BG","name":"Svoge","latitude":42.96667,"longitude":23.35}
+{"source_id":9750,"state_id":4719,"country_code":"BG","name":"Zlatitsa","latitude":42.71667,"longitude":24.13333}
+{"source_id":9291,"state_id":4705,"country_code":"BG","name":"Buhovo","latitude":42.76667,"longitude":23.56667}
+{"source_id":9701,"state_id":4705,"country_code":"BG","name":"Sofia","latitude":42.69751,"longitude":23.32415}
+{"source_id":9707,"state_id":4705,"country_code":"BG","name":"Stolichna Obshtina","latitude":42.68647,"longitude":23.30561}
+{"source_id":9258,"state_id":4707,"country_code":"BG","name":"Asen","latitude":42.65,"longitude":25.2}
+{"source_id":9302,"state_id":4707,"country_code":"BG","name":"Chirpan","latitude":42.2,"longitude":25.33333}
+{"source_id":9340,"state_id":4707,"country_code":"BG","name":"Gŭlŭbovo","latitude":42.13333,"longitude":25.85}
+{"source_id":9338,"state_id":4707,"country_code":"BG","name":"Gurkovo","latitude":42.66667,"longitude":25.8}
+{"source_id":9359,"state_id":4707,"country_code":"BG","name":"Kazanlak","latitude":42.61667,"longitude":25.4}
+{"source_id":9395,"state_id":4707,"country_code":"BG","name":"Maglizh","latitude":42.6,"longitude":25.55}
+{"source_id":9408,"state_id":4707,"country_code":"BG","name":"Nikolaevo","latitude":42.63333,"longitude":25.8}
+{"source_id":9441,"state_id":4707,"country_code":"BG","name":"Obshtina Bratya Daskalovi","latitude":42.3,"longitude":25.21667}
+{"source_id":9451,"state_id":4707,"country_code":"BG","name":"Obshtina Chirpan","latitude":42.23333,"longitude":25.38333}
+{"source_id":9475,"state_id":4707,"country_code":"BG","name":"Obshtina Galabovo","latitude":42.15,"longitude":25.96667}
+{"source_id":9485,"state_id":4707,"country_code":"BG","name":"Obshtina Gurkovo","latitude":42.71667,"longitude":25.8}
+{"source_id":9501,"state_id":4707,"country_code":"BG","name":"Obshtina Kazanlŭk","latitude":42.61943,"longitude":25.39885}
+{"source_id":9528,"state_id":4707,"country_code":"BG","name":"Obshtina Maglizh","latitude":42.63333,"longitude":25.61667}
+{"source_id":9540,"state_id":4707,"country_code":"BG","name":"Obshtina Nikolaevo","latitude":42.6,"longitude":25.78333}
+{"source_id":9545,"state_id":4707,"country_code":"BG","name":"Obshtina Opan","latitude":42.21667,"longitude":25.7}
+{"source_id":9549,"state_id":4707,"country_code":"BG","name":"Obshtina Pavel Banya","latitude":42.63333,"longitude":25.13333}
+{"source_id":9566,"state_id":4707,"country_code":"BG","name":"Obshtina Radnevo","latitude":42.3,"longitude":25.93333}
+{"source_id":9599,"state_id":4707,"country_code":"BG","name":"Obshtina Stara Zagora","latitude":42.41667,"longitude":25.63333}
+{"source_id":9647,"state_id":4707,"country_code":"BG","name":"Pavel Banya","latitude":42.6,"longitude":25.2}
+{"source_id":9664,"state_id":4707,"country_code":"BG","name":"Radnevo","latitude":42.2890477,"longitude":25.9338724}
+{"source_id":9691,"state_id":4707,"country_code":"BG","name":"Shipka","latitude":42.71667,"longitude":25.33333}
+{"source_id":9706,"state_id":4707,"country_code":"BG","name":"Stara Zagora","latitude":42.43278,"longitude":25.64194}
+{"source_id":9255,"state_id":4714,"country_code":"BG","name":"Antonovo","latitude":43.15,"longitude":26.16667}
+{"source_id":9415,"state_id":4714,"country_code":"BG","name":"Obshtina Antonovo","latitude":43.11667,"longitude":26.2}
+{"source_id":9543,"state_id":4714,"country_code":"BG","name":"Obshtina Omurtag","latitude":43.08333,"longitude":26.48333}
+{"source_id":9544,"state_id":4714,"country_code":"BG","name":"Obshtina Opaka","latitude":43.46667,"longitude":26.15}
+{"source_id":9561,"state_id":4714,"country_code":"BG","name":"Obshtina Popovo","latitude":43.35,"longitude":26.23333}
+{"source_id":9610,"state_id":4714,"country_code":"BG","name":"Obshtina Targovishte","latitude":43.25,"longitude":26.56667}
+{"source_id":9641,"state_id":4714,"country_code":"BG","name":"Omurtag","latitude":43.1,"longitude":26.41667}
+{"source_id":9642,"state_id":4714,"country_code":"BG","name":"Opaka","latitude":43.45,"longitude":26.16667}
+{"source_id":9659,"state_id":4714,"country_code":"BG","name":"Popovo","latitude":43.3481473,"longitude":26.2271967}
+{"source_id":9719,"state_id":4714,"country_code":"BG","name":"Targovishte","latitude":43.2512,"longitude":26.57215}
+{"source_id":9252,"state_id":4717,"country_code":"BG","name":"Aksakovo","latitude":43.25615,"longitude":27.82105}
+{"source_id":9260,"state_id":4717,"country_code":"BG","name":"Asparuhovo","latitude":43.18067,"longitude":27.88823}
+{"source_id":9263,"state_id":4717,"country_code":"BG","name":"Balgarevo","latitude":43.40296,"longitude":28.41189}
+{"source_id":9272,"state_id":4717,"country_code":"BG","name":"Beloslav","latitude":43.1896,"longitude":27.70429}
+{"source_id":9293,"state_id":4717,"country_code":"BG","name":"Byala","latitude":42.87426,"longitude":27.88865}
+{"source_id":9304,"state_id":4717,"country_code":"BG","name":"Dalgopol","latitude":43.0526157,"longitude":27.3460079}
+{"source_id":9307,"state_id":4717,"country_code":"BG","name":"Devnya","latitude":43.22222,"longitude":27.56944}
+{"source_id":9313,"state_id":4717,"country_code":"BG","name":"Dolni Chiflik","latitude":42.99296,"longitude":27.71596}
+{"source_id":9364,"state_id":4717,"country_code":"BG","name":"Kiten","latitude":43.08333,"longitude":27.31667}
+{"source_id":9412,"state_id":4717,"country_code":"BG","name":"Obshtina Aksakovo","latitude":43.31667,"longitude":27.85}
+{"source_id":9418,"state_id":4717,"country_code":"BG","name":"Obshtina Avren","latitude":43.1,"longitude":27.71667}
+{"source_id":9427,"state_id":4717,"country_code":"BG","name":"Obshtina Beloslav","latitude":43.2,"longitude":27.73333}
+{"source_id":9444,"state_id":4717,"country_code":"BG","name":"Obshtina Byala","latitude":42.88333,"longitude":27.81667}
+{"source_id":9452,"state_id":4717,"country_code":"BG","name":"Obshtina Dalgopol","latitude":43.05,"longitude":27.35}
+{"source_id":9454,"state_id":4717,"country_code":"BG","name":"Obshtina Devnya","latitude":43.22056,"longitude":27.60052}
+{"source_id":9461,"state_id":4717,"country_code":"BG","name":"Obshtina Dolni Chiflik","latitude":42.96667,"longitude":27.68333}
+{"source_id":9565,"state_id":4717,"country_code":"BG","name":"Obshtina Provadia","latitude":43.18333,"longitude":27.4}
+{"source_id":9606,"state_id":4717,"country_code":"BG","name":"Obshtina Suvorovo","latitude":43.33333,"longitude":27.65}
+{"source_id":9623,"state_id":4717,"country_code":"BG","name":"Obshtina Valchidol","latitude":43.45,"longitude":27.5}
+{"source_id":9624,"state_id":4717,"country_code":"BG","name":"Obshtina Varna","latitude":43.21667,"longitude":27.91667}
+{"source_id":9629,"state_id":4717,"country_code":"BG","name":"Obshtina Vetrino","latitude":43.31667,"longitude":27.43333}
+{"source_id":9663,"state_id":4717,"country_code":"BG","name":"Provadia","latitude":43.18333,"longitude":27.43333}
+{"source_id":9714,"state_id":4717,"country_code":"BG","name":"Suvorovo","latitude":43.33058,"longitude":27.59908}
+{"source_id":9734,"state_id":4717,"country_code":"BG","name":"Valchidol","latitude":43.4,"longitude":27.55}
+{"source_id":9735,"state_id":4717,"country_code":"BG","name":"Varna","latitude":43.2073873,"longitude":27.9166653}
+{"source_id":9740,"state_id":4717,"country_code":"BG","name":"Vetrino","latitude":43.3410065,"longitude":27.3861108}
+{"source_id":9751,"state_id":4717,"country_code":"BG","name":"Zlatni Pyasatsi","latitude":43.285,"longitude":28.0418}
+{"source_id":9294,"state_id":4709,"country_code":"BG","name":"Byala Cherkva","latitude":43.2,"longitude":25.3}
+{"source_id":9305,"state_id":4709,"country_code":"BG","name":"Debelets","latitude":43.03333,"longitude":25.61667}
+{"source_id":9324,"state_id":4709,"country_code":"BG","name":"Elena","latitude":42.93333,"longitude":25.88333}
+{"source_id":9334,"state_id":4709,"country_code":"BG","name":"Gorna Oryahovitsa","latitude":43.12778,"longitude":25.70167}
+{"source_id":9361,"state_id":4709,"country_code":"BG","name":"Kilifarevo","latitude":42.98333,"longitude":25.63333}
+{"source_id":9391,"state_id":4709,"country_code":"BG","name":"Lyaskovets","latitude":43.11111,"longitude":25.72833}
+{"source_id":9470,"state_id":4709,"country_code":"BG","name":"Obshtina Elena","latitude":42.91667,"longitude":25.95}
+{"source_id":9481,"state_id":4709,"country_code":"BG","name":"Obshtina Gorna Oryahovitsa","latitude":43.21667,"longitude":25.75}
+{"source_id":9525,"state_id":4709,"country_code":"BG","name":"Obshtina Lyaskovets","latitude":43.13333,"longitude":25.85}
+{"source_id":9550,"state_id":4709,"country_code":"BG","name":"Obshtina Pavlikeni","latitude":43.28333,"longitude":25.35}
+{"source_id":9559,"state_id":4709,"country_code":"BG","name":"Obshtina Polski Trambesh","latitude":43.35,"longitude":25.58333}
+{"source_id":9601,"state_id":4709,"country_code":"BG","name":"Obshtina Strazhitsa","latitude":43.26667,"longitude":25.98333}
+{"source_id":9604,"state_id":4709,"country_code":"BG","name":"Obshtina Suhindol","latitude":43.16667,"longitude":25.2}
+{"source_id":9608,"state_id":4709,"country_code":"BG","name":"Obshtina Svishtov","latitude":43.53333,"longitude":25.35}
+{"source_id":9626,"state_id":4709,"country_code":"BG","name":"Obshtina Veliko Tŭrnovo","latitude":43.08241,"longitude":25.63202}
+{"source_id":9637,"state_id":4709,"country_code":"BG","name":"Obshtina Zlataritsa","latitude":43.06667,"longitude":25.98333}
+{"source_id":9646,"state_id":4709,"country_code":"BG","name":"Parvomaytsi","latitude":43.15,"longitude":25.65}
+{"source_id":9648,"state_id":4709,"country_code":"BG","name":"Pavlikeni","latitude":43.24278,"longitude":25.32194}
+{"source_id":9657,"state_id":4709,"country_code":"BG","name":"Polski Trambesh","latitude":43.37233,"longitude":25.63525}
+{"source_id":9709,"state_id":4709,"country_code":"BG","name":"Strazhitsa","latitude":43.23333,"longitude":25.96667}
+{"source_id":9712,"state_id":4709,"country_code":"BG","name":"Suhindol","latitude":43.19167,"longitude":25.18111}
+{"source_id":9717,"state_id":4709,"country_code":"BG","name":"Svishtov","latitude":43.61875,"longitude":25.35033}
+{"source_id":9737,"state_id":4709,"country_code":"BG","name":"Veliko Tŭrnovo","latitude":43.08124,"longitude":25.62904}
+{"source_id":9749,"state_id":4709,"country_code":"BG","name":"Zlataritsa","latitude":43.05,"longitude":25.9}
+{"source_id":9271,"state_id":4697,"country_code":"BG","name":"Belogradchik","latitude":43.62722,"longitude":22.68361}
+{"source_id":9284,"state_id":4697,"country_code":"BG","name":"Boynitsa","latitude":43.9565,"longitude":22.53255}
+{"source_id":9287,"state_id":4697,"country_code":"BG","name":"Bregovo","latitude":44.15167,"longitude":22.6425}
+{"source_id":9303,"state_id":4697,"country_code":"BG","name":"Chuprene","latitude":43.51806,"longitude":22.66611}
+{"source_id":9309,"state_id":4697,"country_code":"BG","name":"Dimovo","latitude":43.74167,"longitude":22.72694}
+{"source_id":9317,"state_id":4697,"country_code":"BG","name":"Drenovets","latitude":43.69134,"longitude":22.97365}
+{"source_id":9320,"state_id":4697,"country_code":"BG","name":"Dunavtsi","latitude":43.92111,"longitude":22.82111}
+{"source_id":9336,"state_id":4697,"country_code":"BG","name":"Gramada","latitude":43.83738,"longitude":22.65279}
+{"source_id":9380,"state_id":4697,"country_code":"BG","name":"Kula","latitude":43.88833,"longitude":22.52139}
+{"source_id":9396,"state_id":4697,"country_code":"BG","name":"Makresh","latitude":43.76794,"longitude":22.66406}
+{"source_id":9411,"state_id":4697,"country_code":"BG","name":"Novo Selo","latitude":44.16214,"longitude":22.78376}
+{"source_id":9426,"state_id":4697,"country_code":"BG","name":"Obshtina Belogradchik","latitude":43.65,"longitude":22.6}
+{"source_id":9438,"state_id":4697,"country_code":"BG","name":"Obshtina Boynitsa","latitude":44,"longitude":22.55}
+{"source_id":9456,"state_id":4697,"country_code":"BG","name":"Obshtina Dimovo","latitude":43.75,"longitude":22.81667}
+{"source_id":9483,"state_id":4697,"country_code":"BG","name":"Obshtina Gramada","latitude":43.83333,"longitude":22.65}
+{"source_id":9517,"state_id":4697,"country_code":"BG","name":"Obshtina Kula","latitude":43.9,"longitude":22.56667}
+{"source_id":9577,"state_id":4697,"country_code":"BG","name":"Obshtina Ruzhintsi","latitude":43.65,"longitude":22.9}
+{"source_id":9630,"state_id":4697,"country_code":"BG","name":"Obshtina Vidin","latitude":44,"longitude":22.83333}
+{"source_id":9676,"state_id":4697,"country_code":"BG","name":"Ruzhintsi","latitude":43.62179,"longitude":22.83286}
+{"source_id":9741,"state_id":4697,"country_code":"BG","name":"Vidin","latitude":43.99159,"longitude":22.88236}
+{"source_id":9280,"state_id":4711,"country_code":"BG","name":"Borovan","latitude":43.446358,"longitude":23.7354316}
+{"source_id":9295,"state_id":4711,"country_code":"BG","name":"Byala Slatina","latitude":43.46667,"longitude":23.93333}
+{"source_id":9344,"state_id":4711,"country_code":"BG","name":"Hayredin","latitude":43.60193,"longitude":23.66135}
+{"source_id":9373,"state_id":4711,"country_code":"BG","name":"Kozloduy","latitude":43.77864,"longitude":23.72058}
+{"source_id":9376,"state_id":4711,"country_code":"BG","name":"Krivodol","latitude":43.37444,"longitude":23.48444}
+{"source_id":9400,"state_id":4711,"country_code":"BG","name":"Mezdra","latitude":43.15,"longitude":23.7}
+{"source_id":9403,"state_id":4711,"country_code":"BG","name":"Mizia","latitude":43.68623,"longitude":23.85371}
+{"source_id":9434,"state_id":4711,"country_code":"BG","name":"Obshtina Borovan","latitude":43.43333,"longitude":23.75}
+{"source_id":9488,"state_id":4711,"country_code":"BG","name":"Obshtina Hayredin","latitude":43.58333,"longitude":23.66667}
+{"source_id":9510,"state_id":4711,"country_code":"BG","name":"Obshtina Kozloduy","latitude":43.71667,"longitude":23.73333}
+{"source_id":9513,"state_id":4711,"country_code":"BG","name":"Obshtina Krivodol","latitude":43.38333,"longitude":23.48333}
+{"source_id":9531,"state_id":4711,"country_code":"BG","name":"Obshtina Mezdra","latitude":43.13333,"longitude":23.73333}
+{"source_id":9534,"state_id":4711,"country_code":"BG","name":"Obshtina Mizia","latitude":43.63333,"longitude":23.85}
+{"source_id":9546,"state_id":4711,"country_code":"BG","name":"Obshtina Oryahovo","latitude":43.69038,"longitude":23.98643}
+{"source_id":9574,"state_id":4711,"country_code":"BG","name":"Obshtina Roman","latitude":43.15,"longitude":23.91667}
+{"source_id":9631,"state_id":4711,"country_code":"BG","name":"Obshtina Vratsa","latitude":43.28333,"longitude":23.6}
+{"source_id":9643,"state_id":4711,"country_code":"BG","name":"Oryahovo","latitude":43.73618,"longitude":23.96052}
+{"source_id":9672,"state_id":4711,"country_code":"BG","name":"Roman","latitude":43.1463767,"longitude":23.9254908}
+{"source_id":9742,"state_id":4711,"country_code":"BG","name":"Vratsa","latitude":43.21,"longitude":23.5625}
+{"source_id":9278,"state_id":4716,"country_code":"BG","name":"Bolyarovo","latitude":42.14962,"longitude":26.81116}
+{"source_id":9325,"state_id":4716,"country_code":"BG","name":"Elhovo","latitude":42.16667,"longitude":26.56667}
+{"source_id":9432,"state_id":4716,"country_code":"BG","name":"Obshtina Bolyarovo","latitude":42.15,"longitude":26.85}
+{"source_id":9471,"state_id":4716,"country_code":"BG","name":"Obshtina Elhovo","latitude":42.11667,"longitude":26.61667}
+{"source_id":9600,"state_id":4716,"country_code":"BG","name":"Obshtina Straldzha","latitude":42.48333,"longitude":26.78333}
+{"source_id":9618,"state_id":4716,"country_code":"BG","name":"Obshtina Tundzha","latitude":42.35,"longitude":26.45}
+{"source_id":9634,"state_id":4716,"country_code":"BG","name":"Obshtina Yambol","latitude":42.48333,"longitude":26.5}
+{"source_id":9708,"state_id":4716,"country_code":"BG","name":"Straldzha","latitude":42.6,"longitude":26.68333}
+{"source_id":9746,"state_id":4716,"country_code":"BG","name":"Yambol","latitude":42.483935,"longitude":26.5105553}

@@ -1,0 +1,3 @@
+CREATE INDEX "wallet_transactions_user_type_status_created_idx" ON "wallet_transactions" USING btree ("user_id","type","status","created_at");--> statement-breakpoint
+CREATE INDEX "wallet_transactions_user_reference_idx" ON "wallet_transactions" USING btree ("user_id","reference");--> statement-breakpoint
+CREATE INDEX "wallet_transactions_user_related_reference_idx" ON "wallet_transactions" USING btree ("user_id","related_reference");

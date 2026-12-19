@@ -1,0 +1,1 @@
+ALTER TABLE "gift_orders" ADD COLUMN "delivery_payload_ciphertext" text;

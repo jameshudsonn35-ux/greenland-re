@@ -1,0 +1,195 @@
+{"source_id":67546,"state_id":703,"country_code":"MK","name":"Usje","latitude":41.95871,"longitude":21.45835}
+{"source_id":67574,"state_id":656,"country_code":"MK","name":"Арачиново","latitude":42.02639,"longitude":21.56194}
+{"source_id":67390,"state_id":716,"country_code":"MK","name":"Berovo","latitude":41.70306,"longitude":22.85778}
+{"source_id":67519,"state_id":716,"country_code":"MK","name":"Rusinovo","latitude":41.68728,"longitude":22.80849}
+{"source_id":67556,"state_id":716,"country_code":"MK","name":"Vladimirovo","latitude":41.71,"longitude":22.79278}
+{"source_id":67391,"state_id":679,"country_code":"MK","name":"Bistrica","latitude":40.97892,"longitude":21.3658}
+{"source_id":67392,"state_id":679,"country_code":"MK","name":"Bitola","latitude":41.03143,"longitude":21.33474}
+{"source_id":67403,"state_id":679,"country_code":"MK","name":"Capari","latitude":41.05656,"longitude":21.17884}
+{"source_id":67420,"state_id":679,"country_code":"MK","name":"Dolno Orizari","latitude":41.05028,"longitude":21.37944}
+{"source_id":67464,"state_id":679,"country_code":"MK","name":"Kukurečani","latitude":41.09562,"longitude":21.32454}
+{"source_id":67472,"state_id":679,"country_code":"MK","name":"Logovardi","latitude":41.03096,"longitude":21.40967}
+{"source_id":67394,"state_id":649,"country_code":"MK","name":"Bogdanci","latitude":41.20306,"longitude":22.57556}
+{"source_id":67534,"state_id":649,"country_code":"MK","name":"Stojakovo","latitude":41.15556,"longitude":22.5775}
+{"source_id":67396,"state_id":721,"country_code":"MK","name":"Bogovinje","latitude":41.92361,"longitude":20.91361}
+{"source_id":67421,"state_id":721,"country_code":"MK","name":"Dolno Palčište","latitude":41.96859,"longitude":20.92899}
+{"source_id":67447,"state_id":721,"country_code":"MK","name":"Kamenjane","latitude":41.94568,"longitude":20.92894}
+{"source_id":67398,"state_id":652,"country_code":"MK","name":"Bosilovo","latitude":41.44056,"longitude":22.72778}
+{"source_id":67441,"state_id":652,"country_code":"MK","name":"Ilovica","latitude":41.47224,"longitude":22.8048}
+{"source_id":67523,"state_id":652,"country_code":"MK","name":"Sekirnik","latitude":41.43999,"longitude":22.79536}
+{"source_id":67399,"state_id":660,"country_code":"MK","name":"Brvenica","latitude":41.96722,"longitude":20.98083}
+{"source_id":67568,"state_id":660,"country_code":"MK","name":"Čelopek","latitude":41.93167,"longitude":21.01333}
+{"source_id":67439,"state_id":660,"country_code":"MK","name":"Gurgurnica","latitude":41.84508,"longitude":21.10538}
+{"source_id":67483,"state_id":660,"country_code":"MK","name":"Miletino","latitude":41.90753,"longitude":21.01601}
+{"source_id":67401,"state_id":694,"country_code":"MK","name":"Butel","latitude":42.03083,"longitude":21.44667}
+{"source_id":67512,"state_id":694,"country_code":"MK","name":"Radishani","latitude":42.06111,"longitude":21.44778}
+{"source_id":67566,"state_id":704,"country_code":"MK","name":"Čair","latitude":42.01528,"longitude":21.44111}
+{"source_id":67395,"state_id":676,"country_code":"MK","name":"Bogomila","latitude":41.59306,"longitude":21.47167}
+{"source_id":67567,"state_id":676,"country_code":"MK","name":"Čaška","latitude":41.65056,"longitude":21.66222}
+{"source_id":67405,"state_id":720,"country_code":"MK","name":"Centar Župa","latitude":41.47849,"longitude":20.55945}
+{"source_id":67569,"state_id":644,"country_code":"MK","name":"Češinovo","latitude":41.87148,"longitude":22.28961}
+{"source_id":67494,"state_id":644,"country_code":"MK","name":"Oblesevo","latitude":41.88333,"longitude":22.33389}
+{"source_id":67582,"state_id":715,"country_code":"MK","name":"Чучер - Сандево","latitude":42.10361,"longitude":21.38222}
+{"source_id":165192,"state_id":5726,"country_code":"MK","name":"Debar","latitude":41.52286,"longitude":20.52198}
+{"source_id":67388,"state_id":645,"country_code":"MK","name":"Belčišta","latitude":41.30278,"longitude":20.83028}
+{"source_id":67481,"state_id":645,"country_code":"MK","name":"Mešeišta","latitude":41.23814,"longitude":20.77414}
+{"source_id":67408,"state_id":695,"country_code":"MK","name":"Delcevo","latitude":41.96722,"longitude":22.76944}
+{"source_id":67410,"state_id":687,"country_code":"MK","name":"Demir Hisar","latitude":41.22097,"longitude":21.20302}
+{"source_id":67528,"state_id":687,"country_code":"MK","name":"Slepče","latitude":41.23333,"longitude":21.175}
+{"source_id":67529,"state_id":687,"country_code":"MK","name":"Sopotnica","latitude":41.29594,"longitude":21.15357}
+{"source_id":67411,"state_id":655,"country_code":"MK","name":"Demir Kapija","latitude":41.40613,"longitude":22.24631}
+{"source_id":67533,"state_id":697,"country_code":"MK","name":"Star Dojran","latitude":41.18647,"longitude":22.7203}
+{"source_id":67407,"state_id":675,"country_code":"MK","name":"Crnilište","latitude":41.53025,"longitude":21.41416}
+{"source_id":67412,"state_id":675,"country_code":"MK","name":"Desovo","latitude":41.46278,"longitude":21.49111}
+{"source_id":67418,"state_id":675,"country_code":"MK","name":"Dolneni","latitude":41.42579,"longitude":21.45402}
+{"source_id":67468,"state_id":675,"country_code":"MK","name":"Lažani","latitude":41.44222,"longitude":21.31583}
+{"source_id":67572,"state_id":675,"country_code":"MK","name":"Žitoše","latitude":41.41991,"longitude":21.29078}
+{"source_id":67406,"state_id":707,"country_code":"MK","name":"Cresevo","latitude":42.05083,"longitude":21.50972}
+{"source_id":67427,"state_id":648,"country_code":"MK","name":"Gevgelija","latitude":41.14166,"longitude":22.50141}
+{"source_id":67484,"state_id":648,"country_code":"MK","name":"Miravci","latitude":41.30925,"longitude":22.43641}
+{"source_id":67428,"state_id":722,"country_code":"MK","name":"Gjorče Petro","latitude":42.00778,"longitude":21.35306}
+{"source_id":67404,"state_id":693,"country_code":"MK","name":"Cegrane","latitude":41.83889,"longitude":20.97583}
+{"source_id":67417,"state_id":693,"country_code":"MK","name":"Dolna Banjica","latitude":41.78611,"longitude":20.90611}
+{"source_id":67426,"state_id":693,"country_code":"MK","name":"Forino","latitude":41.82334,"longitude":20.96174}
+{"source_id":67433,"state_id":693,"country_code":"MK","name":"Gostivar","latitude":41.79601,"longitude":20.90819}
+{"source_id":67531,"state_id":693,"country_code":"MK","name":"Srbinovo","latitude":41.70586,"longitude":20.95859}
+{"source_id":67560,"state_id":693,"country_code":"MK","name":"Vrutok","latitude":41.76861,"longitude":20.83917}
+{"source_id":67436,"state_id":708,"country_code":"MK","name":"Gradsko","latitude":41.5775,"longitude":21.94278}
+{"source_id":67440,"state_id":690,"country_code":"MK","name":"Ilinden","latitude":41.99451,"longitude":21.58002}
+{"source_id":67446,"state_id":690,"country_code":"MK","name":"Kadino","latitude":41.96889,"longitude":21.60139}
+{"source_id":67478,"state_id":690,"country_code":"MK","name":"Marino","latitude":41.98776,"longitude":21.59148}
+{"source_id":67482,"state_id":690,"country_code":"MK","name":"Miladinovci","latitude":41.98029,"longitude":21.64982}
+{"source_id":67575,"state_id":690,"country_code":"MK","name":"Идризово","latitude":41.96083,"longitude":21.57556}
+{"source_id":67573,"state_id":690,"country_code":"MK","name":"Јурумлери","latitude":41.96722,"longitude":21.55694}
+{"source_id":67445,"state_id":678,"country_code":"MK","name":"Jegunovce","latitude":42.07238,"longitude":21.12367}
+{"source_id":67559,"state_id":678,"country_code":"MK","name":"Vratnica","latitude":42.14333,"longitude":21.11694}
+{"source_id":67449,"state_id":674,"country_code":"MK","name":"Karbinci","latitude":41.81758,"longitude":22.23529}
+{"source_id":67526,"state_id":681,"country_code":"MK","name":"Skopje","latitude":41.99646,"longitude":21.43141}
+{"source_id":67450,"state_id":713,"country_code":"MK","name":"Kavadarci","latitude":41.43306,"longitude":22.01194}
+{"source_id":67550,"state_id":713,"country_code":"MK","name":"Vataša","latitude":41.41694,"longitude":22.01889}
+{"source_id":67424,"state_id":688,"country_code":"MK","name":"Drugovo","latitude":41.4849,"longitude":20.92636}
+{"source_id":67452,"state_id":688,"country_code":"MK","name":"Kičevo","latitude":41.51267,"longitude":20.95886}
+{"source_id":67530,"state_id":688,"country_code":"MK","name":"Srbica","latitude":41.58672,"longitude":21.03027}
+{"source_id":67535,"state_id":688,"country_code":"MK","name":"Strelci","latitude":41.54046,"longitude":21.00563}
+{"source_id":67545,"state_id":688,"country_code":"MK","name":"Tuin","latitude":41.61944,"longitude":21.04528}
+{"source_id":67557,"state_id":688,"country_code":"MK","name":"Vraneštica","latitude":41.44496,"longitude":21.02683}
+{"source_id":67561,"state_id":688,"country_code":"MK","name":"Zajas","latitude":41.60722,"longitude":20.93833}
+{"source_id":67423,"state_id":686,"country_code":"MK","name":"Dračevo","latitude":41.93667,"longitude":21.52167}
+{"source_id":67451,"state_id":686,"country_code":"MK","name":"Kisela Voda","latitude":41.94889,"longitude":21.50278}
+{"source_id":67453,"state_id":723,"country_code":"MK","name":"Kochani","latitude":41.91639,"longitude":22.41278}
+{"source_id":67501,"state_id":723,"country_code":"MK","name":"Orizari","latitude":41.92262,"longitude":22.44628}
+{"source_id":67455,"state_id":665,"country_code":"MK","name":"Konče","latitude":41.49511,"longitude":22.38359}
+{"source_id":67458,"state_id":641,"country_code":"MK","name":"Kratovo","latitude":42.07838,"longitude":22.1807}
+{"source_id":67459,"state_id":677,"country_code":"MK","name":"Kriva Palanka","latitude":42.20088,"longitude":22.33244}
+{"source_id":67460,"state_id":647,"country_code":"MK","name":"Krivogashtani","latitude":41.33611,"longitude":21.33306}
+{"source_id":67495,"state_id":647,"country_code":"MK","name":"Obršani","latitude":41.28168,"longitude":21.3615}
+{"source_id":67402,"state_id":714,"country_code":"MK","name":"Bučin","latitude":41.27377,"longitude":21.31692}
+{"source_id":67461,"state_id":714,"country_code":"MK","name":"Krusevo","latitude":41.36889,"longitude":21.24889}
+{"source_id":67387,"state_id":683,"country_code":"MK","name":"Bedinje","latitude":42.14167,"longitude":21.69639}
+{"source_id":67576,"state_id":683,"country_code":"MK","name":"Klečevce","latitude":42.11611,"longitude":21.85722}
+{"source_id":67465,"state_id":683,"country_code":"MK","name":"Kumanovo","latitude":42.13222,"longitude":21.71444}
+{"source_id":67516,"state_id":683,"country_code":"MK","name":"Romanovci","latitude":42.09472,"longitude":21.69306}
+{"source_id":67443,"state_id":659,"country_code":"MK","name":"Izvor","latitude":42.20322,"longitude":21.57812}
+{"source_id":67469,"state_id":659,"country_code":"MK","name":"Lipkovo","latitude":42.15639,"longitude":21.58528}
+{"source_id":67473,"state_id":659,"country_code":"MK","name":"Lojane","latitude":42.23276,"longitude":21.6655}
+{"source_id":67480,"state_id":659,"country_code":"MK","name":"Matejce","latitude":42.12556,"longitude":21.59778}
+{"source_id":67502,"state_id":659,"country_code":"MK","name":"Otlja","latitude":42.14315,"longitude":21.58675}
+{"source_id":67547,"state_id":659,"country_code":"MK","name":"Vaksince","latitude":42.20611,"longitude":21.66306}
+{"source_id":67579,"state_id":659,"country_code":"MK","name":"Слупчане","latitude":42.17333,"longitude":21.62778}
+{"source_id":67474,"state_id":705,"country_code":"MK","name":"Lozovo","latitude":41.78389,"longitude":21.90556}
+{"source_id":67476,"state_id":701,"country_code":"MK","name":"Makedonska Kamenica","latitude":42.02079,"longitude":22.5876}
+{"source_id":67477,"state_id":692,"country_code":"MK","name":"Makedonski Brod","latitude":41.51361,"longitude":21.21528}
+{"source_id":67520,"state_id":692,"country_code":"MK","name":"Samokov","latitude":41.68331,"longitude":21.14625}
+{"source_id":67518,"state_id":669,"country_code":"MK","name":"Rostusa","latitude":41.61,"longitude":20.6}
+{"source_id":67389,"state_id":653,"country_code":"MK","name":"Beranci","latitude":41.15969,"longitude":21.35963}
+{"source_id":67416,"state_id":653,"country_code":"MK","name":"Dobruševo","latitude":41.16861,"longitude":21.4825}
+{"source_id":67422,"state_id":653,"country_code":"MK","name":"Dolno Srpci","latitude":41.1748,"longitude":21.36464}
+{"source_id":67486,"state_id":653,"country_code":"MK","name":"Mogila","latitude":41.10833,"longitude":21.37861}
+{"source_id":67489,"state_id":664,"country_code":"MK","name":"Negotino","latitude":41.48456,"longitude":22.09056}
+{"source_id":67492,"state_id":696,"country_code":"MK","name":"Novaci","latitude":41.04197,"longitude":21.45866}
+{"source_id":67493,"state_id":718,"country_code":"MK","name":"Novo Selo","latitude":41.41486,"longitude":22.88164}
+{"source_id":67540,"state_id":718,"country_code":"MK","name":"Sušica","latitude":41.43982,"longitude":22.83676}
+{"source_id":67456,"state_id":699,"country_code":"MK","name":"Kosel","latitude":41.17444,"longitude":20.83556}
+{"source_id":67496,"state_id":699,"country_code":"MK","name":"Ohrid","latitude":41.11722,"longitude":20.80194}
+{"source_id":67497,"state_id":699,"country_code":"MK","name":"Ohrid Opština","latitude":41.16667,"longitude":20.83333}
+{"source_id":67503,"state_id":685,"country_code":"MK","name":"Pehčevo","latitude":41.76226,"longitude":22.88921}
+{"source_id":67532,"state_id":698,"country_code":"MK","name":"Sredno Konjari","latitude":41.95743,"longitude":21.71494}
+{"source_id":67577,"state_id":698,"country_code":"MK","name":"Петровец","latitude":41.93889,"longitude":21.615}
+{"source_id":67470,"state_id":670,"country_code":"MK","name":"Lisičani","latitude":41.46139,"longitude":21.05444}
+{"source_id":67506,"state_id":670,"country_code":"MK","name":"Plasnica","latitude":41.46722,"longitude":21.12306}
+{"source_id":67448,"state_id":666,"country_code":"MK","name":"Kanatlarci","latitude":41.21028,"longitude":21.50333}
+{"source_id":67479,"state_id":666,"country_code":"MK","name":"Markov Grad","latitude":41.35722,"longitude":21.5325}
+{"source_id":67509,"state_id":666,"country_code":"MK","name":"Prilep","latitude":41.34514,"longitude":21.55504}
+{"source_id":67544,"state_id":666,"country_code":"MK","name":"Topolčani","latitude":41.22772,"longitude":21.43113}
+{"source_id":67510,"state_id":646,"country_code":"MK","name":"Probishtip","latitude":42.00306,"longitude":22.17861}
+{"source_id":67564,"state_id":646,"country_code":"MK","name":"Zletovo","latitude":41.98861,"longitude":22.23611}
+{"source_id":67499,"state_id":709,"country_code":"MK","name":"Oraovica","latitude":41.62583,"longitude":22.51333}
+{"source_id":67507,"state_id":709,"country_code":"MK","name":"Podareš","latitude":41.61389,"longitude":22.54222}
+{"source_id":67514,"state_id":709,"country_code":"MK","name":"Radovis","latitude":41.63833,"longitude":22.46472}
+{"source_id":67578,"state_id":717,"country_code":"MK","name":"Rankovce","latitude":42.16964,"longitude":22.11617}
+{"source_id":67437,"state_id":712,"country_code":"MK","name":"Grnčari","latitude":41.01722,"longitude":21.05333}
+{"source_id":67444,"state_id":712,"country_code":"MK","name":"Jankovec","latitude":41.11028,"longitude":21.01139}
+{"source_id":67457,"state_id":712,"country_code":"MK","name":"Krani","latitude":40.93934,"longitude":21.10911}
+{"source_id":67515,"state_id":712,"country_code":"MK","name":"Resen","latitude":41.08934,"longitude":21.01092}
+{"source_id":67517,"state_id":691,"country_code":"MK","name":"Rosoman","latitude":41.51671,"longitude":21.94585}
+{"source_id":67397,"state_id":667,"country_code":"MK","name":"Bojane","latitude":42.00009,"longitude":21.19265}
+{"source_id":67400,"state_id":667,"country_code":"MK","name":"Bukovik","latitude":41.96833,"longitude":21.23694}
+{"source_id":67438,"state_id":667,"country_code":"MK","name":"Grčec","latitude":41.98806,"longitude":21.33028}
+{"source_id":67454,"state_id":667,"country_code":"MK","name":"Kondovo","latitude":42.01167,"longitude":21.31361}
+{"source_id":67462,"state_id":667,"country_code":"MK","name":"Krušopek","latitude":41.97833,"longitude":21.35444}
+{"source_id":67471,"state_id":667,"country_code":"MK","name":"Ljubin","latitude":42.00139,"longitude":21.30917}
+{"source_id":67521,"state_id":667,"country_code":"MK","name":"Saraj","latitude":42,"longitude":21.32778}
+{"source_id":67580,"state_id":719,"country_code":"MK","name":"Sopište","latitude":41.95472,"longitude":21.4275}
+{"source_id":67581,"state_id":643,"country_code":"MK","name":"Старо Нагоричане","latitude":42.19806,"longitude":21.82861}
+{"source_id":67525,"state_id":661,"country_code":"MK","name":"Shtip","latitude":41.74583,"longitude":22.19583}
+{"source_id":67409,"state_id":700,"country_code":"MK","name":"Delogožda","latitude":41.25728,"longitude":20.7218}
+{"source_id":67466,"state_id":700,"country_code":"MK","name":"Labunista","latitude":41.26861,"longitude":20.59611}
+{"source_id":67475,"state_id":700,"country_code":"MK","name":"Lukovo","latitude":41.35339,"longitude":20.60637}
+{"source_id":67485,"state_id":700,"country_code":"MK","name":"Mislesevo","latitude":41.185,"longitude":20.70861}
+{"source_id":67498,"state_id":700,"country_code":"MK","name":"Oktisi","latitude":41.2325,"longitude":20.60722}
+{"source_id":67513,"state_id":700,"country_code":"MK","name":"Radolista","latitude":41.16417,"longitude":20.62333}
+{"source_id":67537,"state_id":700,"country_code":"MK","name":"Struga","latitude":41.17799,"longitude":20.67784}
+{"source_id":67552,"state_id":700,"country_code":"MK","name":"Velesta","latitude":41.24083,"longitude":20.64389}
+{"source_id":67463,"state_id":710,"country_code":"MK","name":"Kuklis","latitude":41.40528,"longitude":22.66528}
+{"source_id":67488,"state_id":710,"country_code":"MK","name":"Murtino","latitude":41.41537,"longitude":22.72589}
+{"source_id":67538,"state_id":710,"country_code":"MK","name":"Strumica","latitude":41.4375,"longitude":22.64333}
+{"source_id":67553,"state_id":710,"country_code":"MK","name":"Veljusa","latitude":41.47611,"longitude":22.5675}
+{"source_id":67386,"state_id":711,"country_code":"MK","name":"Batinci","latitude":41.91909,"longitude":21.47978}
+{"source_id":67419,"state_id":711,"country_code":"MK","name":"Dolno Količani","latitude":41.88639,"longitude":21.48556}
+{"source_id":67487,"state_id":711,"country_code":"MK","name":"Morani","latitude":41.90978,"longitude":21.54997}
+{"source_id":67539,"state_id":711,"country_code":"MK","name":"Studeničani","latitude":41.92208,"longitude":21.53483}
+{"source_id":67571,"state_id":680,"country_code":"MK","name":"Šuto Orizare","latitude":42.04,"longitude":21.425}
+{"source_id":67432,"state_id":640,"country_code":"MK","name":"Gorobinci","latitude":41.87507,"longitude":21.87599}
+{"source_id":67541,"state_id":640,"country_code":"MK","name":"Sveti Nikole","latitude":41.86956,"longitude":21.95274}
+{"source_id":67491,"state_id":654,"country_code":"MK","name":"Nerašte","latitude":42.10711,"longitude":21.1081}
+{"source_id":67500,"state_id":654,"country_code":"MK","name":"Orashac","latitude":42.0625,"longitude":21.79972}
+{"source_id":67511,"state_id":654,"country_code":"MK","name":"Pršovce","latitude":42.08336,"longitude":21.05994}
+{"source_id":67527,"state_id":654,"country_code":"MK","name":"Slatino","latitude":42.06784,"longitude":21.03902}
+{"source_id":67542,"state_id":654,"country_code":"MK","name":"Tearce","latitude":42.07666,"longitude":21.0531}
+{"source_id":67415,"state_id":663,"country_code":"MK","name":"Dobrošte","latitude":42.10333,"longitude":21.07778}
+{"source_id":67425,"state_id":663,"country_code":"MK","name":"Džepčište","latitude":42.03287,"longitude":20.99817}
+{"source_id":67429,"state_id":663,"country_code":"MK","name":"Golema Rečica","latitude":41.98803,"longitude":20.94517}
+{"source_id":67505,"state_id":663,"country_code":"MK","name":"Pirok","latitude":41.91083,"longitude":20.91056}
+{"source_id":67508,"state_id":663,"country_code":"MK","name":"Poroj","latitude":42.02913,"longitude":20.99266}
+{"source_id":67524,"state_id":663,"country_code":"MK","name":"Selce","latitude":42.03482,"longitude":20.94035}
+{"source_id":67570,"state_id":663,"country_code":"MK","name":"Šipkovica","latitude":42.035,"longitude":20.91556}
+{"source_id":67543,"state_id":663,"country_code":"MK","name":"Tetovo","latitude":42.00973,"longitude":20.97155}
+{"source_id":67504,"state_id":671,"country_code":"MK","name":"Pirava","latitude":41.32042,"longitude":22.53047}
+{"source_id":67548,"state_id":671,"country_code":"MK","name":"Valandovo","latitude":41.31744,"longitude":22.56002}
+{"source_id":67549,"state_id":658,"country_code":"MK","name":"Vasilevo","latitude":41.47408,"longitude":22.64301}
+{"source_id":67430,"state_id":651,"country_code":"MK","name":"Gorno Orizari","latitude":41.68583,"longitude":21.73475}
+{"source_id":67442,"state_id":651,"country_code":"MK","name":"Ivankovci","latitude":41.84889,"longitude":21.82028}
+{"source_id":67551,"state_id":651,"country_code":"MK","name":"Veles","latitude":41.71556,"longitude":21.77556}
+{"source_id":67554,"state_id":662,"country_code":"MK","name":"Vevčani","latitude":41.24056,"longitude":20.59333}
+{"source_id":67393,"state_id":672,"country_code":"MK","name":"Blatec","latitude":41.83668,"longitude":22.57909}
+{"source_id":67434,"state_id":672,"country_code":"MK","name":"Gradec","latitude":41.85068,"longitude":22.51132}
+{"source_id":67555,"state_id":672,"country_code":"MK","name":"Vinica","latitude":41.88278,"longitude":22.50917}
+{"source_id":67414,"state_id":689,"country_code":"MK","name":"Dobri Dol","latitude":41.8652,"longitude":20.89009}
+{"source_id":67558,"state_id":689,"country_code":"MK","name":"Vrapčište","latitude":41.83439,"longitude":20.88563}
+{"source_id":67562,"state_id":706,"country_code":"MK","name":"Zelenikovo","latitude":41.88413,"longitude":21.58848}
+{"source_id":67413,"state_id":668,"country_code":"MK","name":"Dobarce","latitude":41.9553,"longitude":21.08875}
+{"source_id":67467,"state_id":668,"country_code":"MK","name":"Larce","latitude":41.93319,"longitude":21.12628}
+{"source_id":67522,"state_id":668,"country_code":"MK","name":"Sedlarevo","latitude":41.88306,"longitude":21.1275}
+{"source_id":67536,"state_id":668,"country_code":"MK","name":"Strimnica","latitude":41.96719,"longitude":21.03598}
+{"source_id":67563,"state_id":668,"country_code":"MK","name":"Zelino","latitude":41.98028,"longitude":21.06417}
+{"source_id":67565,"state_id":673,"country_code":"MK","name":"Zrnovci","latitude":41.85417,"longitude":22.44444}

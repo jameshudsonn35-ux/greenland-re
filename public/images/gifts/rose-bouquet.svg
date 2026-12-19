@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="58" y1="19" x2="592" y2="384" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F4D8D8"/><stop offset="1" stop-color="#D89B9D"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="252" y1="186" x2="390" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF8F0"/><stop offset="1" stop-color="#D8B9A7"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h640v400H0z"/>
+  <circle cx="106" cy="80" r="120" fill="#FFF" fill-opacity=".18"/>
+  <circle cx="544" cy="316" r="130" fill="#A95461" fill-opacity=".11"/>
+  <path d="M318 225c-18 33-32 73-43 119M327 227c4 41 13 77 28 110M333 219c26 31 50 58 75 82M305 220c-37 25-68 46-103 61" stroke="#536B4E" stroke-width="8" stroke-linecap="round"/>
+  <path d="M273 282c-26-25-49-32-73-20 7 25 27 37 61 36M355 276c28-23 52-28 75-14-10 24-30 33-65 29M304 292c-20-26-43-36-68-29 5 27 23 41 58 43" fill="#708366"/>
+  <path d="M257 197c-5-25 5-44 30-55 21 15 27 37 16 66-17 13-32 9-46-11Z" fill="#C96C73"/>
+  <path d="M292 154c12-25 32-33 58-25 10 24 4 46-19 67-22 4-35-10-39-42Z" fill="#A84453"/>
+  <path d="M338 176c13-23 34-30 60-19 8 25 0 46-25 64-21 1-33-14-35-45Z" fill="#D87980"/>
+  <path d="M222 206c-7-24 1-43 25-57 22 13 30 34 21 63-16 14-31 12-46-6Z" fill="#E08D91"/>
+  <path d="M310 118c-6-21 1-36 22-46 19 11 25 28 18 53-14 12-27 10-40-7Z" fill="#D3777F"/>
+  <path d="M276 226c-4-15 3-27 20-35 15 8 20 21 14 40-11 9-22 7-34-5Z" fill="#F2B6B7"/>
+  <path d="M244 232c35 31 81 45 138 43l-60 92h-51l-71-92c20-5 35-20 44-43Z" fill="url(#paper)"/>
+  <path d="M277 282c28 10 56 10 85-1" stroke="#A67768" stroke-width="4" stroke-linecap="round"/>
+  <path d="M310 288c-10 22-25 34-44 37 3-18 12-31 27-40M315 290c11 19 27 29 47 29-5-18-15-30-31-37" fill="#B56B72"/>
+  <text x="320" y="376" fill="#713E46" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="3" text-anchor="middle">SOMETHING LOVELY</text>
+</svg>
