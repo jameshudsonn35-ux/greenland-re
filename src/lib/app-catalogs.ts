@@ -121,28 +121,6 @@ export const APP_NAV_GROUPS: Record<"personal" | "business", AppNavGroup[]> = {
   ],
 };
 
-export const NUMBER_COUNTRIES = [
-  { code: "GB", name: "United Kingdom", dial: "+44", flag: "🇬🇧", success: 93 },
-  { code: "US", name: "United States", dial: "+1", flag: "🇺🇸", success: 91 },
-  { code: "DE", name: "Germany", dial: "+49", flag: "🇩🇪", success: 94 },
-  { code: "NG", name: "Nigeria", dial: "+234", flag: "🇳🇬", success: 86 },
-  { code: "NL", name: "Netherlands", dial: "+31", flag: "🇳🇱", success: 92 },
-  { code: "CA", name: "Canada", dial: "+1", flag: "🇨🇦", success: 90 },
-  { code: "FR", name: "France", dial: "+33", flag: "🇫🇷", success: 91 },
-  { code: "GH", name: "Ghana", dial: "+233", flag: "🇬🇭", success: 85 },
-];
-
-export const NUMBER_SERVICES = [
-  { id: "telegram", name: "Telegram", priceCents: 18, stock: 102, color: "#0284c7" },
-  { id: "whatsapp", name: "WhatsApp", priceCents: 25, stock: 63, color: "#16a34a" },
-  { id: "google", name: "Google / Gmail", priceCents: 22, stock: 74, color: "#ea4335" },
-  { id: "instagram", name: "Instagram", priceCents: 15, stock: 140, color: "#e1306c" },
-  { id: "discord", name: "Discord", priceCents: 12, stock: 95, color: "#5865f2" },
-  { id: "openai", name: "OpenAI", priceCents: 30, stock: 41, color: "#0f172a" },
-  { id: "tiktok", name: "TikTok", priceCents: 14, stock: 88, color: "#111827" },
-  { id: "amazon", name: "Amazon", priceCents: 19, stock: 57, color: "#f59e0b" },
-];
-
 export const PROXY_PLANS = [
   { id: "res-1gb", type: "residential", name: "Rotating Residential · 1 GB", region: "195 countries", protocol: "HTTP / SOCKS5", duration: "60 days", priceCents: 450, badge: "Popular" },
   { id: "res-5gb", type: "residential", name: "Rotating Residential · 5 GB", region: "195 countries", protocol: "HTTP / SOCKS5", duration: "60 days", priceCents: 1950, badge: "Save 13%" },

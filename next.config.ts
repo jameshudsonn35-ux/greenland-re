@@ -3,6 +3,10 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   images: {
     unoptimized: true,
+    remotePatterns: [
+      { protocol: "https", hostname: "pvapins.com", pathname: "/uploads/images/**" },
+      { protocol: "https", hostname: "**.pvapins.com", pathname: "/uploads/images/**" },
+    ],
   },
   async redirects() {
     return [

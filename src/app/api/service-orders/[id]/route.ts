@@ -8,7 +8,6 @@ import { generateReference, isUuid } from "@/lib/format";
 
 const patchSchema = z.object({
   action: z.enum([
-    "simulate_sms",
     "reveal",
     "confirm",
     "deliver",
@@ -51,6 +50,9 @@ export async function PATCH(req: Request, { params }: { params: Promise<{ id: st
   }
   if (order.serviceType === "premium") {
     return NextResponse.json({ error: "Use the premium subscription order workflow to manage this order." }, { status: 409 });
+  }
+  if (order.serviceType === "number") {
+    return NextResponse.json({ error: "Use the provider-backed number order workflow to manage this activation." }, { status: 409 });
   }
   if (order.serviceType === "topup") {
     return NextResponse.json({ error: "Use the provider-backed top-up order workflow to manage this order." }, { status: 409 });
@@ -247,21 +249,6 @@ export async function PATCH(req: Request, { params }: { params: Promise<{ id: st
       console.error("gift-card order update error:", error);
       return NextResponse.json({ error: "Could not update the gift-card order." }, { status: 500 });
     }
-  }
-
-  if (action === "simulate_sms") {
-    const code = String(Math.floor(100000 + Math.random() * 899999));
-    const [updated] = await db
-      .update(serviceOrders)
-      .set({
-        status: "completed",
-        deliveryPayload: code,
-        details: { ...details, smsCode: code, smsText: `Your verification code is ${code}. Do not share it.` },
-        updatedAt: new Date(),
-      })
-      .where(eq(serviceOrders.id, id))
-      .returning();
-    return NextResponse.json({ order: updated });
   }
 
   if (action === "reveal") {

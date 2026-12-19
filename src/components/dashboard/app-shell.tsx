@@ -92,6 +92,7 @@ export function DashboardShell({
         description: "Catalogue and service controls",
         items: [
           { label: "Boost catalogue", description: "Review and publish provider-backed boost services.", icon: "rocket", href: "/dashboard/admin/boost" },
+          { label: "Number earnings", description: "Track number sales, provider costs and gross margin.", icon: "chart-no-axes-combined", href: "/dashboard/admin/numbers" },
         ],
       },
     ];
@@ -146,7 +147,10 @@ export function DashboardShell({
         ? APP_NAV_GROUPS.business.flatMap((g) => g.items.map((i) => ({ ...i, group: `Business · ${g.title}` })))
         : []),
       ...(user.role === "admin"
-        ? [{ label: "Boost catalogue", description: "Review and publish provider-backed boost services.", icon: "rocket", href: "/dashboard/admin/boost", group: "Admin · Services" }]
+        ? [
+          { label: "Boost catalogue", description: "Review and publish provider-backed boost services.", icon: "rocket", href: "/dashboard/admin/boost", group: "Admin · Services" },
+          { label: "Number earnings", description: "Track number sales, provider costs and gross margin.", icon: "chart-no-axes-combined", href: "/dashboard/admin/numbers", group: "Admin · Services" },
+        ]
         : []),
     ];
     const q = searchQuery.trim().toLowerCase();

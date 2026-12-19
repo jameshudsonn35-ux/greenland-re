@@ -66,6 +66,10 @@ export async function GET(req: Request) {
   const type = searchParams.get("type");
   const scope = searchParams.get("scope");
 
+  if (type === "number") {
+    return NextResponse.json({ error: "Use the provider-backed number orders endpoint." }, { status: 409 });
+  }
+
   if (type === "p2p") await expirePendingP2pOrders();
 
   const conditions = [
@@ -113,6 +117,9 @@ export async function POST(req: Request) {
     }
 
     const d = parsed.data;
+    if (d.serviceType === "number") {
+      return NextResponse.json({ error: "Place number orders through the provider-backed number checkout." }, { status: 409 });
+    }
     if (d.serviceType === "boost") {
       return NextResponse.json({ error: "Place boost orders through the provider-backed boost checkout." }, { status: 409 });
     }

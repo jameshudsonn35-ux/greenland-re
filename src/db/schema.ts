@@ -649,6 +649,64 @@ export const topupOrders = pgTable(
   ],
 );
 
+export const numberProviders = pgTable(
+  "number_providers",
+  {
+    id: uuid("id").defaultRandom().primaryKey(),
+    slug: text("slug").notNull().unique(),
+    name: text("name").notNull(),
+    protocol: text("protocol").notNull(),
+    adapter: text("adapter").notNull(),
+    coverage: text("coverage").notNull().default(""),
+    costFrom: text("cost_from").notNull().default(""),
+    apiKeyEnv: text("api_key_env").notNull(),
+    baseUrl: text("base_url").notNull().default(""),
+    isEnabled: boolean("is_enabled").notNull().default(false),
+    isDefault: boolean("is_default").notNull().default(false),
+    priority: integer("priority").notNull().default(100),
+    createdAt: timestamp("created_at").defaultNow().notNull(),
+    updatedAt: timestamp("updated_at").defaultNow().notNull(),
+  },
+  (table) => [
+    index("number_providers_enabled_order_idx").on(table.isEnabled, table.isDefault, table.priority),
+    uniqueIndex("number_providers_single_default_idx")
+      .on(table.isDefault)
+      .where(sql`${table.isDefault} = true`),
+  ],
+);
+
+export const numberOrders = pgTable(
+  "number_orders",
+  {
+    serviceOrderId: uuid("service_order_id")
+      .primaryKey()
+      .references(() => serviceOrders.id, { onDelete: "cascade" }),
+    providerId: uuid("provider_id").notNull().references(() => numberProviders.id, { onDelete: "restrict" }),
+    providerOrderId: text("provider_order_id"),
+    idempotencyKey: text("idempotency_key").notNull().unique(),
+    countryCode: char("country_code", { length: 2 }).notNull(),
+    serviceCode: text("service_code").notNull(),
+    serviceName: text("service_name").notNull(),
+    operatorId: integer("operator_id"),
+    phoneNumber: text("phone_number").notNull().default(""),
+    providerPriceCents: integer("provider_price_cents").notNull(),
+    providerStatus: text("provider_status").notNull().default("provisioning"),
+    status: text("status").notNull().default("provisioning"),
+    otpCode: text("otp_code").notNull().default(""),
+    expiresAt: timestamp("expires_at").notNull(),
+    refundedCents: integer("refunded_cents").notNull().default(0),
+    lastCheckedAt: timestamp("last_checked_at"),
+    createdAt: timestamp("created_at").defaultNow().notNull(),
+    updatedAt: timestamp("updated_at").defaultNow().notNull(),
+  },
+  (table) => [
+    uniqueIndex("number_orders_provider_order_idx")
+      .on(table.providerId, table.providerOrderId)
+      .where(sql`${table.providerOrderId} IS NOT NULL`),
+    index("number_orders_status_expiry_idx").on(table.status, table.expiresAt),
+  ],
+);
+
 export const socialPlatforms = pgTable("social_platforms", {
   id: uuid("id").defaultRandom().primaryKey(),
   code: text("code").notNull().unique(),

@@ -183,6 +183,20 @@
       "when": 1797377054141,
       "tag": "0025_lean_warpath",
       "breakpoints": true
+    },
+    {
+      "idx": 26,
+      "version": "7",
+      "when": 1797641129327,
+      "tag": "0026_vengeful_rick_jones",
+      "breakpoints": true
+    },
+    {
+      "idx": 27,
+      "version": "7",
+      "when": 1797641774345,
+      "tag": "0027_odd_dracula",
+      "breakpoints": true
     }
   ]
 }
